@@ -1,0 +1,38 @@
+{
+  "rows": 3337,
+  "csv_rows": 3337,
+  "csv_json_differences": [],
+  "duplicate_ids": 0,
+  "usd_rows": 3331,
+  "eur_rows": 6,
+  "promo_rows": 12,
+  "anomalous_rows": 1,
+  "raw_provider_series_keys": 580,
+  "eligible_usd_nonanomalous_rows": 3330,
+  "eligible_usd_series": 579,
+  "recomputed_change_counts": {
+    "cut": 100,
+    "rise": 52,
+    "promo": 2,
+    "mixed": 9
+  },
+  "recomputed_changes_match_all_upstream_entries": true,
+  "repeated_series": 500,
+  "unchanged_repeated_series": 400,
+  "adjacent_intervals": 2751,
+  "observation_gap_median_days": 30,
+  "observation_gap_p90_days": 41.0,
+  "observation_gap_p95_days": 49.0,
+  "observation_gap_max_days": 944,
+  "observation_gap_zero_days": 2,
+  "observation_gap_over_90_days": 50,
+  "change_interval_median_days": 32,
+  "change_interval_p90_days": 49.0,
+  "change_interval_max_days": 944,
+  "quantile_method": "linear interpolation at (n-1)*q",
+  "snapshots_used": 308,
+  "snapshot_status_counts": {
+    "used": 308,
+    "skipped": 109
+  }
+}

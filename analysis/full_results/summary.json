@@ -1,0 +1,120 @@
+{
+  "analysis_version": "0.3.0",
+  "caveats": [
+    "No causal effect or usage weighting estimated.",
+    "Capture intervals are not actual change dates.",
+    "Same API names may route to new model revisions.",
+    "Selected release list is incomplete and event windows overlap.",
+    "Sources are not independently verified provider transactions."
+  ],
+  "events": {
+    "count": 23,
+    "event_types": {
+      "official_announcement": 22,
+      "official_model_release": 1
+    },
+    "first": "2024-04-18",
+    "last": "2026-10-17"
+  },
+  "events_sha256": "3ab14bf68309ee65ff36da7d7ab3303a0b5f39e290e70fe0301184772445fcda",
+  "gpu": {
+    "model_count": 62,
+    "model_source_series": 80,
+    "model_week_rows": 2336,
+    "observed": {
+      "adjacent_intervals": 11,
+      "completed_rows": 12,
+      "first_index": 100,
+      "first_median_usd": 3.92,
+      "first_week": "2026-09-07",
+      "index_change_intervals": 11,
+      "index_change_pct": 7.400000000000007,
+      "last_completed_week": "2026-11-23",
+      "last_index": 107.4,
+      "last_median_usd": 3.49,
+      "median_change_pct": -10.969387755102034,
+      "min_index": 100,
+      "min_index_first_week": "2026-09-07",
+      "missing_weeks": 0,
+      "rows": 13
+    },
+    "per_source_model_rows": {
+      "gpueconomy": 719,
+      "skypilot-catalog": 1617
+    },
+    "reconstructed": {
+      "adjacent_intervals": 98,
+      "completed_rows": 99,
+      "first_index": 100,
+      "first_median_usd": 7.24,
+      "first_week": "2025-01-06",
+      "index_change_intervals": 14,
+      "index_change_pct": -17.900000000000006,
+      "last_completed_week": "2026-11-23",
+      "last_index": 82.1,
+      "last_median_usd": 4.59,
+      "median_change_pct": -36.60220994475139,
+      "min_index": 66.1,
+      "min_index_first_week": "2025-11-03",
+      "missing_weeks": 0,
+      "rows": 99
+    }
+  },
+  "outputs": {
+    "gpu_average_windows.csv": 46,
+    "gpu_event_windows.csv": 690,
+    "gpu_h100_series.csv": 112,
+    "gpu_model_coverage.csv": 80,
+    "token_event_pairs.csv": 1533,
+    "token_event_sensitivity.csv": 2484,
+    "token_index_sensitivity.csv": 16,
+    "token_interval_matches.csv": 296,
+    "token_interval_summary.csv": 23,
+    "token_monthly_links.csv": 184,
+    "token_monthly_pairs.csv": 2627,
+    "token_providers.csv": 11,
+    "token_series.csv": 579,
+    "token_source_sensitivity.csv": 207,
+    "token_transitions.csv": 2751
+  },
+  "scope": "Full retrieved source snapshots, selected release list; descriptive only",
+  "source_sha256": {
+    "gpu": "70accc827c06640a9b69c42881a6bbdd5f6b39922590a70ff4d80690dc0a42ea",
+    "tokens": "9f6b532edf33f728d67e55700c7fb70601b782b3e976706c78274bb2d86ccb0b"
+  },
+  "token": {
+    "adjacent_intervals": 2751,
+    "all_provider_series": 580,
+    "anomaly_rows": 1,
+    "change_gap_median": 32,
+    "cut_change_median_pct": -18.720794392523374,
+    "eligible_rows": 3330,
+    "eligible_series": 579,
+    "eur_rows": 6,
+    "first_date": "2023-01-03",
+    "gap_days_max": 944,
+    "gap_days_median": 30,
+    "gap_days_p90": 41,
+    "gap_days_p95": 49.0,
+    "gap_over_90_days": 50,
+    "last_date": "2026-11-02",
+    "promo_changes": 2,
+    "promo_rows": 12,
+    "provider_count": 11,
+    "raw_rows": 3337,
+    "repeated_series": 500,
+    "rise_change_median_pct": 40.40816326530613,
+    "same_day_pairs": 2,
+    "standard_change_kinds": {
+      "cut": 100,
+      "mixed": 9,
+      "rise": 52
+    },
+    "standard_changes": 161,
+    "unchanged_repeated_pct": 80.0,
+    "unchanged_repeated_series": 400,
+    "upstream_summary_reconciled": true,
+    "usd_rows": 3331,
+    "zero_both_rows": 3
+  }
+}

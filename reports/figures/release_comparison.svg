@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="388.8pt" viewBox="0 0 864 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>release comparison</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>release comparison</dc:title>
+    <dc:description>Selected 2025 releases with matched-pair denominators and overlapping-event counts</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 388.8 
+L 864 388.8 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 47.52 147.744 
+L 181.1808 147.744 
+L 181.1808 104.976 
+L 47.52 104.976 
+z
+" style="fill: #ecf2f6; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(93.808298 123.719236)">Release</text>
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(78.721228 134.133202)">(official date)</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 181.1808 147.744 
+L 299.1168 147.744 
+L 299.1168 104.976 
+L 181.1808 104.976 
+z
+" style="fill: #ecf2f6; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(186.172472 123.719236)">H100 matched index</text>
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(214.934175 134.133202)">+4 weeks</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 299.1168 147.744 
+L 472.0896 147.744 
+L 472.0896 104.976 
+L 299.1168 104.976 
+z
+" style="fill: #ecf2f6; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(318.488442 123.682908)">Other-provider API tariffs</text>
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(346.211887 134.096873)">42-day window</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 472.0896 147.744 
+L 590.0256 147.744 
+L 590.0256 104.976 
+L 472.0896 104.976 
+z
+" style="fill: #ecf2f6; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(479.330709 123.719236)">Matched API names</text>
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(502.755811 134.133202)">/ providers</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 590.0256 147.744 
+L 715.824 147.744 
+L 715.824 104.976 
+L 590.0256 104.976 
+z
+" style="fill: #ecf2f6; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(605.833378 123.682908)">Unchanged tariffs</text>
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(608.018152 134.16953)">/ matched names</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 715.824 147.744 
+L 833.76 147.744 
+L 833.76 104.976 
+L 715.824 104.976 
+z
+" style="fill: #ecf2f6; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(717.395742 123.719236)">Other known releases</text>
+     <text style="font-weight: 600; font-size: 9.3px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(737.893523 134.133202)">in API window</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 47.52 190.512 
+L 181.1808 190.512 
+L 181.1808 147.744 
+L 47.52 147.744 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(80.491025 166.288469)">DeepSeek-R1</text>
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(85.292588 177.486281)">2025-01-20</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 181.1808 190.512 
+L 299.1168 190.512 
+L 299.1168 147.744 
+L 181.1808 147.744 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245d8c" x="240.1488" y="172.715188" transform="rotate(-0 240.1488 172.715188)">-14.10%</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 299.1168 190.512 
+L 472.0896 190.512 
+L 472.0896 147.744 
+L 299.1168 147.744 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #137e78" x="385.6032" y="172.715188" transform="rotate(-0 385.6032 172.715188)">+0.51%</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 472.0896 190.512 
+L 590.0256 190.512 
+L 590.0256 147.744 
+L 472.0896 147.744 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="531.0576" y="171.887375" transform="rotate(-0 531.0576 171.887375)">53 / 8</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 590.0256 190.512 
+L 715.824 190.512 
+L 715.824 147.744 
+L 590.0256 147.744 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="652.9248" y="171.887375" transform="rotate(-0 652.9248 171.887375)">52 / 53</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 715.824 190.512 
+L 833.76 190.512 
+L 833.76 147.744 
+L 715.824 147.744 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="774.792" y="171.887375" transform="rotate(-0 774.792 171.887375)">2</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 47.52 233.28 
+L 181.1808 233.28 
+L 181.1808 190.512 
+L 47.52 190.512 
+z
+" style="fill: #f7f9fb; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(96.898838 209.056469)">Qwen3</text>
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(85.292588 220.254281)">2025-04-29</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 181.1808 233.28 
+L 299.1168 233.28 
+L 299.1168 190.512 
+L 181.1808 190.512 
+z
+" style="fill: #f7f9fb; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245d8c" x="240.1488" y="215.483188" transform="rotate(-0 240.1488 215.483188)">+0.00%</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 299.1168 233.28 
+L 472.0896 233.28 
+L 472.0896 190.512 
+L 299.1168 190.512 
+z
+" style="fill: #f7f9fb; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #137e78" x="385.6032" y="215.483188" transform="rotate(-0 385.6032 215.483188)">-0.48%</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 472.0896 233.28 
+L 590.0256 233.28 
+L 590.0256 190.512 
+L 472.0896 190.512 
+z
+" style="fill: #f7f9fb; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="531.0576" y="214.655375" transform="rotate(-0 531.0576 214.655375)">43 / 8</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 590.0256 233.28 
+L 715.824 233.28 
+L 715.824 190.512 
+L 590.0256 190.512 
+z
+" style="fill: #f7f9fb; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="652.9248" y="214.655375" transform="rotate(-0 652.9248 214.655375)">40 / 43</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 715.824 233.28 
+L 833.76 233.28 
+L 833.76 190.512 
+L 715.824 190.512 
+z
+" style="fill: #f7f9fb; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="774.792" y="214.655375" transform="rotate(-0 774.792 214.655375)">3</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 47.52 276.048 
+L 181.1808 276.048 
+L 181.1808 233.28 
+L 47.52 233.28 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(95.8754 251.824469)">gpt-oss</text>
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203348" transform="translate(85.292588 263.022281)">2025-08-05</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 181.1808 276.048 
+L 299.1168 276.048 
+L 299.1168 233.28 
+L 181.1808 233.28 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #245d8c" x="240.1488" y="258.251188" transform="rotate(-0 240.1488 258.251188)">-3.72%</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 299.1168 276.048 
+L 472.0896 276.048 
+L 472.0896 233.28 
+L 299.1168 233.28 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #137e78" x="385.6032" y="258.251188" transform="rotate(-0 385.6032 258.251188)">+0.43%</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 472.0896 276.048 
+L 590.0256 276.048 
+L 590.0256 233.28 
+L 472.0896 233.28 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="531.0576" y="257.423375" transform="rotate(-0 531.0576 257.423375)">76 / 7</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 590.0256 276.048 
+L 715.824 276.048 
+L 715.824 233.28 
+L 590.0256 233.28 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="652.9248" y="257.423375" transform="rotate(-0 652.9248 257.423375)">74 / 76</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 715.824 276.048 
+L 833.76 276.048 
+L 833.76 233.28 
+L 715.824 233.28 
+z
+" style="fill: #ffffff; stroke: #dce3eb; stroke-width: 0.65; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203348" x="774.792" y="257.423375" transform="rotate(-0 774.792 257.423375)">1</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203348" x="64.8" y="25.341187" transform="rotate(-0 64.8 25.341187)">Three releases: GPU and API tariff movements differ</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #607082" x="64.8" y="52.488" transform="rotate(-0 64.8 52.488)">Descriptive before/after comparisons. Complete source windows only; no causal effect is estimated.</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #607082" transform="translate(64.8 329.528531)">Sources: GPU Economy / SkyPilot Catalog and BroadRouter; analysis/full_results event CSVs.</text>
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #607082" transform="translate(64.8 341.083125)">GPU: prior complete week to the complete week beginning +4 weeks after the release week.</text>
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #607082" transform="translate(64.8 352.404094)">API: last pre-release capture versus last post-release capture within 42 days on each side; releasing provider excluded.</text>
+   <text style="font-size: 8.4px; font-family: 'DejaVu Sans'; fill: #607082" transform="translate(64.8 363.725063)">API returns balance providers; scenario uses 75% input tokens. Listed prices and overlapping releases limit interpretation.</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,54 @@
+[
+  {
+    "archive": "data/gpu/archive/observed_index/0bfd8c4875e6182a2b5f9f8167064e5d48616a2b6d0592e75e8e440e67002dc6.csv.gz",
+    "collected_at_utc": "2026-12-04T20:45:30+00:00",
+    "collection_kind": "local_source_import",
+    "file": "data/gpu/observed_index.csv",
+    "file_sha256": "0bfd8c4875e6182a2b5f9f8167064e5d48616a2b6d0592e75e8e440e67002dc6",
+    "license": "CC BY 4.0",
+    "raw_file": "data/gpu/raw/0bfd8c4875e6182a2b5f9f8167064e5d48616a2b6d0592e75e8e440e67002dc6.csv.gz",
+    "rows": 13,
+    "source": "GPU Economy",
+    "source_sha256": "0bfd8c4875e6182a2b5f9f8167064e5d48616a2b6d0592e75e8e440e67002dc6",
+    "source_url": "https://gpueconomy.com/price-index.csv"
+  },
+  {
+    "archive": "data/gpu/archive/reconstructed_index/a8908fb28dfd9f959cea2f6c78adc7af928ec364f4b1736c7a76c9cb63d450b9.csv.gz",
+    "collected_at_utc": "2026-12-04T20:45:30+00:00",
+    "collection_kind": "local_source_import",
+    "file": "data/gpu/reconstructed_index.csv",
+    "file_sha256": "a8908fb28dfd9f959cea2f6c78adc7af928ec364f4b1736c7a76c9cb63d450b9",
+    "license": "CC BY 4.0",
+    "raw_file": "data/gpu/raw/a8908fb28dfd9f959cea2f6c78adc7af928ec364f4b1736c7a76c9cb63d450b9.csv.gz",
+    "rows": 99,
+    "source": "GPU Economy",
+    "source_sha256": "a8908fb28dfd9f959cea2f6c78adc7af928ec364f4b1736c7a76c9cb63d450b9",
+    "source_url": "https://gpueconomy.com/price-index-history.csv"
+  },
+  {
+    "archive": "data/gpu/archive/model_history/70accc827c06640a9b69c42881a6bbdd5f6b39922590a70ff4d80690dc0a42ea.csv.gz",
+    "collected_at_utc": "2026-12-04T20:45:30+00:00",
+    "collection_kind": "local_source_import",
+    "file": "data/gpu/model_history.csv",
+    "file_sha256": "cb1c53f670943d7d43fe5534fb75940aaa93957dc190a05aeb24d72f480901f2",
+    "license": "CC BY 4.0",
+    "raw_file": "data/gpu/raw/70accc827c06640a9b69c42881a6bbdd5f6b39922590a70ff4d80690dc0a42ea.json.gz",
+    "rows": 2336,
+    "source": "GPU Economy",
+    "source_sha256": "70accc827c06640a9b69c42881a6bbdd5f6b39922590a70ff4d80690dc0a42ea",
+    "source_url": "https://gpueconomy.com/history.json"
+  },
+  {
+    "archive": "data/gpu/archive/latest_quotes/2153dd1a9405fd68b627bcd975b0e26244d0ed93e4c6093fd037be2c97992e0c.csv.gz",
+    "collected_at_utc": "2026-12-04T20:45:30+00:00",
+    "collection_kind": "local_source_import",
+    "file": "data/gpu/latest_quotes.csv",
+    "file_sha256": "2153dd1a9405fd68b627bcd975b0e26244d0ed93e4c6093fd037be2c97992e0c",
+    "license": "CC BY 4.0",
+    "raw_file": "data/gpu/raw/2153dd1a9405fd68b627bcd975b0e26244d0ed93e4c6093fd037be2c97992e0c.csv.gz",
+    "rows": 1389,
+    "source": "GPU Economy",
+    "source_sha256": "2153dd1a9405fd68b627bcd975b0e26244d0ed93e4c6093fd037be2c97992e0c",
+    "source_url": "https://gpueconomy.com/prices.csv"
+  }
+]

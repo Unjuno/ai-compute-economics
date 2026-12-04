@@ -1,0 +1,3 @@
+# Contributing
+
+Submit a pull request for source adapters, data corrections or model announcements. For every event include the official source URL, published date, event type, model name, weight-access status, license or explicit uncertainty. Do not use a Hugging Face creation date as a release date without supporting evidence. Keep an announcement and subsequent API launch distinct. For data-source changes record terms, units, upstream method and expected schema; add offline test fixtures. Never commit credentials or paid data. Do not silently overwrite historical records or claim causal findings from descriptive plots. Run `python -m unittest discover -s tests -v` and `python -m src.pipeline validate` before submitting.

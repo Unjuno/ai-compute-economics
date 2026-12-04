@@ -1,0 +1,28 @@
+{
+  "backend": "Agg",
+  "caption_notes": [
+    "Scenario bands are not confidence intervals.",
+    "Provisional GPU weeks and incomplete latest token month are excluded.",
+    "Release comparison requires complete source and participating-provider windows."
+  ],
+  "input_sha256": {
+    "analysis/full_results/gpu_event_windows.csv": "89eb9f3f2bf19dd921cb1e396e23950df283e53c3be6c819b1b40115408a8e02",
+    "analysis/full_results/gpu_h100_series.csv": "8a13d9a564d722b686b4e0d0322aac77f4f0bae1f6ad27a753ed58c58e78e78d",
+    "analysis/full_results/token_event_sensitivity.csv": "06b81a19b0176e0449edc6442c2a3cbe0f66ca9ff08fbbacb43a0c44c7f4eee2",
+    "analysis/full_results/token_monthly_links.csv": "6fc3c7cc46f2efdd4f67e9981b6956ce1620f6c3c44572d1281aaf9d763e4c3e",
+    "analysis/full_results/token_providers.csv": "ecb4bbe45ab2275fe0e084e5b3095a72c21092a8d8decfc25ab50f2e9083d22e"
+  },
+  "matplotlib_version": "3.10.8",
+  "output_sha256": {
+    "reports/figures/h100_price_history.png": "821782a50eb3e2c9a7599c5e4ee3a35ea2ed329fafb599cfef679555b23acc00",
+    "reports/figures/h100_price_history.svg": "ec7d5dc8ccfc9b4bbcfe2d28f1fdfe8fe745b12dd875b71fcf0644ecff47603f",
+    "reports/figures/release_comparison.png": "ab3bbdf72b549c6fa60af6f3adfcdc0457802aa6b179640dc292a450bd72f710",
+    "reports/figures/release_comparison.svg": "f3ead74d971a7fc076099d439d72d9cd422093b76f2c19939e4dc0a6db9c2e23",
+    "reports/figures/token_monthly_index.png": "0c6615ea0c01735fa6b6cc97b146c131b92fe9963c916fe61526a54316023feb",
+    "reports/figures/token_monthly_index.svg": "7a1bbe14a5b35d9058e3fdf318daff77e463b0a6faa2ad27b537eac1bea2eb42",
+    "reports/figures/token_provider_changes.png": "82712c87c0bd4136a5dd720d8ffecab48fe1d08a5a0ae25d473f709e19ef64bf",
+    "reports/figures/token_provider_changes.svg": "b85b28321f2004dd23b4a07f48289d3cb2d0ab53cb3edd7cb97edac7905f08a1"
+  },
+  "renderer": "analysis/render.py",
+  "scope": "Static figures from full-analysis CSVs only"
+}

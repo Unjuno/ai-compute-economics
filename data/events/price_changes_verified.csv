@@ -1,0 +1,2 @@
+provider,series,effective_date,input_before,input_after,output_before,output_after,currency,unit,source_url,date_precision,notes
+openai,o3,2025-06-10,10,2,40,8,USD,per_million_tokens,https://community.openai.com/t/o3-is-80-cheaper-and-introducing-o3-pro/1284925,day,Official announcement says now in effect; provider attributes reduction to serving optimization.

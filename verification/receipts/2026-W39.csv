@@ -1,0 +1,32 @@
+week_start,iso_week,vintage,gpu_id,provider_id,region,usd_per_gpu_hour,price_scope,source_url,scraped_at,included,included_rule,excluded_by,methodology_version
+2026-09-21,2026-W39,final,h100-sxm,cudo,no-kristiansand-1,1.79,gpu_only,https://www.cudocompute.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,denvr,,2.45,instance,https://www.denvr.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,jarvislabs,,2.69,instance,https://jarvislabs.ai/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,runpod,Community Cloud,2.69,instance,https://www.runpod.io/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,massed,,2.89,instance,https://vm.massedcompute.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,atlascloud,,2.95,instance,https://www.atlascloud.ai/pricing/gpu,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,civo,,2.99,instance,https://www.civo.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,hexgrid,Secure Cloud,2.99,instance,https://hexgrid.cloud/gpus,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,hyperbolic,,3.19,advertised_from,https://www.hyperbolic.ai/marketplace,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,hyperstack,,3.2,instance,https://www.hyperstack.cloud/gpu-pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,canopywave,,3.25,instance,https://canopywave.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,runpod,Secure Cloud,3.49,instance,https://www.runpod.io/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,datacrunch,,3.555,instance,https://verda.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,nebius,,3.85,instance,https://nebius.com/prices,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,crusoe,,3.9,instance,https://www.crusoe.ai/cloud/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,modal,,3.9492,gpu_only,https://modal.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,lambda,,3.99,instance,https://lambda.ai/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,together,,3.99,instance,https://www.together.ai/gpu-clusters,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,neysa,,4.39,advertised_from,https://neysa.ai/pricing/,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,paperspace,GPU Droplets,4.41,instance,https://www.digitalocean.com/pricing/gpu-droplets,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,paperspace,Paperspace,5.95,instance,https://docs.digitalocean.com/products/paperspace/pricing/,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,coreweave,,6.155,instance,https://www.coreweave.com/pricing,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,aws,us-east-1,6.88,instance,https://aws.amazon.com/ec2/pricing/on-demand/,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,gcp,us-west8,9.7966,gpu_only,https://cloud.google.com/products/compute/pricing/accelerator-optimized,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,oracle,,10,instance,https://www.oracle.com/cloud/price-list/#pricing-compute,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,azure,eastus,11.061,instance,https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/,2026-09-27T23:40:17.034122+00:00,true,https://gpueconomy.com/methodology#panel-rules,,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,seeweb,,2.1552,instance,https://www.seeweb.it/en/products/cloud-server-gpu,2026-09-27T23:40:17.034122+00:00,false,https://gpueconomy.com/methodology#panel-rules,eur_listing,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,gcore,Bare Metal GPU Clusters,2.5885,instance,https://gcore.com/pricing/ai,2026-09-27T23:40:17.034122+00:00,false,https://gpueconomy.com/methodology#panel-rules,eur_listing,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,scaleway,fr-par-2,3.6106,instance,https://www.scaleway.com/en/pricing/gpu/,2026-09-27T23:40:17.034122+00:00,false,https://gpueconomy.com/methodology#panel-rules,eur_listing,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,vast-ai,Multi-GPU machines,2.8291,marketplace_floor,https://cloud.vast.ai,2026-09-27T23:40:17.034122+00:00,false,https://gpueconomy.com/methodology#panel-rules,marketplace_floor,1.33.64
+2026-09-21,2026-W39,final,h100-sxm,vast-ai,,2.8329,marketplace_floor,https://cloud.vast.ai,2026-09-27T23:40:17.034122+00:00,false,https://gpueconomy.com/methodology#panel-rules,marketplace_floor,1.33.64

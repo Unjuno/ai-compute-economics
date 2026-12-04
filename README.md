@@ -1,5 +1,88 @@
 # AI Compute Economics
 
-An independent open-data project for AI infrastructure economics: GPU rental quotes, LLM API catalog prices, and documented model release events.
+Auditable public data on GPU rental quotes, LLM API tariffs, and open-weight releases.
+**Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-Initial repository setup. No price observations have been collected yet.
+## Read the findings
+
+- [日本語の分析レポート](reports/analysis_ja.md)
+- [English findings](reports/analysis_en.md)
+- [Methods, variables, and units](docs/methodology.md)
+- [Independent source verification](verification/SOURCE_AUDIT.md)
+- [Dataset status](docs/status.md)
+
+The initial full snapshot contains 2,336 GPU model-week observations, 112 H100 index
+observations in two separate series, 3,337 archived API price observations, 23 verified
+release dates, and a current LiteLLM catalog snapshot.
+
+In that snapshot, 400 of 500 repeatedly observed provider/API-name series show identical
+input/output tariffs in all captures. There are 100 standard-price cuts, 52 increases, and 9 mixed changes.
+Most repricing is concentrated in one provider. GPU panel medians and matched indices
+can move in opposite directions.
+
+![Three selected release comparisons](reports/figures/release_comparison.png)
+
+These comparisons do not establish that releases caused price changes. The same API
+name can route to a newer model; archive captures are typically a month apart.
+
+## Data you can use
+
+| Dataset | Location | Meaning |
+|---|---|---|
+| GPU indices and model histories | [data/gpu](data/gpu) | USD/GPU-hour; direct/reconstructed kept separate |
+| Full archived API tariffs | [observations.csv](data/broadrouter/observations.csv) | Provider/name captures, units, flags, archive URLs |
+| Current LiteLLM catalog | [latest.csv](data/tokens/latest.csv) | USD/million input and output tokens; aliases retained |
+| Model releases | [model_releases.csv](data/events/model_releases.csv) | Primary source, date precision and event type |
+| All comparisons | [full_results](analysis/full_results) | Transitions, coverage, monthly links, events and sensitivities |
+| Original pilot | [data/pilot](data/pilot) | v0.2 manual values subsequently reconciled |
+
+Each source has a manifest and content-addressed raw snapshot. Normalized API exports
+omit quoted provider-page excerpts. These are list prices, not paid rates, hardware
+resale prices, or quality-adjusted intelligence prices.
+
+## Reproduce offline
+
+Python 3.11+; no external Python packages needed for validation and statistics.
+
+~~~bash
+python -m unittest discover -s tests -v
+python -m src.pipeline validate
+python -m verification.reproduce
+python -m analysis.full
+python -m analysis.report
+~~~
+
+To regenerate the publication figures:
+
+~~~bash
+python -m pip install -r requirements-analysis.txt
+python -m analysis.render
+~~~
+
+No API key, GPU, browser, network, or external model call is needed to reproduce
+checked-in analysis. The independent source audit is pinned to original hashes.
+
+## Refresh
+
+~~~bash
+python -m src.pipeline collect
+python -m analysis.full
+python -m analysis.report
+python -m analysis.render
+~~~
+
+The collector identifies its User-Agent as requested by the source. Public HTTPS access
+is needed for refresh. GitHub Actions is configured for 02:23 UTC / 11:23 JST daily;
+inspect Actions for actual execution and repository write permissions.
+
+A separate optional LiteLLM backfill reconstructs catalog history. It is not part of
+the v0.3 historical findings; a catalog commit date is not a price-effective date.
+Events are curated from primary sources, not inferred from upload timestamps.
+
+## Contribute and cite
+
+[Contributing](CONTRIBUTING.md) · [Sources](docs/sources.md) · [Corrections](docs/corrections.md)
+
+Original code: MIT. GPU Economy and BroadRouter compilations retain CC BY 4.0 terms;
+providers' page text and trademarks retain their own rights. Credit the linked price
+sources and Internet Archive captures. This project is independent and unaffiliated.

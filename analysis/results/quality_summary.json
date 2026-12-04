@@ -1,0 +1,63 @@
+{
+  "event_count": 5,
+  "event_windows": {
+    "gpu_weeks": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "token_days": 42
+  },
+  "gpu": {
+    "observed": {
+      "adjacent_completed_pairs": 11,
+      "completed_weeks": 12,
+      "first": "2026-09-07",
+      "first_index": 100.0,
+      "first_median_usd": 3.92,
+      "index_change_pct": 7.400000000000007,
+      "index_change_weeks": 11,
+      "last": "2026-11-30",
+      "last_completed": "2026-11-23",
+      "last_index": 107.4,
+      "last_median_usd": 3.49,
+      "median_change_pct": -10.969387755102034,
+      "median_change_weeks": 6,
+      "min_index": 100.0,
+      "min_index_first_week": "2026-09-07",
+      "missing_weeks": 0,
+      "providers_max": 38,
+      "providers_min": 18,
+      "rows": 13
+    },
+    "reconstructed": {
+      "adjacent_completed_pairs": 98,
+      "completed_weeks": 99,
+      "first": "2025-01-06",
+      "first_index": 100.0,
+      "first_median_usd": 7.24,
+      "index_change_pct": -17.900000000000006,
+      "index_change_weeks": 14,
+      "last": "2026-11-23",
+      "last_completed": "2026-11-23",
+      "last_index": 82.1,
+      "last_median_usd": 4.59,
+      "median_change_pct": -36.60220994475139,
+      "median_change_weeks": 23,
+      "min_index": 66.1,
+      "min_index_first_week": "2025-11-03",
+      "missing_weeks": 0,
+      "providers_max": 7,
+      "providers_min": 4,
+      "rows": 99
+    }
+  },
+  "scope": "manual public-table pilot; illustrative token subset; not causal",
+  "source_file_sha256": {
+    "data/pilot/h100_observed.csv": "6adf86cd002f542383edcf891a74e5867ea130f874e8b109e5bc0d9a15a424b9",
+    "data/pilot/h100_reconstructed.csv": "18edd1185ff95c88507ad82d283760c907bbf6e6b198327ad7fa908829d0eaa3",
+    "data/pilot/token_change_examples.csv": "d284c213570a28241c388bca1ae3a8af89fd92324a10ea04da289f95059536bc"
+  },
+  "token_examples": 16
+}

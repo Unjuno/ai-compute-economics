@@ -1,0 +1,35 @@
+{
+  "collected_at_utc": "2026-12-04T20:45:30+00:00",
+  "collection_kind": "local_source_import",
+  "file": "data/broadrouter/observations.csv",
+  "file_sha256": "9efeeac4b268b900c5798d1fe7cc3df5329dc5d721a46d2079050fcc0eb88bc7",
+  "license": {
+    "covers": "Our compilation (the snapshot selection, normalised fields, per-1M conversions, model matching, change detection, tables and method): CC BY 4.0.",
+    "name": "CC BY 4.0",
+    "notCovered": "Each price is a fact published by the provider named in its row, on the archived page linked per row, and each quote is a short excerpt from that capture; we do not license those pages to you. Credit the provider as the source of each price and the Internet Archive for the capture.",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "quality": {
+    "anomaly_rows": 1,
+    "currencies": {
+      "EUR": 6,
+      "USD": 3331
+    },
+    "eligible_paid_standard_usd_rows": 3315,
+    "eligible_standard_usd_rows": 3318,
+    "first_observation": "2023-01-03",
+    "last_observation": "2026-11-02",
+    "note": "Capture dates, not price effective dates. Normalized rows omit quoted page excerpts; exact source JSON is retained.",
+    "promo_rows": 12,
+    "providers": 11,
+    "rows": 3337,
+    "upstream_checked": "2026-11-15",
+    "upstream_version": "2026-11-15",
+    "zero_listed_rows": 3
+  },
+  "raw_file": "data/broadrouter/raw/9f6b532edf33f728d67e55700c7fb70601b782b3e976706c78274bb2d86ccb0b.json.gz",
+  "rows": 3337,
+  "source": "BroadRouter",
+  "source_sha256": "9f6b532edf33f728d67e55700c7fb70601b782b3e976706c78274bb2d86ccb0b",
+  "source_url": "https://broadrouter.com/data/llm-api-price-history.json"
+}

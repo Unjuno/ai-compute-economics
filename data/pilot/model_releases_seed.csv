@@ -1,0 +1,6 @@
+event_id,announcement_date,organization,model,event_type,weight_access,weight_license,source_url,notes
+qwen2.5-20240919,2024-09-19,Qwen,Qwen2.5,official_announcement,open_weights,variant_specific,https://github.com/QwenLM/Qwen3,Official repository news; family-level date
+deepseek-v3-20241226,2024-12-26,DeepSeek,DeepSeek-V3,official_announcement,open_weights,verify_model_license,https://deepseek.com/en/news/deepseek-v3/,Announcement date; separate from subsequent API pricing changes
+deepseek-r1-20250120,2025-01-20,DeepSeek,DeepSeek-R1,official_announcement,open_weights,MIT,https://deepseek.com/en/news/deepseek-r1/,Official announcement reports weights and API availability
+qwen3-20250429,2025-04-29,Qwen,Qwen3,official_announcement,open_weights,Apache-2.0,https://qwenlm.github.io/blog/qwen3/,Official blog; date as published
+gpt-oss-20250805,2025-08-05,OpenAI,gpt-oss 120b and 20b,official_announcement,open_weights,Apache-2.0,https://openai.com/index/introducing-gpt-oss/,Family-level announcement; not an OpenAI hosted API price

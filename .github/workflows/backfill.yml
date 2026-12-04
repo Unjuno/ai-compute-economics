@@ -1,0 +1,61 @@
+name: Backfill token catalog history
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Earliest UTC date (YYYY-MM-DD)
+        default: '2023-10-01'
+        required: true
+      cadence:
+        type: choice
+        options: [weekly, daily]
+        default: weekly
+permissions:
+  contents: write
+concurrency:
+  group: price-data-writer
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MPLBACKEND: Agg
+      PYTHONHASHSEED: '0'
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-analysis.txt
+      - name: Install pinned plotting dependencies
+        run: python -m pip install -r requirements-analysis.txt
+      - name: Validate the preserved publication audit
+        run: python -m verification.reproduce
+      - run: python -m unittest discover -s tests -v
+      - name: Reconstruct catalog snapshots
+        env:
+          SINCE: ${{ inputs.since }}
+          CADENCE: ${{ inputs.cadence }}
+        run: python -m src.pipeline backfill-tokens --since "$SINCE" --cadence "$CADENCE"
+      - name: Verify history and refresh public outputs
+        run: |
+          python -m src.pipeline validate
+          python -m unittest discover -s tests -v
+          python -m verification.reproduce
+          python -m analysis.full
+          python -m analysis.report
+          python -m analysis.render
+      - name: Commit validated history and regenerated outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/ analysis/full_results/ reports/ docs/status.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: reconstruct historical token catalog'
+            git push
+          fi

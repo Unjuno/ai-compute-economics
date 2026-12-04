@@ -1,0 +1,47 @@
+event_id,model,source,status,pre_four_week_index_mean,post_four_week_index_mean,change_pct,other_known_events
+llama3-20240418,Llama 3,reconstructed,insufficient_coverage,,,,
+qwen2-20240607,Qwen2,reconstructed,insufficient_coverage,,,,
+llama3.1-20240723,Llama 3.1,reconstructed,insufficient_coverage,,,,
+qwen2.5-20240919,Qwen2.5,reconstructed,insufficient_coverage,,,,llama3.2-20240925
+llama3.2-20240925,Llama 3.2,reconstructed,insufficient_coverage,,,,qwen2.5-20240919
+llama3.3-20241206,Llama 3.3 70B Instruct,reconstructed,insufficient_coverage,,,,deepseek-v3-20241226
+deepseek-v3-20241226,DeepSeek-V3,reconstructed,insufficient_coverage,,,,llama3.3-20241206;deepseek-r1-20250120
+deepseek-r1-20250120,DeepSeek-R1,reconstructed,insufficient_coverage,,,,deepseek-v3-20241226;mistral-small3-20250130
+mistral-small3-20250130,Mistral Small 3,reconstructed,insufficient_coverage,,,,deepseek-r1-20250120
+qwq32b-20250306,QwQ-32B,reconstructed,available,89.42500000000001,85.9,-3.9418507128878955,mistral-small3.1-20250317;deepseek-v3-0324-20250325;llama4-20250405
+mistral-small3.1-20250317,Mistral Small 3.1,reconstructed,available,85.9,85.9,0.0,qwq32b-20250306;deepseek-v3-0324-20250325;llama4-20250405
+deepseek-v3-0324-20250325,DeepSeek-V3-0324,reconstructed,available,85.9,84.05000000000001,-2.1536670547147807,qwq32b-20250306;mistral-small3.1-20250317;llama4-20250405
+llama4-20250405,Llama 4 Scout and Maverick,reconstructed,available,85.9,82.2,-4.307334109429572,qwq32b-20250306;mistral-small3.1-20250317;deepseek-v3-0324-20250325;qwen3-20250429
+qwen3-20250429,Qwen3,reconstructed,available,84.05000000000001,78.5,-6.603212373587164,llama4-20250405;deepseek-r1-0528-20250528
+deepseek-r1-0528-20250528,DeepSeek-R1-0528,reconstructed,available,78.5,69.9,-10.955414012738851,qwen3-20250429
+gpt-oss-20250805,gpt-oss 120b and 20b,reconstructed,available,69.9,69.25,-0.9298998569384875,deepseek-v3.1-20250821
+deepseek-v3.1-20250821,DeepSeek-V3.1,reconstructed,available,69.9,67.95,-2.7896995708154515,gpt-oss-20250805
+deepseek-v3.1-terminus-20250922,DeepSeek-V3.1-Terminus,reconstructed,available,67.95,67.3,-0.9565857247976539,deepseek-v3.2-exp-20250929
+deepseek-v3.2-exp-20250929,DeepSeek-V3.2-Exp,reconstructed,available,67.3,67.3,0.0,deepseek-v3.1-terminus-20250922
+deepseek-v3.2-20251201,DeepSeek-V3.2 and Speciale,reconstructed,available,66.1,66.1,0.0,
+deepseek-v4-preview-20260424,DeepSeek-V4 Preview (Pro and Flash),reconstructed,available,68.95,70.475,2.211747643219719,
+deepseek-v4.1-flash-20260910,DeepSeek-V4.1-Flash,reconstructed,available,75.875,77.85000000000001,2.602965403624391,
+deepseek-v4.1-flash-1017-20261017,DeepSeek-V4.1-Flash-1017,reconstructed,available,77.85000000000001,80.2,3.018625561978161,
+llama3-20240418,Llama 3,observed,insufficient_coverage,,,,
+qwen2-20240607,Qwen2,observed,insufficient_coverage,,,,
+llama3.1-20240723,Llama 3.1,observed,insufficient_coverage,,,,
+qwen2.5-20240919,Qwen2.5,observed,insufficient_coverage,,,,llama3.2-20240925
+llama3.2-20240925,Llama 3.2,observed,insufficient_coverage,,,,qwen2.5-20240919
+llama3.3-20241206,Llama 3.3 70B Instruct,observed,insufficient_coverage,,,,deepseek-v3-20241226
+deepseek-v3-20241226,DeepSeek-V3,observed,insufficient_coverage,,,,llama3.3-20241206;deepseek-r1-20250120
+deepseek-r1-20250120,DeepSeek-R1,observed,insufficient_coverage,,,,deepseek-v3-20241226;mistral-small3-20250130
+mistral-small3-20250130,Mistral Small 3,observed,insufficient_coverage,,,,deepseek-r1-20250120
+qwq32b-20250306,QwQ-32B,observed,insufficient_coverage,,,,mistral-small3.1-20250317;deepseek-v3-0324-20250325;llama4-20250405
+mistral-small3.1-20250317,Mistral Small 3.1,observed,insufficient_coverage,,,,qwq32b-20250306;deepseek-v3-0324-20250325;llama4-20250405
+deepseek-v3-0324-20250325,DeepSeek-V3-0324,observed,insufficient_coverage,,,,qwq32b-20250306;mistral-small3.1-20250317;llama4-20250405
+llama4-20250405,Llama 4 Scout and Maverick,observed,insufficient_coverage,,,,qwq32b-20250306;mistral-small3.1-20250317;deepseek-v3-0324-20250325;qwen3-20250429
+qwen3-20250429,Qwen3,observed,insufficient_coverage,,,,llama4-20250405;deepseek-r1-0528-20250528
+deepseek-r1-0528-20250528,DeepSeek-R1-0528,observed,insufficient_coverage,,,,qwen3-20250429
+gpt-oss-20250805,gpt-oss 120b and 20b,observed,insufficient_coverage,,,,deepseek-v3.1-20250821
+deepseek-v3.1-20250821,DeepSeek-V3.1,observed,insufficient_coverage,,,,gpt-oss-20250805
+deepseek-v3.1-terminus-20250922,DeepSeek-V3.1-Terminus,observed,insufficient_coverage,,,,deepseek-v3.2-exp-20250929
+deepseek-v3.2-exp-20250929,DeepSeek-V3.2-Exp,observed,insufficient_coverage,,,,deepseek-v3.1-terminus-20250922
+deepseek-v3.2-20251201,DeepSeek-V3.2 and Speciale,observed,insufficient_coverage,,,,
+deepseek-v4-preview-20260424,DeepSeek-V4 Preview (Pro and Flash),observed,insufficient_coverage,,,,
+deepseek-v4.1-flash-20260910,DeepSeek-V4.1-Flash,observed,insufficient_coverage,,,,
+deepseek-v4.1-flash-1017-20261017,DeepSeek-V4.1-Flash-1017,observed,available,101.825,106.65,4.738521973974952,

@@ -1,0 +1,236 @@
+{
+  "recovery": true,
+  "files": [
+    {
+      "url": "https://gpueconomy.com/price-index-history.csv",
+      "filename": "price-index-history.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 5027,
+      "sha256": "a8908fb28dfd9f959cea2f6c78adc7af928ec364f4b1736c7a76c9cb63d450b9",
+      "previous_sha256": "a8908fb28dfd9f959cea2f6c78adc7af928ec364f4b1736c7a76c9cb63d450b9",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:23.536217+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index.csv",
+      "filename": "price-index.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 1090,
+      "sha256": "0bfd8c4875e6182a2b5f9f8167064e5d48616a2b6d0592e75e8e440e67002dc6",
+      "previous_sha256": "0bfd8c4875e6182a2b5f9f8167064e5d48616a2b6d0592e75e8e440e67002dc6",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:23.540943+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/history.json",
+      "filename": "history.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 975496,
+      "sha256": "70accc827c06640a9b69c42881a6bbdd5f6b39922590a70ff4d80690dc0a42ea",
+      "previous_sha256": "70accc827c06640a9b69c42881a6bbdd5f6b39922590a70ff4d80690dc0a42ea",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:23.675337+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/prices.csv",
+      "filename": "prices.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 566315,
+      "sha256": "2153dd1a9405fd68b627bcd975b0e26244d0ed93e4c6093fd037be2c97992e0c",
+      "previous_sha256": "2153dd1a9405fd68b627bcd975b0e26244d0ed93e4c6093fd037be2c97992e0c",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:23.640495+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index.json",
+      "filename": "price-index.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 99952,
+      "sha256": "1aca2135a1ce3be34af946445adcd6434fa4bfdabe25da8faf6a029734841082",
+      "previous_sha256": "1aca2135a1ce3be34af946445adcd6434fa4bfdabe25da8faf6a029734841082",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:23.598366+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/prices.json",
+      "filename": "prices.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 1741323,
+      "sha256": "a3c7c0a378b5479998abcdac747bdfc4a68317bb313c9f5efac6bd768570a62a",
+      "previous_sha256": "a3c7c0a378b5479998abcdac747bdfc4a68317bb313c9f5efac6bd768570a62a",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:28.431658+00:00"
+    },
+    {
+      "url": "https://broadrouter.com/data/llm-api-price-history.json",
+      "filename": "llm-api-price-history.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 3038874,
+      "sha256": "9f6b532edf33f728d67e55700c7fb70601b782b3e976706c78274bb2d86ccb0b",
+      "previous_sha256": "9f6b532edf33f728d67e55700c7fb70601b782b3e976706c78274bb2d86ccb0b",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:27.477692+00:00"
+    },
+    {
+      "url": "https://broadrouter.com/data/llm-api-price-history.csv",
+      "filename": "llm-api-price-history.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 1356377,
+      "sha256": "3a967d9e38f8c6a8987d2bc5a1fba1f3e81e8610b2a61815b1a195d387fb8d40",
+      "previous_sha256": "3a967d9e38f8c6a8987d2bc5a1fba1f3e81e8610b2a61815b1a195d387fb8d40",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:27.432850+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W37.csv",
+      "filename": "receipts/2026-W37.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 4703,
+      "sha256": "ae93fb2fed14f0539fdb050804a8bcd95832b6ae23798bce0837ad0c96a516e1",
+      "previous_sha256": "ae93fb2fed14f0539fdb050804a8bcd95832b6ae23798bce0837ad0c96a516e1",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:28.329384+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W38.csv",
+      "filename": "receipts/2026-W38.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 5138,
+      "sha256": "cba52f4cc3c5d4c59ca16a4cc109db1ccb4967d64ee0344e0bf620bc8ba5e024",
+      "previous_sha256": "cba52f4cc3c5d4c59ca16a4cc109db1ccb4967d64ee0344e0bf620bc8ba5e024",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:28.346717+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W39.csv",
+      "filename": "receipts/2026-W39.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 6293,
+      "sha256": "dad640a77d1f3a656d259c0e78b60bab7bd14fcf4d746329b4acb374363fb385",
+      "previous_sha256": "dad640a77d1f3a656d259c0e78b60bab7bd14fcf4d746329b4acb374363fb385",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:28.350289+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W40.csv",
+      "filename": "receipts/2026-W40.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 7251,
+      "sha256": "de204dcfc6fc7e3f627a24efd2e126487f8876f577c4e482ae0299239abe7e3c",
+      "previous_sha256": "de204dcfc6fc7e3f627a24efd2e126487f8876f577c4e482ae0299239abe7e3c",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:28.326368+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W41.csv",
+      "filename": "receipts/2026-W41.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 8070,
+      "sha256": "719b4e270c1928d3b34da711ef7b766169b1a7aec0201263a8f3de75246b4b52",
+      "previous_sha256": "719b4e270c1928d3b34da711ef7b766169b1a7aec0201263a8f3de75246b4b52",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:32.794251+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W42.csv",
+      "filename": "receipts/2026-W42.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 8841,
+      "sha256": "c015a59dfe0b065d83ef8490d1d69aa6a114f81b95d0c78168d59aaef1996491",
+      "previous_sha256": "c015a59dfe0b065d83ef8490d1d69aa6a114f81b95d0c78168d59aaef1996491",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:32.725793+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W43.csv",
+      "filename": "receipts/2026-W43.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 9642,
+      "sha256": "f7d43229e3a7407c4e248c00fe8a244262b71cf80d83b628c91d3e780949fc52",
+      "previous_sha256": "f7d43229e3a7407c4e248c00fe8a244262b71cf80d83b628c91d3e780949fc52",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:32.746447+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W44.csv",
+      "filename": "receipts/2026-W44.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 10011,
+      "sha256": "73b9e558ab4bd82f9d491e96ced3aefe1a9d0de2eff6bd9a457295a68ecb43a9",
+      "previous_sha256": "73b9e558ab4bd82f9d491e96ced3aefe1a9d0de2eff6bd9a457295a68ecb43a9",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:32.750213+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W45.csv",
+      "filename": "receipts/2026-W45.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 9844,
+      "sha256": "0afda3cc156276635a4ee514054446c52ce8fee76ee939be147faf8cefa5f53e",
+      "previous_sha256": "0afda3cc156276635a4ee514054446c52ce8fee76ee939be147faf8cefa5f53e",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:32.747168+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W46.csv",
+      "filename": "receipts/2026-W46.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 9170,
+      "sha256": "a9e1ac569028b14113b627837b3c06dd2b395c272bbed20dc067e83fcfecebfa",
+      "previous_sha256": "a9e1ac569028b14113b627837b3c06dd2b395c272bbed20dc067e83fcfecebfa",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:37.586082+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W47.csv",
+      "filename": "receipts/2026-W47.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 9213,
+      "sha256": "67eb36f704080fb4b6accd65ed7c1b610b53c63f4df916d2b99772fc090a50a1",
+      "previous_sha256": "67eb36f704080fb4b6accd65ed7c1b610b53c63f4df916d2b99772fc090a50a1",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:37.462515+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W48.csv",
+      "filename": "receipts/2026-W48.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 9214,
+      "sha256": "01a97159151ff1259ff93d5016a939bd6dcf1696acf8689293ceac72b443b744",
+      "previous_sha256": "01a97159151ff1259ff93d5016a939bd6dcf1696acf8689293ceac72b443b744",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:37.481815+00:00"
+    },
+    {
+      "url": "https://gpueconomy.com/price-index/receipts/2026-W49.csv",
+      "filename": "receipts/2026-W49.csv",
+      "status": 200,
+      "content_type": "text/csv; charset=utf-8",
+      "bytes": 9508,
+      "sha256": "16d4353836a3d066846c2222d61e099c48499771c4edb6f25db448f417bca4a7",
+      "previous_sha256": "16d4353836a3d066846c2222d61e099c48499771c4edb6f25db448f417bca4a7",
+      "matches_previous_download": true,
+      "retrieved_at_utc": "2026-12-04T20:44:37.461799+00:00"
+    }
+  ]
+}
