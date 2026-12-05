@@ -1,0 +1,9 @@
+# Collection 04 — long-horizon GPU index supplement
+
+Source: Rahil Mittal (2026), *gpu-price-history: a decade of cloud GPU rental prices reconstructed from versioned public sources*, revision 3, 2026-09-29, [pinned repository](https://github.com/rahilmittal1/gpu-price-history/tree/ee8820dd90d7715d8bb57cee03fb0882706d76c5). Accompanying paper is under review, not assumed peer-reviewed.
+
+The full 76,351-row rental panel and 2,823-row index were acquired from the pinned revision and checksummed in the collection workspace. For the target period 2024-06–2026-09, 62,463 panel rows and 2,182 index rows were identified. Both H100 SXM on-demand segments (hyperscaler and neocloud) have all 28 monthly observations, including all seven missing 2024 months.
+
+Redistributed here: only author-created derived index levels/link diagnostics and identifiers (CC BY 4.0), omitting underlying provider prices/quotes. Attribution to Rahil Mittal and original sources (AWS Price List, SkyPilot, gpuhunt, Azure Retail Prices API and Internet Archive/CoreWeave). The source explicitly notes uncertainty in upstream provider-price redistribution rights: see [DATA_LICENSE.md](https://github.com/rahilmittal1/gpu-price-history/blob/ee8820dd90d7715d8bb57cee03fb0882706d76c5/DATA_LICENSE.md). Full panel and unmodified index remain in local collection workspace. Run `python3 data/collection_04/collect_mittal_gpu_history.py LOCAL_DIR` to retrieve from the immutable upstream commit and verify exact source hashes locally.
+
+Do not splice into GPU Economy or GetDeploying series: sample composition, weighting, timing and market segments differ. The source observes month start, whereas collection 03 LiteLLM observes month end. Explicit median fallback links and provider counts remain available. The Mittal index ends September 2026, so October–November 2026 in other sources cannot be treated as a continuation without methodological reconciliation.
