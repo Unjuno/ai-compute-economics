@@ -1,0 +1,20 @@
+{
+  "catalog_commit_at": "2026-12-05T04:48:57Z",
+  "collected_at_utc": "2026-12-05T10:57:17+00:00",
+  "collection_kind": "live_catalog_snapshot",
+  "excluded": {
+    "missing_price_or_provider": 191,
+    "non_chat_or_completion": 2731
+  },
+  "file": "data/tokens/snapshots/809e51e09b1907d96e2ea2a1edc93ceb563f6f70.csv.gz",
+  "file_sha256": "05ce8017785ab4097fbd10f7fc23e1657b73ef13b31698176086e4dfa0747b8b",
+  "normalization_version": "1.1",
+  "raw_file": "data/tokens/raw/625780bdb267c0f1a3e5bc002d69f12a70372d9b2695e1f2d73de7df7d8ebf32.json.gz",
+  "rows": 4416,
+  "source": "LiteLLM",
+  "source_commit": "809e51e09b1907d96e2ea2a1edc93ceb563f6f70",
+  "source_sha256": "625780bdb267c0f1a3e5bc002d69f12a70372d9b2695e1f2d73de7df7d8ebf32",
+  "source_url": "https://github.com/BerriAI/litellm/blob/809e51e09b1907d96e2ea2a1edc93ceb563f6f70/model_prices_and_context_window.json",
+  "upstream_license_file": "data/tokens/licenses/4a5f5d029fb0fa6410cc3d416093d1f41571f0911f04b518088a54ea335bab30.txt",
+  "upstream_license_sha256": "4a5f5d029fb0fa6410cc3d416093d1f41571f0911f04b518088a54ea335bab30"
+}

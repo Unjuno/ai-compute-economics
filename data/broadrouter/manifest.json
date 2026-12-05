@@ -1,6 +1,6 @@
 {
-  "collected_at_utc": "2026-12-04T20:45:30+00:00",
-  "collection_kind": "local_source_import",
+  "collected_at_utc": "2026-12-05T10:57:16+00:00",
+  "collection_kind": "http_download",
   "file": "data/broadrouter/observations.csv",
   "file_sha256": "9efeeac4b268b900c5798d1fe7cc3df5329dc5d721a46d2079050fcc0eb88bc7",
   "license": {
