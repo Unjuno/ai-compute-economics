@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 25,
-  "parent_commit": "b0729d163e81abb7ef5a88bf5ee4ab96eff6f2e0",
-  "latest_report": "reports/history_reconstruction_ja.md",
-  "inventory_sha256": "739a64977e3033f78fd50591628e9780501fd0659b57b127e5bc6128887df64c",
-  "inventory_files": 231,
+  "active_checkpoint": 26,
+  "parent_commit": "5225f060507c55a5ce7fa92d53d8ca415de08f9e",
+  "latest_report": "reports/cross_cadence_integration_ja.md",
+  "inventory_sha256": "78b3ae8ea86f887d5ef97518452074cdf34c98e419350a13a54abb53cee5d6b8",
+  "inventory_files": 250,
   "checkpoints": [
     {
       "number": 1,
@@ -152,9 +152,15 @@
     },
     {
       "number": 25,
-      "commit": null,
+      "commit": "5225f060507c55a5ce7fa92d53d8ca415de08f9e",
       "title": "CP25 pinned main first-parent catalogue and source-fix sensitivity",
       "collection": "data/collection_25"
+    },
+    {
+      "number": 26,
+      "commit": null,
+      "title": "CP26 propagate first-parent history across cadences",
+      "collection": "data/collection_26"
     }
   ],
   "documented_collection_doc_updates": [
@@ -162,8 +168,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "No source splicing; first-parent weekly diagnostic is separate from CP23 month-end/Friday/quality histories; actual effective prices, source fixes and causal non-identification remain explicit. Root README/status intentionally mutable. Active collection pinned by hashes; pin CP25 commit on next promotion.",
-  "dataset_register_sha256": "ed4d0e14bc3c415cac05c237d12e42dc94f52912fa6a012f07569a8f1d76d700",
+  "limits": "All three study cadences have first-parent counterparts; preserve CP23 legacy histories and independent external sources. No true historical ref/price-effective timing, full source correction audit or causal identification. Active collection pinned by hashes; pin CP26 commit on next promotion.",
+  "dataset_register_sha256": "7e44b443f4e0a03160df24460d268925239cbad4fae09771853023ab78c86d10",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",

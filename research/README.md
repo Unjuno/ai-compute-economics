@@ -6,7 +6,7 @@ This directory is the stable entry point for the append-only research branch. Do
 - `registry.json`: historical checkpoint commit pins, active checkpoint, and hash of the frozen-file inventory.
 - `frozen_inventory.csv`: exact SHA-256/size of each frozen collection file and additional legacy dependency. Root README and generated status reports are not frozen research input.
 - [Research status and next work](../docs/research_status.md): maintained narrative, separate from the legacy generated table.
-- [Latest findings](../reports/history_reconstruction_ja.md).
+- [Latest findings](../reports/cross_cadence_integration_ja.md).
 
 ## One command interface
 
@@ -16,13 +16,13 @@ Python 3.11+ for metadata/hash checks; NumPy 2.2.6 for CP24/25 numerical verific
 python -m src.research status
 python -m src.research verify
 python -m src.research verify --historical  # full git history required
-python -m src.research verify --numerical   # CP23–25 independent verification, NumPy
+python -m src.research verify --numerical   # CP23–26 independent verification, NumPy
 python -m src.research reproduce            # temporary directory, no source mutation
 # Optional locally cached primary bytes:
 python -m src.research verify --numerical --cache-root /workspace/ai-compute-collection
 ```
 
-The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics and CP25 history comparison in an isolated temporary copy, and compares recorded hashes. It does not regenerate external TPI, quality-source or first-parent acquisition; use their documented commands and preserved cache for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
+The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics, CP25 history comparison and CP26 cross-cadence integration in an isolated temporary copy, and compares recorded hashes. It does not regenerate external TPI, quality-source or first-parent acquisition; use their documented commands and preserved cache for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
 
 ## Change policy
 

@@ -1,0 +1,41 @@
+{
+  "pinned_head": "1b47d9144bc67f860599ef06f625506da8039ed3",
+  "graph_sha256": "6cc565bf8e17dd6263780696a14d99c493619777fa55a79f95b7014144234b9b",
+  "summary": {
+    "monthly_end": {
+      "dates": 30,
+      "expanded_rows": 42723,
+      "runs": 5961,
+      "legacy_selected_on_first_parent": 19,
+      "same_selected_sha": 0
+    },
+    "weekly_friday": {
+      "dates": 29,
+      "expanded_rows": 76807,
+      "runs": 5638,
+      "legacy_selected_on_first_parent": 10,
+      "same_selected_sha": 1
+    }
+  },
+  "outputs": [
+    {
+      "file": "monthly_end_first_parent_runs.csv.gz",
+      "rows": 5961,
+      "bytes": 59109,
+      "sha256": "d60c54f950aaa1a37a29e347f33bcb70fa8815cef3fd98f448fcfd9aca9943b2"
+    },
+    {
+      "file": "weekly_friday_first_parent_runs.csv.gz",
+      "rows": 5638,
+      "bytes": 55886,
+      "sha256": "b1aad6ea1303d96af7d4af48403b99b91de5a042206ee64e82446b613bc141b7"
+    },
+    {
+      "file": "other_cadence_snapshot_manifest.json.gz",
+      "rows": 59,
+      "bytes": 13609,
+      "sha256": "4a90dbd881c1ebb812103b7bc9bf24136d64a506a24dda3522d2bf73cb5da5f4"
+    }
+  ],
+  "limits": "Same pinned current-main first-parent committer-time reconstruction as CP25; not observed historical ref/push/deployment or tariff-effective time. Month-end and Friday labels separate. No extra TPI periods or future snapshots."
+}

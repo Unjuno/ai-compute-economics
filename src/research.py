@@ -162,14 +162,16 @@ def numerical(root,cache_root=None):
     a=["data/collection_23/verify_integration.py"]
     b=["data/collection_24/verify_lag_diagnostics.py"]
     c25=["data/collection_25/verify_history.py"]
+    c26=["data/collection_26/verify_cadence_integration.py"]
     if cache_root is not None:
         c=Path(cache_root).resolve()
         a += ["--weekly-cache",str(c/"weekly_cache"),"--quality-zip",str(c/"quality_final_probe_20261206/price-of-intelligence-v1.0.2.zip")]
         b += ["--weekly-cache",str(c/"weekly_cache"),"--fix-cache",str(c/"catalog_fix_cache")]
         c25 += ["--cache",str(c/"upstream_first_parent_cache")]
+        c26 += ["--cache-root",str(c)]
     with tempfile.TemporaryDirectory(prefix="ace-frozen-verify-") as tmp:
         d=Path(tmp);materialize(root,d,r,inv)
-        run_python(d,a);run_python(d,b);run_python(d,c25)
+        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26)
 
 def reproduce(root=ROOT):
     root=Path(root).resolve()
@@ -180,6 +182,7 @@ def reproduce(root=ROOT):
         ("data/collection_23/build_timing_integration.py","data/collection_23/timing_manifest.json"),
         ("data/collection_24/build_lag_diagnostics.py","data/collection_24/manifest.json"),
         ("data/collection_25/compare_history.py","data/collection_25/comparison_manifest.json"),
+        ("data/collection_26/integrate_cadences.py","data/collection_26/integration_manifest.json"),
     ]
     checked=0
     with tempfile.TemporaryDirectory(prefix="ace-frozen-rebuild-") as temp:
@@ -198,7 +201,7 @@ def reproduce(root=ROOT):
                 checked+=1
     # Never write to original collection paths.
     verify(root)
-    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations and CP25 history comparison; external source caches not rebuilt"}
+    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison and CP26 cross-cadence integration; external source caches not rebuilt"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

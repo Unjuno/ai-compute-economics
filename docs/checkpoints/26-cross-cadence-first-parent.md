@@ -1,0 +1,3 @@
+# Checkpoint 26 — propagate first-parent reconstruction
+
+Parent 5225f06. 30 month-end and 29 Friday cutoffs recovered from CP25 graph; 42,723 and 76,807 expanded rows. 3 month-end and 13 Friday payload dates differ. Combined 190 cadence observations/185 unique cutoffs/179 commits. 416 index rows, 595 source periods, 1,391 baseline/5,564 scenario windows, 165 monthly quality joins and 3 official tariff pairs rechecked. Closed-only 5-week dynamic median +0.9530% legacy to -1.9385% first-parent; no causal effect. TPI comparison eight aggregates with unchanged external cache, no raw redistribution. [Japanese report](../../reports/cross_cadence_integration_ja.md) · [Methods](../../data/collection_26/README.md). Original source and output files preserved.

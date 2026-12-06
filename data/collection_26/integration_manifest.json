@@ -1,0 +1,92 @@
+{
+  "scope": "first-parent propagation; no source splicing or causal identification",
+  "cadence_comparison": {
+    "monthly_end": {
+      "dates": 30,
+      "different_dates": 3,
+      "legacy_only_keys": 5,
+      "first_parent_only_keys": 16,
+      "common_different_keys": 1
+    },
+    "weekly_friday": {
+      "dates": 29,
+      "different_dates": 13,
+      "legacy_only_keys": 413,
+      "first_parent_only_keys": 37,
+      "common_different_keys": 87
+    }
+  },
+  "index_rows": 416,
+  "baseline_windows": 1391,
+  "scenario_windows": 5564,
+  "source_period_rows": 595,
+  "monthly_quality_rows": 165,
+  "official_tariff_matches_retained": 3,
+  "input_hashes": {
+    "data/collection_26/acquisition_manifest.json": "a6229a7c008997eea86367ed35c4c811924d81669ad891b3702c07ab9cb99c17",
+    "data/collection_26/other_cadence_snapshot_manifest.json.gz": "4a90dbd881c1ebb812103b7bc9bf24136d64a506a24dda3522d2bf73cb5da5f4",
+    "data/collection_26/monthly_end_first_parent_runs.csv.gz": "d60c54f950aaa1a37a29e347f33bcb70fa8815cef3fd98f448fcfd9aca9943b2",
+    "data/collection_26/weekly_friday_first_parent_runs.csv.gz": "b1aad6ea1303d96af7d4af48403b99b91de5a042206ee64e82446b613bc141b7",
+    "data/collection_23/friday_price_runs.csv.gz": "ee4ed7a9f24518dd310b5ad1a3ebc9ced0a1f110f31b4dfc72128437906ee018",
+    "data/collection_03/litellm_monthly_prices_2024.csv.gz": "c74ec55b53d01b6fdbd83ebd969d7629ee7d7eb34fd26841b88ef5ac04e1e524",
+    "data/collection_03/litellm_monthly_prices_2025.csv.gz": "16a22e6abf4f0a3bb03dd91e1f37f550f359e7fc1eaf3a337a262f6696cc4d62",
+    "data/collection_03/litellm_monthly_prices_2026_H1.csv.gz": "ab448b3c7b40258f4947190a24ae6ae9ae5fcb388eb77da3328ffef4e4c07459",
+    "data/collection_03/litellm_monthly_prices_2026_H2.csv.gz": "fc2e58fc38ec482c5b8e6b41e0a9e4835876771884c76f71eb802d561ff12123",
+    "data/collection_23/catalog_decomposition.csv.gz": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69",
+    "data/collection_25/history_price_indices.csv.gz": "86ffe403d035e1fcff85a67ccf6234b149b357b3424fb50d5400b6af5c53e160",
+    "data/collection_23/outside_event_period_windows.csv.gz": "4b2f39e4d43e1636246bdf78d46ae62fa5d2ad8e84798f3c6f15cd66f06e9703",
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+    "data/collection_23/source_period_panel.csv.gz": "f8e8119a42e21ab7c806325b4e35f6d2bf8f1310dc4d8dbbe77f18ca1369d971",
+    "data/collection_23/monthly_quality_gpu_panel.csv.gz": "cb9ebb7b658b25699fa00e39d8b1e6b80fb99f6a87fdb6acfd1a2866fe055eb6",
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+    "data/collection_23/verified_tariff_catalog_matches.csv": "d9291c2cade4ce3569465bd36da61bc4afb80d0e4c579907bbf65fa734cc98ef",
+    "data/collection_23/official_tariff_event_register.csv": "c10f907432b26227c89ebb21b266873007589db232970b0d22f6f52e2c7c8b76"
+  },
+  "outputs": [
+    {
+      "file": "other_cadence_comparison.csv",
+      "rows": 59,
+      "bytes": 2786,
+      "sha256": "21f14b480b6c5456a443e22f0f201b39dd9c759c0615b14185493ba8d23268b2"
+    },
+    {
+      "file": "other_cadence_indices.csv.gz",
+      "rows": 416,
+      "bytes": 28988,
+      "sha256": "05e13cfb6eb96d3a1192bf1fb0846befb62d22ca80272b509b13d97192320040"
+    },
+    {
+      "file": "updated_event_windows.csv.gz",
+      "rows": 1391,
+      "bytes": 78623,
+      "sha256": "a67da8dc5135d48002a98badae2abb328e3d73f9f5f407a333702706723aa72f"
+    },
+    {
+      "file": "updated_event_summary.csv.gz",
+      "rows": 784,
+      "bytes": 12987,
+      "sha256": "b6f9bf6dcfded6420b55a3b513ac5200dde03d30f3e608ba8742eb0d5cb55d6c"
+    },
+    {
+      "file": "updated_source_period_panel.csv.gz",
+      "rows": 595,
+      "bytes": 25798,
+      "sha256": "d82590b8f56b89ef704bc4ea23177a45d98f17edf26bc6ab0eacabce7111ed08"
+    },
+    {
+      "file": "updated_monthly_quality_gpu.csv.gz",
+      "rows": 165,
+      "bytes": 3451,
+      "sha256": "56c903414eccf773f01ca79e719e19c802b2314cc595cc1ea848f875861b64f1"
+    },
+    {
+      "file": "official_tariff_transfer.csv",
+      "rows": 3,
+      "bytes": 1283,
+      "sha256": "a56cc099218efe604c65b9d1dce43db7ecb246777634817de66f2c5710b85a7f"
+    }
+  ],
+  "limits": "CP25 first-parent weekly plus same graph month-end/Friday; committer dates not observed historical ref/push or effective tariff time. Same CP23 GPU source regimes and event IDs. Combined fix-neutralization only weekly; no monthly correction imputation. Quality estimates unchanged, not same population; actual tariff identity and causal effect unknown. Summaries omit empty groups (no zero imputation)."
+}

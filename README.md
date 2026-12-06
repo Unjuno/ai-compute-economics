@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 25
+## Latest research checkpoint — 26
+
+[全価格比較の取得履歴更新（日本語）](reports/cross_cadence_integration_ja.md) · [Data and methods](data/collection_26/README.md) · [Research status](docs/research_status.md)
+
+CP26 extends the CP25 pinned-main first-parent history to 30 month-end and 29 Friday cutoffs, recalculates the GPU/event and quality comparison joins, and updates the aggregate TPI comparison. All three cadences are now available on one pinned history, while legacy outputs and external series remain separate. No identified causal effect or market-effective tariff history.
+
+## Previous research checkpoint — 25
 
 [上流履歴の再構築・価格記録不具合（日本語）](reports/history_reconstruction_ja.md) · [Data and methods](data/collection_25/README.md) · [Research status](docs/research_status.md)
 
