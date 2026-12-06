@@ -1,0 +1,7 @@
+# Collection 11 — remaining-candidate developer and publisher pages
+
+Restricted to the 276 frozen Epoch AI candidate rows without successful direct arXiv, model-repository or developer-page retrieval in Collections 06/08/09. Selected additional developer/institution/publisher HTML links explicitly supplied by those candidates. No previously access-blocked host was retried; no PDFs or login routes were retrieved. The source selection is purposive and publisher pages may describe papers rather than availability.
+
+112 eligible URLs (125 distinct candidate rows), 112 status receipts, 75 successful HTML retrievals, 85 newly covered candidate rows; 28 candidate rows have a single explicit publication metadata date (22 associations matching the Epoch date). 23 links were deferred because robots access could not be confirmed; other unsuccessful requests and redirects are preserved. Combined primary-source retrieval coverage: 699 of 890 candidate rows. Not release-date verification.
+
+Source: Epoch AI, https://epoch.ai/data/ai-models, and the original developer/publisher URLs in the tables. Full acquired bodies are cached in /workspace/ai-compute-collection/additional_developer_cache; no full text redistributed. Run `python3 data/collection_11/verify_additional_pages.py`. The collector accepts the same cache and per-host limit/host-range arguments as Collection 09. No changes to older checkpoints or their counts.
