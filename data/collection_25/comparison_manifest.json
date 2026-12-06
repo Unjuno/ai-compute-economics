@@ -1,0 +1,95 @@
+{
+  "scope": "first-parent reconstruction versus path-filtered history, not observed historical ref state or market-effective tariff",
+  "input_hashes": {
+    "data/collection_05/weekly_price_runs_2024.csv.gz": "618b0858c48143ff3069a17251a3355c2468983c4da60dd1f0fbca61c4ae2976",
+    "data/collection_05/weekly_price_runs_2025.csv.gz": "1975f78dd466e496e94e2f67ce3a39419aa0911950e0f99e2790cde93666226c",
+    "data/collection_05/weekly_price_runs_2026.csv.gz": "d4a7531d004068b37ad6ea97f2eeb1c93f5c0c6f91174609f7059d3ef5e6201f",
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+    "data/collection_25/acquisition_manifest.json": "bc7e72ec4b76b2e5f07f38a3a76865f73e76ebe3af0026c9bcf49ca53cb01c75",
+    "data/collection_25/first_parent_snapshot_manifest.json.gz": "37aa95b97770aea87b490ea85763b3395b660a3e049f5a4065cc2d5fdc617276",
+    "data/collection_24/upstream_fix_matches.csv": "f8191e4c8f9b6712e0a5e319fdc571b5ce19c823aff10ccd80b0eac7952cebab",
+    "data/collection_25/novita_fix_pairs.csv": "e629c7d7edfc012b2559ece28ed4439bc60d38226be6a88d3dd7682853e5c226",
+    "data/collection_23/catalog_decomposition.csv.gz": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69",
+    "data/collection_24/weekly_exposure_panel.csv.gz": "ec23bfa1da474a82f079cf99002b504148565d49f32711bd7e0a36551a5f2732",
+    "data/collection_24/manifest.json": "bb34ed900688b7eb68e70bdeaba137328bd61aad66c44d53b46644f89087915c",
+    "data/collection_24/lag_fit_summary.csv": "6eba4857fe3c888cda1de9c4498f97017ca775f5cfd37ed5a8135a159e7acf4e"
+  },
+  "outputs": [
+    {
+      "file": "weekly_snapshot_comparison.csv",
+      "rows": 131,
+      "bytes": 17045,
+      "sha256": "d1f306de61a309fb7d135951cd10640d34b091ee02a22a6cb0288eed1a07c474"
+    },
+    {
+      "file": "snapshot_key_differences.csv.gz",
+      "rows": 535,
+      "bytes": 6401,
+      "sha256": "d0cf423fb0cdee9b95ea05a6f690717d1fcac3f2668a483928f58d84bb1041bf"
+    },
+    {
+      "file": "fix_mask_transfer.csv",
+      "rows": 53,
+      "bytes": 9008,
+      "sha256": "9a8494cea2b4d0c0d441c949c8792b7fc7a3c3384391067a6d80677667c171a5"
+    },
+    {
+      "file": "history_price_indices.csv.gz",
+      "rows": 1048,
+      "bytes": 64967,
+      "sha256": "86ffe403d035e1fcff85a67ccf6234b149b357b3424fb50d5400b6af5c53e160"
+    },
+    {
+      "file": "history_index_summary.csv",
+      "rows": 16,
+      "bytes": 1076,
+      "sha256": "456e1b811407d300e100448f41b29fa73ab9838b033bed092259f9392a345a6a"
+    },
+    {
+      "file": "lag_history_sensitivity.csv",
+      "rows": 80,
+      "bytes": 15841,
+      "sha256": "3c297372f7fa8e1fd352cb236b135861eb1b3cfb7c34dbe93cd975f8f43b72e0"
+    },
+    {
+      "file": "lag_novita_sensitivity.csv",
+      "rows": 40,
+      "bytes": 4964,
+      "sha256": "b5e863efc43890980389b8d69c50045ee5c9bf745af605a9c1c2b273b2cc7d46"
+    }
+  ],
+  "comparison_weeks": 131,
+  "changed_payload_weeks": 14,
+  "changed_key_week_rows": 535,
+  "difference_kind_counts": {
+    "legacy_only": 428,
+    "tariffs_different": 27,
+    "first_parent_only": 80
+  },
+  "exact_fix_mask_transferred_rows": 53,
+  "exact_fix_mask_total": 53,
+  "explicit_neutralization_keys": 24,
+  "broad_neutralization_keys": 43,
+  "new_novita_fix_keys": 77,
+  "combined_neutralization_keys": 120,
+  "first_parent_final_75": {
+    "matched_key_index": 46.7064318075,
+    "matched_provider_index": 59.1605983766,
+    "dynamic_key_index": 56.8022629076,
+    "dynamic_provider_index": 73.199194151,
+    "neutralized_explicit_index": 66.9378184812,
+    "neutralized_broader_index": 73.4092878544,
+    "neutralized_novita_index": 67.8324054821,
+    "neutralized_combined_index": 84.169679086
+  },
+  "lag_comparisons": 80,
+  "additional_novita_lag_fits": 40,
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "dtype": "float64"
+  },
+  "limits": "Current pinned main first-parent state chosen by committer date; not guaranteed original push-time main state. Same-time tariff/quantity/quality and causal identification unresolved. Exact inherited fix masks and newly audited Novita maintainer fix; no new verified market changes. Neutralization sensitivity fixes denominator and removes selected source movements; no historical repricing reconstruction. OLS uses CP24 sample and specs, conditional calendar HAC, not causality."
+}

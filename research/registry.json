@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 24,
-  "parent_commit": "5a0a1dec221baeea8efcef818a001b958826e917",
-  "latest_report": "reports/lag_diagnostics_ja.md",
-  "inventory_sha256": "2e312c54517ece3b1d99d995a15ff3cf833914f50afaad65d75db8775e4cdef9",
-  "inventory_files": 209,
+  "active_checkpoint": 25,
+  "parent_commit": "b0729d163e81abb7ef5a88bf5ee4ab96eff6f2e0",
+  "latest_report": "reports/history_reconstruction_ja.md",
+  "inventory_sha256": "739a64977e3033f78fd50591628e9780501fd0659b57b127e5bc6128887df64c",
+  "inventory_files": 231,
   "checkpoints": [
     {
       "number": 1,
@@ -146,9 +146,15 @@
     },
     {
       "number": 24,
-      "commit": null,
+      "commit": "b0729d163e81abb7ef5a88bf5ee4ab96eff6f2e0",
       "title": "CP24 lag diagnostics, catalogue correction audit and registry",
       "collection": "data/collection_24"
+    },
+    {
+      "number": 25,
+      "commit": null,
+      "title": "CP25 pinned main first-parent catalogue and source-fix sensitivity",
+      "collection": "data/collection_25"
     }
   ],
   "documented_collection_doc_updates": [
@@ -156,8 +162,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "No source splicing; source definitions, data coverage, upstream correction sensitivity, and causal non-identification remain explicit. Root README/status intentionally mutable. Active collection pinned by current file hashes; record CP24 commit on next promotion.",
-  "dataset_register_sha256": "b9efc97b43396a5f510c0b26fe41684df2074a9935662d12f38e39f16eefa2c4",
+  "limits": "No source splicing; first-parent weekly diagnostic is separate from CP23 month-end/Friday/quality histories; actual effective prices, source fixes and causal non-identification remain explicit. Root README/status intentionally mutable. Active collection pinned by hashes; pin CP25 commit on next promotion.",
+  "dataset_register_sha256": "ed4d0e14bc3c415cac05c237d12e42dc94f52912fa6a012f07569a8f1d76d700",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",

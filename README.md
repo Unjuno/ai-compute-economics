@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 24
+## Latest research checkpoint — 25
+
+[上流履歴の再構築・価格記録不具合（日本語）](reports/history_reconstruction_ja.md) · [Data and methods](data/collection_25/README.md) · [Research status](docs/research_status.md)
+
+CP25 reconstructs all 131 weekly catalogues on pinned upstream main first-parent ancestry. Fourteen weeks differ from CP05; the new Novita fix audit confirms 77 exact source transitions. Both histories and all sensitivity results remain separate; neither proves historical effective tariffs. Month-end/Friday/quality analyses retain CP23 provenance.
+
+## Previous research checkpoint — 24
 
 [分布ラグ分析・上流価格修正監査（日本語）](reports/lag_diagnostics_ja.md) · [Research control plane](research/README.md) · [Current research status](docs/research_status.md)
 
