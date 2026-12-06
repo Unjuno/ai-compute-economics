@@ -1,0 +1,61 @@
+{
+  "rows": 712,
+  "archive_eligible_rows": 3315,
+  "archive_candidate_rows": 101,
+  "archive_context_states": {
+    "no_candidate": 609,
+    "new_pair_already_observed": 42,
+    "nearby_price_context": 17,
+    "no_nearby_capture": 16,
+    "old_to_new_capture_bracket": 11,
+    "official_effective_before_catalog_interval": 2,
+    "version_context_only": 3,
+    "prior_capture_current_pair_only": 12
+  },
+  "archive_reference_rows": 133,
+  "new_context_rows": 143,
+  "total_context_rows": 359,
+  "remaining_no_context_rows": 353,
+  "gross_abs_context_share": 0.9366038230837783,
+  "additional_fix_sensitivity_keys": 5,
+  "delayed_listing_sensitivity_keys": 42,
+  "official_effective_date_context_rows": 2,
+  "inputs": {
+    "data/broadrouter/observations.csv": "9efeeac4b268b900c5798d1fe7cc3df5329dc5d721a46d2079050fcc0eb88bc7",
+    "data/broadrouter/manifest.json": "9ed8ad58dcf32864f474871aee2851d6f05e24662b43f65e035e1bf97b7fe2c5",
+    "data/collection_27/first_parent_repricing_ledger.csv.gz": "ba71f4b7f07eaee75e68614702d259f32e7fa1485d8eba40fd193e9c1334d1e9",
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+    "data/collection_28/additional_commit_matches.csv": "9aa0104eff666e06a5640c9f52833c533d95d5ced150cafcbf6a34a91609f736"
+  },
+  "outputs": [
+    {
+      "file": "archive_reconciliation.csv.gz",
+      "sha256": "bfb04cd7adb66a1001f1bbf2220cdbb9eaaaf09faea7401f01a647777ec7866c",
+      "bytes": 9017,
+      "rows": 712
+    },
+    {
+      "file": "archive_reference_rows.csv.gz",
+      "sha256": "cf8a6357a304bc633edaa82d400f0b86ceabad294facab0d41d80bdb44582450",
+      "bytes": 3384,
+      "rows": 133
+    },
+    {
+      "file": "extended_repricing_ledger.csv.gz",
+      "sha256": "9b5d036625061b650a78ddfabe8833ffc98c23a7e2458c537e16985921384b9f",
+      "bytes": 23335,
+      "rows": 712
+    },
+    {
+      "file": "remaining_priority.csv",
+      "sha256": "c9cf9a1ccea9364dd74874d64a475a6239b70a61c6311d8ae7bb27f8e2ead924",
+      "bytes": 4406,
+      "rows": 115
+    }
+  ],
+  "archive_retrieval_limit": "Four cited Wayback URLs attempted via web tool; inaccessible. Uses previously acquired BroadRouter CC BY 4.0 normalized compilation; not independently re-extracted raw provider captures. Capture timestamps not effective dates. Provider mapping and series candidate, not verified SKU/region/tier. 90-day bracket exploratory.",
+  "source_attribution": "BroadRouter historical pricing compilation, each original provider and Internet Archive via archive_reference_rows.csv.gz; CC BY 4.0 compilation only.",
+  "limits": "A new pair already observed before prior catalogue cutoff is contextual evidence of delayed/changed listing, not proof of constant historic tariff. No price imputation or backdating. Price-matching alone does not identify SKU. Official Gemini date separately verified; Mistral version context is not identical revision."
+}

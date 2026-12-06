@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 27,
-  "parent_commit": "e850175e05c3e8253c1792c31657b9dd3226f029",
-  "latest_report": "reports/repricing_provenance_ja.md",
-  "inventory_sha256": "ab04e2f34ae241e6363d06d18bff8f9ee98727fa7825be5da205353648e77d43",
-  "inventory_files": 264,
+  "active_checkpoint": 28,
+  "parent_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6",
+  "latest_report": "reports/record_timing_ja.md",
+  "inventory_sha256": "8551e918c16419805ccf91d195b9d141fa4538fed420f10b75871301ffa39148",
+  "inventory_files": 283,
   "checkpoints": [
     {
       "number": 1,
@@ -164,9 +164,15 @@
     },
     {
       "number": 27,
-      "commit": null,
+      "commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6",
       "title": "CP27 repricing provenance and billing/provider sensitivity",
       "collection": "data/collection_27"
+    },
+    {
+      "number": 28,
+      "commit": null,
+      "title": "CP28 archived price context and record timing sensitivity",
+      "collection": "data/collection_28"
     }
   ],
   "documented_collection_doc_updates": [
@@ -174,13 +180,23 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP27 weekly source-fix and billing/provider sensitivity only; CP26 cross-cadence panels unchanged. Catalogue evidence context not effective-market price validation; 496 unreviewed changes. Causal effects unidentified. Active collection pinned by hashes; pin CP27 commit on next promotion.",
-  "dataset_register_sha256": "85d3bcc57efdc8b7f2e5ed1bf7d8237bdb8fc931a5b46a1a76ac09cb96fec1ad",
+  "limits": "CP28 weekly evidence and timing diagnostics only; 353 changes without context. Archived compilation not independently re-extracted, and verified market prices, quantities and causal effect remain unidentified. CP26 other-cadence panels retained. Active collection pinned by hashes.",
+  "dataset_register_sha256": "e5c9db09838f0f5e57e765348fd2e1e6338d37fcc984236c120f1de39153dc32",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
       "historical_path": "analysis/full_results/gpu_h100_series.csv",
       "source_commit": "5a0a1dec221baeea8efcef818a001b958826e917"
+    },
+    {
+      "frozen_path": "research/pinned_inputs/broadrouter_observations_cp28.csv",
+      "historical_path": "data/broadrouter/observations.csv",
+      "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
+    },
+    {
+      "frozen_path": "research/pinned_inputs/broadrouter_manifest_cp28.json",
+      "historical_path": "data/broadrouter/manifest.json",
+      "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
     }
   ]
 }

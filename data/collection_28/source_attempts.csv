@@ -1,0 +1,10 @@
+source_url,access_status,use_in_analysis
+https://web.archive.org/web/20240803102002id_/https://ai.google.dev/pricing,web_retrieval_inaccessible,existing_compilation_only
+https://web.archive.org/web/20240904171757id_/https://ai.google.dev/pricing,web_retrieval_inaccessible,existing_compilation_only
+https://web.archive.org/web/20250811013011id_/https://deepinfra.com/pricing,web_retrieval_inaccessible,existing_compilation_only
+https://web.archive.org/web/20240501134534id_/https://wow.groq.com/,web_retrieval_inaccessible,existing_compilation_only
+https://developers.googleblog.com/en/gemini-15-flash-updates-google-ai-studio-gemini-api/,official_web_review,reported_effective_date_and_new_pair
+https://docs.mistral.ai/resources/release-notes/2025-03-17-mistral-small-3-1-release,official_web_review,new_version_release_date
+https://mistral.ai/news/devstral-2507/,official_web_review,later_new_version_price_context
+https://mistral.ai/news/mistral-medium-3/,official_web_review,new_version_release_and_price
+https://openrouter.ai/blog/tutorials/how-to-get-the-lowest-cost-llm-inference-on-openrouter/,official_web_review,serving_provider_price_difference

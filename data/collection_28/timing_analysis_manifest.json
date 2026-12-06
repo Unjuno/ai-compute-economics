@@ -1,0 +1,52 @@
+{
+  "scope": "Fixed-weight log-change neutralization and one documented-event contribution relocation diagnostic",
+  "old_mask": 141,
+  "additional_fix_mask": 5,
+  "expanded_fix_mask": 146,
+  "delay_mask": 42,
+  "combined_mask": 188,
+  "gemini_contribution_relocation": {
+    "aliases": 2,
+    "economic_event_contexts": 1,
+    "observed_week_ending": "2024-09-15",
+    "official_effective_date": "2024-08-12",
+    "relocated_week_ending": "2024-08-18",
+    "weighted_log_pp_relocated": -0.88018689594
+  },
+  "end_indices": {
+    "raw": 59.160598376561715,
+    "cp27_fixes": 82.93732950523014,
+    "expanded_146_fixes": 82.6976967936013,
+    "delay_only": 60.38112452168621,
+    "fix_and_delay": 84.40381038690391,
+    "fix_and_gemini_relocation": 82.6976967936013
+  },
+  "fits": 120,
+  "input_hashes": {
+    "data/collection_28/extended_repricing_ledger.csv.gz": "9b5d036625061b650a78ddfabe8833ffc98c23a7e2458c537e16985921384b9f",
+    "data/collection_27/billing_and_fix_sensitivity.csv": "b5551894cbb5752ab80a5ff12bda8963e49e922313b552a4a3e6cbe86bf4e362",
+    "data/collection_24/weekly_exposure_panel.csv.gz": "ec23bfa1da474a82f079cf99002b504148565d49f32711bd7e0a36551a5f2732",
+    "data/collection_24/manifest.json": "bb34ed900688b7eb68e70bdeaba137328bd61aad66c44d53b46644f89087915c",
+    "data/collection_27/billing_lag_sensitivity.csv": "e5f17b94e454a478a829ff2f7ebb07b038a3b023455edf3675edab2a4c06f781"
+  },
+  "outputs": [
+    {
+      "file": "record_timing_weekly_sensitivity.csv",
+      "sha256": "5136101cc1f6359accc430d19693c4be1f0ad95105222e523dcee0cad4cc348c",
+      "bytes": 19329,
+      "rows": 130
+    },
+    {
+      "file": "record_timing_lag_sensitivity.csv",
+      "sha256": "615e2820753fdf033fe4a3532cb74925e2bd76eeaddc59ce8978a1a0ec3edd4b",
+      "bytes": 16110,
+      "rows": 120
+    }
+  ],
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "dtype": "float64"
+  },
+  "limits": "Neutralization and relocation are separate exploratory sensitivity scenarios, not reconstructed prices. Relocation conserves total recorded contribution, does not reweight effective-date basket or assume identical alias revisions. No market effective-date shift inferred from archival capture alone. OLS on CP24 fixed samples/specs, conditional HAC4/8 not causal inference. No GPU, month-end, Friday or external TPI changes."
+}

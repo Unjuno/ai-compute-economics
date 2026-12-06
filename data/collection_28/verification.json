@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Local independent CP28 source and archive context verification",
+  "checks": {
+    "inherited_rows": 712,
+    "selected_commits": 33,
+    "captured_raw_files": 62,
+    "exact_source_pair_matches": 126,
+    "unique_reachable_keys": 120,
+    "archive_reference_rows": 133,
+    "contextual_rows": 359,
+    "remaining_keys": 353,
+    "remaining_provider_week_groups": 115,
+    "fix_mask": 146,
+    "timing_mask": 42,
+    "weekly_links": 130,
+    "lag_fits_qr_hac4_8": 120,
+    "historical_collection_blobs": 258,
+    "historical_staged_inputs": 3,
+    "isolated_rebuilt_outputs": 35,
+    "unit_tests": 31
+  },
+  "limits": "Raw archive HTML not independently acquired; four retrieval attempts inaccessible. Source labels do not prove effective market tariffs. No causal claim or CI execution claim."
+}

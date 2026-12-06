@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 27
+## Latest research checkpoint — 28
+
+[料金実効日と記録時点（日本語）](reports/record_timing_ja.md) · [Data and methods](data/collection_28/README.md) · [Research status](docs/research_status.md)
+
+CP28 extends the weekly repricing evidence ledger with 33 additional selected commits and archive-compilation comparisons. 359/712 changes now have evidence context, not market-effective price validation; 353 remain. Distinguish 146 selected source-fix and 42 timing sensitivities; official Gemini date permits a separate contribution-placement diagnostic. CP26 other-cadence and GPU joins unchanged.
+
+## Previous research checkpoint — 27
 
 [価格変動の出典監査・課金単位・提供元感度（日本語）](reports/repricing_provenance_ja.md) · [Data and methods](data/collection_27/README.md) · [Research status](docs/research_status.md)
 
