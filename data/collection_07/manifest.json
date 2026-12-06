@@ -1,0 +1,35 @@
+{
+  "source": "Developer-linked Hugging Face model cards pinned to Collection 06 revision hashes",
+  "repositories": 102,
+  "http_status_counts": {
+    "200": 102
+  },
+  "candidate_date_mentions": 7,
+  "repos_with_date_mentions": 7,
+  "explicit_date_label_mentions": 4,
+  "repos_with_explicit_date_labels": 4,
+  "outputs": [
+    {
+      "file": "card_receipts.csv.gz",
+      "rows": 102,
+      "sha256": "d6a9bc8e370149fa1bacfa51623a80ce54b2879bd6c8770c4922a1f83e628c5b",
+      "bytes": 9869
+    },
+    {
+      "file": "card_date_candidates.csv.gz",
+      "rows": 7,
+      "sha256": "a6e1c555c4ebec117f489a1a95dd833bbbef521447105a10c22903f04b44d808",
+      "bytes": 782
+    }
+  ],
+  "limits": "Automated date candidates only. No historical visibility or release date established. Full source cards cached locally. Review date context before promoting any event.",
+  "review": {
+    "reviewed_mentions": 7,
+    "explicit_model_card_release_dates": 4,
+    "distinct_model_family_dates": 2,
+    "excluded_unrelated_dates": 3,
+    "file": "reviewed_date_evidence.csv",
+    "sha256": "5c1d51431c10c2e326c7093957c033214a77b1b200607ce3fdf1f7ce9253e996",
+    "limitation": "Source-reported release dates, not independent proof of when files became publicly accessible."
+  }
+}
