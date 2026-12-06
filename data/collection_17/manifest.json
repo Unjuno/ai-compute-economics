@@ -1,0 +1,153 @@
+{
+  "scope": "descriptive joint complete windows; no causal identification",
+  "all_scenario_window_rows_computed": 11949,
+  "baseline_window_rows_saved": 1707,
+  "event_counts": {
+    "open_weight": 106,
+    "api_hosted": 30,
+    "by_date_only": 1
+  },
+  "baseline_open_event_weeks": 77,
+  "baseline_open_records_in_period": 104,
+  "baseline_api_hosted_event_weeks": 27,
+  "weekly_gpu_series": {
+    "gpu_economy_h100_reconstructed": {
+      "points": 99,
+      "first": "2025-01-12",
+      "last": "2026-11-29",
+      "definition": "Matched H100 price index; source-specific panel and base"
+    },
+    "gpu_economy_h100_observed": {
+      "points": 12,
+      "first": "2026-09-13",
+      "last": "2026-11-29",
+      "definition": "Matched H100 price index; source-specific panel and base"
+    },
+    "getdeploying_amd-mi300x": {
+      "points": 52,
+      "first": "2025-12-07",
+      "last": "2026-11-29",
+      "definition": "USD/GPU-hour, cross-provider median; composition may change"
+    },
+    "getdeploying_nvidia-a100": {
+      "points": 52,
+      "first": "2025-12-07",
+      "last": "2026-11-29",
+      "definition": "USD/GPU-hour, cross-provider median; composition may change"
+    },
+    "getdeploying_nvidia-b200": {
+      "points": 52,
+      "first": "2025-12-07",
+      "last": "2026-11-29",
+      "definition": "USD/GPU-hour, cross-provider median; composition may change"
+    },
+    "getdeploying_nvidia-h100": {
+      "points": 52,
+      "first": "2025-12-07",
+      "last": "2026-11-29",
+      "definition": "USD/GPU-hour, cross-provider median; composition may change"
+    },
+    "getdeploying_nvidia-h200": {
+      "points": 52,
+      "first": "2025-12-07",
+      "last": "2026-11-29",
+      "definition": "USD/GPU-hour, cross-provider median; composition may change"
+    }
+  },
+  "monthly_gpu_series": {
+    "mittal_h100_sxm_hyperscaler_on_demand": {
+      "points": 28,
+      "first": "2024-06-01",
+      "last": "2026-09-01",
+      "definition": "Matched H100 SXM index, independent segment, month start"
+    },
+    "mittal_h100_sxm_hyperscaler_spot": {
+      "points": 28,
+      "first": "2024-06-01",
+      "last": "2026-09-01",
+      "definition": "Matched H100 SXM index, independent segment, month start"
+    },
+    "mittal_h100_sxm_neocloud_on_demand": {
+      "points": 28,
+      "first": "2024-06-01",
+      "last": "2026-09-01",
+      "definition": "Matched H100 SXM index, independent segment, month start"
+    },
+    "mittal_h100_sxm_neocloud_spot": {
+      "points": 28,
+      "first": "2024-06-01",
+      "last": "2026-09-01",
+      "definition": "Matched H100 SXM index, independent segment, month start"
+    }
+  },
+  "specifications": [
+    [
+      "reported_dates",
+      "0.0"
+    ],
+    [
+      "reported_dates",
+      "0.5"
+    ],
+    [
+      "reported_dates",
+      "0.75"
+    ],
+    [
+      "reported_dates",
+      "1.0"
+    ],
+    [
+      "minus_one_day",
+      "0.75"
+    ],
+    [
+      "plus_one_day",
+      "0.75"
+    ],
+    [
+      "alternate_documented",
+      "0.75"
+    ]
+  ],
+  "documented_alternate_dates": {
+    "gemma3-20250312": "2025-03-10",
+    "gemma4-20260402": "2026-03-31",
+    "cohere-aya-vision": "2025-03-03",
+    "opengvlab-internvl2": "2024-07-02",
+    "anthropic-sonnet35-bedrock": "2024-06-21"
+  },
+  "reporting_guard": 10,
+  "input_hashes": {
+    "data/collection_14/aligned_event_register.csv": "b929003a2e28c2116c9572b44329c40bfdcbe55934a9d386dd898c5e0b2956cb",
+    "data/collection_16/alternate_source_evidence.csv": "45450acfe8d0f50ea7e7c2af9010984e4983e19bc2a207e023554fd8f6b4bced",
+    "data/collection_14/weekly_token_index.csv": "36cc93bd7b8b7c2e406dd36d4c90a3f120acbcf3cd74734aec3b01aa871dd38d",
+    "data/collection_14/month_start_token_index.csv": "d3ef89579d9c5c7629d82bcb20488d863f179042d7949c31c028548e8c58a975",
+    "analysis/full_results/gpu_h100_series.csv": "3733b3dda00b84b35b3e7a3e387e4e2513533acd76b00b155440eb64baccd6b3",
+    "data/collection_03/gpu_getdeploying_weekly.csv.gz": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac",
+    "data/collection_04/mittal_gpu_index_202406_202609.csv.gz": "33f1d36d3a4e9ab7cd9e16fc6e2037871fbcae002e51f708d12ff8a3c5e274a1"
+  },
+  "outputs": [
+    {
+      "file": "updated_event_register.csv",
+      "rows": 137,
+      "sha256": "211ae178c8d8c4d2812a686cf1003bfe1dd46ff5e9b00bc80dfd135b12711bfa"
+    },
+    {
+      "file": "baseline_joint_windows.csv.gz",
+      "rows": 1707,
+      "sha256": "5cca4dd8ca6b5f3fc7d9907d169a4333e73fc5135258ddc78a5d8a347903ff06"
+    },
+    {
+      "file": "reaction_summary.csv.gz",
+      "rows": 1960,
+      "sha256": "38229d219e325665df79d1d115881b2f989804e58915def32e649d992ac381e2"
+    },
+    {
+      "file": "reference_contrasts.csv",
+      "rows": 280,
+      "sha256": "f0e213d9ac9dd8f42f6e2f18f08102ed522cfdc7082a1d4ae16faee2296ed1cf"
+    }
+  ],
+  "limits": "UTC calendar bins; no event-free counterfactual; overlapping windows, unknown event coverage, catalogue aliases and composition changes; independent GPU series not spliced; event families not independent; endpoint returns and equal-length pre/post differences are descriptive. Weekly h=4 spans five weekly returns. Monthly starts are approximate source timing. Threshold 0.5% is a sensitivity for near-zero changes, not measurement error estimate."
+}
