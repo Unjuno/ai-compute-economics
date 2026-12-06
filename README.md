@@ -3,7 +3,15 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 23
+## Latest research checkpoint — 24
+
+[分布ラグ分析・上流価格修正監査（日本語）](reports/lag_diagnostics_ja.md) · [Research control plane](research/README.md) · [Current research status](docs/research_status.md)
+
+CP24 identifies exact upstream catalogue fix transitions and evaluates dynamic price associations with correction, date, definition and quarter-deletion sensitivity. The raw catalogue remains unchanged; neutralized indices are sensitivity diagnostics, not corrected market prices.
+
+Use `python -m src.research status` and `python -m src.research verify` for the frozen research branch. The legacy commands below are separate and do not reproduce all research checkpoints.
+
+## Previous research checkpoint — 23
 
 [統合結果（日本語）](reports/integration_ja.md) · [Data, methods, code and unresolved items](data/collection_23/README.md)
 
@@ -54,7 +62,7 @@ Each source has a manifest and content-addressed raw snapshot. Normalized API ex
 omit quoted provider-page excerpts. These are list prices, not paid rates, hardware
 resale prices, or quality-adjusted intelligence prices.
 
-## Reproduce offline
+## Reproduce the legacy v0.3 snapshot offline
 
 Python 3.11+; no external Python packages needed for validation and statistics.
 
@@ -76,7 +84,10 @@ python -m analysis.render
 No API key, GPU, browser, network, or external model call is needed to reproduce
 checked-in analysis. The independent source audit is pinned to original hashes.
 
-## Refresh
+## Refresh legacy current-source datasets
+
+On the research branch, do not run a refresh over frozen dependencies; use an isolated worktree and compare against the research inventory.
+
 
 ~~~bash
 python -m src.pipeline collect
