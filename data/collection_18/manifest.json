@@ -1,0 +1,55 @@
+{
+  "baseline_open_weight_records": 106,
+  "baseline_service_records": 30,
+  "new_reviewed_lifecycle_records": 112,
+  "new_service_or_developer_release_records": 111,
+  "new_announcement_only_records": 1,
+  "total_service_or_developer_release_records": 141,
+  "new_weight_status_counts": {
+    "weight_status_uncertain": 4,
+    "closed_candidate": 89,
+    "open_weight_family": 14,
+    "proprietary_explicit": 2,
+    "later_open_revision_reported": 2
+  },
+  "total_service_weight_status_counts": {
+    "open_weight_family": 15,
+    "closed_candidate": 116,
+    "weight_status_uncertain": 5,
+    "later_open_revision_reported": 3,
+    "proprietary_explicit": 2
+  },
+  "closed_candidate_or_explicit_proprietary_records": 118,
+  "closed_candidate_or_explicit_proprietary_org_day_clusters": 110,
+  "closed_access_epoch_candidates": 284,
+  "closed_access_candidates_linked_to_new_review_context": 85,
+  "new_service_records_same_org_day_as_existing_open": 11,
+  "new_service_records_same_org_day_as_existing_service": 2,
+  "new_record_org_day_clusters": 105,
+  "new_source_basis_counts": {
+    "frozen_official_changelog_or_lifecycle": 97,
+    "official_web_review_no_raw_archive": 15
+  },
+  "source_receipts_sha256": "295680e3e94d419fb8aaa767d951d07f74f001343d47e9021380651c7710040f",
+  "outputs": [
+    {
+      "file": "reviewed_service_events.csv",
+      "rows": 112,
+      "sha256": "01edfc0a08a140bd633fb6d3bd24543f0de71eafbbd18c7a8aa007eeb2725e7e",
+      "bytes": 49403
+    },
+    {
+      "file": "prior_service_weight_status.csv",
+      "rows": 30,
+      "sha256": "c86d08d9cf433e778a7c7b945acada5380a1a1bd12ab3cf163e8aefcb590320f",
+      "bytes": 9101
+    },
+    {
+      "file": "closed_access_candidate_queue.csv.gz",
+      "rows": 284,
+      "sha256": "e60b7137c5c51b0cc565e6234fd0326598623aba8e74c25181af2a0921b696bb",
+      "bytes": 10129
+    }
+  ],
+  "limits": "Non-exhaustive purposive review; service release, preview, snapshot, access expansion, announcement and GA are not independent shocks. Closed_candidate is an operational category with no public weights identified, not a definitive license audit. Explicit proprietary stated only when source explicitly says so. Family contextual links are not exact candidate verification. Prior event and price panels unchanged."
+}
