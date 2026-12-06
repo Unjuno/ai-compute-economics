@@ -1,0 +1,1167 @@
+{
+  "scope": "All 712 positive stable-key pair changes; purposive source audit and pricing-basis sensitivity",
+  "selected_commits": [
+    {
+      "commit": "d1f8af9e44fec87c8d04dd9a0d782e99ffd9e0ec",
+      "parent": "35fdbf188ea9d2a765cebbfec29cce9113eb0538",
+      "committer_epoch_utc": 1718842502,
+      "title": "Merge pull request #4291 from BerriAI/litellm_gemini_pricing_2",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "conversion_or_mixed_pricing",
+      "week_ending": "2024-06-23",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "cab057da4ade0c6cfce265bd0d29b3f7fa961329",
+      "parent": "933c3c845e8b923092306237d57a7ae686c5e8d5",
+      "committer_epoch_utc": 1718831684,
+      "title": "build(model_prices_and_context_window.json): fix gemini pricing",
+      "on_first_parent": false,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "conversion_or_mixed_pricing",
+      "week_ending": "2024-06-23",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "2452753e084e8134c0c484b32c63fb5f2950c5ba",
+      "parent": "3f83e8a8d420fff4d7f7a635e478034e1cdb0415",
+      "committer_epoch_utc": 1720287962,
+      "title": "build(model_prices_and_context_window.json): fix gemini-1.5-pro on google ai studio pricing",
+      "on_first_parent": true,
+      "provider_scope": "gemini",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2024-07-07",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 2,
+      "exact_reachable_matches": 2,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "899eaa9566ecb38225efd10f17086d2b77e42151",
+      "parent": "aed48e3badea1f9b9c1112e494a86b5709dbbf79",
+      "committer_epoch_utc": 1726014171,
+      "title": "Merge pull request #5571 from jalammar/cohere-updated-models",
+      "on_first_parent": true,
+      "provider_scope": "cohere;cohere_chat",
+      "review_class": "revision_refresh",
+      "week_ending": "2024-09-15",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 5,
+      "exact_reachable_matches": 5,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "b64b7a94aea9f72e332ae02ab8aefd0fc4093b40",
+      "parent": "da77706c265bb6d6c11e6afac5c2b7aef0c1525c",
+      "committer_epoch_utc": 1726433520,
+      "title": "(models): Enable JSON Schema Support for Gemini 1.5 Flash Models (#5708)",
+      "on_first_parent": true,
+      "provider_scope": "gemini",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2024-09-15",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "6005450c8fe6f354c6d3dbcdc873ddc5c4025c70",
+      "parent": "60baa65e0ec4827d27c3b15c14a4f921b1e66121",
+      "committer_epoch_utc": 1728546131,
+      "title": "LiteLLM Minor Fixes & Improvements (10/09/2024)  (#6139)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "conversion_or_mixed_pricing",
+      "week_ending": "2024-10-13",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 11,
+      "exact_reachable_matches": 11,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "2acb0c0675d8758273d47b71e2c0c065b43f501d",
+      "parent": "2cb65b450dc96e1278059af9a17374eb01c6ae54",
+      "committer_epoch_utc": 1728758914,
+      "title": "Litellm Minor Fixes & Improvements (10/12/2024)  (#6179)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "unclassified_batch",
+      "week_ending": "2024-10-13",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "cc84b09b953a03822a0d1fe04bdb94706d87028d",
+      "parent": "3a6ba0b9558ca0a754cc558fbfddd2bb7b11fda5",
+      "committer_epoch_utc": 1730759464,
+      "title": "build: fix map",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "conversion_or_mixed_pricing",
+      "week_ending": "2024-11-10",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": false
+    },
+    {
+      "commit": "4debf4ecebac6602d91bc8e4257c7694122e61f8",
+      "parent": "cc84b09b953a03822a0d1fe04bdb94706d87028d",
+      "committer_epoch_utc": 1730759491,
+      "title": "build: fix map",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "conversion_or_mixed_pricing",
+      "week_ending": "2024-11-10",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": false
+    },
+    {
+      "commit": "8ce53be4987df0e6dbc3883efbbed7f8668ffe25",
+      "parent": "4debf4ecebac6602d91bc8e4257c7694122e61f8",
+      "committer_epoch_utc": 1730759695,
+      "title": "build: fix json for model map",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-language-models",
+      "review_class": "conversion_or_mixed_pricing",
+      "week_ending": "2024-11-10",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": false
+    },
+    {
+      "commit": "cca9cfe667f43aeba8c7421257262254a825f358",
+      "parent": "2ece919f0170efa091586acd77f82693ca2014b9",
+      "committer_epoch_utc": 1735348115,
+      "title": "Update model_prices_and_context_window.json (#7345)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-mistral_models",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2024-12-29",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 5,
+      "exact_reachable_matches": 5,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "82a869a9b6e80457e3e45091e40438318384bca9",
+      "parent": "8610c7bf93e5fc2473dbfccf2eaa90756650bd81",
+      "committer_epoch_utc": 1735403914,
+      "title": "Update model_prices_and_context_window.json (#7452)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-mistral_models",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2024-12-29",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "9f0f2b3f016a334a9e192e056f0c7f51da473f50",
+      "parent": "9678bc31408485a2047ebf8364da062aacce354a",
+      "committer_epoch_utc": 1738359006,
+      "title": "build: fix model cost map (#8153)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-vision-models",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2025-02-02",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "b8445436cdfac5ae89dc35ea1508b06df9d049b6",
+      "parent": "ab939d881fe2f23fc50ffa182f7287f3d1f43040",
+      "committer_epoch_utc": 1738386725,
+      "title": "Adjust model pricing metadata (#8147)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-vision-models",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2025-02-02",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 3,
+      "exact_reachable_matches": 3,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "346d8a91320646c5b9da0623ad63978d1543ab4a",
+      "parent": "c4cfd5eb1faa7d82b09a8eee50557308ec3fe58f",
+      "committer_epoch_utc": 1738945535,
+      "title": "Update deepseek API prices for 2025-02-08 (#8363)",
+      "on_first_parent": true,
+      "provider_scope": "deepseek",
+      "review_class": "announced_tariff_change_candidate",
+      "week_ending": "2025-02-09",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 1,
+      "exact_reachable_matches": 1,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "a2bc0c0f36ae3a1d7b8e34e760de6aeeb9af613c",
+      "parent": "24447eb0cd435c1c7a546fb11269313527b6798a",
+      "committer_epoch_utc": 1744666294,
+      "title": "Fix cost for Phi-4-multimodal output token (#9880)",
+      "on_first_parent": true,
+      "provider_scope": "azure_ai",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2025-04-20",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 1,
+      "exact_reachable_matches": 1,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "fd40bc6ddd0740d738e27712626ac0ac50731fb4",
+      "parent": "6ac3c6ba35179dac4e9b8d5b8dcf1e3c97f8b037",
+      "committer_epoch_utc": 1747626320,
+      "title": "update sambanova models and parameters (#10900)",
+      "on_first_parent": true,
+      "provider_scope": "sambanova",
+      "review_class": "unclassified_model_update",
+      "week_ending": "2025-05-25",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 2,
+      "exact_reachable_matches": 2,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "c1a4d3a7045c6684771178910f595067ec682ae2",
+      "parent": "b350cd306ade2fad8d51754f39706500b9e05dba",
+      "committer_epoch_utc": 1747979655,
+      "title": "fix:Databricks Claude 3.7 Sonnet output token cost: $17.85/M instead of (#11007)",
+      "on_first_parent": true,
+      "provider_scope": "databricks",
+      "review_class": "explicit_wrong_price",
+      "week_ending": "2025-05-25",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 1,
+      "exact_reachable_matches": 1,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "62ae6d8bbc0e1bf81b4b5ebdffbbc55dbeec7a4f",
+      "parent": "a61275f6e213056f88a621d6673b098e6c25f7d9",
+      "committer_epoch_utc": 1755839515,
+      "title": "Update model metadata for deepinfra.json",
+      "on_first_parent": false,
+      "provider_scope": "deepinfra",
+      "review_class": "unclassified_model_update",
+      "week_ending": "2025-08-24",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": false
+    },
+    {
+      "commit": "f2bb1ce31ec51d67ae61b89940c77f82e1114fcd",
+      "parent": "827d1def02ddff19edce06f4609ea7f6ec78f482",
+      "committer_epoch_utc": 1755995425,
+      "title": "Deepinfra Metadata Update 24082025",
+      "on_first_parent": false,
+      "provider_scope": "deepinfra",
+      "review_class": "unclassified_model_update",
+      "week_ending": "2025-08-24",
+      "reachable_current_snapshot": false,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "49cb9bdbca87dff28e630d369099e0786e97ecc1",
+      "parent": "f2c5e806b4835713c6fd41692c9e0811def06591",
+      "committer_epoch_utc": 1755975961,
+      "title": "Merge pull request #13843 from BerriAI/litellm_dev_08_29_2025_p3",
+      "on_first_parent": true,
+      "provider_scope": "deepinfra",
+      "review_class": "unclassified_batch",
+      "week_ending": "2025-08-24",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "566adebdec41d3f2790de33e43d93892f529f597",
+      "parent": "6b5ad5d5a6c9cce7008d0eb57258a826e6d82808",
+      "committer_epoch_utc": 1764742011,
+      "title": "update model_prices_and_context_window.json (#17376)",
+      "on_first_parent": true,
+      "provider_scope": "text-completion-openai",
+      "review_class": "unclassified_model_update",
+      "week_ending": "2025-12-07",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 2,
+      "exact_reachable_matches": 2,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "664b384dce19d0189c26ace5189326d27308f1a6",
+      "parent": "b05f6d3cfdb6c77be37e4a39eaa7dc2fb41a1f0a",
+      "committer_epoch_utc": 1764826309,
+      "title": "fix(pricing): add missing Moonshot turbo models and fix incorrect pricing (#17432)",
+      "on_first_parent": true,
+      "provider_scope": "moonshot",
+      "review_class": "explicit_wrong_price",
+      "week_ending": "2025-12-07",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 1,
+      "exact_reachable_matches": 1,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "478bdcb60b96792d8c70a57d2b5d9089e00a32d3",
+      "parent": "d03c5017ffac9112aa37f2c3605d82756f737a79",
+      "committer_epoch_utc": 1768342970,
+      "title": "fix(model_prices): sync DeepSeek chat/reasoner to V3.2 pricing (#18884)",
+      "on_first_parent": true,
+      "provider_scope": "deepseek",
+      "review_class": "alias_revision_sync",
+      "week_ending": "2026-01-18",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 4,
+      "exact_reachable_matches": 4,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "9f6fa4fb49add21ff20ef191f3f5fe6043d8d29e",
+      "parent": "45968c01bd721281269ce7ff59fb836d853a66ee",
+      "committer_epoch_utc": 1768417247,
+      "title": "Fix Azure Grok prices (#19102)",
+      "on_first_parent": true,
+      "provider_scope": "azure_ai",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2026-01-18",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 6,
+      "exact_reachable_matches": 6,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "e8fa8c5fa14d0d200770542477350f1cc0e74f9f",
+      "parent": "b5b9c39beb8c5667e822c4c915009f01c5c5c136",
+      "committer_epoch_utc": 1768530940,
+      "title": "fix gcp glm-4.7 pricing (#19172)",
+      "on_first_parent": true,
+      "provider_scope": "vertex_ai-zai_models",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2026-01-18",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 1,
+      "exact_reachable_matches": 1,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "829bd6a8cc7ccaab24fe7fca1c7fc2fc7b9a38b3",
+      "parent": "1587faeeb99081af9d12a0070c106cbd93859ae6",
+      "committer_epoch_utc": 1791921121,
+      "title": "fix(model-prices): add TokenHub rows, fix TokenHub DeepSeek-V4-Pro price, Bedrock Claude 3.5 Sonnet and Fireworks context windows, Together dates (#46206)",
+      "on_first_parent": true,
+      "provider_scope": "tencent",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2026-10-18",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 1,
+      "exact_reachable_matches": 1,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "5a0a8ffafe6b8af4c73cc28b5cbb17376a835350",
+      "parent": "c696fdfb05c2b11d9f7f4d06b23f4e783c85ef54",
+      "committer_epoch_utc": 1787145435,
+      "title": "fix(model_prices): correct gemini and deepseek pricing and add deprecation dates",
+      "on_first_parent": false,
+      "provider_scope": "deepseek",
+      "review_class": "maintainer_price_fix",
+      "week_ending": "2026-08-23",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 4,
+      "exact_reachable_matches": 4,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "947dbbf0298eecd3d226f765d4a4fb7ea3fd2551",
+      "parent": "418c7c6012d7c39a9d4a28c72cabe1995595ad2b",
+      "committer_epoch_utc": 1787437467,
+      "title": "Merge pull request #37913 from BerriAI/litellm_internal_staging",
+      "on_first_parent": true,
+      "provider_scope": "deepseek;vertex_ai-deepseek_models;vertex_ai-qwen_models",
+      "review_class": "unclassified_batch",
+      "week_ending": "2026-08-23",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "418c7c6012d7c39a9d4a28c72cabe1995595ad2b",
+      "parent": "24555acc6de905f9871f60e8ef35e5a00d5dffc2",
+      "committer_epoch_utc": 1787279018,
+      "title": "Merge pull request #37721 from BerriAI/litellm_internal_staging",
+      "on_first_parent": true,
+      "provider_scope": "deepseek;vertex_ai-deepseek_models;vertex_ai-qwen_models",
+      "review_class": "unclassified_batch",
+      "week_ending": "2026-08-23",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 7,
+      "exact_reachable_matches": 7,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "007bd43cfb6eeeabe94d6aa77bd05dd3aa6aa1bf",
+      "parent": "bc6e7df05b018eefe6c7293790ca3f4de38709ac",
+      "committer_epoch_utc": 1787110314,
+      "title": "Merge pull request #37400 from BerriAI/litellm_internal_staging",
+      "on_first_parent": true,
+      "provider_scope": "deepseek;vertex_ai-deepseek_models;vertex_ai-qwen_models",
+      "review_class": "unclassified_batch",
+      "week_ending": "2026-08-23",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "f0849eb0c94948cb013274ab6875c7b0a5988c0f",
+      "parent": "401b12e64b8c38d83987aaa9a1841ee4526ca1d2",
+      "committer_epoch_utc": 1788009086,
+      "title": "fix(models): xai retirement repricing, bedrock grok-4.6 caching, openai/gemini deprecation dates",
+      "on_first_parent": false,
+      "provider_scope": "xai",
+      "review_class": "retirement_or_alias_repricing",
+      "week_ending": "2026-08-30",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 11,
+      "exact_reachable_matches": 11,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "2bd7b5864023789352c6f609232a3c6067c44881",
+      "parent": "d77b4be31dc1a29d7bbf285b93725ceabc8cb9c6",
+      "committer_epoch_utc": 1788035049,
+      "title": "fix(registry): correct xai retired slug pricing, bedrock grok caching, and unsourced entries",
+      "on_first_parent": false,
+      "provider_scope": "xai",
+      "review_class": "retirement_or_alias_repricing",
+      "week_ending": "2026-08-30",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 10,
+      "exact_reachable_matches": 10,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "10631eb834c7802aa61611e807474170b8a4d425",
+      "parent": "e55dbaf34710783ce263a2d1a3039953c4a05148",
+      "committer_epoch_utc": 1788052198,
+      "title": "Merge pull request #38805 from BerriAI/litellm_internal_staging",
+      "on_first_parent": true,
+      "provider_scope": "xai",
+      "review_class": "unclassified_batch",
+      "week_ending": "2026-08-30",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 21,
+      "exact_reachable_matches": 21,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "e55dbaf34710783ce263a2d1a3039953c4a05148",
+      "parent": "6e569ee0c7a5a6487e7261d7e388bc112e6bb10f",
+      "committer_epoch_utc": 1787890610,
+      "title": "Merge pull request #38616 from BerriAI/litellm_internal_staging",
+      "on_first_parent": true,
+      "provider_scope": "xai",
+      "review_class": "unclassified_batch",
+      "week_ending": "2026-08-30",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    },
+    {
+      "commit": "6e569ee0c7a5a6487e7261d7e388bc112e6bb10f",
+      "parent": "947dbbf0298eecd3d226f765d4a4fb7ea3fd2551",
+      "committer_epoch_utc": 1787718351,
+      "title": "Merge pull request #38293 from BerriAI/litellm_internal_staging",
+      "on_first_parent": true,
+      "provider_scope": "xai",
+      "review_class": "unclassified_batch",
+      "week_ending": "2026-08-30",
+      "reachable_current_snapshot": true,
+      "reachable_prior_snapshot": false,
+      "exact_matches": 0,
+      "exact_reachable_matches": 0,
+      "pair_json_valid": true
+    }
+  ],
+  "raw_receipts": [
+    {
+      "commit": "007bd43cfb6eeeabe94d6aa77bd05dd3aa6aa1bf",
+      "raw_sha256": "3631119b64a1e6d0833fa29d4283a83024b3200971f8d97c1c37462cd68d3d37",
+      "bytes": 1758871,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/007bd43cfb6eeeabe94d6aa77bd05dd3aa6aa1bf/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "10631eb834c7802aa61611e807474170b8a4d425",
+      "raw_sha256": "a980fa0e207d0976a3fa78c6a7c3165ec3c1cfd82b0dcfffc2a55795b9f6f451",
+      "bytes": 2005767,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/10631eb834c7802aa61611e807474170b8a4d425/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "1587faeeb99081af9d12a0070c106cbd93859ae6",
+      "raw_sha256": "a2a63ef9a8da13928bacb8a29313bfb2d4475fc15ba057f53dea2a3dec431266",
+      "bytes": 2786121,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/1587faeeb99081af9d12a0070c106cbd93859ae6/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "24447eb0cd435c1c7a546fb11269313527b6798a",
+      "raw_sha256": "0b6f6f4cf267c15a9a70093ee36487d5332d41e45e06e312fdc52dc2c63372b9",
+      "bytes": 413636,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/24447eb0cd435c1c7a546fb11269313527b6798a/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "2452753e084e8134c0c484b32c63fb5f2950c5ba",
+      "raw_sha256": "c6a8b23b7b0908a386aba6a431e781b035845f24441b54ec3408b712b4798aad",
+      "bytes": 155046,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2452753e084e8134c0c484b32c63fb5f2950c5ba/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "24555acc6de905f9871f60e8ef35e5a00d5dffc2",
+      "raw_sha256": "f80c62c47973df8c27ebb1633c3e7252aea401bd585038cb136beefd25f203e2",
+      "bytes": 1759497,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/24555acc6de905f9871f60e8ef35e5a00d5dffc2/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "2acb0c0675d8758273d47b71e2c0c065b43f501d",
+      "raw_sha256": "49b99a06654cdaaa8d8ab3da608725b75c69c9265d887a298d2249d66ac851e7",
+      "bytes": 235711,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2acb0c0675d8758273d47b71e2c0c065b43f501d/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "2bd7b5864023789352c6f609232a3c6067c44881",
+      "raw_sha256": "e390297da4e01804dee390bd68c06059f7a6cfc2adbfaa575211e4b051b0e99e",
+      "bytes": 2005347,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2bd7b5864023789352c6f609232a3c6067c44881/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "2cb65b450dc96e1278059af9a17374eb01c6ae54",
+      "raw_sha256": "9406a7b0b1feb206ac2f3a6bf00459a6223df46ab84b47c0f88a7c9822eaae57",
+      "bytes": 231881,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2cb65b450dc96e1278059af9a17374eb01c6ae54/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "2ece919f0170efa091586acd77f82693ca2014b9",
+      "raw_sha256": "da363a7af9c8fef10556134b3e0f1ac38152df1039c245ce5488aba0e7d3cfb8",
+      "bytes": 285201,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2ece919f0170efa091586acd77f82693ca2014b9/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "346d8a91320646c5b9da0623ad63978d1543ab4a",
+      "raw_sha256": "23a911bc4272c1642c597c9ee3238aa264f7c8251023113b0be8a9c0c5321ec6",
+      "bytes": 330393,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/346d8a91320646c5b9da0623ad63978d1543ab4a/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "35fdbf188ea9d2a765cebbfec29cce9113eb0538",
+      "raw_sha256": "ed196e55fb87bcc93e669aa979974ab137785b073a05621a6ddc55a9bd801c41",
+      "bytes": 138746,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/35fdbf188ea9d2a765cebbfec29cce9113eb0538/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "3a6ba0b9558ca0a754cc558fbfddd2bb7b11fda5",
+      "raw_sha256": "2ab9782e885f3f03719dfb361565c8fe3a9ae27efddc0ae14c703c7fc66dd382",
+      "bytes": 244156,
+      "status": "invalid_json",
+      "parse_error": "Expecting property name enclosed in double quotes: line 3649 column 5 (char 136134)",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/3a6ba0b9558ca0a754cc558fbfddd2bb7b11fda5/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "3f83e8a8d420fff4d7f7a635e478034e1cdb0415",
+      "raw_sha256": "fe9658111e034958a51d8cadfe3b92f6792c54264d70ed6ccd3dfd8ba14eb8dc",
+      "bytes": 155114,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/3f83e8a8d420fff4d7f7a635e478034e1cdb0415/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "401b12e64b8c38d83987aaa9a1841ee4526ca1d2",
+      "raw_sha256": "bac2f90ef7c0151fe2b9093fa5943792bef69dc9aa7982f37993d9e21d925210",
+      "bytes": 1990687,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/401b12e64b8c38d83987aaa9a1841ee4526ca1d2/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "418c7c6012d7c39a9d4a28c72cabe1995595ad2b",
+      "raw_sha256": "0e8d23239c2768bd096249dae81c631f940fa99c81b5206af15a822e07cf7d3d",
+      "bytes": 1808646,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/418c7c6012d7c39a9d4a28c72cabe1995595ad2b/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "45968c01bd721281269ce7ff59fb836d853a66ee",
+      "raw_sha256": "3f47198bec7bed0d3abaaed772d3c2a3b9f52d8157470238d4ea9ef7862bd585",
+      "bytes": 1204351,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/45968c01bd721281269ce7ff59fb836d853a66ee/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "478bdcb60b96792d8c70a57d2b5d9089e00a32d3",
+      "raw_sha256": "c2ad0cd96d378b8cf8782b84ad06de436d2fa92cbd74c46afd8862c9b577ea70",
+      "bytes": 1203022,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/478bdcb60b96792d8c70a57d2b5d9089e00a32d3/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "49cb9bdbca87dff28e630d369099e0786e97ecc1",
+      "raw_sha256": "db5dcdf85ce12096735d0bc196752efb0849795f0e589c71316567f5b06a4df9",
+      "bytes": 701870,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/49cb9bdbca87dff28e630d369099e0786e97ecc1/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "4debf4ecebac6602d91bc8e4257c7694122e61f8",
+      "raw_sha256": "0e39a32449ee817d006a1d5d8fad886ffa04cb5a7a785e51373109c12523b4fc",
+      "bytes": 244154,
+      "status": "invalid_json",
+      "parse_error": "Expecting property name enclosed in double quotes: line 4473 column 5 (char 164194)",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/4debf4ecebac6602d91bc8e4257c7694122e61f8/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "566adebdec41d3f2790de33e43d93892f529f597",
+      "raw_sha256": "33584bbe35cde655302130dc86be2b2afecd02e2cb7685dc958b6ed72547a2b7",
+      "bytes": 987803,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/566adebdec41d3f2790de33e43d93892f529f597/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "5a0a8ffafe6b8af4c73cc28b5cbb17376a835350",
+      "raw_sha256": "182075897bff66c3a9aa8bd5d0ec040a690f373107bdb73f0d39f244cf4ae448",
+      "bytes": 1759109,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/5a0a8ffafe6b8af4c73cc28b5cbb17376a835350/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "6005450c8fe6f354c6d3dbcdc873ddc5c4025c70",
+      "raw_sha256": "175085d08b7a2fbf2e1915f3961305b565c567cfffbb9a0c9d1157dd01c98bd2",
+      "bytes": 231428,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6005450c8fe6f354c6d3dbcdc873ddc5c4025c70/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "60baa65e0ec4827d27c3b15c14a4f921b1e66121",
+      "raw_sha256": "6f019bc28b0c35b92f022ffa125d0ac9e34961d2836611ad327c69f58d8b011a",
+      "bytes": 230543,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/60baa65e0ec4827d27c3b15c14a4f921b1e66121/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "62ae6d8bbc0e1bf81b4b5ebdffbbc55dbeec7a4f",
+      "raw_sha256": "a5bcc613190a5b0c0daa3adf6fb061b96a4311c8b1608aa154588eaca413d860",
+      "bytes": 702596,
+      "status": "invalid_json",
+      "parse_error": "Expecting property name enclosed in double quotes: line 15083 column 5 (char 537723)",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/62ae6d8bbc0e1bf81b4b5ebdffbbc55dbeec7a4f/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "664b384dce19d0189c26ace5189326d27308f1a6",
+      "raw_sha256": "91ce18b5ab3482ee9dee59d169cc5f039e4cd60a0630e7d8a559a86e355cec2a",
+      "bytes": 989563,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/664b384dce19d0189c26ace5189326d27308f1a6/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "6ac3c6ba35179dac4e9b8d5b8dcf1e3c97f8b037",
+      "raw_sha256": "4d7b8d2d293a71eadf81daf6dc36a2f58a15747b677200944ae7eaef48b8101c",
+      "bytes": 471712,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6ac3c6ba35179dac4e9b8d5b8dcf1e3c97f8b037/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "6b5ad5d5a6c9cce7008d0eb57258a826e6d82808",
+      "raw_sha256": "0a3cc6a03d1210ff94f55f5d9f2dc2e2903f2876de3837267057b5059a9ce210",
+      "bytes": 985036,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6b5ad5d5a6c9cce7008d0eb57258a826e6d82808/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "6e569ee0c7a5a6487e7261d7e388bc112e6bb10f",
+      "raw_sha256": "1299e5393495d50ff695d54a5280c1880646cc524e04ae8a88fb3f7f3998e3e6",
+      "bytes": 1870871,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6e569ee0c7a5a6487e7261d7e388bc112e6bb10f/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "827d1def02ddff19edce06f4609ea7f6ec78f482",
+      "raw_sha256": "95689268e63b76b9edbe4d75fc638a287abd7dd85f02b8e6107069432a6f168e",
+      "bytes": 705516,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/827d1def02ddff19edce06f4609ea7f6ec78f482/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "829bd6a8cc7ccaab24fe7fca1c7fc2fc7b9a38b3",
+      "raw_sha256": "853c05d5ae3b4eb13a01a90307608222b30901987dc4579d162e526454d40294",
+      "bytes": 2796836,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/829bd6a8cc7ccaab24fe7fca1c7fc2fc7b9a38b3/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "82a869a9b6e80457e3e45091e40438318384bca9",
+      "raw_sha256": "935a3f7c9bbf902e190c75318dbc71c9fd9f693e2d0679a74ff3a3a67244d0ae",
+      "bytes": 285915,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/82a869a9b6e80457e3e45091e40438318384bca9/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "8610c7bf93e5fc2473dbfccf2eaa90756650bd81",
+      "raw_sha256": "a3b65d4b7336bf1bd9938d9a3da85e1a3103ab5604223e0622b1cfc9c18ad680",
+      "bytes": 285560,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/8610c7bf93e5fc2473dbfccf2eaa90756650bd81/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "899eaa9566ecb38225efd10f17086d2b77e42151",
+      "raw_sha256": "ee18857baad2d79fa45c377a4f6cd18d14e39282010b5791b943046a06a2ce51",
+      "bytes": 198350,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/899eaa9566ecb38225efd10f17086d2b77e42151/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "8ce53be4987df0e6dbc3883efbbed7f8668ffe25",
+      "raw_sha256": "8bb042bd0245a14b75dfe41bbb411b92a6913bacbc358cbe920deffb4478cd66",
+      "bytes": 244152,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/8ce53be4987df0e6dbc3883efbbed7f8668ffe25/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "933c3c845e8b923092306237d57a7ae686c5e8d5",
+      "raw_sha256": "e06bbf70f5f57dd0e76857f3c24be3cdc85482b8a560bc03d8c77a8d3ea6ba39",
+      "bytes": 137744,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/933c3c845e8b923092306237d57a7ae686c5e8d5/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "947dbbf0298eecd3d226f765d4a4fb7ea3fd2551",
+      "raw_sha256": "4659fb1673b8b48678f344afe794bd3f5a5f7bf057678163dc49b434ca3b4470",
+      "bytes": 1838416,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/947dbbf0298eecd3d226f765d4a4fb7ea3fd2551/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "9678bc31408485a2047ebf8364da062aacce354a",
+      "raw_sha256": "bd43f4243d338ef86e121d26836025eb646066c54ed0040393aee2b5d7e6b861",
+      "bytes": 305755,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/9678bc31408485a2047ebf8364da062aacce354a/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "9f0f2b3f016a334a9e192e056f0c7f51da473f50",
+      "raw_sha256": "7132b50e128b7022ef90ae6588b7803eff93856e502b59c974c16f91c6128236",
+      "bytes": 306569,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/9f0f2b3f016a334a9e192e056f0c7f51da473f50/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "9f6fa4fb49add21ff20ef191f3f5fe6043d8d29e",
+      "raw_sha256": "1f66a4862921fe314d4b76f4fd94f4b0273841adbb1ea3ad59c8bf4f7591afdc",
+      "bytes": 1204075,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/9f6fa4fb49add21ff20ef191f3f5fe6043d8d29e/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "a2bc0c0f36ae3a1d7b8e34e760de6aeeb9af613c",
+      "raw_sha256": "2a88cbc3ac52145678a8ea0cf48f2d89b3d506922cbbc3c1ff5eee42352530a6",
+      "bytes": 413639,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/a2bc0c0f36ae3a1d7b8e34e760de6aeeb9af613c/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "a61275f6e213056f88a621d6673b098e6c25f7d9",
+      "raw_sha256": "ef3ea76dc05936612362778af477c5dc14a8dfd99cfde8e0c5f560b8b1e99668",
+      "bytes": 671781,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/a61275f6e213056f88a621d6673b098e6c25f7d9/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "ab939d881fe2f23fc50ffa182f7287f3d1f43040",
+      "raw_sha256": "5072992e4d80e2d5bc65d7096ae8bae581397646e7557cce5346c8148f1a9909",
+      "bytes": 306974,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/ab939d881fe2f23fc50ffa182f7287f3d1f43040/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "aed48e3badea1f9b9c1112e494a86b5709dbbf79",
+      "raw_sha256": "0467bdcdef7babf1c70600c8d684fb75b6ccb562af561f575010effc996dcc8b",
+      "bytes": 198264,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/aed48e3badea1f9b9c1112e494a86b5709dbbf79/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b05f6d3cfdb6c77be37e4a39eaa7dc2fb41a1f0a",
+      "raw_sha256": "f6494a07ae56012ad20cbfd35809a4c25c02cfc9a43f120c3e73f900b5f1a524",
+      "bytes": 987821,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b05f6d3cfdb6c77be37e4a39eaa7dc2fb41a1f0a/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b350cd306ade2fad8d51754f39706500b9e05dba",
+      "raw_sha256": "db2bcacfd3404508590f7e927bb66d2748ca1a8796d0d34877c3211b4f0dd258",
+      "bytes": 495467,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b350cd306ade2fad8d51754f39706500b9e05dba/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b5b9c39beb8c5667e822c4c915009f01c5c5c136",
+      "raw_sha256": "10ff360149b78cf8800a3a425ba866a198e33f4874968d55a64c68da8cf86bef",
+      "bytes": 1205779,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b5b9c39beb8c5667e822c4c915009f01c5c5c136/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b64b7a94aea9f72e332ae02ab8aefd0fc4093b40",
+      "raw_sha256": "5f624aef0b93f35948685b91c537d89e4136058797bba0bf8f35ddd7e0b23799",
+      "bytes": 209235,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b64b7a94aea9f72e332ae02ab8aefd0fc4093b40/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b8445436cdfac5ae89dc35ea1508b06df9d049b6",
+      "raw_sha256": "25b9c5ec408d219ee766a6bc4108b672e96c3574529089906661a707c54967b0",
+      "bytes": 307203,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b8445436cdfac5ae89dc35ea1508b06df9d049b6/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "bc6e7df05b018eefe6c7293790ca3f4de38709ac",
+      "raw_sha256": "b5595d7e8e039a131d6bb160e90c26678c05a0b437f72a4fe57f18a77c5f52ed",
+      "bytes": 1747806,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/bc6e7df05b018eefe6c7293790ca3f4de38709ac/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "c1a4d3a7045c6684771178910f595067ec682ae2",
+      "raw_sha256": "d7273c92dcd933845cace855b2984cf110fbc771869f8c6bd8ff6e4f834423df",
+      "bytes": 495468,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/c1a4d3a7045c6684771178910f595067ec682ae2/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "c4cfd5eb1faa7d82b09a8eee50557308ec3fe58f",
+      "raw_sha256": "2984bde3fec1c364ee16c96d94623c0df04e007e0f957183dfeb5abcf626b84b",
+      "bytes": 330396,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/c4cfd5eb1faa7d82b09a8eee50557308ec3fe58f/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "c696fdfb05c2b11d9f7f4d06b23f4e783c85ef54",
+      "raw_sha256": "3631119b64a1e6d0833fa29d4283a83024b3200971f8d97c1c37462cd68d3d37",
+      "bytes": 1758871,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/c696fdfb05c2b11d9f7f4d06b23f4e783c85ef54/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "cab057da4ade0c6cfce265bd0d29b3f7fa961329",
+      "raw_sha256": "2d1446eff397667a6f896da670b8a2ffcc43711fc23896f80e793ce2677c988c",
+      "bytes": 140224,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/cab057da4ade0c6cfce265bd0d29b3f7fa961329/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "cc84b09b953a03822a0d1fe04bdb94706d87028d",
+      "raw_sha256": "5842b5cc0ffb6413b87fdfda6165548190daf5ee1a16c3a346b51afa1791c3be",
+      "bytes": 244155,
+      "status": "invalid_json",
+      "parse_error": "Expecting property name enclosed in double quotes: line 4407 column 5 (char 161894)",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/cc84b09b953a03822a0d1fe04bdb94706d87028d/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "cca9cfe667f43aeba8c7421257262254a825f358",
+      "raw_sha256": "a3b65d4b7336bf1bd9938d9a3da85e1a3103ab5604223e0622b1cfc9c18ad680",
+      "bytes": 285560,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/cca9cfe667f43aeba8c7421257262254a825f358/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "d03c5017ffac9112aa37f2c3605d82756f737a79",
+      "raw_sha256": "d6a84a6ec3f336072fc94d67118f65aead0fab447d343bfad15cf162f06b1966",
+      "bytes": 1202968,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/d03c5017ffac9112aa37f2c3605d82756f737a79/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "d1f8af9e44fec87c8d04dd9a0d782e99ffd9e0ec",
+      "raw_sha256": "3b15df4f613e26fe78688cc71b027c6bafc2ff4ead052b848ef526b506655597",
+      "bytes": 141226,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/d1f8af9e44fec87c8d04dd9a0d782e99ffd9e0ec/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "d77b4be31dc1a29d7bbf285b93725ceabc8cb9c6",
+      "raw_sha256": "a85a8a0467f53f97b852ce00564a4fd3952df5e1406f095d6bfd4812e2bda840",
+      "bytes": 2004633,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/d77b4be31dc1a29d7bbf285b93725ceabc8cb9c6/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "da77706c265bb6d6c11e6afac5c2b7aef0c1525c",
+      "raw_sha256": "0947be3365563bd5e45867aac228dc6bb6b40ed050764a72cbb33cd024fb0b29",
+      "bytes": 208140,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/da77706c265bb6d6c11e6afac5c2b7aef0c1525c/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "e55dbaf34710783ce263a2d1a3039953c4a05148",
+      "raw_sha256": "02dc07fb4858888d9d23e1fea52d3e2ddc1b5a4cad106367f81b23d57c8a82a8",
+      "bytes": 1972867,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/e55dbaf34710783ce263a2d1a3039953c4a05148/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "e8fa8c5fa14d0d200770542477350f1cc0e74f9f",
+      "raw_sha256": "ce35eeabca40adae53a401471a6fb252c0654681edf8b58d2a44f3fe242200ef",
+      "bytes": 1205779,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/e8fa8c5fa14d0d200770542477350f1cc0e74f9f/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "f0849eb0c94948cb013274ab6875c7b0a5988c0f",
+      "raw_sha256": "39e14b360808db34ddd6cc919f4ceb55ae3b32d6d3da8cc887f52c1e4ccba4fd",
+      "bytes": 1992517,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/f0849eb0c94948cb013274ab6875c7b0a5988c0f/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "f2bb1ce31ec51d67ae61b89940c77f82e1114fcd",
+      "raw_sha256": "7f2eb4bb6d2e41874d84a3f9b07bde0d045d106eec56377da6da11319b874c32",
+      "bytes": 705511,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/f2bb1ce31ec51d67ae61b89940c77f82e1114fcd/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "f2c5e806b4835713c6fd41692c9e0811def06591",
+      "raw_sha256": "6cfc45ef0723ec607b99173a376404cfde94de518129a29ec207887a78fcf7ae",
+      "bytes": 702653,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/f2c5e806b4835713c6fd41692c9e0811def06591/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "fd40bc6ddd0740d738e27712626ac0ac50731fb4",
+      "raw_sha256": "3a2b1b7bf09aa57e37e79027b569b225bc5d6a2ebc206d09d9a3fccafb59e847",
+      "bytes": 475276,
+      "status": "valid_json",
+      "parse_error": "",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/fd40bc6ddd0740d738e27712626ac0ac50731fb4/model_prices_and_context_window.json"
+    }
+  ],
+  "transition_rows": 712,
+  "exact_candidate_matches": 99,
+  "exact_reachable_unique_keys": 74,
+  "new_fix_keys": 21,
+  "inherited_fix_keys": 120,
+  "combined_fix_keys": 141,
+  "character_field_rows": 950,
+  "review_state_counts": {
+    "unreviewed": 496,
+    "character_basis_ambiguous": 23,
+    "source_fix_sensitivity": 141,
+    "other_source_context": 42,
+    "version_refresh_candidate": 2,
+    "official_after_pair_only": 1,
+    "official_full_pair": 3,
+    "tariff_regime_context": 4
+  },
+  "gross_abs_contribution_with_context_share": 0.878581715991704,
+  "gross_abs_contribution_total_log_pp": 92.5770193684726,
+  "end_indices": {
+    "raw": 59.1605983765911,
+    "cp25_fixes": 84.16967908601612,
+    "expanded_fixes": 82.93732950518908,
+    "exclude_char_fields": 60.639962248189896,
+    "exclude_vertex_gemini15": 60.639962248189896,
+    "exclude_vertex_gemini15_plus_fixes": 85.01125188332065
+  },
+  "input_hashes": {
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+    "data/collection_25/first_parent_snapshot_manifest.json.gz": "37aa95b97770aea87b490ea85763b3395b660a3e049f5a4065cc2d5fdc617276",
+    "data/collection_24/upstream_fix_matches.csv": "f8191e4c8f9b6712e0a5e319fdc571b5ce19c823aff10ccd80b0eac7952cebab",
+    "data/collection_25/novita_fix_pairs.csv": "e629c7d7edfc012b2559ece28ed4439bc60d38226be6a88d3dd7682853e5c226",
+    "data/collection_26/official_tariff_transfer.csv": "a56cc099218efe604c65b9d1dce43db7ecb246777634817de66f2c5710b85a7f"
+  },
+  "outputs": [
+    {
+      "file": "first_parent_repricing_ledger.csv.gz",
+      "sha256": "ba71f4b7f07eaee75e68614702d259f32e7fa1485d8eba40fd193e9c1334d1e9",
+      "bytes": 21053,
+      "rows": 712
+    },
+    {
+      "file": "selected_commit_matches.csv",
+      "sha256": "43672ae581af530531adacd54c60096c448c15c02bcd40d9d922af9e2de17cfa",
+      "bytes": 16566,
+      "rows": 99
+    },
+    {
+      "file": "vertex_character_fields.csv.gz",
+      "sha256": "43abd4aaaabb753a6d27fd509a9aee2c87765e9753dee4bb9db5a122fd5446e5",
+      "bytes": 6759,
+      "rows": 950
+    },
+    {
+      "file": "repricing_group_priority.csv",
+      "sha256": "c2ba495ea45e49cd5626cfbab9ace0154e0e4eda3fa5ff86911078e4151b56df",
+      "bytes": 11608,
+      "rows": 168
+    },
+    {
+      "file": "billing_and_fix_sensitivity.csv",
+      "sha256": "b5551894cbb5752ab80a5ff12bda8963e49e922313b552a4a3e6cbe86bf4e362",
+      "bytes": 22658,
+      "rows": 130
+    }
+  ],
+  "invalid_json_receipts": 4,
+  "official_context": [
+    {
+      "url": "https://api-docs.deepseek.com/updates/",
+      "classification": "CP23 Aug 2026 time-of-day price regime change; four following-week V4 records excluded from new fix mask"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/migrate",
+      "classification": "Gemini 1.5 character billing; do not assume fixed tokens-to-characters ratio"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/experimentation-to-production-with-gemini-and-vertex-ai?e=48754805",
+      "classification": "Gemini Pro 50% actual published Oct 7 2024; Flash earlier Aug 12; mixed with source conversion, no exact historical flat pairs"
+    },
+    {
+      "url": "https://docs.cohere.com/changelog/command-gets-refreshed",
+      "classification": "Aug 30 2024 distinct new versions/prices; unversioned catalogue alias change not same revision"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/news/news1226/",
+      "classification": "Feb 8 2025 announced post-promotion cache-miss/output .27/1.10; after-pair match only"
+    }
+  ],
+  "limits": "Selected commits, not exhaustive commit attribution. Source fix may reflect stale tariff. Character basis exclusion is a measurement sensitivity, not reconstructed price; official docs reviewed online, not new archived bodies. Ancestor test uses pinned shallow graph, not actual historical push. Gross contribution is sum of absolute weighted key log contributions; contextual review is not full price-effective validation. No causal effect."
+}

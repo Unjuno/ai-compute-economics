@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 26,
-  "parent_commit": "5225f060507c55a5ce7fa92d53d8ca415de08f9e",
-  "latest_report": "reports/cross_cadence_integration_ja.md",
-  "inventory_sha256": "78b3ae8ea86f887d5ef97518452074cdf34c98e419350a13a54abb53cee5d6b8",
-  "inventory_files": 250,
+  "active_checkpoint": 27,
+  "parent_commit": "e850175e05c3e8253c1792c31657b9dd3226f029",
+  "latest_report": "reports/repricing_provenance_ja.md",
+  "inventory_sha256": "ab04e2f34ae241e6363d06d18bff8f9ee98727fa7825be5da205353648e77d43",
+  "inventory_files": 264,
   "checkpoints": [
     {
       "number": 1,
@@ -158,9 +158,15 @@
     },
     {
       "number": 26,
-      "commit": null,
+      "commit": "e850175e05c3e8253c1792c31657b9dd3226f029",
       "title": "CP26 propagate first-parent history across cadences",
       "collection": "data/collection_26"
+    },
+    {
+      "number": 27,
+      "commit": null,
+      "title": "CP27 repricing provenance and billing/provider sensitivity",
+      "collection": "data/collection_27"
     }
   ],
   "documented_collection_doc_updates": [
@@ -168,8 +174,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "All three study cadences have first-parent counterparts; preserve CP23 legacy histories and independent external sources. No true historical ref/price-effective timing, full source correction audit or causal identification. Active collection pinned by hashes; pin CP26 commit on next promotion.",
-  "dataset_register_sha256": "7e44b443f4e0a03160df24460d268925239cbad4fae09771853023ab78c86d10",
+  "limits": "CP27 weekly source-fix and billing/provider sensitivity only; CP26 cross-cadence panels unchanged. Catalogue evidence context not effective-market price validation; 496 unreviewed changes. Causal effects unidentified. Active collection pinned by hashes; pin CP27 commit on next promotion.",
+  "dataset_register_sha256": "85d3bcc57efdc8b7f2e5ed1bf7d8237bdb8fc931a5b46a1a76ac09cb96fec1ad",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",

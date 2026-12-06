@@ -1,0 +1,158 @@
+{
+  "scope": "Provider label influence, not market ownership or causal identification",
+  "matched_provider_labels_ever": 110,
+  "exclusion_cases": 115,
+  "provider_sensitivity_rows": 460,
+  "billing_lag_rows": 12,
+  "ranges": {
+    "raw": {
+      "index_min": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "vertex_ai-vision-models",
+        "excluded_provider_labels": "vertex_ai-vision-models",
+        "excluded_labels_ever": 1,
+        "affected_links": 92,
+        "min_remaining_labels": 27,
+        "price_mode": "raw",
+        "sample": "common_h100",
+        "end_index": 57.359370807,
+        "open_log_pp": -0.2465675773,
+        "closed_log_pp": 0.2922767994,
+        "open_minus_closed_log_pp": -0.5388443767,
+        "difference_hac4_se": 0.5248473828
+      },
+      "index_max": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "novita",
+        "excluded_provider_labels": "novita",
+        "excluded_labels_ever": 1,
+        "affected_links": 46,
+        "min_remaining_labels": 28,
+        "price_mode": "raw",
+        "sample": "common_h100",
+        "end_index": 67.7554255974,
+        "open_log_pp": -0.400125987,
+        "closed_log_pp": -0.2037460409,
+        "open_minus_closed_log_pp": -0.196379946,
+        "difference_hac4_se": 0.4168943092
+      },
+      "contrast_min": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "sambanova",
+        "excluded_provider_labels": "sambanova",
+        "excluded_labels_ever": 1,
+        "affected_links": 101,
+        "min_remaining_labels": 28,
+        "price_mode": "raw",
+        "sample": "common_h100",
+        "end_index": 60.473937631,
+        "open_log_pp": -0.3383402558,
+        "closed_log_pp": 0.3032274762,
+        "open_minus_closed_log_pp": -0.641567732,
+        "difference_hac4_se": 0.511878106
+      },
+      "contrast_max": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "novita",
+        "excluded_provider_labels": "novita",
+        "excluded_labels_ever": 1,
+        "affected_links": 46,
+        "min_remaining_labels": 28,
+        "price_mode": "raw",
+        "sample": "common_h100",
+        "end_index": 67.7554255974,
+        "open_log_pp": -0.400125987,
+        "closed_log_pp": -0.2037460409,
+        "open_minus_closed_log_pp": -0.196379946,
+        "difference_hac4_se": 0.4168943092
+      }
+    },
+    "expanded_fixes": {
+      "index_min": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "vertex_ai-language-models",
+        "excluded_provider_labels": "vertex_ai-language-models",
+        "excluded_labels_ever": 1,
+        "affected_links": 130,
+        "min_remaining_labels": 27,
+        "price_mode": "expanded_fixes",
+        "sample": "common_h100",
+        "end_index": 81.7148562475,
+        "open_log_pp": 0.0762512307,
+        "closed_log_pp": -0.0201356123,
+        "open_minus_closed_log_pp": 0.096386843,
+        "difference_hac4_se": 0.1116783341
+      },
+      "index_max": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "cohere",
+        "excluded_provider_labels": "cohere",
+        "excluded_labels_ever": 1,
+        "affected_links": 130,
+        "min_remaining_labels": 27,
+        "price_mode": "expanded_fixes",
+        "sample": "common_h100",
+        "end_index": 88.8228058193,
+        "open_log_pp": 0.0736220796,
+        "closed_log_pp": -0.025180418,
+        "open_minus_closed_log_pp": 0.0988024976,
+        "difference_hac4_se": 0.1122419113
+      },
+      "contrast_min": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "sambanova",
+        "excluded_provider_labels": "sambanova",
+        "excluded_labels_ever": 1,
+        "affected_links": 101,
+        "min_remaining_labels": 28,
+        "price_mode": "expanded_fixes",
+        "sample": "common_h100",
+        "end_index": 85.2669866355,
+        "open_log_pp": -0.0178730175,
+        "closed_log_pp": -0.0158934992,
+        "open_minus_closed_log_pp": -0.0019795183,
+        "difference_hac4_se": 0.0517716168
+      },
+      "contrast_max": {
+        "exclusion_kind": "leave_one_label_out",
+        "exclusion_name": "mistral",
+        "excluded_provider_labels": "mistral",
+        "excluded_labels_ever": 1,
+        "affected_links": 130,
+        "min_remaining_labels": 27,
+        "price_mode": "expanded_fixes",
+        "sample": "common_h100",
+        "end_index": 83.2844069292,
+        "open_log_pp": 0.0814218416,
+        "closed_log_pp": -0.0331196704,
+        "open_minus_closed_log_pp": 0.114541512,
+        "difference_hac4_se": 0.1059353049
+      }
+    }
+  },
+  "outputs": [
+    {
+      "file": "provider_exclusion_sensitivity.csv.gz",
+      "bytes": 12676,
+      "sha256": "e75c8c47867783693234f13d296e5a828dbac6b846d20d6a4a04204a5d488fa2",
+      "rows": 460
+    },
+    {
+      "file": "billing_lag_sensitivity.csv",
+      "bytes": 1297,
+      "sha256": "e5f17b94e454a478a829ff2f7ebb07b038a3b023455edf3675edab2a4c06f781",
+      "rows": 12
+    }
+  ],
+  "input_hashes": {
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+    "data/collection_27/first_parent_repricing_ledger.csv.gz": "ba71f4b7f07eaee75e68614702d259f32e7fa1485d8eba40fd193e9c1334d1e9",
+    "data/collection_24/baseline_design.csv.gz": "e45bb612968fec339a1c44cf7266d9d50c15848a1769d5cef9e128c24b52fe9d",
+    "data/collection_27/billing_and_fix_sensitivity.csv": "b5551894cbb5752ab80a5ff12bda8963e49e922313b552a4a3e6cbe86bf4e362",
+    "data/collection_25/lag_history_sensitivity.csv": "3c297372f7fa8e1fd352cb236b135861eb1b3cfb7c34dbe93cd975f8f43b72e0",
+    "data/collection_25/lag_novita_sensitivity.csv": "b5e863efc43890980389b8d69c50045ee5c9bf745af605a9c1c2b273b2cc7d46"
+  },
+  "limits": "Leave one label out, recompute denominator per adjacent link; selected literal label groups are diagnostics, not corporate ownership classification. No data-dependent best-model choice. OLS fixed CP24 broad-count design, 92/124 continuous weeks, conditional HAC4, no causal or confidence claims. Source fix masks neutralize selected relative changes, do not infer historical tariffs. Endpoint comparisons at 75% input."
+}

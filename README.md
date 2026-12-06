@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 26
+## Latest research checkpoint — 27
+
+[価格変動の出典監査・課金単位・提供元感度（日本語）](reports/repricing_provenance_ja.md) · [Data and methods](data/collection_27/README.md) · [Research status](docs/research_status.md)
+
+CP27 inventories all 712 positive stable-key pair changes on the pinned first-parent weekly history. Selected source evidence covers 216 transitions by context, not market-effective price validation. It adds 21 fix sensitivity keys (141 total), a character-billing exclusion and all-label deletion diagnostics. CP26 cross-cadence source joins remain unchanged; no causal estimate.
+
+## Previous research checkpoint — 26
 
 [全価格比較の取得履歴更新（日本語）](reports/cross_cadence_integration_ja.md) · [Data and methods](data/collection_26/README.md) · [Research status](docs/research_status.md)
 
