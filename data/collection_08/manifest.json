@@ -1,0 +1,32 @@
+{
+  "source": "Epoch AI explicit arXiv links; arXiv Atom API id_list; first submission dates are not release dates",
+  "candidate_source_sha256": "1ef63595832eef81f64b2f8c4cff3cb96813dedb1c519b7fb152ddb3aa6e519e",
+  "requested_papers": 151,
+  "returned_papers": 151,
+  "candidate_rows_with_arxiv_links": 245,
+  "associations": 246,
+  "returned_associations": 246,
+  "date_offset_counts": {
+    "equal": 129,
+    "earlier": 73,
+    "later": 44
+  },
+  "epoch_possible_midmonth_placeholder_rows": 40,
+  "epoch_possible_midyear_placeholder_rows": 1,
+  "batch_receipts_sha256": "cad5f825794708cf7a241cb461a71a6fcd2dce45b4f87e9c18af4bdcff2293e0",
+  "outputs": [
+    {
+      "file": "arxiv_paper_metadata.csv.gz",
+      "sha256": "d77fcae1f06151a33b65731b253df85d4a13408d7c861e36f1d222143ed0f3ce",
+      "rows": 151,
+      "bytes": 8310
+    },
+    {
+      "file": "arxiv_model_associations.csv.gz",
+      "sha256": "ca83a5dd942df9e1f643353bbe81884445f08be41c14e58dc52608b6f0d6ebe2",
+      "rows": 246,
+      "bytes": 6709
+    }
+  ],
+  "limits": "Epoch date field mixes publication/announcement/release and can be imputed. The 15th and July 1 flags identify possible imputation only, not proven errors. arXiv published is initial submission, not announcement, weight access, API launch or version-specific release. Source-linked associations may be shared across model variants."
+}
