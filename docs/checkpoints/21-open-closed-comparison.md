@@ -1,0 +1,3 @@
+# Checkpoint 21 — open-weight and closed-candidate comparison
+
+Parent 7a875d0. Harmonized 289 records (106 open-weight, 147 closed candidates, 16 open-family API, 15 uncertain/other, 5 out of scope). Rebuilt 16 separate GPU series including transaction aggregates, 12,168 windows across six specifications. H100 reconstruction 5-week medians: open-only 15 windows, GPU 0%, token -0.0810%; closed-only 25, GPU 0%, token -0.0808%; all later-event contaminated. Quarter-stratified token difference changes sign with core eligibility or date shift. Huang monthly H100 23 mixed of 24 returns; no open-only month. No causal identification. See [methods and audit](../../data/collection_21/README.md). Independent baseline enumeration and arithmetic PASS. Preserve all older checkpoints.
