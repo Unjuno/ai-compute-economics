@@ -1,0 +1,46 @@
+{
+  "new_records": 40,
+  "analysis_disposition_counts": {
+    "sensitivity": 17,
+    "primary": 18,
+    "out_of_scope": 5
+  },
+  "organizations": {
+    "Upstage": 1,
+    "Writer": 2,
+    "Cohere": 2,
+    "Voyage AI": 3,
+    "OpenAI": 3,
+    "Perplexity": 2,
+    "ByteDance": 4,
+    "Google": 2,
+    "Cursor": 4,
+    "Inception Labs": 3,
+    "Xiaomi": 1,
+    "Cognition": 2,
+    "Meta": 7,
+    "Microsoft": 4
+  },
+  "new_service_or_download_related_records": 35,
+  "new_source_body_hash_records": 35,
+  "new_web_only_records": 5,
+  "epoch_access_candidates": 284,
+  "context_coverage_cp18": 85,
+  "context_coverage_cp18_or_20": 130,
+  "new_context_candidates": 45,
+  "limits": "Candidate context only; not exact variant-level coverage. Some sources confirm availability but not independently the day (Epoch date), and stages/weights may be uncertain. Only explicit primary rows may enter narrow analysis; scope categories and source-date basis must be preserved. No direct causal estimate.",
+  "outputs": [
+    {
+      "file": "additional_service_review.csv",
+      "rows": 40,
+      "sha256": "5b0376fed245d602eb9b2f1fec82091590804fd90b0a66468e0ca6d55fc836e7",
+      "bytes": 18372
+    },
+    {
+      "file": "access_candidate_context_queue.csv.gz",
+      "rows": 284,
+      "sha256": "aa3f3b8fdca01f7aace76561d7042d8f5af60cfb4f8f6ce333617fccef65fd59",
+      "bytes": 10501
+    }
+  ]
+}
