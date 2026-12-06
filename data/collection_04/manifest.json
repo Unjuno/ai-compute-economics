@@ -1,0 +1,94 @@
+{
+  "collected_date_jst": "2026-12-06",
+  "source": "Rahil Mittal, gpu-price-history: a decade of cloud GPU rental prices reconstructed from versioned public sources",
+  "source_release": "2026-09-29, revision 3",
+  "source_commit": "ee8820dd90d7715d8bb57cee03fb0882706d76c5",
+  "source_repo": "https://github.com/rahilmittal1/gpu-price-history",
+  "source_license": "CC BY 4.0 for author-created derived data; upstream provider price terms uncertain; no provider-level panel redistributed",
+  "source_license_url": "https://github.com/rahilmittal1/gpu-price-history/blob/ee8820dd90d7715d8bb57cee03fb0882706d76c5/DATA_LICENSE.md",
+  "source_files": [
+    {
+      "url": "https://raw.githubusercontent.com/rahilmittal1/gpu-price-history/ee8820dd90d7715d8bb57cee03fb0882706d76c5/data/rent/rent_panel_monthly.csv",
+      "sha256": "cc59682dded881e28d2b748f527f8fe89ddeb2fdaa4e0d0955cb919527740dd9",
+      "rows": 76351
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rahilmittal1/gpu-price-history/ee8820dd90d7715d8bb57cee03fb0882706d76c5/data/rent/rent_index_monthly.csv",
+      "sha256": "e7afac003ae7e56a08281c08c4ff20692e4c2509dad0468163843fd4632b35ab",
+      "rows": 2823
+    }
+  ],
+  "local_panel_target_period_rows": 62463,
+  "local_panel_2024_06_12_rows": 11849,
+  "published_index": {
+    "file": "mittal_gpu_index_202406_202609.csv.gz",
+    "sha256": "33f1d36d3a4e9ab7cd9e16fc6e2037871fbcae002e51f708d12ff8a3c5e274a1",
+    "rows": 2182,
+    "first": "2024-06",
+    "last": "2026-09",
+    "columns": [
+      "month",
+      "gpu",
+      "form_factor",
+      "segment",
+      "n_providers",
+      "chain_log_index",
+      "chain_link",
+      "n_providers_in_link",
+      "chain_index_2023_11_eq_100",
+      "chain_index_first_month_eq_100"
+    ],
+    "chain_link_counts": {
+      "matched": 2081,
+      "base": 58,
+      "median_fallback": 43
+    },
+    "unique_gpu_form_segments": 113
+  },
+  "h100_sxm_coverage": {
+    "hyperscaler_on_demand": {
+      "months": 28,
+      "first": "2024-06",
+      "last": "2026-09",
+      "chain_link_counts": {
+        "matched": 28
+      }
+    },
+    "neocloud_on_demand": {
+      "months": 28,
+      "first": "2024-06",
+      "last": "2026-09",
+      "chain_link_counts": {
+        "matched": 28
+      }
+    },
+    "hyperscaler_spot": {
+      "months": 28,
+      "first": "2024-06",
+      "last": "2026-09",
+      "chain_link_counts": {
+        "matched": 28
+      }
+    },
+    "neocloud_spot": {
+      "months": 28,
+      "first": "2024-06",
+      "last": "2026-09",
+      "chain_link_counts": {
+        "matched": 28
+      }
+    },
+    "community": {
+      "months": 11,
+      "first": "2024-07",
+      "last": "2025-11",
+      "chain_link_counts": {
+        "base": 1,
+        "matched": 9,
+        "median_fallback": 1
+      }
+    }
+  },
+  "timing": "source records month-start snapshots; not month-end token catalogue dates",
+  "limits": "author reconstruction, not trades; no blending with other indices; median_fallback links flagged; academic manuscript under review; provider-level raw panel local only"
+}

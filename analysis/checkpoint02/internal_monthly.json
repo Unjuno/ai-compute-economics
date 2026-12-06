@@ -1,0 +1,3442 @@
+[
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -6.610108,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -0.937972,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.244288,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -1.075048,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": 2.073212,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -0.295973,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": -8.614668,
+    "token_pct": -0.694322,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": -8.614668,
+    "token_pct": -4.631931,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": -10.955414,
+    "token_pct": -0.283077,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": -10.955414,
+    "token_pct": -4.3722,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": 0,
+    "token_pct": -4.048879,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": -3.719599,
+    "token_pct": 2.235806,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": -3.719599,
+    "token_pct": -11.777812,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": -1.783061,
+    "token_pct": -14.10796,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": -1.783061,
+    "token_pct": -0.846952,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": 0,
+    "token_pct": -0.148824,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": 0,
+    "token_pct": -0.602968,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": 2.420575,
+    "token_pct": -0.777668,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": 6.202723,
+    "token_pct": -0.276993,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": 5.317578,
+    "token_pct": 1.738583,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": 4.488079,
+    "token_pct": 1.251463,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": 2.550336,
+    "token_pct": -0.826771,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": 5.944518,
+    "token_pct": -1.773039,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 7.460733,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -6.39172,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -0.968936,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.298171,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -1.473273,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": 0.785352,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -1.553941,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": -8.614668,
+    "token_pct": -1.583004,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": -8.614668,
+    "token_pct": -3.049973,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": -10.955414,
+    "token_pct": -0.37833,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": -10.955414,
+    "token_pct": -4.3722,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": 0,
+    "token_pct": -4.048879,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": -3.719599,
+    "token_pct": 2.599556,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": -3.719599,
+    "token_pct": -8.564432,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": -1.783061,
+    "token_pct": -11.086766,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": -1.783061,
+    "token_pct": -0.62923,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": 0,
+    "token_pct": -0.213691,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": 0,
+    "token_pct": -0.8363,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": 2.420575,
+    "token_pct": -0.779949,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": 6.202723,
+    "token_pct": -0.094392,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": 5.317578,
+    "token_pct": 1.867939,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": 4.488079,
+    "token_pct": 1.417913,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": 2.550336,
+    "token_pct": -0.879903,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": 5.944518,
+    "token_pct": -1.684683,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.5,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 7.460733,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -6.226537,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -0.98845,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.450677,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -1.897211,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": -0.009741,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -2.330579,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": -8.614668,
+    "token_pct": -2.17106,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": -8.614668,
+    "token_pct": -1.8616,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": -10.955414,
+    "token_pct": -0.480601,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": -10.955414,
+    "token_pct": -4.3722,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": 0,
+    "token_pct": -4.048879,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": -3.719599,
+    "token_pct": 2.857526,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": -3.719599,
+    "token_pct": -5.718616,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": -1.783061,
+    "token_pct": -8.339861,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": -1.783061,
+    "token_pct": -0.417693,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": 0,
+    "token_pct": -0.286049,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": 0,
+    "token_pct": -1.022438,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": 2.420575,
+    "token_pct": -0.757964,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": 6.202723,
+    "token_pct": 0.059286,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": 5.317578,
+    "token_pct": 1.97233,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": 4.488079,
+    "token_pct": 1.542935,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": 2.550336,
+    "token_pct": -0.878392,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": 5.944518,
+    "token_pct": -1.561882,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 0.75,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 7.460733,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -5.993304,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -1.011681,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.841217,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -2.837836,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": -0.954556,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -3.253465,
+    "paired": false
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": -8.614668,
+    "token_pct": -2.916215,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": -8.614668,
+    "token_pct": -0.003784,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": -10.955414,
+    "token_pct": -0.676749,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": -10.955414,
+    "token_pct": -4.3722,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": 0,
+    "token_pct": -4.048879,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": -3.719599,
+    "token_pct": 3.240248,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": -3.719599,
+    "token_pct": -0.562968,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": -1.783061,
+    "token_pct": -3.179412,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": -1.783061,
+    "token_pct": 0.066698,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": 0,
+    "token_pct": -0.505758,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": 0,
+    "token_pct": -1.38501,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": 2.420575,
+    "token_pct": -0.656814,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": 6.202723,
+    "token_pct": 0.347428,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": 5.317578,
+    "token_pct": 2.148565,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": 4.488079,
+    "token_pct": 1.736262,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": 2.550336,
+    "token_pct": -0.684651,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": 5.944518,
+    "token_pct": -1.132646,
+    "paired": true
+  },
+  {
+    "source": "reconstructed",
+    "share": 1,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 7.460733,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -6.610108,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -0.937972,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.244288,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -1.075048,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": 2.073212,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -0.295973,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": null,
+    "token_pct": -0.694322,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": null,
+    "token_pct": -4.631931,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": null,
+    "token_pct": -0.283077,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": null,
+    "token_pct": -4.3722,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": null,
+    "token_pct": -4.048879,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": null,
+    "token_pct": 2.235806,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": null,
+    "token_pct": -11.777812,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": null,
+    "token_pct": -14.10796,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": null,
+    "token_pct": -0.846952,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": null,
+    "token_pct": -0.148824,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": null,
+    "token_pct": -0.602968,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": null,
+    "token_pct": -0.777668,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": null,
+    "token_pct": -0.276993,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": null,
+    "token_pct": 1.738583,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": null,
+    "token_pct": 1.251463,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": null,
+    "token_pct": -0.826771,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": null,
+    "token_pct": -1.773039,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 6.972112,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -6.39172,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -0.968936,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.298171,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -1.473273,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": 0.785352,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -1.553941,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": null,
+    "token_pct": -1.583004,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": null,
+    "token_pct": -3.049973,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": null,
+    "token_pct": -0.37833,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": null,
+    "token_pct": -4.3722,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": null,
+    "token_pct": -4.048879,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": null,
+    "token_pct": 2.599556,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": null,
+    "token_pct": -8.564432,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": null,
+    "token_pct": -11.086766,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": null,
+    "token_pct": -0.62923,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": null,
+    "token_pct": -0.213691,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": null,
+    "token_pct": -0.8363,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": null,
+    "token_pct": -0.779949,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": null,
+    "token_pct": -0.094392,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": null,
+    "token_pct": 1.867939,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": null,
+    "token_pct": 1.417913,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": null,
+    "token_pct": -0.879903,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": null,
+    "token_pct": -1.684683,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.5,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 6.972112,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -6.226537,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -0.98845,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.450677,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -1.897211,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": -0.009741,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -2.330579,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": null,
+    "token_pct": -2.17106,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": null,
+    "token_pct": -1.8616,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": null,
+    "token_pct": -0.480601,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": null,
+    "token_pct": -4.3722,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": null,
+    "token_pct": -4.048879,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": null,
+    "token_pct": 2.857526,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": null,
+    "token_pct": -5.718616,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": null,
+    "token_pct": -8.339861,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": null,
+    "token_pct": -0.417693,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": null,
+    "token_pct": -0.286049,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": null,
+    "token_pct": -1.022438,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": null,
+    "token_pct": -0.757964,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": null,
+    "token_pct": 0.059286,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": null,
+    "token_pct": 1.97233,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": null,
+    "token_pct": 1.542935,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": null,
+    "token_pct": -0.878392,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": null,
+    "token_pct": -1.561882,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 0.75,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 6.972112,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2024-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama3-20240418",
+      "phi3-mini-20240423"
+    ],
+    "gpu_start": "2024-03-25",
+    "gpu_end": "2024-05-20",
+    "token_start": "2024-03",
+    "token_end": "2024-05",
+    "gpu_pct": null,
+    "token_pct": null,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2024-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma2-20240627",
+      "qwen2-20240607"
+    ],
+    "gpu_start": "2024-05-20",
+    "gpu_end": "2024-07-22",
+    "token_start": "2024-05",
+    "token_end": "2024-07",
+    "gpu_pct": null,
+    "token_pct": -5.993304,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2024-07",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.1-20240723",
+      "mistral-nemo-20240718"
+    ],
+    "gpu_start": "2024-06-24",
+    "gpu_end": "2024-08-19",
+    "token_start": "2024-06",
+    "token_end": "2024-08",
+    "gpu_pct": null,
+    "token_pct": -1.011681,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2024-09",
+    "event_count": 2,
+    "event_ids": [
+      "llama3.2-20240925",
+      "qwen2.5-20240919"
+    ],
+    "gpu_start": "2024-08-19",
+    "gpu_end": "2024-10-21",
+    "token_start": "2024-08",
+    "token_end": "2024-10",
+    "gpu_pct": null,
+    "token_pct": -18.841217,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2024-11",
+    "event_count": 1,
+    "event_ids": [
+      "qwen2.5-coder-full-20241112"
+    ],
+    "gpu_start": "2024-10-21",
+    "gpu_end": "2024-12-23",
+    "token_start": "2024-10",
+    "token_end": "2024-12",
+    "gpu_pct": null,
+    "token_pct": -2.837836,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2024-12",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3-20241226",
+      "llama3.3-20241206"
+    ],
+    "gpu_start": "2024-11-18",
+    "gpu_end": "2025-01-20",
+    "token_start": "2024-11",
+    "token_end": "2025-01",
+    "gpu_pct": null,
+    "token_pct": -0.954556,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-01",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-20250120",
+      "mistral-small3-20250130"
+    ],
+    "gpu_start": "2024-12-23",
+    "gpu_end": "2025-02-17",
+    "token_start": "2024-12",
+    "token_end": "2025-02",
+    "gpu_pct": null,
+    "token_pct": -3.253465,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-03",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3-0324-20250325",
+      "gemma3-20250312",
+      "mistral-small3.1-20250317",
+      "qwq32b-20250306"
+    ],
+    "gpu_start": "2025-02-17",
+    "gpu_end": "2025-04-21",
+    "token_start": "2025-02",
+    "token_end": "2025-04",
+    "gpu_pct": null,
+    "token_pct": -2.916215,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-04",
+    "event_count": 2,
+    "event_ids": [
+      "llama4-20250405",
+      "qwen3-20250429"
+    ],
+    "gpu_start": "2025-03-24",
+    "gpu_end": "2025-05-19",
+    "token_start": "2025-03",
+    "token_end": "2025-05",
+    "gpu_pct": null,
+    "token_pct": -0.003784,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-05",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-r1-0528-20250528",
+      "devstral-20250521"
+    ],
+    "gpu_start": "2025-04-21",
+    "gpu_end": "2025-06-23",
+    "token_start": "2025-04",
+    "token_end": "2025-06",
+    "gpu_pct": null,
+    "token_pct": -0.676749,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-06",
+    "event_count": 2,
+    "event_ids": [
+      "gemma3n-20250626",
+      "magistral-small-20250610"
+    ],
+    "gpu_start": "2025-05-19",
+    "gpu_end": "2025-07-21",
+    "token_start": "2025-05",
+    "token_end": "2025-07",
+    "gpu_pct": null,
+    "token_pct": -4.3722,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-07",
+    "event_count": 3,
+    "event_ids": [
+      "glm4.5-20250728",
+      "kimi-k2-20250711",
+      "qwen3-coder-20250722"
+    ],
+    "gpu_start": "2025-06-23",
+    "gpu_end": "2025-08-25",
+    "token_start": "2025-06",
+    "token_end": "2025-08",
+    "gpu_pct": null,
+    "token_pct": -4.048879,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-08",
+    "event_count": 2,
+    "event_ids": [
+      "deepseek-v3.1-20250821",
+      "gpt-oss-20250805"
+    ],
+    "gpu_start": "2025-07-21",
+    "gpu_end": "2025-09-22",
+    "token_start": "2025-07",
+    "token_end": "2025-09",
+    "gpu_pct": null,
+    "token_pct": 3.240248,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-09",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.1-terminus-20250922",
+      "deepseek-v3.2-exp-20250929",
+      "qwen3-next-20250910",
+      "qwen3-vl-20250922"
+    ],
+    "gpu_start": "2025-08-25",
+    "gpu_end": "2025-10-20",
+    "token_start": "2025-08",
+    "token_end": "2025-10",
+    "gpu_pct": null,
+    "token_pct": -0.562968,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-10",
+    "event_count": 3,
+    "event_ids": [
+      "qwen3-vl-2b-32b-20251021",
+      "qwen3-vl-30b-20251004",
+      "qwen3-vl-4b-8b-20251015"
+    ],
+    "gpu_start": "2025-09-22",
+    "gpu_end": "2025-11-24",
+    "token_start": "2025-09",
+    "token_end": "2025-11",
+    "gpu_pct": null,
+    "token_pct": -3.179412,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-11",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2-thinking-20251106"
+    ],
+    "gpu_start": "2025-10-20",
+    "gpu_end": "2025-12-22",
+    "token_start": "2025-10",
+    "token_end": "2025-12",
+    "gpu_pct": null,
+    "token_pct": 0.066698,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2025-12",
+    "event_count": 4,
+    "event_ids": [
+      "deepseek-v3.2-20251201",
+      "devstral2-20251209",
+      "glm4.7-20251222",
+      "mistral3-20251202"
+    ],
+    "gpu_start": "2025-11-24",
+    "gpu_end": "2026-01-19",
+    "token_start": "2025-11",
+    "token_end": "2026-01",
+    "gpu_pct": null,
+    "token_pct": -0.505758,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-01",
+    "event_count": 1,
+    "event_ids": [
+      "kimi-k2.5-20260127"
+    ],
+    "gpu_start": "2025-12-22",
+    "gpu_end": "2026-02-16",
+    "token_start": "2025-12",
+    "token_end": "2026-02",
+    "gpu_pct": null,
+    "token_pct": -1.38501,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-02",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.5-20260216",
+      "qwen3.5-mid-20260224"
+    ],
+    "gpu_start": "2026-01-19",
+    "gpu_end": "2026-03-23",
+    "token_start": "2026-01",
+    "token_end": "2026-03",
+    "gpu_pct": null,
+    "token_pct": -0.656814,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-03",
+    "event_count": 2,
+    "event_ids": [
+      "mistral-small4-20260316",
+      "qwen3.5-small-20260302"
+    ],
+    "gpu_start": "2026-02-16",
+    "gpu_end": "2026-04-20",
+    "token_start": "2026-02",
+    "token_end": "2026-04",
+    "gpu_pct": null,
+    "token_pct": 0.347428,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-04",
+    "event_count": 5,
+    "event_ids": [
+      "deepseek-v4-preview-20260424",
+      "gemma4-20260402",
+      "kimi-k2.6-20260420",
+      "qwen3.6-27b-20260422",
+      "qwen3.6-35b-20260416"
+    ],
+    "gpu_start": "2026-03-23",
+    "gpu_end": "2026-05-25",
+    "token_start": "2026-03",
+    "token_end": "2026-05",
+    "gpu_pct": null,
+    "token_pct": 2.148565,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-06",
+    "event_count": 1,
+    "event_ids": [
+      "gemma4-12b-20260603"
+    ],
+    "gpu_start": "2026-05-25",
+    "gpu_end": "2026-07-20",
+    "token_start": "2026-05",
+    "token_end": "2026-07",
+    "gpu_pct": null,
+    "token_pct": 1.736262,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-08",
+    "event_count": 2,
+    "event_ids": [
+      "qwen3.8-2.4t-20260812",
+      "qwen3.8-27b-20260814"
+    ],
+    "gpu_start": "2026-07-20",
+    "gpu_end": "2026-09-21",
+    "token_start": "2026-07",
+    "token_end": "2026-09",
+    "gpu_pct": null,
+    "token_pct": -0.684651,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-09",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-20260910"
+    ],
+    "gpu_start": "2026-08-24",
+    "gpu_end": "2026-10-19",
+    "token_start": "2026-08",
+    "token_end": "2026-10",
+    "gpu_pct": null,
+    "token_pct": -1.132646,
+    "paired": false
+  },
+  {
+    "source": "observed",
+    "share": 1,
+    "month": "2026-10",
+    "event_count": 1,
+    "event_ids": [
+      "deepseek-v4.1-flash-1017-20261017"
+    ],
+    "gpu_start": "2026-09-21",
+    "gpu_end": "2026-11-23",
+    "token_start": "2026-09",
+    "token_end": "2026-11",
+    "gpu_pct": 6.972112,
+    "token_pct": null,
+    "paired": false
+  }
+]

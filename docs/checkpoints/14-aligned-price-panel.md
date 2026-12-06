@@ -1,0 +1,3 @@
+# Checkpoint 14 — weekly/monthly price alignment
+
+Parent 210c96c. Built 131-week and 30-month LiteLLM matched-key indices (four input shares), combined 117 event records with separate open-weight, API/hosted and excluded by-date cohorts, and preserved complete-window checks. Open-weight records within price coverage: 92 in 68 weeks; 4-week comparison with reconstructed H100: 49 weeks/64 records, direct H100: 2 weeks/4 records. Mittal monthly segments aligned across 27 starts. See [collection 14](../../data/collection_14/README.md). No causal estimates or synthetic price observations; collection and event verification are still incomplete.

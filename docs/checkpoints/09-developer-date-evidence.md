@@ -1,0 +1,3 @@
+# Checkpoint 09 — developer announcement metadata
+
+Parent 15ef28d. From 248 eligible developer URLs, processed 245, acquired 220 HTML pages; 302 model candidates linked to a successful receipt, 164 to one explicit published metadata date. Across 06/08/09, 614/890 distinct candidates have at least one primary-source retrieval. This is evidence coverage, not confirmed release count. See [collection 09](../../data/collection_09/README.md). Source bodies cached locally; no bypass of access limits. Next: review release/availability language and group events with distinct announcement and weight dates.

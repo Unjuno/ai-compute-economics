@@ -1,0 +1,258 @@
+{
+  "audit_date_utc": "2026-12-06T07:10:40.667034+00:00",
+  "scope": "public anonymous endpoints used by public frontend; no source dataset redistribution or adoption into main analysis",
+  "source": "Token Price Index (tokenpriceindex.com), Harsha Maddipatla",
+  "license_observed": "CC BY-NC 4.0; /data page; attribution required, commercial use requires license",
+  "schema": {
+    "TPISnapshot": [
+      "created_by_id",
+      "created_date",
+      "id",
+      "input_avg",
+      "is_sample",
+      "member_count",
+      "notes",
+      "output_avg",
+      "provider_count",
+      "tpi_value",
+      "updated_date",
+      "week_ending"
+    ],
+    "PriceEvent": [
+      "blended_price",
+      "cached_input_per_mtok",
+      "confidence",
+      "context_window",
+      "created_by_id",
+      "created_date",
+      "effective_date",
+      "event_type",
+      "id",
+      "input_per_mtok",
+      "is_sample",
+      "model_id",
+      "model_name",
+      "notes",
+      "output_per_mtok",
+      "provider",
+      "reviewed_at",
+      "reviewed_by",
+      "source_name",
+      "source_url",
+      "status",
+      "tier",
+      "updated_date"
+    ],
+    "ModelSpec": [
+      "created_by_id",
+      "created_date",
+      "deprecated_date",
+      "description",
+      "family",
+      "id",
+      "is_active",
+      "is_index_member",
+      "is_sample",
+      "launched_date",
+      "modalities",
+      "model_id",
+      "model_name",
+      "params_b",
+      "provider",
+      "tier",
+      "updated_date"
+    ]
+  },
+  "acquisition": {
+    "TPISnapshot": {
+      "url": "https://tokenpriceindex.com/api/apps/69f9457503c2a2cabcbda11e/entities/TPISnapshot?sort=week_ending&limit=500",
+      "method": "GET",
+      "request_headers": {
+        "X-App-Id": "public frontend application ID",
+        "Accept": "application/json"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "length_bytes": 24793,
+      "sha256": "fe766bcb2d2dc95abf3e2a6f411f111d9ccf4bf48ab55794b88dc5a0cef7971e",
+      "row_count": 50
+    },
+    "PriceEvent": {
+      "url": "https://tokenpriceindex.com/api/apps/69f9457503c2a2cabcbda11e/entities/PriceEvent?q=%7B%22status%22%3A%22published%22%7D&sort=-effective_date&limit=500",
+      "method": "GET",
+      "request_headers": {
+        "X-App-Id": "public frontend application ID",
+        "Accept": "application/json"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "length_bytes": 140266,
+      "sha256": "1e8b1e88887f4021bc81401e753885b67ead9398b75da748d50483a1aea4215d",
+      "row_count": 172
+    },
+    "ModelSpec": {
+      "url": "https://tokenpriceindex.com/api/apps/69f9457503c2a2cabcbda11e/entities/ModelSpec?q=%7B%22is_index_member%22%3Atrue%2C%22is_active%22%3Atrue%7D&sort=-launched_date&limit=200",
+      "method": "GET",
+      "request_headers": {
+        "X-App-Id": "public frontend application ID",
+        "Accept": "application/json"
+      },
+      "status": 200,
+      "content_type": "application/json",
+      "length_bytes": 27087,
+      "sha256": "ebcb7b9976adca5493621e69e56c49fbed87921982dfa0090cd4572033065087",
+      "row_count": 30
+    }
+  },
+  "frontend": {
+    "url": "https://tokenpriceindex.com/assets/index-BIcKMUU3.js",
+    "sha256": "b0ff27c496a9ff8ab9aa37753df33ce83245bb8bd1037be648393fcb101ca3a5",
+    "discovery": "public JS creates client requiresAuth:false, baseURL:/api, application ID 69f9457503c2a2cabcbda11e; GET /apps/{appId}/entities/{entity}; TPISnapshot.list(week_ending,500); PriceEvent.filter(status:published,-effective_date,500); ModelSpec.filter(is_index_member:true,is_active:true,-launched_date,200)"
+  },
+  "snapshots": {
+    "rows": 50,
+    "unique_dates": 50,
+    "first_date": "2024-11-30",
+    "last_date": "2026-12-04",
+    "pre_formal_weekly_rows": 20,
+    "formal_weekly_rows": 30,
+    "formal_weekly_start": "2026-05-15",
+    "weekly_gap_days": {
+      "7": 29
+    },
+    "early_created_date": "2026-05-13T10:37:23.912000",
+    "early_week_ending": "2024-11-30",
+    "early_history_status": "Retrospectively entered: database creation May 2026 for November 2024 week_ending. This is not evidence of contemporaneous capture, but does not prove no contemporaneous source was used.",
+    "count_without_provider_count": 20
+  },
+  "events": {
+    "rows": 172,
+    "unique_entity_ids": 172,
+    "earliest": "2023-03-01",
+    "latest": "2026-12-04",
+    "event_types": {
+      "superseded": 34,
+      "launch": 103,
+      "price_cut": 13,
+      "deprecation": 9,
+      "restored": 2,
+      "price_increase": 3,
+      "other": 2,
+      "suspended": 1,
+      "price_decrease": 1,
+      "price_correction": 4
+    },
+    "missing_source_url": 27,
+    "correction_type_rows": 4,
+    "correction_word_rows": 13,
+    "deepseek_r1_events": [],
+    "duplicated_model_date_type_keys": 10,
+    "extra_rows_on_model_date_type_keys": 10
+  },
+  "arithmetic": {
+    "method": "70 percent input plus 30 percent output, geometric mean across 30 active members; latest published PriceEvent per model_id",
+    "matched_models": 30,
+    "recomputed_geometric_mean_usd_per_million_tokens": 1.7021379881274734,
+    "last_snapshot_value": 1.7021,
+    "absolute_difference": 3.798812747346503e-05,
+    "rounding_tolerance": 5e-05,
+    "rounding_match": true,
+    "historical_member_level_reconstruction_performed": false
+  },
+  "issues": [
+    {
+      "id": "TPI_EARLY_R1_DATE",
+      "status": "documented_note_inconsistency_requires_resolution",
+      "evidence": "2024-11-30 snapshot note describes founding basket including DeepSeek R1; official R1 API release dated 2025-01-20; 2024-11-20 R1-Lite preview is separate. No per-snapshot member IDs supplied, so numeric contamination is not proved by note alone.",
+      "official_url": "https://deepseek.com/en/news/deepseek-r1/"
+    },
+    {
+      "id": "TPI_CORRECTION_TIMING",
+      "status": "adoption_blocker_for_market_event_timing",
+      "evidence": "Published notes explicitly place catalog corrections in price_cut/launch/deprecation records as well as price_correction; effective_date sometimes is correction booking date, other cases original date with later booking. Four rows typed price_correction do not exhaust correction rows."
+    },
+    {
+      "id": "TPI_VARIABLE_BASKET",
+      "status": "different_estimand",
+      "evidence": "Current methodology uses variable membership, equal model weights and 70/30 mix, excludes cache discounts and realized volume weighting. Not directly equivalent to matched-key chain or realized cost index."
+    },
+    {
+      "id": "TPI_STATIC_JSON_LINK",
+      "status": "documented_endpoint_failure",
+      "evidence": "Advertised /data/tpi-history.json returned HTTP200 text/html SPA shell, not JSON. Public UI data endpoint succeeded."
+    },
+    {
+      "id": "TPI_HISTORY_MISSING_EARLY_MONTHS",
+      "status": "scope_incomplete",
+      "evidence": "50 acquired snapshots start 2024-11-30, so do not cover target June-October 2024; 20 preformal observations are irregular/monthly and cannot be called daily or weekly history."
+    },
+    {
+      "id": "TPI_HISTORICAL_PRICE_EXAMPLE",
+      "status": "provider_price_record_conflicts_with_primary_source_outside_target_window",
+      "evidence": "Two published GPT-3.5 Turbo launch records dated 2023-03-01 carry input0.50/output1.50 USD per million; official launch page gives2.00 USD per million all tokens, while Jan25 2024 announcement assigns0.50/1.50 to new0125 revision. This proves a concrete historical event-record problem outside target window; it does not establish that the2024-2026 index used those records.",
+      "primary_urls": [
+        "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+        "https://openai.com/index/new-embedding-models-and-api-updates/"
+      ]
+    }
+  ],
+  "adoption_readiness": {
+    "current_arithmetic": "PASS within observed member mapping and 4-decimal rounding",
+    "raw_acquisition": "PASS",
+    "whole_history_event_analysis": "NEEDS_REVISION",
+    "complete_target_window": "NO",
+    "causal_effect_estimate": "NOT_ESTIMATED"
+  },
+  "sources": [
+    {
+      "url": "https://tokenpriceindex.com/data",
+      "use": "formal weekly start, published30-rowtable, license",
+      "citation_ref": "turn586911417view1"
+    },
+    {
+      "url": "https://tokenpriceindex.com/methodology",
+      "use": "70/30mix, equal-weight geometric mean, changing basket, cache excluded",
+      "citation_ref": "turn586911417view0"
+    },
+    {
+      "url": "https://tokenpriceindex.com/about",
+      "use": "historical chart startsNovember2024; future usage-weighted index",
+      "citation_ref": "turn586911417view2"
+    },
+    {
+      "url": "https://deepseek.com/en/news/deepseek-r1/",
+      "use": "R1 API launchJanuary20 2025",
+      "citation_ref": "turn358500483view0"
+    },
+    {
+      "url": "https://api-docs.deepseek.com/news/news1120/",
+      "use": "R1 Lite previewNovember2024 had APIcomingsoon",
+      "citation_ref": "turn118026483view2"
+    },
+    {
+      "url": "https://docs.litellm.ai/docs/proxy/model_cost_map",
+      "use": "catalog fetched atstartup, provider/unit-specific map",
+      "citation_ref": "turn358500483view2"
+    },
+    {
+      "url": "https://docs.litellm.ai/docs/troubleshoot/cost_discrepancy",
+      "use": "maintainer acknowledges stale/incorrect mapprices",
+      "citation_ref": "turn358500483view3"
+    },
+    {
+      "url": "https://artificialanalysis.ai/data-api/docs",
+      "use": "freecurrent modelpricing, commercialprovidertimehistories, scoreversionlimits",
+      "citation_ref": "turn929219975view4"
+    },
+    {
+      "url": "https://data.ornn.com/faq",
+      "use": "OTPI dailyvolumeweighted realizedpricing perlab;3-monthfreewindow;selfhostexclusion;license",
+      "citation_ref": "turn929219975view2"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/llm-inference-price-trends",
+      "use": "qualitythresholdlowerenvelope, 3:1prices, excludesreasoning, repricingnewdate",
+      "citation_ref": "turn929219975view1"
+    }
+  ]
+}

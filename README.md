@@ -1,7 +1,21 @@
 # AI Compute Economics
 
-Auditable public data on GPU rental quotes, LLM API tariffs, and open-weight releases.
+Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
+
+## Latest research checkpoint — 23
+
+[統合結果（日本語）](reports/integration_ja.md) · [Data, methods, code and unresolved items](data/collection_23/README.md)
+
+CP23 integrates available frozen prices, release/access events, time-regime repairs, catalogue entry/exit/repricing accounting, external TPI overlap, selected official tariff changes, and a separate quality-price diagnostic. No source series are spliced. No causal effect, true transaction prices, or precise response lag is established.
+
+## Previous research checkpoint — 22
+
+[最終情報リサーチ・未解決事項](reports/final_research_ja.md) · [Source audit and reproducibility](data/collection_22/README.md)
+
+The current research register has 289 lifecycle records and 16 separate GPU series. These are not independent shocks or markets. External TPI history is now acquired, but historical composition and correction timing remain unresolved. CP22 corrects transaction-price and observation-time interpretations. No identified causal release effect or reliable response lag is claimed.
+
+The v0.3 snapshot and findings below are retained as earlier work; the final research report supersedes their scope and any conflicting interpretations.
 
 ## Read the findings
 

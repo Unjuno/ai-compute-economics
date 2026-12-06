@@ -1,0 +1,8 @@
+provider,namespace_candidate_matches,equal_two_sided_tariffs,different_two_sided_tariffs,unique_quality_models
+anthropic,10,10,0,2
+azure,38,36,2,2
+deepseek,4,4,0,1
+inception,2,2,0,1
+mistral,11,0,11,1
+openai,38,38,0,2
+xai,31,31,0,4

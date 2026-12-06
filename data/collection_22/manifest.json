@@ -1,0 +1,125 @@
+{
+  "checkpoint": 22,
+  "as_of_jst": "2026-12-06",
+  "parent_commit": "f08da337bf805a4bd9043e021126a9c95044b343",
+  "scope": "final information research, corrections and unresolved conditions; no new causal estimate",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 4622,
+      "sha256": "298ef625f143afb6b8a69d97809ada5454485be9db64203eb225f0682fd83daa"
+    },
+    {
+      "file": "data/collection_19/README.md",
+      "bytes": 2404,
+      "sha256": "89129b618130ecfb25f173fa1c06205b33cdc205abd403485e1d0709a5c469bc"
+    },
+    {
+      "file": "data/collection_20/README.md",
+      "bytes": 2330,
+      "sha256": "a2deb9db02ab845428cf6c4211ab56210be0da3236314e16b6f9d538ffbf76b0"
+    },
+    {
+      "file": "data/collection_21/README.md",
+      "bytes": 6763,
+      "sha256": "6c57bd7b708f35d9b9776524d89762daec64d54317b850e9b5b83601f956f872"
+    },
+    {
+      "file": "data/collection_22/README.md",
+      "bytes": 4712,
+      "sha256": "bb0403a13692e324982df6e366c751a0cfd9f1d3c282890604a276e056ba6398"
+    },
+    {
+      "file": "data/collection_22/audit_project.py",
+      "bytes": 6284,
+      "sha256": "e50d3ea3c08c9080c0d75b5c41d46eb9d53ebc614e5fc7b85176a111bef4a247"
+    },
+    {
+      "file": "data/collection_22/collect_public_tpi.py",
+      "bytes": 6882,
+      "sha256": "74469ded1a0fa1a675cf12b83a1c26e227cde6d89b744d9158eb10644e15e14c"
+    },
+    {
+      "file": "data/collection_22/gpu_source_audit.json",
+      "bytes": 16398,
+      "sha256": "4f0a7fb1c1e15476d032049b334994c5eb99a6bfd4e8bc7d5baad1b59a3f90c3"
+    },
+    {
+      "file": "data/collection_22/project_audit.json",
+      "bytes": 8657,
+      "sha256": "c7e7831590ded62a91075de08364dbf3090b31a921eec79dcfc005922866d086"
+    },
+    {
+      "file": "data/collection_22/quality_source_audit.json",
+      "bytes": 6140,
+      "sha256": "d9a7d3d72b5ea4b93ca74d0cdf254d7fb8f38b8465c570980e6c037ef4b56a87"
+    },
+    {
+      "file": "data/collection_22/source_register.csv",
+      "bytes": 5559,
+      "sha256": "29fa490e16d4d2fd755fcdd2cc4d450c729cce9cdb2f659e9ffb8c0bc626a8a9"
+    },
+    {
+      "file": "data/collection_22/tpi_audit.json",
+      "bytes": 10008,
+      "sha256": "6b1a62cd62c7b58b97389aa1cbf872ef574f151c9d994ee9f7684907a7da2954"
+    },
+    {
+      "file": "data/collection_22/tpi_computed_checks.json",
+      "bytes": 949,
+      "sha256": "6333ad7b47aeea1d9624fa28fc71016b2a1b602bb85e5d53ad49daef738c7bdd"
+    },
+    {
+      "file": "data/collection_22/unresolved_issues.csv",
+      "bytes": 6616,
+      "sha256": "9b36bc3981535b260d88a6e44cc87e57cfe98b2a76de4ee2fc5735d4ccd7889b"
+    },
+    {
+      "file": "data/collection_22/verification.json",
+      "bytes": 1035,
+      "sha256": "b463d80c9a20e8085cd5133aa1f205594bbf2a9e481af8ce2639cc280cb62b76"
+    },
+    {
+      "file": "data/collection_22/verify_external_evidence.py",
+      "bytes": 3171,
+      "sha256": "ee7ad4079fceef6e68a29ed38f0fb28cf281bd23c1220f32cf2d7867ed53e493"
+    },
+    {
+      "file": "docs/checkpoints/19-realized-gpu-rentals.md",
+      "bytes": 767,
+      "sha256": "13c94eda7941166cd0811daf97aeeaed6c5d4d13e0802d7b90c073c245b1481c"
+    },
+    {
+      "file": "docs/checkpoints/20-broader-service-models.md",
+      "bytes": 553,
+      "sha256": "a5c4493a3dda50dd2d86dd56766d682d2b0ce8a6652b7ade9144a81fd59398e4"
+    },
+    {
+      "file": "docs/checkpoints/21-open-closed-comparison.md",
+      "bytes": 1054,
+      "sha256": "3d8dcc9f93fb99cdcf0f70dac13afc74c76cd2685bd508290c77c2c2220605c2"
+    },
+    {
+      "file": "docs/checkpoints/22-final-information-research.md",
+      "bytes": 1375,
+      "sha256": "944cbb3ca693aa190aecd243673bc0a7952bce543f8c2e4abe7ec48e0765e79e"
+    },
+    {
+      "file": "docs/corrections.md",
+      "bytes": 2972,
+      "sha256": "390e76b084f3746e9c5a777d79aa5cd55ac14a04676411309c73b923247f657c"
+    },
+    {
+      "file": "docs/status.md",
+      "bytes": 1562,
+      "sha256": "3992d5db54aac143ed61a31ce855157e3c646e2dc455df601ee11b782fcf3810"
+    },
+    {
+      "file": "reports/final_research_ja.md",
+      "bytes": 23813,
+      "sha256": "5ebcba5dc96633244fc47ded7c8e09c38b2582e36f7b07784e9027f742407415"
+    }
+  ],
+  "omitted_source_datasets": "Original external datasets and source bodies stay in research cache; external TPI raw observations not redistributed.",
+  "verification": "verification.json"
+}

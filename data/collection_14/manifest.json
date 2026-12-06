@@ -1,0 +1,206 @@
+{
+  "scope": "descriptive alignment only; not identified release effects",
+  "weekly_price_rows": 177805,
+  "weekly_observations": 131,
+  "weekly_matched_links_75": 130,
+  "monthly_observations": 30,
+  "monthly_matched_links_75": 29,
+  "weekly_first_ending": "2024-06-02",
+  "weekly_last_ending": "2026-11-29",
+  "open_events": 94,
+  "api_hosted_events": 22,
+  "by_date_only_excluded": 1,
+  "open_event_records_inside_price_period": 92,
+  "open_event_weeks": 68,
+  "api_hosted_event_weeks": 20,
+  "gpu_final_week_counts": {
+    "reconstructed": 99,
+    "observed": 12
+  },
+  "mittal_aligned_month_starts": 27,
+  "mittal_separate_segments": 4,
+  "windows_summary": [
+    {
+      "cohort": "open_weight",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 0,
+      "event_weeks": 68,
+      "paired_weeks": 4,
+      "records_in_paired_weeks": 6
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 1,
+      "event_weeks": 68,
+      "paired_weeks": 4,
+      "records_in_paired_weeks": 6
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 2,
+      "event_weeks": 68,
+      "paired_weeks": 3,
+      "records_in_paired_weeks": 5
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 4,
+      "event_weeks": 68,
+      "paired_weeks": 2,
+      "records_in_paired_weeks": 4
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 0,
+      "event_weeks": 68,
+      "paired_weeks": 51,
+      "records_in_paired_weeks": 66
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 1,
+      "event_weeks": 68,
+      "paired_weeks": 51,
+      "records_in_paired_weeks": 66
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 2,
+      "event_weeks": 68,
+      "paired_weeks": 50,
+      "records_in_paired_weeks": 65
+    },
+    {
+      "cohort": "open_weight",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 4,
+      "event_weeks": 68,
+      "paired_weeks": 49,
+      "records_in_paired_weeks": 64
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 0,
+      "event_weeks": 20,
+      "paired_weeks": 1,
+      "records_in_paired_weeks": 1
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 1,
+      "event_weeks": 20,
+      "paired_weeks": 1,
+      "records_in_paired_weeks": 1
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 2,
+      "event_weeks": 20,
+      "paired_weeks": 1,
+      "records_in_paired_weeks": 1
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "observed",
+      "horizon_weeks_after_event_week": 4,
+      "event_weeks": 20,
+      "paired_weeks": 0,
+      "records_in_paired_weeks": 0
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 0,
+      "event_weeks": 20,
+      "paired_weeks": 16,
+      "records_in_paired_weeks": 18
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 1,
+      "event_weeks": 20,
+      "paired_weeks": 16,
+      "records_in_paired_weeks": 18
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 2,
+      "event_weeks": 20,
+      "paired_weeks": 16,
+      "records_in_paired_weeks": 18
+    },
+    {
+      "cohort": "api_hosted",
+      "gpu_source": "reconstructed",
+      "horizon_weeks_after_event_week": 4,
+      "event_weeks": 20,
+      "paired_weeks": 15,
+      "records_in_paired_weeks": 17
+    }
+  ],
+  "input_hashes": {
+    "data/collection_05/weekly_price_runs_2024.csv.gz": "618b0858c48143ff3069a17251a3355c2468983c4da60dd1f0fbca61c4ae2976",
+    "data/collection_05/weekly_price_runs_2025.csv.gz": "1975f78dd466e496e94e2f67ce3a39419aa0911950e0f99e2790cde93666226c",
+    "data/collection_05/weekly_price_runs_2026.csv.gz": "d4a7531d004068b37ad6ea97f2eeb1c93f5c0c6f91174609f7059d3ef5e6201f",
+    "data/collection_03/litellm_monthly_prices_2024.csv.gz": "c74ec55b53d01b6fdbd83ebd969d7629ee7d7eb34fd26841b88ef5ac04e1e524",
+    "data/collection_03/litellm_monthly_prices_2025.csv.gz": "16a22e6abf4f0a3bb03dd91e1f37f550f359e7fc1eaf3a337a262f6696cc4d62",
+    "data/collection_03/litellm_monthly_prices_2026_H1.csv.gz": "ab448b3c7b40258f4947190a24ae6ae9ae5fcb388eb77da3328ffef4e4c07459",
+    "data/collection_03/litellm_monthly_prices_2026_H2.csv.gz": "fc2e58fc38ec482c5b8e6b41e0a9e4835876771884c76f71eb802d561ff12123",
+    "data/events/model_releases.csv": "3ab14bf68309ee65ff36da7d7ab3303a0b5f39e290e70fe0301184772445fcda",
+    "data/events/model_releases_expansion_02.csv": "6d7fa875ba5e4381bb85510e42bdd0e82cf86a18af3fb8789de59f3cb67b2253",
+    "data/collection_10/reviewed_event_evidence.csv": "d2772e0367cbbf85f1b15a9c14b62889f8d628bfa8a880a89bf46101bb4eb4a3",
+    "data/collection_13/reviewed_event_evidence.csv": "bed76d056000bc0bc5afb5639d5aeced8235020208435e4d0cc29dbb444e6e2a",
+    "analysis/full_results/gpu_h100_series.csv": "3733b3dda00b84b35b3e7a3e387e4e2513533acd76b00b155440eb64baccd6b3",
+    "data/collection_04/mittal_gpu_index_202406_202609.csv.gz": "33f1d36d3a4e9ab7cd9e16fc6e2037871fbcae002e51f708d12ff8a3c5e274a1"
+  },
+  "outputs": [
+    {
+      "file": "weekly_token_index.csv",
+      "sha256": "36cc93bd7b8b7c2e406dd36d4c90a3f120acbcf3cd74734aec3b01aa871dd38d",
+      "rows": 524,
+      "bytes": 62022
+    },
+    {
+      "file": "month_start_token_index.csv",
+      "sha256": "d3ef89579d9c5c7629d82bcb20488d863f179042d7949c31c028548e8c58a975",
+      "rows": 120,
+      "bytes": 17087
+    },
+    {
+      "file": "aligned_event_register.csv",
+      "sha256": "b929003a2e28c2116c9572b44329c40bfdcbe55934a9d386dd898c5e0b2956cb",
+      "rows": 117,
+      "bytes": 27439
+    },
+    {
+      "file": "weekly_price_event_panel.csv",
+      "sha256": "dbbd4a12f567835c338e6a060650c35602db497754f99eacf439e11f9f9cbd45",
+      "rows": 131,
+      "bytes": 9014
+    },
+    {
+      "file": "paired_weekly_event_windows.csv.gz",
+      "sha256": "67cfe4e6555041f8a769c67f5b583778ce067ab2acc22cced1048250b985603c",
+      "rows": 704,
+      "bytes": 9685
+    },
+    {
+      "file": "mittal_month_start_alignment.csv",
+      "sha256": "c6c68a7d544ace4a242dfafe20dd121a2ed10a779b8a5d0332085293226de5f2",
+      "rows": 108,
+      "bytes": 9279
+    }
+  ],
+  "assumptions": "UTC Sunday catalogue snapshots; day-level event calendar dates assumed for week mapping; publication dates may differ from availability dates. Strict positive input/output; equal labels, not provider market share; catalog keys include aliases. Matched links require at least 20 keys and 3 labels; separate segments on inadequate coverage. No fills; event weeks not independent. GPU Economy direct vs reconstruction separate. Mittal month start aligned with previous month-end catalogue, not exact underlying quote time."
+}

@@ -1,0 +1,142 @@
+{
+  "scope": "descriptive open vs closed-candidate service event comparisons, no causal estimates",
+  "event_records": 289,
+  "broad_role_counts": {
+    "open_weight_release": 106,
+    "open_family_service": 16,
+    "closed_service_candidate": 147,
+    "other_market": 15,
+    "out_of_scope": 5
+  },
+  "core_role_counts": {
+    "other_market": 127,
+    "open_family_service": 16,
+    "open_weight_release": 50,
+    "closed_service_candidate": 91,
+    "out_of_scope": 5
+  },
+  "broad_org_day_counts": {
+    "closed_service_candidate": 138,
+    "open_family_service": 16,
+    "open_weight_release": 104,
+    "other_market": 15,
+    "out_of_scope": 5
+  },
+  "source_points": {
+    "gpu_economy_h100_reconstructed": 99,
+    "gpu_economy_h100_observed": 12,
+    "getdeploying_amd-mi300x": 52,
+    "getdeploying_nvidia-a100": 52,
+    "getdeploying_nvidia-b200": 52,
+    "getdeploying_nvidia-h100": 52,
+    "getdeploying_nvidia-h200": 52,
+    "mittal_h100_sxm_hyperscaler_on_demand": 28,
+    "mittal_h100_sxm_hyperscaler_spot": 28,
+    "mittal_h100_sxm_neocloud_on_demand": 28,
+    "mittal_h100_sxm_neocloud_spot": 28,
+    "huang_realized_a100_sxm4": 25,
+    "huang_realized_h100_sxm": 25,
+    "huang_realized_rtx_3090": 25,
+    "huang_realized_rtx_4090": 25,
+    "huang_realized_rtx_5090": 17
+  },
+  "source_definitions": {
+    "gpu_economy_h100_reconstructed": "weekly index; direct/reconstructed separate",
+    "gpu_economy_h100_observed": "weekly index; direct/reconstructed separate",
+    "getdeploying_amd-mi300x": "weekly cross-provider median USD/GPU-hour; composition changes possible",
+    "getdeploying_nvidia-a100": "weekly cross-provider median USD/GPU-hour; composition changes possible",
+    "getdeploying_nvidia-b200": "weekly cross-provider median USD/GPU-hour; composition changes possible",
+    "getdeploying_nvidia-h100": "weekly cross-provider median USD/GPU-hour; composition changes possible",
+    "getdeploying_nvidia-h200": "weekly cross-provider median USD/GPU-hour; composition changes possible",
+    "mittal_h100_sxm_hyperscaler_on_demand": "monthly matched-price segment index; month-start label",
+    "mittal_h100_sxm_hyperscaler_spot": "monthly matched-price segment index; month-start label",
+    "mittal_h100_sxm_neocloud_on_demand": "monthly matched-price segment index; month-start label",
+    "mittal_h100_sxm_neocloud_spot": "monthly matched-price segment index; month-start label",
+    "huang_realized_a100_sxm4": "calendar-month realized median rental USD/GPU-hour and occupancy, one P2P venue",
+    "huang_realized_h100_sxm": "calendar-month realized median rental USD/GPU-hour and occupancy, one P2P venue",
+    "huang_realized_rtx_3090": "calendar-month realized median rental USD/GPU-hour and occupancy, one P2P venue",
+    "huang_realized_rtx_4090": "calendar-month realized median rental USD/GPU-hour and occupancy, one P2P venue",
+    "huang_realized_rtx_5090": "calendar-month realized median rental USD/GPU-hour and occupancy, one P2P venue"
+  },
+  "specifications": [
+    [
+      "broad_75",
+      "broad_role",
+      0,
+      "0.75"
+    ],
+    [
+      "core_75",
+      "core_role",
+      0,
+      "0.75"
+    ],
+    [
+      "broad_shift_minus1",
+      "broad_role",
+      -1,
+      "0.75"
+    ],
+    [
+      "broad_shift_plus1",
+      "broad_role",
+      1,
+      "0.75"
+    ],
+    [
+      "broad_input0",
+      "broad_role",
+      0,
+      "0.0"
+    ],
+    [
+      "broad_input100",
+      "broad_role",
+      0,
+      "1.0"
+    ]
+  ],
+  "all_window_rows": 12168,
+  "baseline_window_rows": 2028,
+  "summary_rows": 2640,
+  "contrast_rows": 990,
+  "input_hashes": {
+    "data/collection_17/updated_event_register.csv": "211ae178c8d8c4d2812a686cf1003bfe1dd46ff5e9b00bc80dfd135b12711bfa",
+    "data/collection_18/prior_service_weight_status.csv": "c86d08d9cf433e778a7c7b945acada5380a1a1bd12ab3cf163e8aefcb590320f",
+    "data/collection_18/reviewed_service_events.csv": "01edfc0a08a140bd633fb6d3bd24543f0de71eafbbd18c7a8aa007eeb2725e7e",
+    "data/collection_20/additional_service_review.csv": "5b0376fed245d602eb9b2f1fec82091590804fd90b0a66468e0ca6d55fc836e7",
+    "data/collection_14/weekly_token_index.csv": "36cc93bd7b8b7c2e406dd36d4c90a3f120acbcf3cd74734aec3b01aa871dd38d",
+    "data/collection_14/month_start_token_index.csv": "d3ef89579d9c5c7629d82bcb20488d863f179042d7949c31c028548e8c58a975",
+    "analysis/full_results/gpu_h100_series.csv": "3733b3dda00b84b35b3e7a3e387e4e2513533acd76b00b155440eb64baccd6b3",
+    "data/collection_03/gpu_getdeploying_weekly.csv.gz": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac",
+    "data/collection_04/mittal_gpu_index_202406_202609.csv.gz": "33f1d36d3a4e9ab7cd9e16fc6e2037871fbcae002e51f708d12ff8a3c5e274a1",
+    "data/collection_19/realized_gpu_monthly.csv": "de4bc7ab9fb0838747806846d60a29da613f20feaf43311fd8df309b5b5f2c7a"
+  },
+  "outputs": [
+    {
+      "file": "harmonized_event_register.csv.gz",
+      "rows": 289,
+      "sha256": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+      "bytes": 15091
+    },
+    {
+      "file": "baseline_windows.csv.gz",
+      "rows": 2028,
+      "sha256": "9bd2da99e45980d76d33ca9a8598b75cf24cfac8125c14c69ad28d3c82987472",
+      "bytes": 78939
+    },
+    {
+      "file": "comparison_summary.csv.gz",
+      "rows": 2640,
+      "sha256": "ef8fca61b808ac330367d0748cbd03a07fbe660db482e997c699d4494653bc7a",
+      "bytes": 67659
+    },
+    {
+      "file": "common_support_contrasts.csv.gz",
+      "rows": 990,
+      "sha256": "ea9a31ccea1af14208d8d8f6f3fb160bd94661776888cfc74cee57666ef52d32",
+      "bytes": 4388
+    }
+  ],
+  "limits": "Closed classification provisional; API stages and open announcements are different event types. Broad vs core changes event definition. No-event is no registered event, not verified event-free. Other/ambiguous events flagged; same week and later overlaps recorded. Price panels not spliced. Huang calendar-month averages compared to prior calendar-month averages, token catalog month-end. Mittal month-start vs prior-month-end token labels. Common-quarter equal-weight median differences are descriptive and only reported with >=10 windows per class and >=3 quarters; guard not a power calculation. Nonindependent windows, time trends and price composition changes remain."
+}

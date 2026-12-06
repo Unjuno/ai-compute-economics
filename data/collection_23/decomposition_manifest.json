@@ -1,0 +1,53 @@
+{
+  "data_rows": {
+    "weekly_sunday": 177805,
+    "monthly_end": 42712,
+    "weekly_friday": 77183
+  },
+  "cp14_reconciliation_rows": 644,
+  "transition_count": 7804,
+  "transition_types": {
+    "provider_or_mode_metadata_changed": 21,
+    "catalog_first_seen": 5390,
+    "same_key_tariff_changed": 670,
+    "price_status_changed": 16,
+    "catalog_last_seen_in_window": 1327,
+    "catalog_temporary_absence": 190,
+    "catalog_reappeared": 190
+  },
+  "positive_stable_key_repricing": 670,
+  "input_hashes": {
+    "data/collection_05/weekly_price_runs_2024.csv.gz": "618b0858c48143ff3069a17251a3355c2468983c4da60dd1f0fbca61c4ae2976",
+    "data/collection_05/weekly_price_runs_2025.csv.gz": "1975f78dd466e496e94e2f67ce3a39419aa0911950e0f99e2790cde93666226c",
+    "data/collection_05/weekly_price_runs_2026.csv.gz": "d4a7531d004068b37ad6ea97f2eeb1c93f5c0c6f91174609f7059d3ef5e6201f",
+    "data/collection_23/friday_price_runs.csv.gz": "ee4ed7a9f24518dd310b5ad1a3ebc9ced0a1f110f31b4dfc72128437906ee018",
+    "data/collection_03/litellm_monthly_prices_2024.csv.gz": "c74ec55b53d01b6fdbd83ebd969d7629ee7d7eb34fd26841b88ef5ac04e1e524",
+    "data/collection_03/litellm_monthly_prices_2025.csv.gz": "16a22e6abf4f0a3bb03dd91e1f37f550f359e7fc1eaf3a337a262f6696cc4d62",
+    "data/collection_03/litellm_monthly_prices_2026_H1.csv.gz": "ab448b3c7b40258f4947190a24ae6ae9ae5fcb388eb77da3328ffef4e4c07459",
+    "data/collection_03/litellm_monthly_prices_2026_H2.csv.gz": "fc2e58fc38ec482c5b8e6b41e0a9e4835876771884c76f71eb802d561ff12123",
+    "data/collection_23/friday_snapshot_manifest.json.gz": "1e91176a5df73660cc5debe8272cd3cb4e0b5a67dcc5823e75a9f2d235f82e05",
+    "data/collection_14/weekly_token_index.csv": "36cc93bd7b8b7c2e406dd36d4c90a3f120acbcf3cd74734aec3b01aa871dd38d",
+    "data/collection_14/month_start_token_index.csv": "d3ef89579d9c5c7629d82bcb20488d863f179042d7949c31c028548e8c58a975"
+  },
+  "outputs": [
+    {
+      "file": "catalog_decomposition.csv.gz",
+      "rows": 863,
+      "bytes": 101379,
+      "sha256": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69"
+    },
+    {
+      "file": "weekly_key_transitions.csv.gz",
+      "rows": 7804,
+      "bytes": 93409,
+      "sha256": "e55c9847ea4c2867f27ea79be872e9cde28c058dd8fe8f017439e796b6a005c2"
+    },
+    {
+      "file": "decomposition_summary.csv",
+      "rows": 12,
+      "bytes": 3341,
+      "sha256": "9da74a2e15fba9a43e510151b909f7d46eba89ebcfaf50ed70134bd7d6d95e1f"
+    }
+  ],
+  "limits": "Identity=(exact model_key, provider label, mode), not proven fixed revision. First/last seen in selected catalogue history, not actual market entry/exit; recurrence is catalogue reappearance. Zero/one-sided zero excluded from log means, retained in transitions. Equal key/provider weights, no quality/usage weights. Log decompositions exact accounting of current basket means, not causal effects. Each source/cadence independently normalized; no interpolation."
+}

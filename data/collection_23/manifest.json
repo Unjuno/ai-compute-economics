@@ -1,0 +1,198 @@
+{
+  "checkpoint": 23,
+  "parent_commit": "a4a3a4a9bdd220a09ba4d96272d5297e1bb4eefc",
+  "scope": "integrate compatible frozen inputs; separate source and quality definitions; no causal estimate",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 5135,
+      "sha256": "26c15db5ef7c63c40454b6f1061cf0a547f4a56bd182968a5f1688dfb094f88f"
+    },
+    {
+      "file": "data/collection_23/README.md",
+      "bytes": 11112,
+      "sha256": "2433a8a60ec3b9e7966897ce50b0d44789318b38c9d4fc56b5b6ef94d83a2131"
+    },
+    {
+      "file": "data/collection_23/build_quality_integration.py",
+      "bytes": 20492,
+      "sha256": "cc5a02ed5509340712944e6e5aee668f365aab14a89f7e8eff4178dc0de559b2"
+    },
+    {
+      "file": "data/collection_23/build_timing_integration.py",
+      "bytes": 13251,
+      "sha256": "1668d89ad165dc8c98a01bc9d2d909de282cc8ada52ea0ef7c9e8e6771969dad"
+    },
+    {
+      "file": "data/collection_23/build_token_decomposition.py",
+      "bytes": 12787,
+      "sha256": "44e98c0062874b39e8c722e8569d70a5b2b1cb3974024d2cc8a739e9b12629b1"
+    },
+    {
+      "file": "data/collection_23/catalog_decomposition.csv.gz",
+      "bytes": 101379,
+      "sha256": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69"
+    },
+    {
+      "file": "data/collection_23/collect_friday_catalog.py",
+      "bytes": 3303,
+      "sha256": "42dc98801ba8dd668a8a038379baf3497a6a042564d7ee116610c5da495f6c65"
+    },
+    {
+      "file": "data/collection_23/compare_external_tpi.py",
+      "bytes": 3215,
+      "sha256": "6832a93aef81a21c03344cfe0a3af1262f1396fd57a326da96a3968c14a748a2"
+    },
+    {
+      "file": "data/collection_23/decomposition_manifest.json",
+      "bytes": 2938,
+      "sha256": "a50027e327e0548245e11ec34780d153bb510377a397f97a6168f8d6545b7e34"
+    },
+    {
+      "file": "data/collection_23/decomposition_summary.csv",
+      "bytes": 3341,
+      "sha256": "9da74a2e15fba9a43e510151b909f7d46eba89ebcfaf50ed70134bd7d6d95e1f"
+    },
+    {
+      "file": "data/collection_23/excluded_gpu_transition.csv",
+      "bytes": 481,
+      "sha256": "47905a64f773213c5af6cb0ddda43c6598a70fe57756271ce674d833969aa415"
+    },
+    {
+      "file": "data/collection_23/friday_manifest.json",
+      "bytes": 796,
+      "sha256": "4f9da591a933092dca183ea9619dbc3e637d304e8c32b13867fd5fb76e03f4ea"
+    },
+    {
+      "file": "data/collection_23/friday_price_runs.csv.gz",
+      "bytes": 56154,
+      "sha256": "ee4ed7a9f24518dd310b5ad1a3ebc9ced0a1f110f31b4dfc72128437906ee018"
+    },
+    {
+      "file": "data/collection_23/friday_snapshot_manifest.json.gz",
+      "bytes": 4497,
+      "sha256": "1e91176a5df73660cc5debe8272cd3cb4e0b5a67dcc5823e75a9f2d235f82e05"
+    },
+    {
+      "file": "data/collection_23/integration_status.csv",
+      "bytes": 2661,
+      "sha256": "899dd39bcf58b58caddda5ff1feee06d38577d66dc06738bdccb70fe6464dbd0"
+    },
+    {
+      "file": "data/collection_23/known_tariff_overlap_windows.csv.gz",
+      "bytes": 1846,
+      "sha256": "26c60026e55e0999cc1748ba7130964e6d20fe6fa8adc033e17879ff2cb77e0b"
+    },
+    {
+      "file": "data/collection_23/monthly_quality_gpu_panel.csv.gz",
+      "bytes": 2926,
+      "sha256": "cb9ebb7b658b25699fa00e39d8b1e6b80fb99f6a87fdb6acfd1a2866fe055eb6"
+    },
+    {
+      "file": "data/collection_23/official_tariff_event_register.csv",
+      "bytes": 1976,
+      "sha256": "c10f907432b26227c89ebb21b266873007589db232970b0d22f6f52e2c7c8b76"
+    },
+    {
+      "file": "data/collection_23/outside_event_period_windows.csv.gz",
+      "bytes": 88902,
+      "sha256": "4b2f39e4d43e1636246bdf78d46ae62fa5d2ad8e84798f3c6f15cd66f06e9703"
+    },
+    {
+      "file": "data/collection_23/quality_event_context_crosswalk.csv",
+      "bytes": 8933,
+      "sha256": "10bf1760fcfa3f1e5bbe92bd264c438c4c9876424825832e86e3e1e106bb8672"
+    },
+    {
+      "file": "data/collection_23/quality_index_monthly.csv.gz",
+      "bytes": 5136,
+      "sha256": "f34869e49354ef0f2baa35af15ab947fb641a25c38ad81fe809007185ed01b78"
+    },
+    {
+      "file": "data/collection_23/quality_integration_manifest.json",
+      "bytes": 11117,
+      "sha256": "68a2b08c9dc3e9b160cf422a11725d7883b1ba5ad7c4bbab6a125631a276a38e"
+    },
+    {
+      "file": "data/collection_23/quality_price_namespace_candidates.csv.gz",
+      "bytes": 893,
+      "sha256": "d7f919454362b4d0cdb02fa91f1b5795e9b9e2ece2a9602e1be1c59eebb9c03e"
+    },
+    {
+      "file": "data/collection_23/quality_price_source_overlap.csv",
+      "bytes": 231,
+      "sha256": "8add2d34af0791d064dbb66f48dcfdd924dc672f8ac744f311eb3eea4673bb5d"
+    },
+    {
+      "file": "data/collection_23/reconcile_tariff_events.py",
+      "bytes": 9933,
+      "sha256": "f0aef489dab944061d13d946e73b0388484c5e426eea1ad7bc94f8ff4478abc4"
+    },
+    {
+      "file": "data/collection_23/requirements-quality.txt",
+      "bytes": 84,
+      "sha256": "53b5ccb64e4d5166c88fb8250920ac186b5b4626241545fb2df1f72c721ab709"
+    },
+    {
+      "file": "data/collection_23/runtime_wheel_receipts.json",
+      "bytes": 898,
+      "sha256": "8e97d44c21996bcf27121e5f232b7a2b4bf792041343de73696cd281c477df74"
+    },
+    {
+      "file": "data/collection_23/source_period_panel.csv.gz",
+      "bytes": 22263,
+      "sha256": "f8e8119a42e21ab7c806325b4e35f6d2bf8f1310dc4d8dbbe77f18ca1369d971"
+    },
+    {
+      "file": "data/collection_23/tariff_integration_manifest.json",
+      "bytes": 3538,
+      "sha256": "39e051e0d923bcccae5fc27f41c8eae257ccc714c7220fd7b45edc3d9aa92c9d"
+    },
+    {
+      "file": "data/collection_23/timing_comparison_summary.csv.gz",
+      "bytes": 19141,
+      "sha256": "109966031433b05818b19478d1e7fe8c86c458a8120aa40410b794b1f5a01538"
+    },
+    {
+      "file": "data/collection_23/timing_manifest.json",
+      "bytes": 2356,
+      "sha256": "fa39eaad0557788c530da1cf77b6bbb550ed372d6f0d299867d549a82b1f4b4f"
+    },
+    {
+      "file": "data/collection_23/tpi_overlap_diagnostic.json",
+      "bytes": 3118,
+      "sha256": "519150a6e3467ec2ca97748be776f2e1335aee5521d5f174d88f300d378721bc"
+    },
+    {
+      "file": "data/collection_23/verification.json",
+      "bytes": 620,
+      "sha256": "4bde30e6c1c24195f5e8b63a1679f179400f5966862ff7f3d0f1e191b99e01da"
+    },
+    {
+      "file": "data/collection_23/verified_tariff_catalog_matches.csv",
+      "bytes": 1022,
+      "sha256": "d9291c2cade4ce3569465bd36da61bc4afb80d0e4c579907bbf65fa734cc98ef"
+    },
+    {
+      "file": "data/collection_23/verify_integration.py",
+      "bytes": 17527,
+      "sha256": "e21655c642cf8c771b59e5774bb29ba913f166b64574decdd162daf48fdd6b70"
+    },
+    {
+      "file": "data/collection_23/weekly_key_transitions.csv.gz",
+      "bytes": 93409,
+      "sha256": "e55c9847ea4c2867f27ea79be872e9cde28c058dd8fe8f017439e796b6a005c2"
+    },
+    {
+      "file": "docs/checkpoints/23-integrated-price-quality.md",
+      "bytes": 1072,
+      "sha256": "c2f2d0ed025775b74ff90644de3391676e386962a978e0a06cb2361c1b2721c0"
+    },
+    {
+      "file": "reports/integration_ja.md",
+      "bytes": 10391,
+      "sha256": "c2f43eebf354fa2fccfb97900eac349d3dabe3bcbc300e556a849606a3e70b41"
+    }
+  ],
+  "unresolved": "data/collection_23/integration_status.csv"
+}

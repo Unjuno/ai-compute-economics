@@ -1,0 +1,69 @@
+{
+  "status": "date_aligned_descriptive_comparison_only",
+  "source_url": "https://tokenpriceindex.com/data",
+  "methodology_url": "https://tokenpriceindex.com/methodology",
+  "tpi_snapshot_cache_sha256": "fe766bcb2d2dc95abf3e2a6f411f111d9ccf4bf48ab55794b88dc5a0cef7971e",
+  "litellm_decomposition_sha256": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69",
+  "common_friday_labels": 29,
+  "first": "2026-05-15",
+  "last": "2026-11-27",
+  "formal_weekly_intervals": 28,
+  "input_share": 0.7,
+  "comparisons": [
+    {
+      "litellm_series": "matched_provider_index",
+      "n_common_levels": 29,
+      "n_return_intervals": 28,
+      "litellm_cumulative_change_pct": -9.101121465579997,
+      "difference_litellm_minus_tpi_cumulative_pp": 4.2514645149923425,
+      "pearson_log_return_descriptive": -0.020265786503757904,
+      "same_sign_including_both_zero": 12,
+      "opposite_nonzero_sign": 5,
+      "one_zero_one_nonzero": 11,
+      "mean_abs_return_difference_log_pp": 4.428536493014657
+    },
+    {
+      "litellm_series": "matched_key_index",
+      "n_common_levels": 29,
+      "n_return_intervals": 28,
+      "litellm_cumulative_change_pct": -7.552052311509994,
+      "difference_litellm_minus_tpi_cumulative_pp": 5.800533669062347,
+      "pearson_log_return_descriptive": 0.008333700672348475,
+      "same_sign_including_both_zero": 13,
+      "opposite_nonzero_sign": 4,
+      "one_zero_one_nonzero": 11,
+      "mean_abs_return_difference_log_pp": 4.322875818369453
+    },
+    {
+      "litellm_series": "all_provider_index",
+      "n_common_levels": 29,
+      "n_return_intervals": 28,
+      "litellm_cumulative_change_pct": -11.417248313770001,
+      "difference_litellm_minus_tpi_cumulative_pp": 1.9353376668023392,
+      "pearson_log_return_descriptive": -0.05823334147649113,
+      "same_sign_including_both_zero": 12,
+      "opposite_nonzero_sign": 10,
+      "one_zero_one_nonzero": 6,
+      "mean_abs_return_difference_log_pp": 4.768613270144895
+    },
+    {
+      "litellm_series": "all_key_index",
+      "n_common_levels": 29,
+      "n_return_intervals": 28,
+      "litellm_cumulative_change_pct": -6.725540398839991,
+      "difference_litellm_minus_tpi_cumulative_pp": 6.627045581732349,
+      "pearson_log_return_descriptive": 0.43573781837377445,
+      "same_sign_including_both_zero": 14,
+      "opposite_nonzero_sign": 8,
+      "one_zero_one_nonzero": 6,
+      "mean_abs_return_difference_log_pp": 4.101172775739018
+    }
+  ],
+  "limitations": [
+    "TPI is variable-member equal-model basket; LiteLLM exact keys and provider labels can differ from models/organizations.",
+    "Same Friday date label, not synchronized intraday capture or effective tariff time.",
+    "TPI historical membership and correction booking unresolved; comparison is not historical validation or event-effect estimation.",
+    "Earlier 20 irregular TPI dates and December 4 outside frozen CP05 history excluded.",
+    "TPI raw observations remain outside public repo (CC BY-NC 4.0 source); only aggregate diagnostic statistics published. Correlations are descriptive with temporal dependence."
+  ]
+}

@@ -1,0 +1,5 @@
+# Collection 12 — public GitHub repository evidence
+
+From candidates still without successful primary-source retrieval after Collection 11, acquired metadata and commit-pinned README files for all 17 distinct explicitly linked GitHub repositories. They cover 27 model candidates, increasing the combined retrieval count to 726/890. Identified 34 date mentions on 5 READMEs; these are candidates for contextual review, not release dates.
+
+Repository creation is not the date weights became public. Some original links reference PDF technical reports inside repositories; those PDFs were not read, and the README evidence is separate. Repository licenses are not model-weight licenses. No upstream code executed or full README text republished. Raw API responses are cached in /workspace/ai-compute-collection/github_model_cache. Metadata and hash receipts are frozen. Run `python3 data/collection_12/verify_github_evidence.py`; the collector accepts a cache directory and optional start/end repository indexes. Respect GitHub public API rate limits. Cite the linked developers and Epoch AI (https://epoch.ai/data/ai-models).

@@ -1,0 +1,7 @@
+model,date,source_url,reason
+"Kimi K3","2026-07-16","https://www.kimi.com/en/blog/kimi-k3","API announcement promised weights by 2026-07-27; actual dated weight-release proof not checked."
+"Mistral Large 4","2026-10-06","https://mistral.ai/news/mistral-large-4/","Public preview; later open-weight announcement found but calendar date not verified."
+"gpt-oss-safeguard","2025-10-29","https://openai.com/index/gpt-oss-safeguard-technical-report/","Specialized safety classification; retain as a separate candidate rather than silently changing general/coding model scope."
+"GLM-4.6","2025-09-30","https://z.ai/blog/glm-4.6?trk=organization_guest_main-feed-card-text","Release date confirmed; retrieved extract did not establish weight availability."
+"Phi-4 reasoning","2025-04-30","https://azure.microsoft.com/en-us/blog/one-year-of-phi-small-language-models-making-big-leaps-in-ai//","Announcement confirmed; primary excerpt did not confirm weights; retrieve model cards."
+"Gemma 4 QAT","2026-06-05","https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/","Quantized variants excluded pending consistent derivative-model policy."

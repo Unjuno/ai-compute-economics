@@ -1,0 +1,22 @@
+{
+  "reviewed_event_records": 42,
+  "source_reported_open_weight_events": 20,
+  "model_card_reported_release_groups": 2,
+  "api_or_hosted_event_records": 20,
+  "event_kind_counts": {
+    "open_weights_available": 20,
+    "api_available": 15,
+    "model_card_reported_release": 2,
+    "api_limited_access": 1,
+    "api_preview": 2,
+    "api_available_interrupted": 1,
+    "hosted_closed_weights": 1
+  },
+  "prior_open_ledger_records": 55,
+  "prior_plus_new_open_or_card_records": 77,
+  "prior_open_org_days": 55,
+  "combined_open_org_days": 75,
+  "same_org_day_new_open_records": 1,
+  "sha256": "d2772e0367cbbf85f1b15a9c14b62889f8d628bfa8a880a89bf46101bb4eb4a3",
+  "limits": "Selection is non-exhaustive and purposive. Events are source-reported, not independent proof of historic first public access. Distinct model-family events can share one org-day; API preview, restricted and interrupted events remain separate. No canonical ledger mutation."
+}

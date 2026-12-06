@@ -1,0 +1,50 @@
+{
+  "source": "Epoch AI Collection 03, selected language-domain model candidates; Hugging Face model API direct links only",
+  "candidate_source_sha256": "0b995ce49bbb21ca298dffaa349f6a309e303315548d8aa92ea8da8a1e68380d",
+  "candidate_rows": 890,
+  "candidate_distinct_model_org_date_keys": 889,
+  "candidate_accessibility_counts": {
+    "Open weights (restricted use)": 141,
+    "API access": 229,
+    "Open weights (unrestricted)": 306,
+    "Limited access": 4,
+    "Hosted access (no API)": 51,
+    "Unreleased": 60,
+    "": 51,
+    "Open weights (non-commercial)": 48
+  },
+  "unique_direct_hf_repo_ids": 102,
+  "candidate_rows_with_direct_hf_repo": 106,
+  "associations": 106,
+  "http_status_counts": {
+    "200": 102
+  },
+  "repos_weight_like_file_present": 102,
+  "repos_adapter_only": 0,
+  "repos_gated": 7,
+  "association_creation_date_equal_epoch": 21,
+  "association_creation_date_earlier": 68,
+  "association_creation_date_later": 17,
+  "source_link_missing": 17,
+  "outputs": [
+    {
+      "file": "epoch_candidate_ledger.csv.gz",
+      "rows": 890,
+      "sha256": "1ef63595832eef81f64b2f8c4cff3cb96813dedb1c519b7fb152ddb3aa6e519e",
+      "bytes": 30849
+    },
+    {
+      "file": "hf_repo_metadata.csv.gz",
+      "rows": 102,
+      "sha256": "1e6f3cf7cd0dd841714e001d2b386ab36aee9d8246835977e3eeea31c7110681",
+      "bytes": 13074
+    },
+    {
+      "file": "hf_candidate_associations.csv.gz",
+      "rows": 106,
+      "sha256": "5881a0360bdc6dcb2020bf8a04c8e8e9ab6a39ef8ef1605afe88b4c5203e2fdf",
+      "bytes": 7900
+    }
+  ],
+  "limits": "Primary repository metadata is observed at retrieval; repository creation and current weight-like files do not establish the first publication time, public visibility on publication date, exact model equivalence, or unrestricted licensing. Direct links may be shared across variants. Never promote automatically to confirmed event ledger."
+}

@@ -1,0 +1,52 @@
+{
+  "source": "Epoch AI explicit links on allowlisted developer domains, no PDFs",
+  "candidate_rows": 890,
+  "eligible_urls": 248,
+  "eligible_model_rows": 329,
+  "attempted_urls": 245,
+  "status_counts": {
+    "http_301": 4,
+    "200": 220,
+    "non_html": 2,
+    "http_404": 5,
+    "oversize_deferred": 1,
+    "http_403": 1,
+    "http_308": 12
+  },
+  "successful_model_rows": 302,
+  "model_rows_with_one_explicit_published_metadata_date": 164,
+  "association_date_status_counts": {
+    "no_explicit_published_date": 174,
+    "one_published_date": 165
+  },
+  "associations_metadata_matches_epoch": 145,
+  "outputs": [
+    {
+      "file": "announcement_page_receipts.csv.gz",
+      "rows": 245,
+      "sha256": "fecd766cc7d54083007144e01810a362291c08df925d3f09aabd1ce3b010278a",
+      "bytes": 21396
+    },
+    {
+      "file": "announcement_date_metadata.csv.gz",
+      "rows": 499,
+      "sha256": "c415c8b9e58b660df65caee753790976484130b11b5aa86b8793f7d9bd302253",
+      "bytes": 6744
+    },
+    {
+      "file": "announcement_model_associations.csv.gz",
+      "rows": 339,
+      "sha256": "9c69cc5f68e2b3b10df993830cb4fbc994fc00131ad936e56da771c2406501ec",
+      "bytes": 9055
+    }
+  ],
+  "limits": "Developer-domain link and page publication metadata do not establish model release or API/weights availability. Metadata may refer to another model or page revision. Robots, HTTP errors, missing metadata and deferred URLs explicitly retained.",
+  "cross_evidence_coverage": {
+    "arxiv_linked_models": 245,
+    "hf_metadata_linked_models": 106,
+    "developer_pages_successful_models": 302,
+    "any_primary_source_retrieved_model_rows": 614,
+    "any_paper_hf_or_explicit_published_metadata_model_rows": 488,
+    "neither_paper_hf_nor_successful_developer_page": 276
+  }
+}
