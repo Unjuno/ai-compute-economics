@@ -1,0 +1,221 @@
+{
+  "checkpoint": 22,
+  "audit_as_of_jst": "2026-12-06",
+  "parent_commit": "f08da337bf805a4bd9043e021126a9c95044b343",
+  "purpose": "Final information research and decision limits, not a new effect estimate",
+  "cp20_organizations": {
+    "records": 40,
+    "count": 14,
+    "names": [
+      "ByteDance",
+      "Cognition",
+      "Cohere",
+      "Cursor",
+      "Google",
+      "Inception Labs",
+      "Meta",
+      "Microsoft",
+      "OpenAI",
+      "Perplexity",
+      "Upstage",
+      "Voyage AI",
+      "Writer",
+      "Xiaomi"
+    ],
+    "prior_prose_count": 15,
+    "correction": "14 developers"
+  },
+  "cp21": {
+    "event_records": 289,
+    "broad_roles": {
+      "open_weight_release": 106,
+      "open_family_service": 16,
+      "closed_service_candidate": 147,
+      "other_market": 15,
+      "out_of_scope": 5
+    },
+    "gpu_source_series": 16,
+    "baseline_window_rows": 2028,
+    "computed_sensitivity_rows": 12168,
+    "window_count_is_not_independent_sample_size": true,
+    "h100_reconstructed_five_week_groups": {
+      "open_only_weight_class": {
+        "n": 15,
+        "median_gpu_percent": 0.0,
+        "median_token_percent": -0.08101957401664972,
+        "with_later_registered_events": 15
+      },
+      "closed_only_weight_class": {
+        "n": 25,
+        "median_gpu_percent": 0.0,
+        "median_token_percent": -0.08079900453650257,
+        "with_later_registered_events": 25
+      },
+      "mixed_open_closed": {
+        "n": 41,
+        "median_gpu_percent": 0.0,
+        "median_token_percent": -0.392193126864937,
+        "with_later_registered_events": 41
+      }
+    },
+    "baseline_common_quarters": [
+      "2025-Q1",
+      "2025-Q2",
+      "2025-Q3",
+      "2025-Q4",
+      "2026-Q1",
+      "2026-Q2",
+      "2026-Q3"
+    ],
+    "saved_sensitivity_contrasts": [
+      {
+        "specification": "broad_75",
+        "frequency": "weekly",
+        "gpu_source": "gpu_economy_h100_reconstructed",
+        "window_periods": "5",
+        "comparison_mode": "weight_class",
+        "open_windows": "15",
+        "closed_windows": "25",
+        "common_quarters": "7",
+        "open_on_common_support": "15",
+        "closed_on_common_support": "23",
+        "guard_10_each_3_quarters": "True",
+        "equal_quarter_gpu_median_diff_pp": "1.0232997309484095",
+        "equal_quarter_token_median_diff_pp": "0.3422130681553321"
+      },
+      {
+        "specification": "broad_input0",
+        "frequency": "weekly",
+        "gpu_source": "gpu_economy_h100_reconstructed",
+        "window_periods": "5",
+        "comparison_mode": "weight_class",
+        "open_windows": "15",
+        "closed_windows": "25",
+        "common_quarters": "7",
+        "open_on_common_support": "15",
+        "closed_on_common_support": "23",
+        "guard_10_each_3_quarters": "True",
+        "equal_quarter_gpu_median_diff_pp": "1.0232997309484095",
+        "equal_quarter_token_median_diff_pp": "0.12817106462461422"
+      },
+      {
+        "specification": "broad_input100",
+        "frequency": "weekly",
+        "gpu_source": "gpu_economy_h100_reconstructed",
+        "window_periods": "5",
+        "comparison_mode": "weight_class",
+        "open_windows": "15",
+        "closed_windows": "25",
+        "common_quarters": "7",
+        "open_on_common_support": "15",
+        "closed_on_common_support": "23",
+        "guard_10_each_3_quarters": "True",
+        "equal_quarter_gpu_median_diff_pp": "1.0232997309484095",
+        "equal_quarter_token_median_diff_pp": "0.35199515906518436"
+      },
+      {
+        "specification": "broad_shift_minus1",
+        "frequency": "weekly",
+        "gpu_source": "gpu_economy_h100_reconstructed",
+        "window_periods": "5",
+        "comparison_mode": "weight_class",
+        "open_windows": "15",
+        "closed_windows": "31",
+        "common_quarters": "7",
+        "open_on_common_support": "15",
+        "closed_on_common_support": "28",
+        "guard_10_each_3_quarters": "True",
+        "equal_quarter_gpu_median_diff_pp": "0.6451812002307084",
+        "equal_quarter_token_median_diff_pp": "-0.1532759408806015"
+      },
+      {
+        "specification": "broad_shift_plus1",
+        "frequency": "weekly",
+        "gpu_source": "gpu_economy_h100_reconstructed",
+        "window_periods": "5",
+        "comparison_mode": "weight_class",
+        "open_windows": "15",
+        "closed_windows": "25",
+        "common_quarters": "7",
+        "open_on_common_support": "15",
+        "closed_on_common_support": "23",
+        "guard_10_each_3_quarters": "True",
+        "equal_quarter_gpu_median_diff_pp": "1.0232997309484095",
+        "equal_quarter_token_median_diff_pp": "0.3422130681553321"
+      },
+      {
+        "specification": "core_75",
+        "frequency": "weekly",
+        "gpu_source": "gpu_economy_h100_reconstructed",
+        "window_periods": "5",
+        "comparison_mode": "weight_class",
+        "open_windows": "15",
+        "closed_windows": "43",
+        "common_quarters": "7",
+        "open_on_common_support": "15",
+        "closed_on_common_support": "41",
+        "guard_10_each_3_quarters": "True",
+        "equal_quarter_gpu_median_diff_pp": "0.8604011959039999",
+        "equal_quarter_token_median_diff_pp": "-0.7853252241646972"
+      }
+    ],
+    "baseline_contrast_recomputed": true,
+    "other_sensitivity_contrasts": "read from hash-verified CP21 outputs; not newly independently rerun",
+    "rented_machine_proxy_h100_monthly_return_windows": 24,
+    "rented_machine_proxy_groups": {
+      "mixed_open_closed": 23,
+      "closed_only_weight_class": 1
+    }
+  },
+  "getdeploying_timing_audit": {
+    "amd-mi300x": {
+      "n": 52,
+      "monday_single_capture_before_transition_week": 34,
+      "transition_week_2026_07_27": 1,
+      "weekly_aggregate_from_2026_08_03": 17,
+      "timing_interpretation": "CP21 label is Sunday; pre-transition measurement is Monday; later values are period aggregates. Not Sunday spot closes."
+    },
+    "nvidia-a100": {
+      "n": 52,
+      "monday_single_capture_before_transition_week": 34,
+      "transition_week_2026_07_27": 1,
+      "weekly_aggregate_from_2026_08_03": 17,
+      "timing_interpretation": "CP21 label is Sunday; pre-transition measurement is Monday; later values are period aggregates. Not Sunday spot closes."
+    },
+    "nvidia-b200": {
+      "n": 52,
+      "monday_single_capture_before_transition_week": 34,
+      "transition_week_2026_07_27": 1,
+      "weekly_aggregate_from_2026_08_03": 17,
+      "timing_interpretation": "CP21 label is Sunday; pre-transition measurement is Monday; later values are period aggregates. Not Sunday spot closes."
+    },
+    "nvidia-h100": {
+      "n": 52,
+      "monday_single_capture_before_transition_week": 34,
+      "transition_week_2026_07_27": 1,
+      "weekly_aggregate_from_2026_08_03": 17,
+      "timing_interpretation": "CP21 label is Sunday; pre-transition measurement is Monday; later values are period aggregates. Not Sunday spot closes."
+    },
+    "nvidia-h200": {
+      "n": 52,
+      "monday_single_capture_before_transition_week": 34,
+      "transition_week_2026_07_27": 1,
+      "weekly_aggregate_from_2026_08_03": 17,
+      "timing_interpretation": "CP21 label is Sunday; pre-transition measurement is Monday; later values are period aggregates. Not Sunday spot closes."
+    }
+  },
+  "interpretive_corrections": [
+    "Huang monthly price is a mean of daily count-weighted stratum medians; not the pooled transacted median.",
+    "Rented-machine offer-price proxy is the supported interpretation; invoices and historical deployed exporter versions not verified.",
+    "GetDeploying Sunday labels cannot be interpreted as Sunday observation timestamps.",
+    "Core vs broad and minus-one-day sensitivity reverse the token cohort contrast; no robust directional or causal claim."
+  ],
+  "source_hashes": {
+    "data/collection_20/additional_service_review.csv": "5b0376fed245d602eb9b2f1fec82091590804fd90b0a66468e0ca6d55fc836e7",
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+    "data/collection_21/baseline_windows.csv.gz": "9bd2da99e45980d76d33ca9a8598b75cf24cfac8125c14c69ad28d3c82987472",
+    "data/collection_21/common_support_contrasts.csv.gz": "ea9a31ccea1af14208d8d8f6f3fb160bd94661776888cfc74cee57666ef52d32",
+    "data/collection_03/gpu_getdeploying_weekly.csv.gz": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac"
+  },
+  "verification_scope": "Frozen input/output hashes, developer counts, group medians, overlap counts, baseline quarter contrast, timing-regime counts. Not every source price or causal identification."
+}

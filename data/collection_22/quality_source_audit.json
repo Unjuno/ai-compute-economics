@@ -1,0 +1,121 @@
+{
+  "audit_at_utc": "2026-12-06T07:15:55.635765+00:00",
+  "scope": "Independent read-only package inventory and checksum audit; no author analysis code executed; no scientific estimate reproduced.",
+  "archive": {
+    "filename": "price-of-intelligence-v1.0.2.zip",
+    "bytes": 9864245,
+    "md5": "26e492e70503dfd4974057b4745bdefe",
+    "sha256": "73ed16b3a6e60a6128ec53aae24fa2ae91ec79f0a501c8fcd1ec63b6fd4c5a53",
+    "doi": "10.5281/zenodo.23860929",
+    "version": "1.0.2",
+    "file_count": 121,
+    "duplicate_names": [],
+    "uncompressed_bytes": 130816230,
+    "suffix_counts": {
+      ".csv": 24,
+      ".html": 34,
+      ".json": 11,
+      ".jsonl": 29,
+      ".md": 15,
+      ".parquet": 4,
+      ".sha256": 2,
+      ".txt": 2
+    }
+  },
+  "manifests": [
+    {
+      "file": "bundle/MANIFEST.sha256",
+      "sha256": "5dcaf85c15dc191cc688e76b681d00083a4685bc0051f9cedfc9c230d742292d",
+      "entries": 120,
+      "matching": 120,
+      "missing": [],
+      "mismatching": [],
+      "unparsed": [],
+      "duplicate_paths": [],
+      "unlisted_files": []
+    },
+    {
+      "file": "bundle/data/raw/MANIFEST.sha256",
+      "sha256": "095661cc761adce65dfa2e7810b76d55f7a72c344895e82ee3191ba6b8a129de",
+      "entries": 29,
+      "matching": 29,
+      "missing": [],
+      "mismatching": [],
+      "unparsed": [],
+      "duplicate_paths": []
+    }
+  ],
+  "usage_captures": {
+    "purpose": "Wayback Machine captures of https://openrouter.ai/rankings, one per month, read by src/revision/usage_feasibility.py and src/revision/usage_weighted_2025.py",
+    "declared_count": 34,
+    "entry_count": 34,
+    "matching_sha256": 34,
+    "matching_bytes": 34,
+    "failures": [],
+    "actual_html_count": 34,
+    "timestamp_min": "20240108165641",
+    "timestamp_max": "20261001092922"
+  },
+  "analysis_code_inventory": {
+    "matching_paths": [],
+    "makefile_present": false,
+    "src_directory_members": [],
+    "note": "Archived HTML may embed website JavaScript; no analysis/build code files or environment lock were found in this package."
+  },
+  "archive_github_links_in_inspected_small_docs": [],
+  "public_code_search": {
+    "author_repos_api": "https://api.github.com/users/louisyzhu/repos?per_page=100&type=owner&sort=updated",
+    "returned_repositories": 15,
+    "specific_price_repo_by_name_or_description": [],
+    "scope_limit": "Returned public repository names/descriptions, linked author profile, arXiv links and dataset documents were inspected; this is not a proof that no code exists elsewhere.",
+    "partial_code_repository": "https://github.com/louisyzhu/benchprobe",
+    "tree_sha": "0e5fc43ea1027019802927f80e8256df25d6f62f",
+    "tree_truncated": false,
+    "partial_scope": "studies.price_of_intelligence() returns a two-stage item-response capability fit; docs/reproducibility.md limits its recomputed claim to item parameters, abilities, standard errors and convergence diagnostics of the v1.0.0 snapshot. It explicitly states that the original archive ships no estimation code.",
+    "hedonic_or_journal_path_matches": [],
+    "metadata_repair_note": "The partial library documents required score-scale metadata repairs for four benchmarks; this audit did not execute or independently validate those corrections."
+  },
+  "public_code_evidence": [
+    {
+      "local_file": "benchprobe_README.md",
+      "repo_path": "README.md",
+      "sha256": "fdd673c9b6ccd1b2de8f67c829e65acaf335a47a118212b8119a4c3b82dc0624",
+      "git_blob_sha": "5b8d2178a330715e5d5a846b0cba015d68f99e72",
+      "tree_blob_sha": "5b8d2178a330715e5d5a846b0cba015d68f99e72",
+      "matches_tree": true,
+      "url": "https://github.com/louisyzhu/benchprobe/blob/main/README.md"
+    },
+    {
+      "local_file": "benchprobe_reproducibility.md",
+      "repo_path": "docs/reproducibility.md",
+      "sha256": "2e12a2507cfec10dcbc58339a4965a15f34779ac00130e6f3017da4d8206aeec",
+      "git_blob_sha": "251dc7ecfd98c992924874a3de9d08b33f321b0f",
+      "tree_blob_sha": "251dc7ecfd98c992924874a3de9d08b33f321b0f",
+      "matches_tree": true,
+      "url": "https://github.com/louisyzhu/benchprobe/blob/main/docs/reproducibility.md"
+    },
+    {
+      "local_file": "benchprobe_studies.py",
+      "repo_path": "src/benchprobe/studies/__init__.py",
+      "sha256": "2746b8744c4912592e19d287be5fa102bb91b2f685b2108551b203fe18161dff",
+      "git_blob_sha": "51c68822648ae42ba26fbb088c5f58f8889eb44c",
+      "tree_blob_sha": "51c68822648ae42ba26fbb088c5f58f8889eb44c",
+      "matches_tree": true,
+      "url": "https://github.com/louisyzhu/benchprobe/blob/main/src/benchprobe/studies/__init__.py"
+    }
+  ],
+  "assessment": {
+    "archive_integrity": "PASS: all 120 root-manifest entries and 29 nested provenance entries matched; all 34 usage capture SHA256/byte entries matched.",
+    "standalone_make_journal": "UNSUPPORTED BY DELIVERED PACKAGE: make journal build instructions, their required source files and the claimed environment lock are absent from the verified v1.0.2 ZIP. No executable was run to fabricate an error.",
+    "public_partial_reproduction": "AVAILABLE BUT NOT EXECUTED: the author-maintained benchprobe library provides capability-fit reimplementation, not a verified replacement for the revised full price-index analysis chain.",
+    "full_paper_reproduction": "UNRESOLVED: a complete pinned analysis/build source and its matching environment remain to be located or supplied. This finding does not establish that the paper estimates are false or inherently irreproducible.",
+    "ready_for_adoption": "Requires source/definition validation and independent recomputation before use as a controlling series."
+  },
+  "input_evidence_sha256": {
+    "zenodo22177190.json": "43edc998992f8a7822876d40fe092b734e3d0d51fc371de78fd4e90b88a60d02",
+    "hf_README.md": "f6b12296b6bd07f3787ac6a873ce3da6746a00ce57f7273449a4041553df25e6",
+    "arxiv_v2.html": "8d3f63b683bc3e4cb6a3bfaf5be0f8ba9365b7e6b28ca801a88325242f1eee42",
+    "author_public_repositories.json": "9f202aaf575b314a2b190fb553e6aa3cb82f1696392ad0f3da87205cbe1030d8",
+    "benchprobe_tree.json": "e2aa13e791d3d7c392c7169276a2b4451ce4778a7940ea4d10fd10886729d269"
+  }
+}

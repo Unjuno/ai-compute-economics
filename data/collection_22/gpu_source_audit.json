@@ -1,0 +1,265 @@
+{
+  "audit_id": "gpu_final_probe_20261206",
+  "created_at_utc": "2026-12-06T07:14:42.798954+00:00",
+  "task": "Final GPU information research; no repository edits; cache-only evidence.",
+  "source_archive": {
+    "path": "/workspace/ai-compute-collection/huang_rental_cache/gpu-rental-value-curves-v1.6.1.zip",
+    "doi": "10.5281/zenodo.22053861",
+    "url": "https://zenodo.org/records/22053861",
+    "version": "1.6.1",
+    "publication_date": "2026-08-22",
+    "sha256": "c69b3bce8b85a5739cc3b2b1126f3b446e4a75a7e33aa7d88c4d9bf6d4d7aa3c",
+    "md5": "30dc239dd5d6ea393ba885879600462f",
+    "bytes": 207629,
+    "note": "Existing source archive re-read, not downloaded in this audit."
+  },
+  "extracted_members": [
+    {
+      "archive_member": "release/LICENSE",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_package/LICENSE",
+      "sha256": "add8858b83cc9d7f323e441d4616174be9ee44cd9c47ff6eeea258a52032a099",
+      "bytes": 4030
+    },
+    {
+      "archive_member": "release/README.md",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_package/README.md",
+      "sha256": "2808b3653c6599dde4888e052bb24876181434e5595f2806becb831ee5394d92",
+      "bytes": 11189
+    },
+    {
+      "archive_member": "release/DATA_DICTIONARY.md",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_package/DATA_DICTIONARY.md",
+      "sha256": "d230cdea6e527bffdfd80f8865de4eee7ddae02f9d275f2a0dcc19b59560d7e7",
+      "bytes": 49091
+    },
+    {
+      "archive_member": "release/code/farm_panel.py",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_package/farm_panel.py",
+      "sha256": "6b3e85873a4c96b83871a5ab79f7dba1a0b6e35a80ce82589fa7fd164c80d006",
+      "bytes": 10701
+    },
+    {
+      "archive_member": "release/code/farm_history.py",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_package/farm_history.py",
+      "sha256": "3208c14913fa8ecfe8e7edfe6ca3396e46436d3058e051e760bb28108eec7101",
+      "bytes": 10374
+    }
+  ],
+  "http_receipts": [
+    {
+      "kind": "upstream_public_source_code",
+      "requested_url": "https://raw.githubusercontent.com/500farm/prometheus-vastai/6490c87843089edb5ecb80b60afd73e2169ade35/src/offer_machine.go",
+      "final_url": "https://raw.githubusercontent.com/500farm/prometheus-vastai/6490c87843089edb5ecb80b60afd73e2169ade35/src/offer_machine.go",
+      "retrieved_at_utc": "2026-12-06T07:14:36.218581+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "response_bytes": 7774,
+      "response_sha256": "3758c003e60266b9e6d3250a2b30cd7007899ecce3deaf2444c80a4b9b33dfdf",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_code/offer_machine.go",
+      "saved_bytes": 7774,
+      "saved_sha256": "3758c003e60266b9e6d3250a2b30cd7007899ecce3deaf2444c80a4b9b33dfdf",
+      "saved_representation": "exact_response_body"
+    },
+    {
+      "kind": "upstream_public_source_code",
+      "requested_url": "https://raw.githubusercontent.com/500farm/prometheus-vastai/6490c87843089edb5ecb80b60afd73e2169ade35/src/machine_stats_v2.go",
+      "final_url": "https://raw.githubusercontent.com/500farm/prometheus-vastai/6490c87843089edb5ecb80b60afd73e2169ade35/src/machine_stats_v2.go",
+      "retrieved_at_utc": "2026-12-06T07:14:37.647487+00:00",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "response_bytes": 4654,
+      "response_sha256": "8b91fc8fd2da3c4678c36c31fcb2dff298649bbfc0d5ee476c5217e1cae4a041",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/source_code/machine_stats_v2.go",
+      "saved_bytes": 4654,
+      "saved_sha256": "8b91fc8fd2da3c4678c36c31fcb2dff298649bbfc0d5ee476c5217e1cae4a041",
+      "saved_representation": "exact_response_body"
+    },
+    {
+      "kind": "bounded_public_aggregate_daily_probe",
+      "requested_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_ondemand_price_median_dollars%7Bgpu_name%3D%22H100+SXM%22%2Crented%3D%22yes%22%2Cverified%3D%22yes%22%7D%5B1d%5D%29&start=1717286400&end=1717459200&step=86400",
+      "final_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_ondemand_price_median_dollars%7Bgpu_name%3D%22H100+SXM%22%2Crented%3D%22yes%22%2Cverified%3D%22yes%22%7D%5B1d%5D%29&start=1717286400&end=1717459200&step=86400",
+      "retrieved_at_utc": "2026-12-06T07:14:39.066938+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 385,
+      "response_sha256": "b23d5a27c3373f563375ee9c8f27745228a8405b021ce1d682d5b7ccec0d7997",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/daily_checks/20240601_20240603.json",
+      "saved_bytes": 599,
+      "saved_sha256": "5eb09cec70c22b52587935075ac3357bc615244b5ab90600efd037b554613a1d",
+      "saved_representation": "sanitized_json"
+    },
+    {
+      "kind": "bounded_public_aggregate_daily_probe",
+      "requested_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_ondemand_price_median_dollars%7Bgpu_name%3D%22H100+SXM%22%2Crented%3D%22yes%22%2Cverified%3D%22yes%22%7D%5B1d%5D%29&start=1796256000&end=1796428800&step=86400",
+      "final_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_ondemand_price_median_dollars%7Bgpu_name%3D%22H100+SXM%22%2Crented%3D%22yes%22%2Cverified%3D%22yes%22%7D%5B1d%5D%29&start=1796256000&end=1796428800&step=86400",
+      "retrieved_at_utc": "2026-12-06T07:14:40.931266+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1730,
+      "response_sha256": "4d856f2f9f90a01482fc2c7c74ad857079b377da817426c20f5f3ec4ce49435a",
+      "saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/daily_checks/20261202_20261204.json",
+      "saved_bytes": 2548,
+      "saved_sha256": "387aceffd8a7240425f196c23d4444ca8a9e649044fc95a3faa7fdbf3ccf9487",
+      "saved_representation": "sanitized_json"
+    }
+  ],
+  "upstream_revision": {
+    "commit": "6490c87843089edb5ecb80b60afd73e2169ade35",
+    "committer_date_utc": "2026-04-11T11:14:45Z",
+    "message": "Crash fix",
+    "discovery_api_url": "https://api.github.com/repos/500farm/prometheus-vastai/commits?until=2026-08-22T23:59:59Z&per_page=1",
+    "discovery_status": "Previously queried in same research session; API returned this last revision before release publication. Discovery API body was not cached; pinned source files above were fetched and cached.",
+    "historical_deployment_caveat": "A dated public repository revision is not proof of the code deployed by 500.farm at each historical timestamp. Current and pre-release public source have the stated behavior; whole-history deployed code and field semantics remain unverified."
+  },
+  "statistical_definition": {
+    "observation": "Public exporter on-demand offer-price summary associated with rented=yes, verified=yes GPUs; not verified individual contract or invoice prices.",
+    "daily_ingest": "farm_history.py uses avg_over_time(metric[1d]) at midnight-aligned 86400-second steps. Each value is a preceding-24-hour mean of the exporter metric.",
+    "cross_stratum": "farm_panel.price_series computes a GPU-count-weighted arithmetic mean of stratum p50 values (datacenter x gpu_count_range), not the pooled weighted median of all transactions.",
+    "weight_fallback": "COALESCE(w.gpu_count,1.0) assigns weight one where a matching count is missing; incidence not audited.",
+    "monthly": "farm_panel.monthly takes the unweighted arithmetic mean of the available daily values.",
+    "note": "Daily average stratum p50 weighted by daily average GPU counts is also not necessarily the same as time-averaged individual transaction spending."
+  },
+  "code_findings": [
+    {
+      "path": "source_code/offer_machine.go",
+      "lines": "238-240,253-255",
+      "fact": "Machine.PricePerGpu derives from wholeMachine.offer.DphBase divided by totalGpus, converted to integer cents; one price accompanies NumGpusRented."
+    },
+    {
+      "path": "source_code/machine_stats_v2.go",
+      "lines": "118-124",
+      "fact": "The same Machine.PricePerGpu is appended to rented and available arrays according to the respective GPU counts."
+    },
+    {
+      "path": "source_package/farm_panel.py",
+      "lines": "98-115",
+      "fact": "SUM(price_dollars*COALESCE(gpu_count,1))/SUM(COALESCE(gpu_count,1)) grouped by day."
+    },
+    {
+      "path": "source_package/farm_panel.py",
+      "lines": "154-160",
+      "fact": "Monthly output is sum(daily_values)/len(daily_values)."
+    }
+  ],
+  "price_interpretation": {
+    "author_claim": "Source README and DATA_DICTIONARY describe a count-weighted median transacted rental rate.",
+    "audit_conclusion": "Do not present this dataset as independently confirmed transaction prices. Use rented-machine on-demand offer-price proxy until contract/invoice reconciliation is supplied.",
+    "supporting_contract_rule": {
+      "url": "https://docs.vast.ai/host/hosting-overview",
+      "web_ref": "turn887699203view0",
+      "fact": "Current Vast documentation says existing contracts retain their locked prices when offers change and one machine can have simultaneous contracts at different prices.",
+      "limitation": "Current documentation does not independently establish this rule for every day of the historical panel."
+    },
+    "not_claimed": "This audit does not prove every historical observation is wrong, establish every deployed exporter version, or quantify the difference between offer and realized contract prices."
+  },
+  "bounded_daily_checks": [
+    {
+      "calendar_days": "20240601_20240603",
+      "query_timestamps_start_utc": "2024-06-02T00:00:00Z",
+      "query_timestamps_end_utc": "2024-06-04T00:00:00Z",
+      "calendar_label_rule": "Midnight query timestamp represents mean of the preceding 24 hours; label by previous UTC calendar date.",
+      "status": "success",
+      "series_count": 1,
+      "point_count": 3,
+      "receipt_saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/daily_checks/20240601_20240603.json",
+      "scope": "Availability check only; no continuity, market representativeness, transaction-status or full-period verification."
+    },
+    {
+      "calendar_days": "20261202_20261204",
+      "query_timestamps_start_utc": "2026-12-03T00:00:00Z",
+      "query_timestamps_end_utc": "2026-12-05T00:00:00Z",
+      "calendar_label_rule": "Midnight query timestamp represents mean of the preceding 24 hours; label by previous UTC calendar date.",
+      "status": "success",
+      "series_count": 5,
+      "point_count": 15,
+      "receipt_saved_path": "/workspace/ai-compute-collection/gpu_final_probe_20261206/daily_checks/20261202_20261204.json",
+      "scope": "Availability check only; no continuity, market representativeness, transaction-status or full-period verification."
+    }
+  ],
+  "license": {
+    "source_package_data": "CC BY 4.0 for author-created derived data under release/data.",
+    "source_package_code": "MIT.",
+    "exception": "OCPI underlying index values are not granted CC BY by Huang; third-party rights retained.",
+    "raw_endpoint": "Anonymous access confirmed only. Independent underlying-data bulk-use and redistribution terms have not been established by this audit."
+  },
+  "source_methodology_findings": [
+    {
+      "source": "GetDeploying",
+      "url": "https://getdeploying.com/dataset/gpu-prices",
+      "web_ref": "turn525456197view2",
+      "finding": "date is week Monday. Before 2026-07-30 weekly records contain a single Monday capture; later records are column-wise medians of daily values. Neither is a Sunday closing price. median_price is median across listings, provider_median_price is median of provider-specific medians. Unknown and waitlisted offerings can be included.",
+      "impact": "Quarantine CP21 GetDeploying short-lag interpretation until observed sampling intervals are aligned; correct any provider-median label if median_price was used."
+    },
+    {
+      "source": "GPU Economy",
+      "url": "https://gpueconomy.com/methodology",
+      "web_ref": "turn265480451view2",
+      "finding": "Reconstructed history is the SkyPilot catalog state at ISO-week end. Observed series uses latest eligible provider-region read in each week subject to recency. Catalog date does not verify provider tariff effective date.",
+      "impact": "Reconstructed week-end label is supported, but catalog-publication and tariff-effective timing remain distinct."
+    },
+    {
+      "source": "Mittal",
+      "url": "https://github.com/rahilmittal1/gpu-price-history/blob/main/README.md",
+      "web_ref": "turn200838826view5",
+      "finding": "Month labels are prices at or just after first-of-month 00:00 UTC. Posted prices only. Same upstream SkyPilot is shared with other reconstructed sources.",
+      "impact": "Month-start handling is supported; do not count shared upstream histories as independent transaction evidence."
+    },
+    {
+      "source": "OCPI",
+      "urls": [
+        "https://data.ornn.com/methodology",
+        "https://data.ornn.com/faq",
+        "https://data.ornn.com/pricing"
+      ],
+      "web_refs": [
+        "turn524023019view3",
+        "turn525456197view3",
+        "turn121828722view2"
+      ],
+      "finding": "Publisher describes transaction-based on-demand index. Free public history is three months daily; longer and higher-frequency histories use licensed access. Some implementation parameters are not public.",
+      "impact": "Potential external transaction benchmark, not a long history already acquired or independently invoice-verified by this project."
+    }
+  ],
+  "additional_primary_research": [
+    {
+      "url": "https://arxiv.org/abs/2612.00970",
+      "title": "When GPU Price Measures Disagree: A Multi-Source Analysis of Benchmark Sensitivity",
+      "status": "Author accepted manuscript per arXiv record; not an independently reproduced result in this audit.",
+      "web_ref": "turn265480451view0"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.17796",
+      "title": "Robustness Evaluation of GPU Cloud Pricing Benchmarks under Incomplete Observations: A Controlled Missingness Study",
+      "status": "Preprint; imposed missingness study, not identified real-world missingness mechanism.",
+      "web_ref": "turn265480451view1"
+    }
+  ],
+  "unresolved": [
+    {
+      "question": "Actual paid GPU prices after model releases",
+      "why": "Rented-state offer summaries and public rate cards do not identify individual paid contracts.",
+      "needed": "Contract/invoice-linked anonymized observations or validated transaction index."
+    },
+    {
+      "question": "Exact response lag",
+      "why": "Monday captures, weekly aggregates, catalog week-end states and month-start observations have different timing.",
+      "needed": "Observation timestamps, effective tariff timestamps and release times separately represented."
+    },
+    {
+      "question": "Incumbent repricing versus panel changes",
+      "why": "Cross-sectional medians and stratum means depend on composition and rank changes.",
+      "needed": "Stable provider/SKU/region identifiers with entry and exit decomposition."
+    },
+    {
+      "question": "Market-wide effect",
+      "why": "Retail peer-to-peer, provider list prices and negotiated enterprise transactions cover different populations.",
+      "needed": "Segment-specific coverage and justified target-market weights."
+    },
+    {
+      "question": "Daily-history continuity and deployed semantics",
+      "why": "Only two bounded date ranges checked; whole-history code deployment and missingness not audited.",
+      "needed": "Frozen raw receipts, version lineage, completeness audit and semantic verification."
+    }
+  ],
+  "privacy": "Daily probe files retain only gpu_name, rented, verified, datacenter, gpu_count_range and aggregate timestamp/value pairs. instance/job labels were removed; no machine_id, host_id, geolocation or account credentials collected."
+}

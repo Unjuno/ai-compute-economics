@@ -1,0 +1,15 @@
+{
+  "as_of_jst": "2026-12-06",
+  "python_version": "3.12.3",
+  "checks": {
+    "audit_project.py": "PASS: source hashes, 289 IDs, 14 developers, baseline medians/81 overlaps/quarter contrast, 260 GetDeploying timing labels",
+    "collect_public_tpi.py --verify-only": "PASS: receipts, 50 dates, 30 weekly, 172 rows, 30 current members and four-decimal arithmetic",
+    "verify_external_evidence.py": "PASS after handling comment lines in source manifest: 9 GPU cache files, 120+29 quality manifest entries, 34 HTML, partial source blobs",
+    "collection_19 verifier": "PASS: numerical table remains unchanged; does not validate transaction semantics",
+    "git diff --check": "PASS",
+    "report relative links": "PASS"
+  },
+  "issue_rows": 12,
+  "source_rows": 21,
+  "review_scope": "Independent TPI and GPU scoped source review; requested unit/occupancy wording fixes applied. No rerun of external quality estimation or full CP21 sensitivities. Existing unrelated 28 tests were not rerun for these documentation/audit additions."
+}
