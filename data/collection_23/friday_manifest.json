@@ -1,0 +1,22 @@
+{
+  "dates": 29,
+  "first": "2026-05-15",
+  "last": "2026-11-27",
+  "normalized_model_date_rows": 77183,
+  "runs": 5655,
+  "distinct_commits": 29,
+  "history_sha256": "701745a6b6a19c6131fa2179a77bb639f240fdeae83a6db502c5a9bf001e3bba",
+  "outputs": [
+    {
+      "file": "friday_price_runs.csv.gz",
+      "sha256": "ee4ed7a9f24518dd310b5ad1a3ebc9ced0a1f110f31b4dfc72128437906ee018",
+      "bytes": 56154
+    },
+    {
+      "file": "friday_snapshot_manifest.json.gz",
+      "sha256": "1e91176a5df73660cc5debe8272cd3cb4e0b5a67dcc5823e75a9f2d235f82e05",
+      "bytes": 4497
+    }
+  ],
+  "limits": "Friday UTC end-of-day catalogue revision, not tariff-effective time. TPI Friday labels do not establish intra-day synchrony. December 4 outside frozen history; excluded. MIT license notices in CP05."
+}
