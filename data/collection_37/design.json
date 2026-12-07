@@ -1,0 +1,41 @@
+{
+  "checkpoint": 37,
+  "stage": "design locked before CP37 forecast computation",
+  "parent_commit": "4f5519e399922a30f4af2d3cd62aadcf204319f3",
+  "input": {
+    "path": "data/collection_36/weekly_changes.csv",
+    "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0",
+    "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856"
+  },
+  "outcomes": [
+    "token_sensitivity_log_pp",
+    "h100_offer_log_pp",
+    "a100_offer_log_pp"
+  ],
+  "target": "next Sunday-ending UTC weekly log change (100*ln ratio), not price levels",
+  "origin": "end of Sunday preceding target; weekly frozen observations, retrospective/pseudo-OOS only; historical point-in-time availability not established",
+  "own_lag_weeks": 1,
+  "btc_lag_weeks": 2,
+  "btc_features": [
+    "btc_usd_log_pp",
+    "hashrate_eh_s_log_pp"
+  ],
+  "sample": "all three outcomes and their exact previous-calendar-week changes, both BTC features at t-2; valid CP36 within-regime changes only, require same GPU regime at t and t-1; missing excluded; same dates across outcomes and models; retrospective complete-case selection",
+  "train_min": 52,
+  "primary_training": "expanding",
+  "secondary_training": "rolling last 52 eligible weeks (not necessarily 52 calendar weeks)",
+  "models": [
+    "zero",
+    "mean",
+    "ar1",
+    "ar1_btc_price",
+    "ar1_btc_price_hash"
+  ],
+  "estimation": "unregularized OLS intercept, own lag, BTC price and hash as specified; no search; no regime dummies or future regime data; pool valid return observations across regimes, report era-specific test losses descriptively",
+  "primary_metric": "MAE in log percentage points, baseline ar1_btc_price vs ar1_btc_price_hash; RMSE secondary; all baselines also reported",
+  "uncertainty": "paired absolute error differences baseline minus hash; calendar-distance Bartlett HAC bandwidth 4, finite-sample n/(n-1), nominal normal 95% CI and two-sided p, Holm across 3 primary outcomes; not source measurement uncertainty",
+  "decision": "exploratory signal only if expanding relative MAE reduction >=5%, lower nominal loss difference CI >0, Holm p<0.05, expanding RMSE not worse, and rolling-52 relative MAE reduction >0; otherwise no robust improvement demonstrated. No actual deployment pass without vintage data.",
+  "stop": "one locked design run; no hyperparameter or lag search; no tuning on holdout; no future external data or causal interpretation",
+  "event_features": "not in primary forecast: retrospective lifecycle ledger lacks consistent real-time availability; retain CP35/36 event joins separately",
+  "license": "Coin Metrics Community Data CC BY-NC 4.0; inherited inputs remain under their original terms"
+}
