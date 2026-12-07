@@ -1,0 +1,39 @@
+{
+  "checkpoint": 38,
+  "parent_commit": "503ca6650fe9bce810e8f0dca41a50ab9d209716",
+  "source_review_date_jst": "2026-12-08",
+  "cutoff": "2026-11-29",
+  "files": [
+    {
+      "file": "sources.csv",
+      "bytes": 3971,
+      "sha256": "ef40211e881c5f17b65332e377cf87d3336b83a2a19604d73c78383d3bbd40a1"
+    },
+    {
+      "file": "milestones.csv",
+      "bytes": 11517,
+      "sha256": "df5ae3f3f04d08b30fa579fba362c21e73d3fe81acf6053f188b5ea842758c64"
+    },
+    {
+      "file": "identification_gates.csv",
+      "bytes": 1696,
+      "sha256": "d6d2a9688a68c5dfd419c86524e3b4ed2413370a61c55fce4557b0f8619f98e0"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 1110,
+      "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+    },
+    {
+      "file": "verify_evidence.py",
+      "bytes": 3720,
+      "sha256": "2e69695c7f6be852a9fd2961a87dacc62414f14edbabffc4078b47af7dae7f8a"
+    },
+    {
+      "file": "README.md",
+      "bytes": 1443,
+      "sha256": "c1cd2432f467febdf5673c463f7c0db25da2ea4219ace38e8d27eb4084c127d0"
+    }
+  ],
+  "scope": "frozen curated facts and arithmetic; no raw-source-byte audit"
+}

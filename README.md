@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## Mining-to-AI facility evidence — checkpoint 38
+
+[日本語報告書](reports/mining_ai_conversion_ja.md) · [Sources and gates](data/collection_38/README.md). 14 primary issuer documents, 48 facts, 14 facility/control-candidate gates; 0 causal-ready units. Actual, planned, gross and critical IT capacity separated. Full original bodies not archived. No global price effect inferred.
+
 ## BTC next-week forecast diagnostic — checkpoint 37
 
 [日本語報告書](reports/btc_forecast_ja.md) · [Design and results](data/collection_37/README.md). 69 common test weeks on a locked expanding-origin design; 0/3 outcomes meet the exploratory signal gate. Revised-source pseudo-out-of-sample only; no real-time forecasting claim. CP36 retained.

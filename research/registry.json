@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 37,
-  "parent_commit": "7131cfb3ae33582100b914e0195ec1c4be830392",
-  "latest_report": "reports/btc_forecast_ja.md",
-  "inventory_sha256": "df230ebded777c9a7105ef6453a8966035800b26a9b2fff380710bec79281666",
-  "inventory_files": 423,
+  "active_checkpoint": 38,
+  "parent_commit": "503ca6650fe9bce810e8f0dca41a50ab9d209716",
+  "latest_report": "reports/mining_ai_conversion_ja.md",
+  "inventory_sha256": "f56da109917d6c2e3d00f567b4343b9d4cf839b8545faea2141ff45db6787701",
+  "inventory_files": 430,
   "checkpoints": [
     {
       "number": 1,
@@ -224,9 +224,15 @@
     },
     {
       "number": 37,
-      "commit": null,
+      "commit": "503ca6650fe9bce810e8f0dca41a50ab9d209716",
       "title": "CP37 locked retrospective next-week BTC forecast comparison",
       "collection": "data/collection_37"
+    },
+    {
+      "number": 38,
+      "commit": null,
+      "title": "CP38 mining-to-AI facility evidence gates",
+      "collection": "data/collection_38"
     }
   ],
   "documented_collection_doc_updates": [
@@ -234,8 +240,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved.",
-  "dataset_register_sha256": "028e1bf17e8ba0e79f685dd95dc69f230da9b3df25104f892350b5fd3b0f02d4",
+  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved. CP38 selected facility-level primary-document evidence separates actual, plans and capacity bases; zero causal-ready units; original source bodies not archived.",
+  "dataset_register_sha256": "82c81e8b7abd02cb8c497c6c5f92ed9ebeff1ad813dc927880675716a7d689bf",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
@@ -253,6 +259,6 @@
       "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
     }
   ],
-  "research_version": "1.2-btc-forecast-exploratory",
-  "phase_status": "cp37_pseudo_oos_completed_real_time_availability_unverified"
+  "research_version": "1.3-mining-ai-facility-evidence",
+  "phase_status": "cp38_facility_evidence_collected_causal_gate_unmet"
 }

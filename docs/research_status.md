@@ -1,3 +1,9 @@
+# Research status — CP38 mining-to-AI facility evidence
+
+[Report](../reports/mining_ai_conversion_ja.md) / [collection](../data/collection_38/README.md). 14 official documents, 48 records, 14 facility gates, 0 causal-ready. Document index vs opened text distinguished, source bodies not archived. CP37 found no robust incremental predictive value. CP38 provides evidence of actual conversion stages but no matched regional outcome/control or actual power meter panel. Future acquisition: matched region-specific GPU offers/transactions, facility conversion capacity and operating dates, metered power and admissible controls. No causal claim or automatic main merge.
+
+---
+
 # Research status — CP37 retrospective BTC forecast
 
 [Report](../reports/btc_forecast_ja.md) / [collection](../data/collection_37/README.md). 121 common eligible weeks, 69 test weeks, 0/3 pass locked exploratory criteria. No live forecasting certification; no causal mining-to-AI conversion inference. Next: facility-level conversion evidence and actual timing/capacity, not additional adaptive forecast lag search.

@@ -56,3 +56,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP37 retrospective forecast comparison
 
 [Report](../reports/btc_forecast_ja.md). The CP37 design was committed before calculation. Same past-only training and forecast weeks; 52-eligible-week rolling sensitivity. Node.js 22+ required for CP37 `verify --numerical` and `reproduce`; `node data/collection_37/forecast.mjs --check` runs the standalone check. CP37 is a frozen-vintage pseudo-out-of-sample diagnostic, not a point-in-time backtest. CP35/36 are unchanged.
+
+## CP38 facility evidence gate
+
+[Report](../reports/mining_ai_conversion_ja.md) and [evidence collection](../data/collection_38/README.md). Selected primary disclosures separate cessation, construction, contracted and delivered/billable capacity. `python data/collection_38/verify_evidence.py` validates curated files, source mapping and arithmetic, not full original-source bytes. CP38 is included in the control plane; no causal-ready control/outcome panel.

@@ -1,0 +1,32 @@
+{
+  "checkpoint": 38,
+  "source_documents": 14,
+  "issuers": [
+    "Core Scientific",
+    "IREN",
+    "Keel Infrastructure",
+    "Riot Platforms",
+    "TeraWulf"
+  ],
+  "records": 48,
+  "facility_gates": 14,
+  "status_counts": {
+    "observed_snapshot": 25,
+    "reported_milestone": 14,
+    "plan_or_commitment": 9
+  },
+  "identification_ready_sites": 0,
+  "descriptive_differences": {
+    "lake_mariner_legacy_mining_mw": -100,
+    "lake_mariner_hpc_critical_it_mw": 84,
+    "denton_billing_mw": 128,
+    "marble_billing_mw": 28,
+    "moses_lake_cessation_to_construction_days_low": 126,
+    "moses_lake_cessation_to_construction_days_high": 155,
+    "rockdale_amd_initial_it_mw": 25,
+    "rockdale_deployed_hash_eh_s": -0.6,
+    "corsicana_deployed_hash_eh_s": 0.9,
+    "kentucky_deployed_hash_eh_s": 8.1
+  },
+  "limits": "Issuer-disclosed capacities and stages; selected case series not census, not actual meter data or market supply totals. No valid controls or matched regional GPU transaction prices. Source locators and factual paraphrases only; full source bodies not archived. No causal estimate."
+}
