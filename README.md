@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 29
+## Latest research checkpoint — 30
+
+[GPU価格・数量・貸出状態（日本語）](reports/gpu_market_quantity_ja.md) · [Data and methods](data/collection_30/README.md) · [Research status](docs/research_status.md)
+
+CP30 acquires public marketplace aggregate counts for five GPU models and matched H100/A100 offer-price strata, analyzes observed quantity/price co-movement and registered model-release associations, and explicitly handles data gaps and source-instance regimes. Observed rental state is not processor utilization; price proxy is not a paid contract rate. No causal estimate.
+
+## Previous research checkpoint — 29
 
 [固定モデル版・実効料金・課金範囲（日本語）](reports/comparability_ja.md) · [Data and methods](data/collection_29/README.md) · [Research status](docs/research_status.md)
 

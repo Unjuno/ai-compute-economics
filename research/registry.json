@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 29,
-  "parent_commit": "00bdfa46af5735ef1aaa2b05f40a367d5d65a032",
-  "latest_report": "reports/comparability_ja.md",
-  "inventory_sha256": "f270ed2fe175c184ac1b79c5d7c24e09a34fd6f20d26fcad04f8519ed7125782",
-  "inventory_files": 306,
+  "active_checkpoint": 30,
+  "parent_commit": "f00173f2897086571f3aaa77a0a213998b41e953",
+  "latest_report": "reports/gpu_market_quantity_ja.md",
+  "inventory_sha256": "77cb89ca42c2686df6f5abcc77c5c87f91b0823a58144ce4f73d97eb80e13502",
+  "inventory_files": 325,
   "checkpoints": [
     {
       "number": 1,
@@ -176,9 +176,15 @@
     },
     {
       "number": 29,
-      "commit": null,
+      "commit": "f00173f2897086571f3aaa77a0a213998b41e953",
       "title": "CP29 adjacent boundaries and official rate/scope comparability",
       "collection": "data/collection_29"
+    },
+    {
+      "number": 30,
+      "commit": null,
+      "title": "CP30 GPU marketplace counts, offer-price and rental-state diagnostics",
+      "collection": "data/collection_30"
     }
   ],
   "documented_collection_doc_updates": [
@@ -186,8 +192,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP29 extends weekly source context and scope diagnostics; 307 without context. A strict fixed-revision sample only one case; no open/closed inference. Metadata missing for many key dates. Actual historical tariffs and causal identification unresolved. CP26 other cadences retained.",
-  "dataset_register_sha256": "8960de7838c6e8bbaee16be111ac33bf558399ba498785697b93ec7bdf3f7d91",
+  "limits": "CP30 adds source-specific GPU marketplace observed-stock/rental-state and offer-price aggregates, not global capacity, compute utilization, contract demand or payment rates. Source-instance equivalence and causal effects unestablished. CP29 price evidence and CP26 other-cadence results retained.",
+  "dataset_register_sha256": "2eb773429dadab7c1318fb10dc95b252ab00e9f7a6fd6718363e9f7521a4ad7d",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
