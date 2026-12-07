@@ -165,6 +165,7 @@ def numerical(root,cache_root=None):
     c26=["data/collection_26/verify_cadence_integration.py"]
     c27=["data/collection_27/verify_repricing.py"]
     c28=["data/collection_28/verify_record_timing.py"]
+    c29=["data/collection_29/verify_comparability.py"]
     if cache_root is not None:
         c=Path(cache_root).resolve()
         a += ["--weekly-cache",str(c/"weekly_cache"),"--quality-zip",str(c/"quality_final_probe_20261206/price-of-intelligence-v1.0.2.zip")]
@@ -173,9 +174,10 @@ def numerical(root,cache_root=None):
         c26 += ["--cache-root",str(c)]
         c27 += ["--cache-root",str(c)]
         c28 += ["--cache-root",str(c)]
+        c29 += ["--cache-root",str(c)]
     with tempfile.TemporaryDirectory(prefix="ace-frozen-verify-") as tmp:
         d=Path(tmp);materialize(root,d,r,inv)
-        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28)
+        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28);run_python(d,c29)
 
 def reproduce(root=ROOT):
     root=Path(root).resolve()
@@ -190,6 +192,7 @@ def reproduce(root=ROOT):
         ("data/collection_27/analyze_provider_sensitivity.py","data/collection_27/provider_sensitivity_manifest.json"),
         ("data/collection_28/reconcile_archived_prices.py","data/collection_28/archive_audit.json"),
         ("data/collection_28/analyze_record_timing.py","data/collection_28/timing_analysis_manifest.json"),
+        ("data/collection_29/analyze_comparability.py","data/collection_29/analysis_manifest.json"),
     ]
     checked=0
     with tempfile.TemporaryDirectory(prefix="ace-frozen-rebuild-") as temp:
@@ -208,7 +211,7 @@ def reproduce(root=ROOT):
                 checked+=1
     # Never write to original collection paths.
     verify(root)
-    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity and CP28 archived-price reconciliation/timing sensitivity; external source caches/source audits not rebuilt"}
+    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, and CP29 comparability diagnostics; external source caches/source audits not rebuilt"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

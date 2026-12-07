@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 28
+## Latest research checkpoint — 29
+
+[固定モデル版・実効料金・課金範囲（日本語）](reports/comparability_ja.md) · [Data and methods](data/collection_29/README.md) · [Research status](docs/research_status.md)
+
+CP29 adds first-parent adjacent boundary searches, official case grading and explicit billing/modality scope diagnostics. 405/712 repricing records have context; 307 remain. Only one case meets strict fixed-revision/date/rate evidence, so no open/closed inference from that sample. Previous cadence panels retained.
+
+## Previous research checkpoint — 28
 
 [料金実効日と記録時点（日本語）](reports/record_timing_ja.md) · [Data and methods](data/collection_28/README.md) · [Research status](docs/research_status.md)
 

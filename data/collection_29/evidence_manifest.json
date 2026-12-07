@@ -1,0 +1,82 @@
+{
+  "boundary_expansion_rows": 31,
+  "boundary_distinct_context_keys": 31,
+  "exact_boundary_pairs": 27,
+  "official_source_pages": 23,
+  "official_and_secondary_spans": 21,
+  "official_context_cases": 17,
+  "case_key_links": 29,
+  "strict_fixed_revision_cases": 1,
+  "named_standard_rate_cases_including_A": 3,
+  "named_standard_rate_provider_days": 2,
+  "new_context_rows": 46,
+  "context_rows": 405,
+  "remaining_rows": 307,
+  "gross_abs_context_share": 0.9773848676056743,
+  "additional_fix_keys": 3,
+  "scope_flag_observations": 2070,
+  "scope_metadata_counts": {
+    "output_modality_unknown": 153903,
+    "positive_key_dates": 167717,
+    "output_modality_list_present": 13814
+  },
+  "scope_class_counts": {
+    "character": 1337,
+    "nontext": 202,
+    "realtime": 533
+  },
+  "input_hashes": {
+    "data/collection_28/extended_repricing_ledger.csv.gz": "9b5d036625061b650a78ddfabe8833ffc98c23a7e2458c537e16985921384b9f",
+    "data/collection_29/first_parent_boundaries.csv": "a2de1c76f51ad1785ef7bdf7c2e4d0d24f5aea322ac0f79af3344e9c4e1b5173",
+    "data/collection_29/boundary_manifest.json": "833809668fd602948f578ffeb1a46299dbcaf227ef16dd8d38ea050b0f3a2c2a",
+    "data/collection_29/official_source_receipts.json": "0f781da5e54e07977c05b2093e9ece1b3fdfa570726af8abdadf80c0fc3aa80d",
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d"
+  },
+  "outputs": [
+    {
+      "file": "boundary_expanded_matches.csv",
+      "rows": 31,
+      "bytes": 8735,
+      "sha256": "9148fe318e3d6e1ee63ae5b5bde5f8b30ed1506524f31dce0ed858205dc5e413"
+    },
+    {
+      "file": "official_source_spans.csv",
+      "rows": 21,
+      "bytes": 4899,
+      "sha256": "3e15ac4faba7e234ade0dea438e5fd6cf4858108064432cfe22dc37043a5cd8c"
+    },
+    {
+      "file": "official_tariff_cases.csv",
+      "rows": 17,
+      "bytes": 4683,
+      "sha256": "1a2e1d84c957bd2502448df131679aec0df5cd58ead57f4f88c00dbb484d4aef"
+    },
+    {
+      "file": "official_case_key_links.csv",
+      "rows": 29,
+      "bytes": 4564,
+      "sha256": "1eed2f26bf78950921c005eb1a4bfb48f98e8af3cd62a9c451d9442e521964d4"
+    },
+    {
+      "file": "comparability_flags.csv.gz",
+      "rows": 2070,
+      "bytes": 14578,
+      "sha256": "d8b88be55b000015752689b17706a57b9cbc8c02b4e4f17f31365ac663ff2fa6"
+    },
+    {
+      "file": "repricing_evidence_29.csv.gz",
+      "rows": 712,
+      "bytes": 23968,
+      "sha256": "57ec3c4c550bd1f0bb95ef1a82f2c1ee8c3778f714632cdb41f1592aebfb5cd3"
+    },
+    {
+      "file": "remaining_priority.csv",
+      "rows": 89,
+      "bytes": 3362,
+      "sha256": "5cc5681558c4abeed1fbf759a657bc6593ca3e2e2dcdf4feb69e07664d80ecde"
+    }
+  ],
+  "limits": "Source contexts are not validated market rate changes. Source spans factual manual review; cohere launch and Groq/Gemini pricing pages indexed web evidence but captured visible HTML incomplete. Raw flags are catalogue metadata not independent capability or billing audit; absent lists unknown. Fixed revision A only o3; B named tiers not immutable revision; C old secondary/alias or date-by; D excluded. No inferential open-vs-closed sample. Boundary may not be first/last transition. 3 new fix masks only exploratory, preserve original prices."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "Local independent CP29 original-source, boundary and calculation verification",
+  "checks": {
+    "boundary_searches": 20,
+    "boundary_raw_files": 88,
+    "adjacent_exact_weekly_pairs": 16,
+    "reused_boundary_contexts": 31,
+    "reused_exact_pairs": 27,
+    "official_page_receipts": 23,
+    "source_spans": 21,
+    "inherited_rows": 712,
+    "official_case_links": 29,
+    "scope_flags": 2070,
+    "positive_key_dates_screened": 167717,
+    "context_rows": 405,
+    "remaining_rows": 307,
+    "weekly_links": 130,
+    "lag_fits_qr_hac4_8": 18,
+    "dated_rate_cases": 5,
+    "dated_context_windows": 16,
+    "historical_collection_blobs": 275,
+    "isolated_rebuilt_output_files": 39,
+    "unit_tests": 31
+  },
+  "limits": "Source span hashes do not validate every historical price or identity assertion. Some captured page bodies lack indexed relevant content. One strict fixed-revision case only. No causal or CI execution claim."
+}
