@@ -1,0 +1,23 @@
+{
+  "checkpoint": 37,
+  "design_commit": "7131cfb3ae33582100b914e0195ec1c4be830392",
+  "source_commit": "4f5519e399922a30f4af2d3cd62aadcf204319f3",
+  "input": {
+    "path": "data/collection_36/weekly_changes.csv",
+    "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0",
+    "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856"
+  },
+  "outputs": [
+    {
+      "file": "predictions.csv",
+      "bytes": 80708,
+      "sha256": "d013b2fa2cf4a15ba01667cd326500740ef2259848ddb2e7491b5dcdfebda8ea"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 29053,
+      "sha256": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4"
+    }
+  ],
+  "verification": "runtime independent fits and HAC checks; exact dates and labels; numerical regeneration tolerance 1e-7 in --check"
+}

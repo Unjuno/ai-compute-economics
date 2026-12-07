@@ -52,3 +52,7 @@ CP33 and CP34 are immutable intermediate collection commits; CP35 promotes their
 ## CP36 extension
 
 The user-requested BTC hashrate extension adds a separately documented design, source receipts and reproducible analysis. It preserves CP35 data and conclusions as a historical snapshot. Hashrate is a Bitcoin network estimate, not a GPU capacity or electricity-use measurement; aligned calendar associations do not identify causal effects. Reproduction reads frozen BTC observations and does not refresh them from the network.
+
+## CP37 retrospective forecast comparison
+
+[Report](../reports/btc_forecast_ja.md). The CP37 design was committed before calculation. Same past-only training and forecast weeks; 52-eligible-week rolling sensitivity. Node.js 22+ required for CP37 `verify --numerical` and `reproduce`; `node data/collection_37/forecast.mjs --check` runs the standalone check. CP37 is a frozen-vintage pseudo-out-of-sample diagnostic, not a point-in-time backtest. CP35/36 are unchanged.

@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## BTC next-week forecast diagnostic — checkpoint 37
+
+[日本語報告書](reports/btc_forecast_ja.md) · [Design and results](data/collection_37/README.md). 69 common test weeks on a locked expanding-origin design; 0/3 outcomes meet the exploratory signal gate. Revised-source pseudo-out-of-sample only; no real-time forecasting claim. CP36 retained.
+
 ## BTC hashrate extension — checkpoint 36
 
 [BTCハッシュレートとAI価格の追加分析（日本語）](reports/btc_hashrate_ja.md) · [Data and methods](data/collection_36/README.md) · [Primary and sensitivity estimates](data/collection_36/regressions.csv) · [BTC event context](data/collection_36/btc_event_cohorts.csv)

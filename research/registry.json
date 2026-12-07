@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 36,
-  "parent_commit": "48b6ca6487e5eb01c8e23dc0e67cba9df78c01d8",
-  "latest_report": "reports/btc_hashrate_ja.md",
-  "inventory_sha256": "b110001d2fd9b9845c72bff3ef2d32cb833d5e49a835da7561e83be163bf0684",
-  "inventory_files": 417,
+  "active_checkpoint": 37,
+  "parent_commit": "7131cfb3ae33582100b914e0195ec1c4be830392",
+  "latest_report": "reports/btc_forecast_ja.md",
+  "inventory_sha256": "df230ebded777c9a7105ef6453a8966035800b26a9b2fff380710bec79281666",
+  "inventory_files": 423,
   "checkpoints": [
     {
       "number": 1,
@@ -218,9 +218,15 @@
     },
     {
       "number": 36,
-      "commit": null,
+      "commit": "4f5519e399922a30f4af2d3cd62aadcf204319f3",
       "title": "CP36 BTC hashrate and AI compute price context",
       "collection": "data/collection_36"
+    },
+    {
+      "number": 37,
+      "commit": null,
+      "title": "CP37 locked retrospective next-week BTC forecast comparison",
+      "collection": "data/collection_37"
     }
   ],
   "documented_collection_doc_updates": [
@@ -228,8 +234,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit.",
-  "dataset_register_sha256": "99710236adbe385be8a29b9d2b0cd0bece98413a13ac876fad7e049db561c307",
+  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved.",
+  "dataset_register_sha256": "028e1bf17e8ba0e79f685dd95dc69f230da9b3df25104f892350b5fd3b0f02d4",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
@@ -247,6 +253,6 @@
       "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
     }
   ],
-  "research_version": "1.1-btc-context-exploratory",
-  "phase_status": "btc_extension_completed_with_unresolved_identification_gates"
+  "research_version": "1.2-btc-forecast-exploratory",
+  "phase_status": "cp37_pseudo_oos_completed_real_time_availability_unverified"
 }

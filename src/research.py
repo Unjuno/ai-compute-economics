@@ -145,6 +145,10 @@ def run_python(root,args):
     env=dict(os.environ,OPENBLAS_NUM_THREADS="1",PYTHONHASHSEED="0")
     subprocess.run([sys.executable,*args],cwd=root,env=env,check=True)
 
+def verify_cp37(root):
+    """Recompute CP37 predictions and independent checks from frozen inputs (Node 22+)."""
+    subprocess.run(["node", "data/collection_37/forecast.mjs", "--check"], cwd=root, check=True)
+
 def materialize(root, destination, registry, inventory):
     """Copy frozen inputs, then stage historical path aliases in an isolated tree."""
     for x in inventory:
@@ -188,7 +192,7 @@ def numerical(root,cache_root=None):
         c33 += ["--cache-root",str(c)]
     with tempfile.TemporaryDirectory(prefix="ace-frozen-verify-") as tmp:
         d=Path(tmp);materialize(root,d,r,inv)
-        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28);run_python(d,c29);run_python(d,c30);run_python(d,c31);run_python(d,c32);run_python(d,c33);run_python(d,c34);run_python(d,c35);run_python(d,c36)
+        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28);run_python(d,c29);run_python(d,c30);run_python(d,c31);run_python(d,c32);run_python(d,c33);run_python(d,c34);run_python(d,c35);run_python(d,c36);verify_cp37(d)
 
 def reproduce(root=ROOT):
     root=Path(root).resolve()
@@ -228,9 +232,11 @@ def reproduce(root=ROOT):
                 p=Path(manifest).parent/safe_path(x["file"])
                 if sha((d/p).read_bytes())!=x["sha256"]:raise ValueError(f"rebuild mismatch: {p}")
                 checked+=1
+        verify_cp37(d)
+        checked += 2
     # Never write to original collection paths.
     verify(root)
-    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, and CP36 BTC hashrate extension; external source acquisition not rebuilt"}
+    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, CP36 BTC hashrate extension, and CP37 retrospective prediction comparison (numerical tolerance); external source acquisition not rebuilt"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
