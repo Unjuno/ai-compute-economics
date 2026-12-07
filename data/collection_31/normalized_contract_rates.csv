@@ -1,0 +1,25 @@
+record_id,provider,gpu,agreement_date,evidence_class,service_status,method,value_basis_months,nominal_gpu_capacity_hours_730,implied_usd_per_capacity_hour_730,rate_low_usd_gpu_hour,rate_high_usd_gpu_hour,exact_calendar_term_rate_if_start_day_known,contract_total_crosscheck_error_pct,actual_invoice_rate_verified,included_in_contract_index
+br_b300,Boost Run,B300,2026-03-15,A_disclosed_single_contract_rate,scheduled_start_not_payment_verified,disclosed_unit_rate_with_total_crosscheck,36,33638400,3.4499857306,3.45,3.45,3.4468379334,-0.000413606,False,False
+br_h200,Boost Run,H200,2026-03-16,A_disclosed_single_contract_rate,scheduled_start_not_payment_verified,disclosed_unit_rate_with_total_crosscheck,12,2242560,1.6499001142,1.65,1.65,1.6499001142,-0.0060536876,False,False
+br_b300_managed,Boost Run,B300,2025-11-06,B_implied_capacity_fee,delivery_acceptance_expected,nominal_total_per_reserved_capacity_hour,24,20183040,3.1500210077,3.1500210077,3.1500210077,,,False,False
+wf_h200_16,WhiteFiber,H200,2024-11-06,B_implied_capacity_fee,concluded_2025-05,nominal_total_per_reserved_capacity_hour,6,70080,2.2831050228,2.2831050228,2.2831050228,2.3020257827,,False,False
+wf_h200_64,WhiteFiber,H200,2024-11-14,C_annualized_capacity_fee,concluded_2024-12,annualized_revenue_per_capacity_hour,12,560640,2.1404109589,2.1404109589,2.1404109589,,,False,False
+wf_dna_576,WhiteFiber,H200,2024-12-30,B_implied_capacity_fee,terminated_2025-11,nominal_total_per_reserved_capacity_hour,25,10512000,1.9216133942,1.9216133942,1.9216133942,,,False,False
+wf_h200_32,WhiteFiber,H200,2025-01-06,B_implied_capacity_fee,early_termination_2025-04,nominal_total_per_reserved_capacity_hour,6,140160,2.1404109589,2.1404109589,2.1404109589,2.1581491713,,False,False
+wf_h200_24,WhiteFiber,H200,2025-01,B_implied_capacity_fee,ceased_2025-03,nominal_total_per_reserved_capacity_hour,12,210240,2.1404109589,2.1404109589,2.1404109589,2.1404109589,,False,False
+wf_h200_40,WhiteFiber,H200,2025-01-30,B_implied_capacity_fee,amended_2025-10_terminated_2026-01,nominal_total_per_reserved_capacity_hour,12,350400,2.1404109589,2.1404109589,2.1404109589,2.1404109589,,False,False
+wf_b200_464,WhiteFiber,B200,2025-01,C_annualized_capacity_fee,deployed_2025-08,annualized_revenue_per_capacity_hour,12,4064640,3.6903637222,3.6903637222,3.6903637222,,,False,False
+wf_b300_128,WhiteFiber,B300,2026-07,B_implied_capacity_fee,targeted_start_2026q4,nominal_total_per_reserved_capacity_hour,36,3363840,4.7564687976,4.7564687976,4.7564687976,,,False,False
+wf_hyperbolic,WhiteFiber,H200,2026-05,B_implied_capacity_fee,revenue_start_month_conflict,nominal_total_per_reserved_capacity_hour,24,8970240,1.8951555365,1.8951555365,1.8951555365,,,False,False
+hive_h200_fixed,HIVE,H200,2026-04-30,D_portfolio_rate_range,six_contracts_6_to_12_months,reported_context_rate,,,,1.45,1.85,,,False,False
+hive_h200_od,HIVE,H200,2026-04-30,E_reported_ondemand,reported_renting,reported_context_rate,,,,3.99,3.99,,,False,False
+hive_b200,HIVE,B200,,F_rate_missing_count_date,reported_signed,reported_context_rate,,,,2.9,2.9,,,False,False
+ex_fluxion,Exascale,B300,2026-10-12,B_implied_capacity_fee,future_start_after_cutoff,nominal_total_per_reserved_capacity_hour,36,2522880,5.1528411974,5.1528411974,5.1528411974,5.1481396999,,False,False
+ex_sunon,Sunon,B300,2026-11-10,G_utilization_contingent,future_start_after_cutoff,full_utilization_monthly_cap_per_capacity_hour,1,70080,4.5581335616,4.5581335616,4.5581335616,,,False,False
+wf_h100_servers,WhiteFiber,H100,2026-03,X_missing_gpu_denominator,deployed_2026q2,not_identified,,,,,,,,False,False
+wf_h200_servers,WhiteFiber,H200,2026-02,X_missing_gpu_denominator,deployed_2026-03,not_identified,,,,,,,,False,False
+soluna_hpe,HPE,H100,2024-06,X_missing_gpu_denominator,terminated_for_cause_2025-03-26,not_identified,,,,,,,,False,False
+chronoscale,ChronoScale,H100,2026-03-01,X_missing_price,fixed_rate_billed_monthly,not_identified,,,,,,,,False,False
+nidar_h100,Nidar,H100,2025-04_to_09,H_government_projection_context,management_projection_exhibit,reported_context_rate,,,,1.6,1.6,,,False,False
+nidar_b200,Nidar,B200,2025-04_to_09,H_government_projection_context,management_projection_exhibit,reported_context_rate,,,,3.3,3.3,,,False,False
+nidar_h200,Nidar,H200,2025-04_to_09,I_private_projection_context,management_projection_exhibit,reported_context_rate,,,,2.2,2.2,,,False,False

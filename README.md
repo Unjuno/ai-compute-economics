@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 30
+## Latest research checkpoint — 31
+
+[GPU契約価格の一次資料監査（日本語）](reports/gpu_contract_price_ja.md) · [Data and methods](data/collection_31/README.md) · [Research status](docs/research_status.md)
+
+CP31 records 24 GPU contract and rate disclosure contexts from eleven SEC filing pages. Direct unit rates, implied capacity-hour fees, annualized run rates, contingent fees, projection contexts and unknowns are distinct. No actual paid-price index or causal estimate.
+
+## Previous research checkpoint — 30
 
 [GPU価格・数量・貸出状態（日本語）](reports/gpu_market_quantity_ja.md) · [Data and methods](data/collection_30/README.md) · [Research status](docs/research_status.md)
 

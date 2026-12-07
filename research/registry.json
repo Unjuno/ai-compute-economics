@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 30,
-  "parent_commit": "f00173f2897086571f3aaa77a0a213998b41e953",
-  "latest_report": "reports/gpu_market_quantity_ja.md",
-  "inventory_sha256": "77cb89ca42c2686df6f5abcc77c5c87f91b0823a58144ce4f73d97eb80e13502",
-  "inventory_files": 325,
+  "active_checkpoint": 31,
+  "parent_commit": "101cbaf8eed1fe344203c2727b6bd02c05bbefea",
+  "latest_report": "reports/gpu_contract_price_ja.md",
+  "inventory_sha256": "21f74576cce8c9044e11d9e2c13d751eb7480f49a00fc8acc26316d7cfb816db",
+  "inventory_files": 337,
   "checkpoints": [
     {
       "number": 1,
@@ -182,9 +182,15 @@
     },
     {
       "number": 30,
-      "commit": null,
+      "commit": "101cbaf8eed1fe344203c2727b6bd02c05bbefea",
       "title": "CP30 GPU marketplace counts, offer-price and rental-state diagnostics",
       "collection": "data/collection_30"
+    },
+    {
+      "number": 31,
+      "commit": null,
+      "title": "CP31 SEC disclosed GPU contract-rate evidence",
+      "collection": "data/collection_31"
     }
   ],
   "documented_collection_doc_updates": [
@@ -192,8 +198,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP30 adds source-specific GPU marketplace observed-stock/rental-state and offer-price aggregates, not global capacity, compute utilization, contract demand or payment rates. Source-instance equivalence and causal effects unestablished. CP29 price evidence and CP26 other-cadence results retained.",
-  "dataset_register_sha256": "2eb773429dadab7c1318fb10dc95b252ab00e9f7a6fd6718363e9f7521a4ad7d",
+  "limits": "CP31 public contract-rate contexts are purposive, not actual paid-price series or representative index. CP30 quantity proxies, CP29 token audit and other frozen results retained. Causal effects unidentified.",
+  "dataset_register_sha256": "7f90780be9327bb723520a9e4d0b8195f107eeee928887db1b9aeb143b9d9f60",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",

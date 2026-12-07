@@ -1,0 +1,123 @@
+[
+  {
+    "source_id": "boostrun",
+    "url": "https://www.sec.gov/Archives/edgar/data/2090646/000149315226023208/ex99-1.htm",
+    "retrieved_utc": "2026-12-07T01:41:11.337289+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "d0083fa032c338b119093434f30968478f4f53a0501336c69387141b4a9eafbd",
+    "text_sha256": "579243f23fde5e831bcb78749fe6ec0c2dc1274b9f0666435258e64ab13b602e",
+    "bytes": 791857,
+    "error": ""
+  },
+  {
+    "source_id": "whitefiber_2025q3",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390025109964/ea0263547-10q_whitefiber.htm",
+    "retrieved_utc": "2026-12-07T01:41:12.889689+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "e40c87dd9252b817a64dc71faf6165669180c477496fa2d885a44343a398da8e",
+    "text_sha256": "6231129fcefcf19df2a2ebc508a32e4a9ffed0777e443fc4a794d7652c7c01a4",
+    "bytes": 1147573,
+    "error": ""
+  },
+  {
+    "source_id": "whitefiber_2026q2",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026088026/ea0300877-10q_whitefiber.htm",
+    "retrieved_utc": "2026-12-07T01:41:14.491003+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "44fd17de07523ae353245ebb72b1a7a527b73ab1a42fb14e63bd56797d98e2c3",
+    "text_sha256": "dabb7d59edfb38acbc4506202f9b9ef632f67752da803ae6873306dca57dbda9",
+    "bytes": 1541760,
+    "error": ""
+  },
+  {
+    "source_id": "whitefiber_2026q3",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "retrieved_utc": "2026-12-07T01:41:16.054001+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "edf1180aa3b55625ecc799d8f80e1340669c8b75ee2137ab89ce90dd520e3fa3",
+    "text_sha256": "649dcd4710bd708cfb23e40c8ca5c2b332a95d77afd97395ca147b80d0cfec8a",
+    "bytes": 1597379,
+    "error": ""
+  },
+  {
+    "source_id": "whitefiber_2025annual",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026034341/ea0278305-10k_white.htm",
+    "retrieved_utc": "2026-12-07T01:41:17.752676+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "72bc72034bff04e021644ee37edb68eabc14487354b430a5e81d35e3de709221",
+    "text_sha256": "245e090c313723244d6eb06979d9ee719c390f85e92f6158bd614c2c1063110f",
+    "bytes": 1881643,
+    "error": ""
+  },
+  {
+    "source_id": "hive",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326002973/form10k.htm",
+    "retrieved_utc": "2026-12-07T01:41:19.544249+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "db4796fbaf29c14d640d4c9ced7ceb247aced9f4781543c50ddc1b809974b795",
+    "text_sha256": "41d365d12382fc18dce357cc2e06943392944468adde8ac09c554c77234364f1",
+    "bytes": 3250394,
+    "error": ""
+  },
+  {
+    "source_id": "exascale",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012527/exascalelabs_424b3.htm",
+    "retrieved_utc": "2026-12-07T01:41:21.240691+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "724b62a3c5fcacc6b617d1d4f132853c1b997640815b3c907b324118959939ff",
+    "text_sha256": "eb136759951833cfe62b5775ee449408f8bbeba4fc84c0004fcffa7731f09611",
+    "bytes": 713718,
+    "error": ""
+  },
+  {
+    "source_id": "soluna",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000162828026056702/slnh-20260630.htm",
+    "retrieved_utc": "2026-12-07T01:41:22.752264+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "91b28fa5973b2f007bf37e689e3e6e4e0564e96625d7ba35ca341fc3a2ced355",
+    "text_sha256": "fec121c887ad35b8de8db83d1e7b5897b60d715068708cdc4280b82761720a43",
+    "bytes": 3037696,
+    "error": ""
+  },
+  {
+    "source_id": "chronoscale",
+    "url": "https://www.sec.gov/Archives/edgar/data/1549084/000162828026058018/chrn-20260531.htm",
+    "retrieved_utc": "2026-12-07T01:41:24.511799+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "45af642064ded4d0dd56394dfac52c290506907ceef2cc94c31424501bb5ed56",
+    "text_sha256": "59e107f2b69de6b41393e70289432d9823fd6ab48a5250c0b8d58f680817308c",
+    "bytes": 1493477,
+    "error": ""
+  },
+  {
+    "source_id": "coreweave",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000119312525044231/d899798ds1.htm",
+    "retrieved_utc": "2026-12-07T01:41:25.964158+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "54e919cc7004c53f56b391454ffe238f2b34b2f1079e2bfb776f37a3649216bd",
+    "text_sha256": "b9b3a647fc56aa7b27eb49bf4e6f40f0b094b6260816c4e2b533de8486dd6cb1",
+    "bytes": 3042798,
+    "error": ""
+  },
+  {
+    "source_id": "nidar_projection",
+    "url": "https://www.sec.gov/Archives/edgar/data/1848437/000110465925101592/tm2529297d1_ex99-1.htm",
+    "retrieved_utc": "2026-12-07T01:41:27.730694+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "6993c2556254bbb3020d1a9035f964db8083d44c8b0436e0b6eb1c392975ff61",
+    "text_sha256": "a5a150f731fae6ccaf25262a026647df28a8fba04990b04487ed5e2288ebd30e",
+    "bytes": 126010,
+    "error": ""
+  }
+]

@@ -1,0 +1,31 @@
+record_id,gpu,anchor_date,anchor_basis,billing_type,reservation_months,source_date,source_support_end,age_days,provider_count,offer_price_usd_gpu_hour,contract_rate_low,contract_rate_high,contract_minus_offer_low_pct,contract_minus_offer_high_pct,status
+br_b300,B300,2026-03-15,signed,ON_DEMAND,,2026-03-09,2026-03-09,6,4,6.495,3.45,3.45,-46.8822170901,-46.8822170901,context_only
+br_b300,B300,2026-03-15,signed,RESERVATION,36,,,,,,3.45,3.45,,,no_prior_observation
+br_h200,H200,2026-03-16,signed,ON_DEMAND,,2026-03-09,2026-03-09,7,22,3.5,1.65,1.65,-52.8571428571,-52.8571428571,context_only
+br_h200,H200,2026-03-16,signed,RESERVATION,12,2026-03-09,2026-03-09,7,5,3.19,1.65,1.65,-48.275862069,-48.275862069,context_only
+br_b300_managed,B300,2025-11-06,signed,ON_DEMAND,,,,,,,3.1500210077,3.1500210077,,,no_prior_observation
+br_b300_managed,B300,2025-11-06,signed,RESERVATION,24,,,,,,3.1500210077,3.1500210077,,,no_prior_observation
+wf_h200_16,H200,2024-11-06,signed,ON_DEMAND,,,,,,,2.2831050228,2.2831050228,,,no_prior_observation
+wf_h200_16,H200,2024-11-06,signed,RESERVATION,6,,,,,,2.2831050228,2.2831050228,,,no_prior_observation
+wf_h200_64,H200,2024-11-14,signed,ON_DEMAND,,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_h200_64,H200,2024-11-14,signed,RESERVATION,1,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_dna_576,H200,2024-12-30,signed,ON_DEMAND,,,,,,,1.9216133942,1.9216133942,,,no_prior_observation
+wf_dna_576,H200,2024-12-30,signed,RESERVATION,25,,,,,,1.9216133942,1.9216133942,,,no_prior_observation
+wf_h200_32,H200,2025-01-06,signed,ON_DEMAND,,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_h200_32,H200,2025-01-06,signed,RESERVATION,6,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_h200_24,H200,2025-01-01,earliest possible signing day,ON_DEMAND,,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_h200_24,H200,2025-01-01,earliest possible signing day,RESERVATION,12,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_h200_40,H200,2025-01-30,signed,ON_DEMAND,,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_h200_40,H200,2025-01-30,signed,RESERVATION,12,,,,,,2.1404109589,2.1404109589,,,no_prior_observation
+wf_b200_464,B200,2025-01-01,earliest possible signing day,ON_DEMAND,,,,,,,3.6903637222,3.6903637222,,,no_prior_observation
+wf_b200_464,B200,2025-01-01,earliest possible signing day,RESERVATION,18,,,,,,3.6903637222,3.6903637222,,,no_prior_observation
+wf_b300_128,B300,2026-07-01,earliest possible signing day,ON_DEMAND,,2026-06-29,2026-06-29,2,6,7.675,4.7564687976,4.7564687976,-38.0264651779,-38.0264651779,context_only
+wf_b300_128,B300,2026-07-01,earliest possible signing day,RESERVATION,36,2026-06-29,2026-06-29,2,1,4.25,4.7564687976,4.7564687976,,,thin_fewer_than_3_providers
+wf_hyperbolic,H200,2026-05-01,earliest possible signing day,ON_DEMAND,,2026-04-27,2026-04-27,4,25,3.49,1.8951555365,1.8951555365,-45.6975490974,-45.6975490974,context_only
+wf_hyperbolic,H200,2026-05-01,earliest possible signing day,RESERVATION,24,2026-04-27,2026-04-27,4,2,2.37,1.8951555365,1.8951555365,,,thin_fewer_than_3_providers
+hive_h200_fixed,H200,2026-04-30,portfolio_observed_asof,ON_DEMAND,,2026-04-27,2026-04-27,3,25,3.49,1.45,1.85,-58.452722063,-46.9914040115,context_only
+hive_h200_od,H200,2026-04-30,portfolio_observed_asof,ON_DEMAND,,2026-04-27,2026-04-27,3,25,3.49,3.99,3.99,14.3266475645,14.3266475645,context_only
+ex_fluxion,B300,2026-10-12,signed,ON_DEMAND,,2026-10-05,2026-10-11,1,15,8.99,5.1528411974,5.1528411974,-42.682522832,-42.682522832,context_only
+ex_fluxion,B300,2026-10-12,signed,RESERVATION,36,2026-10-05,2026-10-11,1,2,5.35,5.1528411974,5.1528411974,,,thin_fewer_than_3_providers
+ex_sunon,B300,2026-11-10,signed,ON_DEMAND,,2026-11-02,2026-11-08,2,14,9.5,4.5581335616,4.5581335616,-52.01964672,-52.01964672,context_only
+ex_sunon,B300,2026-11-10,signed,RESERVATION,36,2026-11-02,2026-11-08,2,3,5.49,4.5581335616,4.5581335616,-16.9738877668,-16.9738877668,context_only
