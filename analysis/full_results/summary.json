@@ -18,53 +18,53 @@
   },
   "events_sha256": "3ab14bf68309ee65ff36da7d7ab3303a0b5f39e290e70fe0301184772445fcda",
   "gpu": {
-    "model_count": 62,
-    "model_source_series": 80,
-    "model_week_rows": 2336,
+    "model_count": 64,
+    "model_source_series": 82,
+    "model_week_rows": 2432,
     "observed": {
-      "adjacent_intervals": 11,
-      "completed_rows": 12,
+      "adjacent_intervals": 12,
+      "completed_rows": 13,
       "first_index": 100,
       "first_median_usd": 3.92,
       "first_week": "2026-09-07",
-      "index_change_intervals": 11,
-      "index_change_pct": 7.400000000000007,
-      "last_completed_week": "2026-11-23",
-      "last_index": 107.4,
+      "index_change_intervals": 12,
+      "index_change_pct": 9.499999999999996,
+      "last_completed_week": "2026-11-30",
+      "last_index": 109.5,
       "last_median_usd": 3.49,
       "median_change_pct": -10.969387755102034,
       "min_index": 100,
       "min_index_first_week": "2026-09-07",
       "missing_weeks": 0,
-      "rows": 13
+      "rows": 14
     },
     "per_source_model_rows": {
-      "gpueconomy": 719,
-      "skypilot-catalog": 1617
+      "gpueconomy": 797,
+      "skypilot-catalog": 1635
     },
     "reconstructed": {
-      "adjacent_intervals": 98,
-      "completed_rows": 99,
+      "adjacent_intervals": 99,
+      "completed_rows": 100,
       "first_index": 100,
       "first_median_usd": 7.24,
       "first_week": "2025-01-06",
       "index_change_intervals": 14,
       "index_change_pct": -17.900000000000006,
-      "last_completed_week": "2026-11-23",
+      "last_completed_week": "2026-11-30",
       "last_index": 82.1,
       "last_median_usd": 4.59,
       "median_change_pct": -36.60220994475139,
       "min_index": 66.1,
       "min_index_first_week": "2025-11-03",
       "missing_weeks": 0,
-      "rows": 99
+      "rows": 100
     }
   },
   "outputs": {
     "gpu_average_windows.csv": 46,
     "gpu_event_windows.csv": 690,
-    "gpu_h100_series.csv": 112,
-    "gpu_model_coverage.csv": 80,
+    "gpu_h100_series.csv": 114,
+    "gpu_model_coverage.csv": 82,
     "token_event_pairs.csv": 1533,
     "token_event_sensitivity.csv": 2484,
     "token_index_sensitivity.csv": 16,
@@ -79,8 +79,8 @@
   },
   "scope": "Full retrieved source snapshots, selected release list; descriptive only",
   "source_sha256": {
-    "gpu": "855f60721d93e526aaae77b0f552f255adda8c2fde0a417074b9e3eaa817cc4d",
-    "tokens": "16905155497b508aaf1de09aaafd01f039cb6e1c19fd4f192cb0b5efb11090af"
+    "gpu": "c366cecaf1214e62f2d7b785cee169f423235f07f64508fe747371c9a63249a3",
+    "tokens": "33d125772496bcb742d9a5012f190b8586d2eba1866e6e0e0f626721695337c8"
   },
   "token": {
     "adjacent_intervals": 2751,

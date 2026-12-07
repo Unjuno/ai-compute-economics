@@ -7,15 +7,15 @@
   ],
   "input_sha256": {
     "analysis/full_results/gpu_event_windows.csv": "89eb9f3f2bf19dd921cb1e396e23950df283e53c3be6c819b1b40115408a8e02",
-    "analysis/full_results/gpu_h100_series.csv": "3733b3dda00b84b35b3e7a3e387e4e2513533acd76b00b155440eb64baccd6b3",
+    "analysis/full_results/gpu_h100_series.csv": "b0aae25fc762bbd265f132de3af34c039fa0e031b32354ee26da44623bdcfa41",
     "analysis/full_results/token_event_sensitivity.csv": "06b81a19b0176e0449edc6442c2a3cbe0f66ca9ff08fbbacb43a0c44c7f4eee2",
     "analysis/full_results/token_monthly_links.csv": "6fc3c7cc46f2efdd4f67e9981b6956ce1620f6c3c44572d1281aaf9d763e4c3e",
     "analysis/full_results/token_providers.csv": "ecb4bbe45ab2275fe0e084e5b3095a72c21092a8d8decfc25ab50f2e9083d22e"
   },
   "matplotlib_version": "3.10.8",
   "output_sha256": {
-    "reports/figures/h100_price_history.png": "821782a50eb3e2c9a7599c5e4ee3a35ea2ed329fafb599cfef679555b23acc00",
-    "reports/figures/h100_price_history.svg": "ec7d5dc8ccfc9b4bbcfe2d28f1fdfe8fe745b12dd875b71fcf0644ecff47603f",
+    "reports/figures/h100_price_history.png": "632427f9aa8e34bb38e052d98c6c49179abe2010296c5f8d28a5038a598afc94",
+    "reports/figures/h100_price_history.svg": "1e657080e5411a6288b155ddc3c363885b6511a576c119045b6dff26170db707",
     "reports/figures/release_comparison.png": "ab3bbdf72b549c6fa60af6f3adfcdc0457802aa6b179640dc292a450bd72f710",
     "reports/figures/release_comparison.svg": "f3ead74d971a7fc076099d439d72d9cd422093b76f2c19939e4dc0a6db9c2e23",
     "reports/figures/token_monthly_index.png": "0c6615ea0c01735fa6b6cc97b146c131b92fe9963c916fe61526a54316023feb",
