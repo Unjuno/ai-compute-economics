@@ -1,0 +1,5 @@
+record_id,prior_record_id,provider,gpu,service_status,nominal_capacity_hours_730,gross_contract_value_per_capacity_hour,stated_unit_rate,stated_rate_times_nominal_hours_usd,reported_total_minus_stated_implied_total_usd,reported_total_relative_to_stated_implied_pct,status,actual_invoice_rate_verified,count_as_additional_cp31_context
+hive_b200_cp31_completion,hive_b200,HIVE,B200,reported_live_2026-05,8830080,3.397477712546,2.9,25607232.0,4392768.0,17.154403880904,unreconciled_aggregate_vs_stated_rate,False,False
+hive_gb200,,HIVE,GB200 NVL72,contracted_future_capacity_in_november_release,60549120,3.715991248097,,,,,bundled_capacity_fee_context,False,True
+hive_gb300,,HIVE,GB300 NVL72,start_expectation_revised_2026q4_to_2027q1,88300800,3.963723997971,,,,,bundled_capacity_fee_context,False,True
+axe_april_b300,,Axe Compute,B300,initial_target_2026q3_not_independently_confirmed,60549120,4.294034331135,,,,,bundled_capacity_fee_context,False,True

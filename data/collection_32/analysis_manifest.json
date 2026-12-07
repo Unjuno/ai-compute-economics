@@ -1,0 +1,43 @@
+{
+  "scope": "single-issuer same-period capacity revenue yield and additional contract context; actual paid GPU price not identified",
+  "period_rows": 4,
+  "same_scope_yield_rows": 3,
+  "revenue_without_matching_hours_rows": 8,
+  "independent_issuers_with_yield": 1,
+  "additional_contract_contexts": 3,
+  "enriched_prior_contract_contexts": 1,
+  "actual_invoice_verified_rows": 0,
+  "input_hashes": {
+    "data/collection_32/recognized_revenue_periods.csv": "a9cff4b8c6b163a152246ac4f77388c3068c3a856102d4f69c0fb82b02be9a9b",
+    "data/collection_32/contract_updates.csv": "491a96a49ed276f25a6869429dc5df221cd6e56075ae75aa806c26f8f955560a",
+    "data/collection_31/contract_evidence.csv": "59d0dee138466ccc6e57def59c56c98aaa5069531aecda94e8813b306ed5720d",
+    "data/collection_32/revenue_without_hours.csv": "c5adcc8f98f6da1c14d53baf4a98ff6e5379dd4aea5dd2ca96a00b2638fa5f73"
+  },
+  "outputs": [
+    {
+      "file": "capacity_revenue_yield.csv",
+      "rows": 4,
+      "bytes": 1168,
+      "sha256": "b7cff195d09a1b5e171624f4c51e3535fcba99553e4bd9413f06de83b6b664ed"
+    },
+    {
+      "file": "revenue_growth_accounting.csv",
+      "rows": 2,
+      "bytes": 863,
+      "sha256": "9b9fb0dda2209a3fa781c48fdecd70e451b4c4b9d151cd59ed4b2508325364cf"
+    },
+    {
+      "file": "contract_reconciliation.csv",
+      "rows": 4,
+      "bytes": 951,
+      "sha256": "41fbc8ed0a41dbd62ef2d509f624d8e2da490123d383516b4b964c0d343d62aa"
+    },
+    {
+      "file": "invoice_evidence_readiness.csv",
+      "rows": 4,
+      "bytes": 531,
+      "sha256": "ffed400c52527795a02bfd6458b688acf8f25034aa50c889b4e9eeaa2bac0c8a"
+    }
+  ],
+  "limits": "Exascale standardized contract hours are not metered use or actual invoiced hours; reserved services include managed infrastructure and mixed models. Monthly-average comparisons across annual/quarter periods not quarterly rate series. Rated Tflops are issuer theoretical values, precision/workload not harmonized; normalization is diagnostic, not task-quality adjustment or actual FLOPs. Recognized revenues not cash receipts. HIVE aggregate total versus unit-rate mismatch retained, not resolved by choosing one. New HIVE/Axe contracts not actual delivery/payment, GB vs B kept separate. CP31 sample unchanged."
+}

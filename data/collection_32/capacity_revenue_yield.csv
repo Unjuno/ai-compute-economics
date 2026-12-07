@@ -1,0 +1,5 @@
+period_id,period_start,period_end,months,reserved_revenue_usd,ondemand_revenue_usd,reserved_revenue_share_pct,reserved_revenue_per_month_usd,available_gpu_hours,billable_gpu_hours,contracted_share_pct,recognized_reserved_usd_per_billable_capacity_hour,recognized_reserved_usd_per_available_capacity_hour,rated_tflops_per_avg_customer_gpu,recognized_reserved_usd_per_rated_tflops_capacity_hour,status,actual_invoice_rate_verified
+fy25,2024-07-01,2025-06-30,12,6501569,44680,99.317471730758,541797.4166666666,7154000,6610880,92.408163265306,0.983464984994,0.908801928991,705.262367491166,0.00139446684,same_issuer_period_capacity_yield,False
+fy26,2025-07-01,2026-06-30,12,14652429,12508,99.914708123192,1221035.75,10114880,9205008,91.004618937644,1.591788839293,1.44860136749,1503.670536733917,0.001058602134,same_issuer_period_capacity_yield,False
+sep26q,2026-07-01,2026-09-30,3,4224647,2158,99.948944888633,1408215.6666666667,3264560,2540400,77.817531305903,1.662984962998,1.294093844193,1581.6,0.001051457362,same_issuer_period_capacity_yield,False
+sep25q,2025-07-01,2025-09-30,3,3216924,10783,99.665923827658,1072308.0,,,,,,,,missing_same_scope_capacity_hours,False

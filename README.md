@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 31
+## Latest research checkpoint — 32
+
+[GPU契約売上・容量時間の分析（日本語）](reports/gpu_revenue_yield_ja.md) · [Data and methods](data/collection_32/README.md) · [Research status](docs/research_status.md)
+
+CP32 pairs Exascale reserved recognized revenue with issuer-standardized contracted capacity-hours in three nonoverlapping periods, audits theoretical performance-mix sensitivity and new contract contexts, and preserves HIVE total/unit-rate discrepancy. No actual invoice price, market-wide index or causal effect.
+
+## Previous research checkpoint — 31
 
 [GPU契約価格の一次資料監査（日本語）](reports/gpu_contract_price_ja.md) · [Data and methods](data/collection_31/README.md) · [Research status](docs/research_status.md)
 

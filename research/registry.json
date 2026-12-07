@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 31,
-  "parent_commit": "101cbaf8eed1fe344203c2727b6bd02c05bbefea",
-  "latest_report": "reports/gpu_contract_price_ja.md",
-  "inventory_sha256": "21f74576cce8c9044e11d9e2c13d751eb7480f49a00fc8acc26316d7cfb816db",
-  "inventory_files": 337,
+  "active_checkpoint": 32,
+  "parent_commit": "4b90fec80bec0bb0b221283c3c4e243e0be4a9b3",
+  "latest_report": "reports/gpu_revenue_yield_ja.md",
+  "inventory_sha256": "428c97ed6705408d49239bab9ab96ee3a8ea30104bb875f83f80a0bee555e9e3",
+  "inventory_files": 355,
   "checkpoints": [
     {
       "number": 1,
@@ -188,9 +188,15 @@
     },
     {
       "number": 31,
-      "commit": null,
+      "commit": "4b90fec80bec0bb0b221283c3c4e243e0be4a9b3",
       "title": "CP31 SEC disclosed GPU contract-rate evidence",
       "collection": "data/collection_31"
+    },
+    {
+      "number": 32,
+      "commit": null,
+      "title": "CP32 recognized reserved revenue and standardized GPU capacity",
+      "collection": "data/collection_32"
     }
   ],
   "documented_collection_doc_updates": [
@@ -198,8 +204,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP31 public contract-rate contexts are purposive, not actual paid-price series or representative index. CP30 quantity proxies, CP29 token audit and other frozen results retained. Causal effects unidentified.",
-  "dataset_register_sha256": "7f90780be9327bb723520a9e4d0b8195f107eeee928887db1b9aeb143b9d9f60",
+  "limits": "CP32 single-issuer recognized reserved revenue / standardized capacity yield, not metered GPU usage, invoice rates, cash receipts or constant-quality market index. CP31 contract evidence preserved; causal effects unidentified.",
+  "dataset_register_sha256": "aeda945d6e537c820c2d2f64257d8254f3524064bbb3dbacaf7f978d9f401bbf",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",

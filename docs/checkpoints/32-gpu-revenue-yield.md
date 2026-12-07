@@ -1,0 +1,3 @@
+# Checkpoint 32 — recognized reserved revenue and standardized capacity
+
+Parent 4b90fec. Nine added SEC bodies, two reused, 25 verified spans. Exascale 4 period rows, 3 nonoverlap revenue/capacity yields (0.983465/1.591789/1.662985 USD/GPU capacity-hour). Annual increase +61.86%, issuer-theoretical-performance normalization -24.09%, not constant-quality market prices. Exact monthly-revenue and rated-compute identities. HIVE B200 CP31 context enriched; 17.15% aggregate total/unit-rate mismatch unreconciled; three new bundled/future contract contexts. Eight recognized-revenue rows lack hours. Zero actual invoice-rate observations. [Report](../../reports/gpu_revenue_yield_ja.md) · [Methods](../../data/collection_32/README.md).

@@ -1,0 +1,101 @@
+[
+  {
+    "source_id": "ex_annual",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626010462/exascalelabs_10k.htm",
+    "retrieved_utc": "2026-12-07T02:23:18.735508+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "865ec1b25804b2345924da94fb52c814a1cd385e925abaeaedf82ffe118f8ada",
+    "text_sha256": "545ecc05c9e87a11c5b7a546ae79f03798156128aef880d95c67d9b0e2d11809",
+    "bytes": 1481402,
+    "error": ""
+  },
+  {
+    "source_id": "ex_prospectus",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012039/exascalelabs_424b3.htm",
+    "retrieved_utc": "2026-12-07T02:23:20.441748+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "df0c299e92ce3e1e9708c782ae817ea8c53968e44b2bd1731f946a90fbf401d5",
+    "text_sha256": "a23e666058c30fefb295ae5a48bbb280ed47319d81da2b953c25cb6ac88ac007",
+    "bytes": 2147853,
+    "error": ""
+  },
+  {
+    "source_id": "ex_q1",
+    "url": "https://www.sec.gov/Archives/edgar/data/2109869/000182912626012515/exascalelabs_10q.htm",
+    "retrieved_utc": "2026-12-07T02:23:22.164496+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "564b918a688203ccfa71f040376a64f3564af1fd8377e5cce38a325648c85f77",
+    "text_sha256": "5ba7cb10ae112ef5429fcc6db7496b70b21c6e31937b13c4954632c4d0045422",
+    "bytes": 1024906,
+    "error": ""
+  },
+  {
+    "source_id": "hive_release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326002965/exhibit99-1.htm",
+    "retrieved_utc": "2026-12-07T02:23:23.657363+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "b0f7ca3025a41cfa7b0f719114a4b417a4166e3f107a1244b75cafefad1b57c0",
+    "text_sha256": "14541bf62f3d4b3703f7c89f2ec393f649bce063465e9a85d906cec180d399af",
+    "bytes": 161546,
+    "error": ""
+  },
+  {
+    "source_id": "hive_q2_release",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005856/exhibit99-1.htm",
+    "retrieved_utc": "2026-12-07T02:26:25.050656+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "f19e556255cb22669815e4e215fdad8f4d879950f796a1b357fffc55e7cb9f84",
+    "text_sha256": "0c9fbb412d205286b39454d4d2dd29f18aa913812286412925f3a09182f40cdd",
+    "bytes": 259824,
+    "error": ""
+  },
+  {
+    "source_id": "hive_q2",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/form10q.htm",
+    "retrieved_utc": "2026-12-07T02:25:07.382872+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "8fcc562f22d6ad75b46b49a99054cee88cab9573e1d5843fbebc0e285b4bc2db",
+    "text_sha256": "b186b2d7aadc289723665249dd230b98ec3b19ea524ea316e6d9048dcc808e3f",
+    "bytes": 2606998,
+    "error": ""
+  },
+  {
+    "source_id": "hive_august",
+    "url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326004522/form8k.htm",
+    "retrieved_utc": "2026-12-07T02:25:09.109307+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "02ee47ee58e09b17ebd0501e277caa39e5de7ed800d9b52ddc23ba7f232a34fa",
+    "text_sha256": "587d945dc8c6e797511dc2e2bdfb9b9b5138384611a0179cd587142848d879a3",
+    "bytes": 20868,
+    "error": ""
+  },
+  {
+    "source_id": "axe_q2",
+    "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326005556/agpu20260630_10q.htm",
+    "retrieved_utc": "2026-12-07T02:23:25.078525+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "759a6d7dad5e3f5acca33eaf7b35b41fde68a9252a2ced7ad69a8c682d023cd4",
+    "text_sha256": "b6e456a325a0ca927317ec43241ace65dd5ca164918620dd1fc19e18a0f7cbd0",
+    "bytes": 1294820,
+    "error": ""
+  },
+  {
+    "source_id": "axe_q3",
+    "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/agpu20260930_10q.htm",
+    "retrieved_utc": "2026-12-07T02:23:26.942937+00:00",
+    "status": "captured",
+    "http_status": 200,
+    "raw_sha256": "35b6561815aabfecd2024ee798ed5547acfb55da2b793dcf0cddaeefe5c6ca44",
+    "text_sha256": "a5d7fbee9794ce4b5955a5dc54e53d5b35cd147db87c3b76f6cf2e9ebf5c053c",
+    "bytes": 1532329,
+    "error": ""
+  }
+]

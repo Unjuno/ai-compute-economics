@@ -1,0 +1,5 @@
+period_id,company,period_start,period_end,months,supplier_gpu,supplier_tflops,deployed_gpu,deployed_tflops,customer_gpu,customer_tflops,available_gpu_hours,billable_gpu_hours,reported_utilization_pct,remaining_contract_months,reserved_revenue_usd,ondemand_revenue_usd,compute_revenue_usd,evidence_ids,scope
+fy25,Exascale,2024-07-01,2025-06-30,12,935.3,733231,816.7,595289,754.7,532238,7154000,6610880,92.4,4.2,6501569,44680,6546249,ex_annual_kpi;ex_annual_revenue;ex_prospectus_kpi;ex_prospectus_revenue,nonoverlap_primary
+fy26,Exascale,2025-07-01,2026-06-30,12,1294.7,2194087,1154.7,1816187,1050.8,1580057,10114880,9205008,91.0,8.2,14652429,12508,14664937,ex_annual_kpi;ex_annual_revenue;ex_prospectus_kpi;ex_prospectus_revenue;ex_q1_kpi;ex_cp31_kpi,nonoverlap_primary
+sep26q,Exascale,2026-07-01,2026-09-30,3,1554.7,2750077,1490.7,2542749,1160.0,1834656,3264560,2540400,77.8,5.7,4224647,2158,4226805,ex_q1_kpi;ex_q1_revenue;ex_cp31_kpi;ex_cp31_revenue,nonoverlap_primary
+sep25q,Exascale,2025-07-01,2025-09-30,3,,,,,,,,,,,3216924,10783,3227707,ex_q1_revenue;ex_cp31_revenue,overlaps_fy26_missing_hours
