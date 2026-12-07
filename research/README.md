@@ -7,22 +7,25 @@ This directory is the stable entry point for the append-only research branch. Do
 - `frozen_inventory.csv`: exact SHA-256/size of each frozen collection file and additional legacy dependency. Root README and generated status reports are not frozen research input.
 - [Research status and next work](../docs/research_status.md): maintained narrative, separate from the legacy generated table.
 - [Final exploratory v1.0 report](../reports/final_research_v1_0_ja.md).
+- [BTC hashrate extension](../reports/btc_hashrate_ja.md): CP36, preserving the CP35 exploratory v1.0 snapshot.
 
 ## One command interface
 
-Python 3.11+ for metadata/hash checks; NumPy 2.2.6 for CP24/25 numerical verification. PyArrow 20.0.0 only for the optional external quality archive check. Pin tested Python 3.12/CPU environment if requiring byte-identical regeneration. No network or credentials in offline mode.
+Python 3.11+ for metadata/hash checks; NumPy for numerical verification and Matplotlib 3.10.8 for CP36 figures (current pinned dependencies: `requirements-analysis.txt`). Earlier checkpoints record their original runtime separately. PyArrow 20.0.0 only for the optional external quality archive check. Pin the tested Python 3.12/CPU environment if requiring byte-identical regeneration. No network or credentials in offline mode.
 
 ```sh
 python -m src.research status
 python -m src.research verify
 python -m src.research verify --historical  # full git history required
-python -m src.research verify --numerical   # CP23–35 independent verification, NumPy
+python -m src.research verify --numerical   # CP23–36 independent verification, NumPy
 python -m src.research reproduce            # temporary directory, no source mutation
 # Optional locally cached primary bytes:
 python -m src.research verify --numerical --cache-root /workspace/ai-compute-collection
 ```
 
-The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics, CP25 history comparison, CP26 cross-cadence integration CP27 provider sensitivity and CP28 archive reconciliation and timing sensitivity, CP29 comparability diagnostics CP30 GPU market quantity/price analysis CP31 contract-rate context CP32 recognized revenue/capacity yield and CP33–35 final event/source/common-support comparisons in an isolated temporary copy, and compares recorded hashes. It does not regenerate external TPI, quality-source or first-parent acquisition or selected source-fix audit; use their documented commands and preserved cache for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
+The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archive reconciliation and timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, and the CP36 BTC hashrate extension in an isolated temporary copy, and compares recorded hashes. It does not reacquire external TPI, quality, first-parent catalogue or BTC sources, or regenerate the selected source-fix audit; use their documented commands and preserved source bytes for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
+
+CI has separate legacy-pipeline and frozen-research jobs. The research job checks historical pins with full git history, runs the numerical verifiers, and compares isolated regenerated outputs with their recorded hashes. A legacy-pipeline success alone does not establish that the research job passed.
 
 ## Change policy
 
@@ -45,3 +48,7 @@ CP32 optional raw checks use nine newly captured SEC filing bodies and two uncha
 ## Exploratory v1.0 close
 
 CP33 and CP34 are immutable intermediate collection commits; CP35 promotes their frozen inventories together with the final analysis in one research branch update. The final report is the primary entry point. For all-model profiles, join event IDs to CP34 calendar links and unique windows; CP35 common-support summary does not imply independent observations. Stop exploratory acquisition unless a documented CP33 evidence gate or predeclared design can be advanced. No background refresh of the frozen study.
+
+## CP36 extension
+
+The user-requested BTC hashrate extension adds a separately documented design, source receipts and reproducible analysis. It preserves CP35 data and conclusions as a historical snapshot. Hashrate is a Bitcoin network estimate, not a GPU capacity or electricity-use measurement; aligned calendar associations do not identify causal effects. Reproduction reads frozen BTC observations and does not refresh them from the network.

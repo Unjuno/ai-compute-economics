@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "scope": "Independent original-source arithmetic and frozen receipts; no builder import or use of rounded output as calculation input",
+  "manifest_sha256": "fb3aa1950574f8decedf556a654c3060fe1b883490fa09364bd4d44895c87be1",
+  "checks": {
+    "input_hashes": 9,
+    "output_hashes_and_row_counts": 11,
+    "daily_raw_records_and_units": 952,
+    "complete_btc_weekly_means": 136,
+    "study_weekly_levels": 131,
+    "weekly_change_rows": 130,
+    "source_support_checks": 1170,
+    "common_return_weeks": 124,
+    "common_primary_and_lag_regression_rows": 121,
+    "associations": 54,
+    "regression_specifications": 19,
+    "independently_fitted_regressions": 16,
+    "withheld_small_sample_specifications": 3,
+    "holm_primary_coefficients": 3,
+    "cp35_preserved_windows": 475,
+    "btc_complete_cp35_windows": 475,
+    "event_cohorts": 120,
+    "event_profiles": 292,
+    "btc_supported_event_profiles_by_horizon": {
+      "1": 283,
+      "4": 271
+    },
+    "numeric_cells": 9921,
+    "exact_cells": 34248
+  },
+  "methods": "Decimal weekly means; QR OLS; dense Bartlett kernel using actual calendar distances; influence-matrix HAC sandwich; independently calculated Holm adjustment, correlations, medians and window joins",
+  "absolute_numeric_tolerance": 1e-08,
+  "limits": "Validates archived source bytes and declared units, not upstream measurement truth or historical point-in-time availability. PASS is arithmetic/support validation, not a scientific hypothesis pass. Normal HAC intervals omit measurement and selection uncertainty. No causality, energy conversion, actual invoices or individual-model attribution is certified."
+}

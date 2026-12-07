@@ -1,4 +1,16 @@
-# Research status — exploratory v1.0 closed (CP35)
+# Research status — BTC context extension complete (CP36)
+
+Current extension: [BTC hashrate and AI compute prices](../reports/btc_hashrate_ja.md). [Collection methods](../data/collection_36/README.md), [estimates](../data/collection_36/regressions.csv), [independent checks](../data/collection_36/verification.json).
+
+The explicit BTC request reopens the analysis as a bounded extension with a fixed design; CP35 remains the frozen exploratory v1.0 baseline. Coin Metrics Community BTC hashrate/closing price cover 952 consecutive days (including lookback), 131 study weekly levels and 121 common regression weeks. BTC context joins all 475 CP35 windows; all 292 event records are retained, with missing unsupported horizons explicit. Three primary outcomes, primary contemporaneous lag, exact-calendar leads 1/4 secondary, calendar-HAC4/8 and source-era checks. No source-gap fill or GPU regime crossing.
+
+A100's primary conditional hash coefficient is -0.1990 (nominal 95% interval -0.3619 to -0.0362; primary-family Holm p=0.04974), but its backfill-only interval includes zero. H100 changes sign across contemporaneous/one-week-leading specifications. Token sensitivity has no clear conditional relation under the primary model. These are weak/specification-sensitive associations, not stable causal effects. Live-only era has 31 usable weeks and is withheld by the 52-week reporting guard.
+
+This extension adds a dedicated research CI job with full historical hashes, independent numerical checks and isolated deterministic regeneration; the legacy job remains separate. No forecast validation, causal event isolation, global GPU transaction prices, power consumption or ASIC-to-GPU conversion quantity is supplied by these regressions. Next work depends on a specified prediction target or facility/region-level mechanism design; no background acquisition.
+
+---
+
+# Historical research status — exploratory v1.0 closed (CP35)
 
 Current primary research: [final Japanese report](../reports/final_research_v1_0_ja.md). [CP33 acquisition gates](../data/collection_33/final_acquisition_gaps.csv), [CP34 individual profiles](../data/collection_34/README.md), [CP35 common support](../data/collection_35/README.md).
 

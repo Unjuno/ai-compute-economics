@@ -3,6 +3,12 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## BTC hashrate extension — checkpoint 36
+
+[BTCハッシュレートとAI価格の追加分析（日本語）](reports/btc_hashrate_ja.md) · [Data and methods](data/collection_36/README.md) · [Primary and sensitivity estimates](data/collection_36/regressions.csv) · [BTC event context](data/collection_36/btc_event_cohorts.csv)
+
+Coin Metrics Community BTC hashrate and USD price: 952 daily observations, 131 study weeks through 2026-11-29, with three primary conditional associations on the same 121 weeks. All 475 CP35 windows retain BTC context; previous collections are preserved. A100's pooled negative association is borderline after the three-test adjustment and is not clear in the backfill-only era. No stable causal mining-to-AI substitution, energy-demand estimate or forecasting claim. Source licensing, calendar-gap tests, independent verification and frozen-research CI are included.
+
 ## Final exploratory research v1.0 — checkpoint 35
 
 [最終研究報告書（日本語）](reports/final_research_v1_0_ja.md) · [Individual event profiles](data/collection_34/model_event_profiles.csv.gz) · [Common-support summary](data/collection_35/joint_cohort_summary.csv) · [Acquisition and identification gates](data/collection_33/final_acquisition_gaps.csv) · [Research control plane](research/README.md)

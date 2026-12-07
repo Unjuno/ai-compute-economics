@@ -172,6 +172,7 @@ def numerical(root,cache_root=None):
     c33=["data/collection_33/verify_sources.py"]
     c34=["data/collection_34/verify_event_profiles.py"]
     c35=["data/collection_35/verify_final_comparison.py"]
+    c36=["data/collection_36/verify_btc_analysis.py"]
     if cache_root is not None:
         c=Path(cache_root).resolve()
         a += ["--weekly-cache",str(c/"weekly_cache"),"--quality-zip",str(c/"quality_final_probe_20261206/price-of-intelligence-v1.0.2.zip")]
@@ -187,7 +188,7 @@ def numerical(root,cache_root=None):
         c33 += ["--cache-root",str(c)]
     with tempfile.TemporaryDirectory(prefix="ace-frozen-verify-") as tmp:
         d=Path(tmp);materialize(root,d,r,inv)
-        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28);run_python(d,c29);run_python(d,c30);run_python(d,c31);run_python(d,c32);run_python(d,c33);run_python(d,c34);run_python(d,c35)
+        run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28);run_python(d,c29);run_python(d,c30);run_python(d,c31);run_python(d,c32);run_python(d,c33);run_python(d,c34);run_python(d,c35);run_python(d,c36)
 
 def reproduce(root=ROOT):
     root=Path(root).resolve()
@@ -209,6 +210,8 @@ def reproduce(root=ROOT):
         ("data/collection_33/finalize_sources.py","data/collection_33/manifest.json"),
         ("data/collection_34/analyze_event_profiles.py","data/collection_34/manifest.json"),
         ("data/collection_35/build_final_comparison.py","data/collection_35/manifest.json"),
+        ("data/collection_36/build_btc_analysis.py","data/collection_36/manifest.json"),
+        ("data/collection_36/render_btc.py","data/collection_36/figure_manifest.json"),
     ]
     checked=0
     with tempfile.TemporaryDirectory(prefix="ace-frozen-rebuild-") as temp:
@@ -227,7 +230,7 @@ def reproduce(root=ROOT):
                 checked+=1
     # Never write to original collection paths.
     verify(root)
-    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, and CP33–35 final event/source/common-support comparisons; external source caches/source audits not rebuilt"}
+    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, and CP36 BTC hashrate extension; external source acquisition not rebuilt"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
