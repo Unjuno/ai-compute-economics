@@ -3,7 +3,13 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
-## Latest research checkpoint — 32
+## Final exploratory research v1.0 — checkpoint 35
+
+[最終研究報告書（日本語）](reports/final_research_v1_0_ja.md) · [Individual event profiles](data/collection_34/model_event_profiles.csv.gz) · [Common-support summary](data/collection_35/joint_cohort_summary.csv) · [Acquisition and identification gates](data/collection_33/final_acquisition_gaps.csv) · [Research control plane](research/README.md)
+
+CP33–35 close the bounded exploratory study: 292 lifecycle records, 76 separately defined series, 12,572 calendar windows, 6,043 group summaries, and 475 common-support weekly windows. All 94 main-role five-link common-support weeks overlap other registered org/day events. No individual causal attribution, verified paid GPU-rate series or market-wide constant-quality price index. Original historical outputs remain preserved. Reopen only with relevant new evidence or a predeclared testable comparison design.
+
+## Previous research checkpoint — 32
 
 [GPU契約売上・容量時間の分析（日本語）](reports/gpu_revenue_yield_ja.md) · [Data and methods](data/collection_32/README.md) · [Research status](docs/research_status.md)
 

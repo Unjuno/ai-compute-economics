@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 32,
-  "parent_commit": "4b90fec80bec0bb0b221283c3c4e243e0be4a9b3",
-  "latest_report": "reports/gpu_revenue_yield_ja.md",
-  "inventory_sha256": "428c97ed6705408d49239bab9ab96ee3a8ea30104bb875f83f80a0bee555e9e3",
-  "inventory_files": 355,
+  "active_checkpoint": 35,
+  "parent_commit": "5615ff8fabb079c88cf13da5e4fee277a307328e",
+  "latest_report": "reports/final_research_v1_0_ja.md",
+  "inventory_sha256": "a3ae49339f571c67d49bc6a9932a83f42e213f1aec19a20942b0224c4ea51edf",
+  "inventory_files": 393,
   "checkpoints": [
     {
       "number": 1,
@@ -194,9 +194,27 @@
     },
     {
       "number": 32,
-      "commit": null,
+      "commit": "1198ab37ceea96fc5222efdbfde622a13a036c69",
       "title": "CP32 recognized reserved revenue and standardized GPU capacity",
       "collection": "data/collection_32"
+    },
+    {
+      "number": 33,
+      "commit": "962fa7e0a56bb4d3bbd2e392d6bc8d67108c9470",
+      "title": "CP33 final bounded acquisition and lifecycle supplement",
+      "collection": "data/collection_33"
+    },
+    {
+      "number": 34,
+      "commit": "5615ff8fabb079c88cf13da5e4fee277a307328e",
+      "title": "CP34 individual model calendar profiles",
+      "collection": "data/collection_34"
+    },
+    {
+      "number": 35,
+      "commit": null,
+      "title": "CP35 final exploratory research v1.0",
+      "collection": "data/collection_35"
     }
   ],
   "documented_collection_doc_updates": [
@@ -204,8 +222,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP32 single-issuer recognized reserved revenue / standardized capacity yield, not metered GPU usage, invoice rates, cash receipts or constant-quality market index. CP31 contract evidence preserved; causal effects unidentified.",
-  "dataset_register_sha256": "aeda945d6e537c820c2d2f64257d8254f3524064bbb3dbacaf7f978d9f401bbf",
+  "limits": "Frozen exploratory descriptive study. CP33/34 intermediate collection commits promoted together at CP35. No verified paid GPU-rate index, complete release population, constant-quality task-cost index, causal effect or exact reaction lag. Reopen with new evidence or predeclared design.",
+  "dataset_register_sha256": "1dba4a230379004ab5bb10c6aa347ad0cc8bbbc5d3ab53a08df96757bb722c26",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
@@ -222,5 +240,7 @@
       "historical_path": "data/broadrouter/manifest.json",
       "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
     }
-  ]
+  ],
+  "research_version": "1.0-exploratory",
+  "phase_status": "closed_with_unresolved_identification_gates"
 }

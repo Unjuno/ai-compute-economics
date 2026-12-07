@@ -6,7 +6,7 @@ This directory is the stable entry point for the append-only research branch. Do
 - `registry.json`: historical checkpoint commit pins, active checkpoint, and hash of the frozen-file inventory.
 - `frozen_inventory.csv`: exact SHA-256/size of each frozen collection file and additional legacy dependency. Root README and generated status reports are not frozen research input.
 - [Research status and next work](../docs/research_status.md): maintained narrative, separate from the legacy generated table.
-- [Latest findings](../reports/gpu_revenue_yield_ja.md).
+- [Final exploratory v1.0 report](../reports/final_research_v1_0_ja.md).
 
 ## One command interface
 
@@ -16,13 +16,13 @@ Python 3.11+ for metadata/hash checks; NumPy 2.2.6 for CP24/25 numerical verific
 python -m src.research status
 python -m src.research verify
 python -m src.research verify --historical  # full git history required
-python -m src.research verify --numerical   # CP23–32 independent verification, NumPy
+python -m src.research verify --numerical   # CP23–35 independent verification, NumPy
 python -m src.research reproduce            # temporary directory, no source mutation
 # Optional locally cached primary bytes:
 python -m src.research verify --numerical --cache-root /workspace/ai-compute-collection
 ```
 
-The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics, CP25 history comparison, CP26 cross-cadence integration CP27 provider sensitivity and CP28 archive reconciliation and timing sensitivity, CP29 comparability diagnostics CP30 GPU market quantity/price analysis CP31 contract-rate context and CP32 recognized revenue/capacity yield in an isolated temporary copy, and compares recorded hashes. It does not regenerate external TPI, quality-source or first-parent acquisition or selected source-fix audit; use their documented commands and preserved cache for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
+The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics, CP25 history comparison, CP26 cross-cadence integration CP27 provider sensitivity and CP28 archive reconciliation and timing sensitivity, CP29 comparability diagnostics CP30 GPU market quantity/price analysis CP31 contract-rate context CP32 recognized revenue/capacity yield and CP33–35 final event/source/common-support comparisons in an isolated temporary copy, and compares recorded hashes. It does not regenerate external TPI, quality-source or first-parent acquisition or selected source-fix audit; use their documented commands and preserved cache for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
 
 ## Change policy
 
@@ -41,3 +41,7 @@ CP30 optional source-cache verification includes captured public 500.farm aggreg
 CP31 optional source-cache verification checks captured SEC HTML and reviewed source-span hashes. Offline reproduction uses the frozen manually reviewed contract-evidence table.
 
 CP32 optional raw checks use nine newly captured SEC filing bodies and two unchanged CP31 captures. Offline reconstruction operates on frozen reviewed evidence and does not reacquire filings.
+
+## Exploratory v1.0 close
+
+CP33 and CP34 are immutable intermediate collection commits; CP35 promotes their frozen inventories together with the final analysis in one research branch update. The final report is the primary entry point. For all-model profiles, join event IDs to CP34 calendar links and unique windows; CP35 common-support summary does not imply independent observations. Stop exploratory acquisition unless a documented CP33 evidence gate or predeclared design can be advanced. No background refresh of the frozen study.
