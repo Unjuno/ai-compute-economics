@@ -83,3 +83,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP45–50 prospective foundation
 
 [Integrated report](../reports/prospective_foundation_ja.md) and [operations](../docs/prospective_operations_ja.md). New capability/event-stage audits and actual ad-hoc source/GPU baselines are independently verified. Dataset/inventory promotion includes capture-time code/config hashes; raw external bodies with restricted public redistribution are retained in a private archive. The core and GPU collectors have separate fixed configurations. Current weekly successes and prospective predictions are zero. The weekly task is configured, not a guarantee that future collections succeed.
+
+## CP54a prospective calendar preflight
+
+[Japanese report and reproduction command](preflight_2027/README.md). Supplemental, unpromoted audit of the 52-week calendar and sharp missing-week support bounds. No new observations or forecasts; no change to the active frozen checkpoint. The standalone Node check is wired into the frozen-research CI job.
