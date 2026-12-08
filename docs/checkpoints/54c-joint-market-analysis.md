@@ -1,0 +1,3 @@
+# CP54c — bounded joint market movement analysis
+
+Design locked at `d6802c9b634cd0badca042479829b687276d66b1`. Completed the fixed retrospective descriptive analysis of 124 common weeks, 269 registered event records and two source eras; 17 QR/HAC checked fits. See [Japanese report](../../research/joint_market_2027/README.md), [results](../../research/joint_market_2027/summary.json), [panel](../../research/joint_market_2027/weekly_joint_panel.csv). No causal ranking, live forecast, new acquisition or frozen registry promotion. CP37, CP54 and schedule unchanged. CI standalone exact regeneration added.

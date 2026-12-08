@@ -91,3 +91,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54b GPU support diagnostic
 
 [Japanese report](gpu_support_2027/README.md). Four actual ad-hoc levels, 154/168 reported stratum-days; adjacent-week proxy comparison gate and boundary tests in CI. This supplemental audit does not promote the frozen registry, add scheduled observations, or enable forecasts. Same reported strata is not a constant-composition index.
+
+## CP54c bounded joint market movement analysis
+
+[Japanese report](joint_market_2027/README.md), [results](joint_market_2027/summary.json), [weekly panel](joint_market_2027/weekly_joint_panel.csv). Historical rank-magnitude diagnostic across token, H100, A100, with release/access groups and BTC movements. Not a price or causal impact index. Frozen CP54 and scheduled pilot unchanged. CI exact regeneration.
