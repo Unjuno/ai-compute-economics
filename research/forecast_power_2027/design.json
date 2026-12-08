@@ -1,0 +1,25 @@
+{
+  "checkpoint": "54h",
+  "status": "locked supplemental retrospective diagnostic, not 2027 forecast design",
+  "parent": "083ad2f2097118f3b998c6dedffcbb47e976fefc",
+  "input": {
+    "path": "data/collection_36/weekly_changes.csv",
+    "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856",
+    "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0"
+  },
+  "outcomes": [
+    "token_sensitivity_log_pp",
+    "h100_offer_log_pp",
+    "a100_offer_log_pp"
+  ],
+  "support": "CP54g historical common target and own/BTC feature at t-2, same valid GPU regime at both returns; no imputation. Fit expanding OLS with 52 eligible rows minimum, training target <= t-2; all outcomes share test weeks. Historical revisions and ex-post eligibility; no real vintage.",
+  "models": [
+    "zero",
+    "own_lag2_btc_price",
+    "own_lag2_btc_price_hash"
+  ],
+  "loss": "paired absolute error difference baseline minus hash; baseline = own lag2 plus BTC price. Zero benchmark reported, not a test. Report MAE, RMSE, loss-difference sample SD, median, q05/q95, max absolute influence, calendar HAC bandwidth 0,4,8; era diagnostics.",
+  "power": "plug-in two-sided normal shift approximation using calendar Bartlett HAC finite-sample correction and baseline MAE as fixed scale; n=37,40,46,47; nominal 0.05 and Bonferroni 0.05/3; power 0.80 MDE (numeric inverse) and powers for 5%,10%,20% relative MAE reduction. MDE is standardized hypothetical shift, not a promise. Estimate sample requirement for 5% only as sensitivity; no claim of valid size, especially nested model and nonstationarity.",
+  "uncertainty": "report empirical quantiles and era-specific losses; no claiming 80% power from 40 observations. Missingness scenarios n=37/40/46/47 only, not success probabilities. No tuning, no new sources, no production, no causal effects. Freeze final forecast after pilot.",
+  "licenses": "CP36 Coin Metrics CC BY-NC 4.0; inherited licenses unchanged"
+}
