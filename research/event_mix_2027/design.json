@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "checkpoint": "54f",
+  "status": "DESIGN_LOCK_BEFORE_EVENT_COMPONENT_CALCULATION",
+  "date_jst": "2026-12-09",
+  "parent_commit": "5e1ee2b63cbaac6bd08cb3fd0ccecd56ea2a3b11",
+  "inputs": [
+    {
+      "path": "research/gpu_mix_2027/weekly_links.csv",
+      "git_blob": "1b693cf25553f80a297da428cf656a7c3a1984e6"
+    },
+    {
+      "path": "research/joint_market_2027/weekly_joint_panel.csv",
+      "git_blob": "75b020117513f5872e7822ce7f62cfd17f253c02"
+    },
+    {
+      "path": "data/collection_43/dashboard.html",
+      "git_blob": "2bd2b4cbd2388bd5cefc3de362b9f141e24615ca",
+      "scope": "Parse only embedded frozen JSON events; no script execution."
+    }
+  ],
+  "question": "Do registered open-weight/closed-service candidate event weeks differ in within-rental-state price versus rental-state composition contributions to subsequent GPU offer-proxy movement? Direction not assumed.",
+  "calendar": {
+    "universe": "130 weekly link end labels 2024-06-09..2026-11-29 inclusive; same 124 eligible link dates for both models and token/BTC. Enumerate all anchor dates including unsupported, no imputation.",
+    "roles": "CP54c broad groups open_only, closed_only, mixed, other_registered, none_registered; shift event dates by -1/0/+1 UTC days before assigning anchor Sunday. Out_of_scope excluded. Count unique exact organization/original date clusters over anchor/post/pre; no independent-shock claim.",
+    "primary": "shift0 H4: anchor link and next four, five contiguous weeks; complete both GPU models within same single source regime and CP54c token/BTC common support; report all post-supported and separately matched equal pre window (five preceding links), same regime over pre+post.",
+    "secondary": "H0,H1,H2,H4 for shifts -1/0/+1, report all groups; no p-values or select largest. For H4 shift0 split source era, use fixed disjoint phase modulo 5 for post-only and modulo 10 for pre+post net; minimum 5 open_only and 5 closed_only per contrast (other groups descriptive, even small n flagged).",
+    "overlap": "Count other original org/day clusters in post window excluding those in anchor. Count future-week registered clusters separately. none_registered is not untreated, never call net contrast DiD."
+  },
+  "arithmetic": {
+    "path": "For a supported window sum weekly CP54e dollar within-state and mix deltas separately, normalize both by window's initial combined proxy price times 100. Total ordinary percent = sum of these two pp contributions; independently check telescoping endpoint total. Do not sum weekly percentage contributions with differing denominators.",
+    "endpoint": "Recompute direct first-to-last midpoint decomposition from endpoint shares and prices using same initial denominator. Compare chained dollar decomposition vs direct endpoint within/mix (path dependent); no constant-quality or fine-strata price index claim.",
+    "other": "Sum weekly token and BTC hash/price log pp on same links; report context medians separately; no BTC added regression or forecast, CP37 unchanged.",
+    "pre": "Compute same decomposition for equal-length immediately preceding window with its own positive start denominator; net post minus pre in pp for total, within, mix; descriptive only.",
+    "dominance": "Count abs(path mix)>abs(path within) with 1e-8 pp tolerance; sign reversal only if both signs nonzero beyond 1e-8 pp. Means of component contributions add, medians generally do not. Report both mean and median/IQR.",
+    "checks": "248 weekly model links, 124 dates, exact adjacency and CP54c anchor classification cross-check; validate rounded weekly and window identities within 1e-7 relative tolerance; synthetic opposing effects, path dependence, gap/regime exclusion, shifted Sunday, no fabricated events. Node22 CPU binary64; output 8-decimal rounding, no statistical uncertainty inference."
+  },
+  "outputs": "All calendar support/exclusions, all supported windows with context and component values, group summaries and open-minus-closed contrasts (including phase/era), 292 event profile rows with primary window join or explicit reason, Japanese report and CI exact replay.",
+  "stop": "One fixed descriptive analysis. No adaptive lag search. No novel causal model ranking, no new market observations or forecasts, no change to CP54 frozen registry or scheduled pilot. Coin Metrics CC BY-NC 4.0 and original source terms retained."
+}
