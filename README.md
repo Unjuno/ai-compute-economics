@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## Bounded research v2.0 — CP43
+
+[統合研究報告書](reports/final_research_v2_0_ja.md) · [Offline dashboard](data/collection_43/dashboard.html) · [Candidate and event DB](data/collection_39/README.md) · [Research gates](data/collection_42/final_gates.csv). 890 candidate dispositions, 292 event profiles, 459 descriptive price reaction summaries, 93 contrasts, 392 EIA electricity observations and 363 regional quote coverage groups. No causal individual-model rank or live prediction validation. Open dashboard HTML locally. Coin Metrics CC BY-NC 4.0; source terms retained.
+
 ## Research goal — v2.0
 
 [研究ゴール・終了条件（日本語）](docs/research_goal_ja.md). Proposed scope, acceptance gates and CP39–43 roadmap; not a completed research release.

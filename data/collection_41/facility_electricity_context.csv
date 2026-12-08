@@ -1,0 +1,49 @@
+record_id,facility_id,region,metric,status,event_date_low,event_date_high,eia_state,state_context_month,industrial_cents_kwh,commercial_cents_kwh,context_status,causal_use
+DENTON_BUILD,corz_denton,Texas US,conversion_construction_started,reported_milestone,2024-07-01,2024-09-30,TX,,,,no_monthly_context_or_plan,no
+DENTON_APR,corz_denton,Texas US,billable_hpc_capacity,observed_snapshot,2026-04-21,2026-04-21,TX,2026-04,6.33,8.34,same_state_same_month_only,no
+DENTON_NOV,corz_denton,Texas US,billable_hpc_capacity,observed_snapshot,2026-11-05,2026-11-05,TX,2026-11,,,no_monthly_context_or_plan,no
+MARBLE_APR,corz_marble,North Carolina US,billable_hpc_capacity,observed_snapshot,2026-04-21,2026-04-21,NC,2026-04,7.73,10.39,same_state_same_month_only,no
+MARBLE_NOV,corz_marble,North Carolina US,billable_hpc_capacity,observed_snapshot,2026-11-05,2026-11-05,NC,2026-11,,,no_monthly_context_or_plan,no
+DALTON1_TARGET,corz_dalton1,Georgia US,planned_hpc_design_capacity,plan_or_commitment,2026-01-01,2026-06-30,GA,,,,no_monthly_context_or_plan,no
+DALTON4_TARGET,corz_dalton4,Georgia US,planned_hpc_design_capacity,plan_or_commitment,2026-07-01,2026-12-31,GA,,,,no_monthly_context_or_plan,no
+DALTON_NOV,corz_dalton_aggregate,Georgia US,billable_hpc_capacity,observed_snapshot,2026-11-05,2026-11-05,GA,2026-11,,,no_monthly_context_or_plan,no
+CORZ_BILL,corz_company,United States,billable_hpc_capacity,observed_snapshot,2026-09-30,2026-09-30,,2026-09,,,no_monthly_context_or_plan,no
+CORZ_LEASE,corz_company,United States,leased_customer_power_capacity,observed_snapshot,2026-09-30,2026-09-30,,2026-09,,,no_monthly_context_or_plan,no
+WULF_LEASE_START,wulf_lake_mariner,New York US,hpc_leasing_started,reported_milestone,2025-07-01,2025-07-31,NY,2025-07,10.53,22.92,same_state_same_month_only,no
+WULF_BTC_DEC,wulf_lake_mariner,New York US,legacy_mining_capacity,observed_snapshot,2025-12-31,2025-12-31,NY,2025-12,10.68,20.61,same_state_same_month_only,no
+WULF_HPC_DEC,wulf_lake_mariner,New York US,critical_it_hpc_capacity,observed_snapshot,2025-12-31,2025-12-31,NY,2025-12,10.68,20.61,same_state_same_month_only,no
+WULF_BTC_MAR,wulf_lake_mariner,New York US,legacy_mining_capacity,observed_snapshot,2026-03-31,2026-03-31,NY,2026-03,8.86,22.21,same_state_same_month_only,no
+WULF_HPC_MAR,wulf_lake_mariner,New York US,critical_it_hpc_capacity,observed_snapshot,2026-03-31,2026-03-31,NY,2026-03,8.86,22.21,same_state_same_month_only,no
+WULF_BTC_JUN,wulf_lake_mariner,New York US,legacy_mining_capacity,observed_snapshot,2026-06-30,2026-06-30,NY,2026-06,10.18,23.57,same_state_same_month_only,no
+WULF_HPC_JUN,wulf_lake_mariner,New York US,critical_it_hpc_capacity,observed_snapshot,2026-06-30,2026-06-30,NY,2026-06,10.18,23.57,same_state_same_month_only,no
+WULF_BTC_SEP,wulf_lake_mariner,New York US,legacy_mining_capacity,observed_snapshot,2026-09-30,2026-09-30,NY,2026-09,10.199999999999999,23.09,same_state_same_month_only,no
+WULF_HPC_SEP,wulf_lake_mariner,New York US,critical_it_hpc_capacity,observed_snapshot,2026-09-30,2026-09-30,NY,2026-09,10.199999999999999,23.09,same_state_same_month_only,no
+WULF_CURTAIL,wulf_lake_mariner,New York US,mining_curtailed_or_repurposed,reported_milestone,2026-01-01,2026-03-31,NY,,,,no_monthly_context_or_plan,no
+WULF_JUL_ENERGIZED,wulf_lake_mariner,New York US,critical_it_hpc_capacity,reported_milestone,2026-07-01,2026-07-31,NY,2026-07,10.81,24.19,same_state_same_month_only,no
+KEEL_WA_STOP,keel_moses_lake,Washington US,mining_ceased,reported_milestone,2026-04-28,2026-04-28,WA,2026-04,7.01,11.74,same_state_same_month_only,no
+KEEL_WA_PLAN,keel_moses_lake,Washington US,planned_gross_hpc_capacity,plan_or_commitment,2026-08-07,2026-08-07,WA,2026-08,,,no_monthly_context_or_plan,no
+KEEL_WA_BUILD,keel_moses_lake,Washington US,conversion_construction_started,reported_milestone,2026-09-01,2026-09-30,WA,2026-09,7.59,11.6,same_state_same_month_only,no
+KEEL_WA_REVENUE,keel_moses_lake,Washington US,first_hpc_revenue_expected,plan_or_commitment,2027-01-01,2027-12-31,WA,,,,no_monthly_context_or_plan,no
+KEEL_QC_APPROVAL,keel_sherbrooke_cluster,Quebec Canada,approval_to_consolidate_existing_power,reported_milestone,2026-07-15,2026-07-15,,2026-07,,,no_monthly_context_or_plan,no
+KEEL_STOP_panther_creek,keel_panther_creek,Pennsylvania US,mining_ceased,reported_milestone,2026-06-29,2026-06-29,PA,2026-06,10.1,13.33,same_state_same_month_only,no
+KEEL_CAP_panther_creek,keel_panther_creek,Pennsylvania US,existing_gross_energized_capacity_context,plan_or_commitment,2026-08-07,2026-08-07,PA,2026-08,,,no_monthly_context_or_plan,no
+KEEL_STOP_scrubgrass,keel_scrubgrass,Pennsylvania US,mining_ceased,reported_milestone,2026-06-29,2026-06-29,PA,2026-06,10.1,13.33,same_state_same_month_only,no
+KEEL_CAP_scrubgrass,keel_scrubgrass,Pennsylvania US,existing_gross_energized_capacity_context,plan_or_commitment,2026-08-07,2026-08-07,PA,2026-08,,,no_monthly_context_or_plan,no
+KEEL_STOP_sharon,keel_sharon,Pennsylvania US,mining_ceased,reported_milestone,2026-06-29,2026-06-29,PA,2026-06,10.1,13.33,same_state_same_month_only,no
+KEEL_CAP_sharon,keel_sharon,Pennsylvania US,planned_gross_hpc_capacity,plan_or_commitment,2026-08-07,2026-08-07,PA,2026-08,,,no_monthly_context_or_plan,no
+IREN_BTC_CAP,iren_company,Multiple regions,installed_mining_site_capacity,observed_snapshot,2026-06-30,2026-06-30,,2026-06,,,no_monthly_context_or_plan,no
+IREN_HASH,iren_company,Multiple regions,installed_mining_hashrate,observed_snapshot,2026-06-30,2026-06-30,,2026-06,,,no_monthly_context_or_plan,no
+IREN_AI,iren_company,Multiple regions,operating_ai_cloud_capacity,observed_snapshot,2026-06-30,2026-06-30,,2026-06,,,no_monthly_context_or_plan,no
+IREN_REALLOC,iren_company,Multiple regions,mining_decommission_and_power_reallocation_started,reported_milestone,2025-07-01,2026-06-30,,,,,no_monthly_context_or_plan,no
+IREN_H1,iren_childress_horizon1,Texas US,delivered_critical_it_capacity,reported_milestone,2026-08-27,2026-08-27,TX,2026-08,7.21,8.9600000000000009,same_state_same_month_only,no
+RIOT_AMD1,riot_rockdale,Texas US,delivered_critical_it_increment,reported_milestone,2026-01-01,2026-01-31,TX,2026-01,7.24,8.57,same_state_same_month_only,no
+RIOT_AMD2,riot_rockdale,Texas US,delivered_critical_it_increment,reported_milestone,2026-05-01,2026-05-31,TX,2026-05,6.44,8.24,same_state_same_month_only,no
+RIOT_AMD_TOTAL,riot_rockdale,Texas US,commissioned_critical_it_capacity,observed_snapshot,2026-06-30,2026-06-30,TX,2026-06,6.53,8.61,same_state_same_month_only,no
+RIOT_AMD_NEXT,riot_rockdale,Texas US,planned_critical_it_increment,plan_or_commitment,2026-11-01,2026-11-30,TX,2026-11,,,no_monthly_context_or_plan,no
+RIOT_HASH25_rockdale,riot_rockdale,Texas US,deployed_mining_hashrate,observed_snapshot,2025-09-30,2025-09-30,TX,2025-09,6.56,8.6300000000000008,same_state_same_month_only,no
+RIOT_HASH26_rockdale,riot_rockdale,Texas US,deployed_mining_hashrate,observed_snapshot,2026-09-30,2026-09-30,TX,2026-09,6.99,8.9600000000000009,same_state_same_month_only,no
+RIOT_HASH25_corsicana,riot_corsicana,Texas US,deployed_mining_hashrate,observed_snapshot,2025-09-30,2025-09-30,TX,2025-09,6.56,8.6300000000000008,same_state_same_month_only,no
+RIOT_HASH26_corsicana,riot_corsicana,Texas US,deployed_mining_hashrate,observed_snapshot,2026-09-30,2026-09-30,TX,2026-09,6.99,8.9600000000000009,same_state_same_month_only,no
+RIOT_HASH25_kentucky_aggregate,riot_kentucky_aggregate,Kentucky US,deployed_mining_hashrate,observed_snapshot,2025-09-30,2025-09-30,KY,2025-09,6.59,12.11,same_state_same_month_only,no
+RIOT_HASH26_kentucky_aggregate,riot_kentucky_aggregate,Kentucky US,deployed_mining_hashrate,observed_snapshot,2026-09-30,2026-09-30,KY,2026-09,7.21,12.12,same_state_same_month_only,no
+RIOT_CORS_LEASE,riot_corsicana,Texas US,contracted_future_critical_it_capacity,plan_or_commitment,2026-11-04,2026-11-04,TX,2026-11,,,no_monthly_context_or_plan,no

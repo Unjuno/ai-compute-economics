@@ -1,0 +1,87 @@
+{
+  "checkpoint": 43,
+  "design_commit": "00f7711242ef9815a58a92b8a57a42c840d4a343",
+  "input_hashes": {
+    "data/collection_39/design.json": "28bb7ecb55013b1c28e0ce39f9d30ffbb1018293920af57d5d0fe82efa3dd525",
+    "data/collection_06/epoch_candidate_ledger.csv.gz": "1ef63595832eef81f64b2f8c4cff3cb96813dedb1c519b7fb152ddb3aa6e519e",
+    "data/collection_33/candidate_context_audit.csv.gz": "af649011913457ea7442aac8a9a5c46a74e6fd0faaf082bc0ef47d97ab5e88b2",
+    "data/collection_16/candidate_review_queue.csv.gz": "4bf60ee5bfbbb38874375b1e60f80412ac272b5220f8128a91d85eec773dd402",
+    "data/collection_33/final_event_register.csv.gz": "54aca4f2d429113d07bdb4542c91ad07767972ee2a66478490839a4191090203",
+    "data/collection_34/model_event_profiles.csv.gz": "c85b4ce0df021cfd2a30979ea77c6862aa21c40a3b124259079c6851268292a1",
+    "data/collection_36/btc_model_event_profiles.csv.gz": "cfa8249436cb26d6f8b4c0954cf36cc4941d093a947c06467b2163a1d4c1b00c",
+    "data/collection_36/btc_cp35_windows.csv.gz": "f08ad3845d15b60d366197168533b2b3d9dd57a935b9dae8ca9dbd31579b3fa4",
+    "data/collection_34/calendar_context.csv.gz": "264c68935d16930c5f18eea44ef8578f7c1a3d5abb5b3c6c2ef800ae12f3a91c",
+    "data/collection_36/aligned_weekly_levels.csv": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f",
+    "data/collection_41/eia_state_power.csv": "d8cdc24454790bbaa98fd1c21ea0f825e56a30e29ccfe98c33b9b5a581b0c7db",
+    "data/collection_41/mittal_region_coverage.csv": "da0ed264c70564a0531b2bb83742a280673886b4e3c9b25c420bdaf13b714a13",
+    "data/collection_41/source_receipts.json": "86e37600dd8b44311d20a5b5769e175a860d52f65fb7fc077c2afc1833d16fc4",
+    "data/collection_38/identification_gates.csv": "d6d2a9688a68c5dfd419c86524e3b4ed2413370a61c55fce4557b0f8619f98e0",
+    "data/collection_38/sources.csv": "ef40211e881c5f17b65332e377cf87d3336b83a2a19604d73c78383d3bbd40a1",
+    "data/collection_38/milestones.csv": "df5ae3f3f04d08b30fa579fba362c21e73d3fe81acf6053f188b5ea842758c64",
+    "data/collection_37/summary.json": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4",
+    "data/collection_36/manifest.json": "fb3aa1950574f8decedf556a654c3060fe1b883490fa09364bd4d44895c87be1",
+    "data/collection_33/final_acquisition_gaps.csv": "9c9f665398bab25dd87494ccad66aa450f119c89cf2a33d71bc985651d615e4e"
+  },
+  "outputs": [
+    {
+      "path": "data/collection_39/candidate_dispositions.csv.gz",
+      "bytes": 35572,
+      "sha256": "92b88e9e32295411bccc8edc97c0df12ef632278741c340ce11c49db7cbb5ad6"
+    },
+    {
+      "path": "data/collection_39/model_release_impact_database.csv.gz",
+      "bytes": 29893,
+      "sha256": "899cb2e9b4d4e2111132882d73eadb5d389c0f9c3713525f147a39f7cf5d3219"
+    },
+    {
+      "path": "data/collection_40/open_closed_contrasts.csv",
+      "bytes": 8140,
+      "sha256": "194d3487d1ea834d500277e26983c91410d194fdb419b1781ea89ffcca4687f3"
+    },
+    {
+      "path": "data/collection_40/reaction_summary.csv",
+      "bytes": 65592,
+      "sha256": "b1aa38a6e3ad28455366a9f4d19fa3351c951f8ff6f4ddf6fd4001cf35d886c6"
+    },
+    {
+      "path": "data/collection_41/facility_electricity_context.csv",
+      "bytes": 7857,
+      "sha256": "10774122f39d8e80d704fba255126c1ba49f4e26ba9f7c85c0e1d417d745d388"
+    },
+    {
+      "path": "data/collection_41/facility_final_gates.csv",
+      "bytes": 2609,
+      "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+    },
+    {
+      "path": "data/collection_41/source_access_gates.csv",
+      "bytes": 1597,
+      "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+    },
+    {
+      "path": "data/collection_42/final_gates.csv",
+      "bytes": 1406,
+      "sha256": "5edcf036f259430c11ddc4f826445c31f51317b1c5a7ec17bce1877d76b52bd8"
+    },
+    {
+      "path": "data/collection_42/summary.json",
+      "bytes": 14891,
+      "sha256": "82601542e7191bf7e0d91c6791f85fc642adea82d829c9f189ca6042b2ebca4c"
+    },
+    {
+      "path": "data/collection_43/compute_index_panel.csv",
+      "bytes": 24658,
+      "sha256": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f"
+    },
+    {
+      "path": "data/collection_43/dashboard.html",
+      "bytes": 180286,
+      "sha256": "e402da5a7f6e3b282158c1a3e64fcc29d1f95634483ded5ae73c05354ca554bd"
+    },
+    {
+      "path": "reports/final_research_v2_0_ja.md",
+      "bytes": 9715,
+      "sha256": "b26d622ba03462e86cf7f10d34f4eab1271adc6117edfbc72d0ea65e79523f83"
+    }
+  ]
+}

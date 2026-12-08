@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 38,
-  "parent_commit": "503ca6650fe9bce810e8f0dca41a50ab9d209716",
-  "latest_report": "reports/mining_ai_conversion_ja.md",
-  "inventory_sha256": "f56da109917d6c2e3d00f567b4343b9d4cf839b8545faea2141ff45db6787701",
-  "inventory_files": 430,
+  "active_checkpoint": 43,
+  "parent_commit": "00f7711242ef9815a58a92b8a57a42c840d4a343",
+  "latest_report": "reports/final_research_v2_0_ja.md",
+  "inventory_sha256": "16e8f83c0f3bd1b585e0c2e191130d05b7ad6b3a1a7168eb63bda428d92941bc",
+  "inventory_files": 455,
   "checkpoints": [
     {
       "number": 1,
@@ -230,9 +230,39 @@
     },
     {
       "number": 38,
-      "commit": null,
+      "commit": "ef00d641787b0b99a7aab6e7ec972d2ba31c2247",
       "title": "CP38 mining-to-AI facility evidence gates",
       "collection": "data/collection_38"
+    },
+    {
+      "number": 39,
+      "commit": "00f7711242ef9815a58a92b8a57a42c840d4a343",
+      "title": "CP39 candidate dispositions and event impact database",
+      "collection": "data/collection_39"
+    },
+    {
+      "number": 40,
+      "commit": null,
+      "title": "CP40 price reaction and nonoverlap phase diagnostics",
+      "collection": "data/collection_40"
+    },
+    {
+      "number": 41,
+      "commit": null,
+      "title": "CP41 regional electricity and GPU coverage audit",
+      "collection": "data/collection_41"
+    },
+    {
+      "number": 42,
+      "commit": null,
+      "title": "CP42 v2.0 integrated evidence gates",
+      "collection": "data/collection_42"
+    },
+    {
+      "number": 43,
+      "commit": null,
+      "title": "CP43 bounded v2.0 research package",
+      "collection": "data/collection_43"
     }
   ],
   "documented_collection_doc_updates": [
@@ -240,8 +270,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved. CP38 selected facility-level primary-document evidence separates actual, plans and capacity bases; zero causal-ready units; original source bodies not archived.",
-  "dataset_register_sha256": "82c81e8b7abd02cb8c497c6c5f92ed9ebeff1ad813dc927880675716a7d689bf",
+  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved. CP38 selected facility-level primary-document evidence separates actual, plans and capacity bases; zero causal-ready units; original source bodies not archived. CP39-43 deliver a bounded candidate audit, event price-context DB, nonoverlap phase diagnostics, EIA state electricity context, regional quote coverage, reproducible report and offline dashboard. All causal identification and real-time forecast gates remain unresolved; 0/3 CP37 passes and 0/14 causal-ready facilities. No whole-market certification.",
+  "dataset_register_sha256": "3f6118acc8e65e1eb0784326a016efd95679c8b9336c397ac6b73de0947e1b93",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
@@ -259,6 +289,6 @@
       "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
     }
   ],
-  "research_version": "1.3-mining-ai-facility-evidence",
-  "phase_status": "cp38_facility_evidence_collected_causal_gate_unmet"
+  "research_version": "2.0-bounded-research",
+  "phase_status": "bounded_v2_delivery_complete_identification_unresolved"
 }

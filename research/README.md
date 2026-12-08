@@ -61,3 +61,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP38 facility evidence gate
 
 [Report](../reports/mining_ai_conversion_ja.md) and [evidence collection](../data/collection_38/README.md). Selected primary disclosures separate cessation, construction, contracted and delivered/billable capacity. `python data/collection_38/verify_evidence.py` validates curated files, source mapping and arithmetic, not full original-source bytes. CP38 is included in the control plane; no causal-ready control/outcome panel.
+
+## CP39–43 bounded v2.0 delivery
+
+[Integrated Japanese manuscript](../reports/final_research_v2_0_ja.md) and [dashboard](../data/collection_43/dashboard.html). The registry includes all five new collections; CP39 design is pinned and later collection files are co-published atomically at CP43. `python data/collection_43/build_v2.py --check` and `python data/collection_43/verify_v2.py` use Python 3.12 standard library; integrated numerical and reproduce commands include them. CP41 optional source-cache extraction verifies the original EIA and Mittal bytes separately. Do not treat bounded delivery as causal identification or a verified market-wide index.

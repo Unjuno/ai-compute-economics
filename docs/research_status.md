@@ -1,3 +1,9 @@
+# Research status — bounded v2.0 CP43 delivery
+
+[Integrated report](../reports/final_research_v2_0_ja.md) · [Final gates](../data/collection_42/final_gates.csv) · [Dashboard](../data/collection_43/dashboard.html). CP39–43 co-published with design separately pinned before computation. 890 candidate dispositions, 292 event profiles, 459 reaction summaries and 93 contrasts. All three primary nonoverlap phase contrasts change sign. EIA 392 state/sector/month rows, Mittal 363 quote coverage groups; 0/14 facility causal gates ready. CP37 0/3 predictive improvement. Bounded delivery complete; causal, paid-price and live prediction goals not met. CP35–38 preserved. Full CI status is external to frozen package. Reopen only for a new evidence gate or prospective design.
+
+---
+
 # Research goal — proposed v2.0
 
 [研究ゴール・終了条件](research_goal_ja.md). CP39–43 is a proposed execution roadmap, not completed work. CP38 remains the active frozen research checkpoint. CP38 legacy and frozen-research jobs passed (run 47948108244).
