@@ -97,3 +97,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 [Japanese report](joint_market_2027/README.md), [results](joint_market_2027/summary.json), [weekly panel](joint_market_2027/weekly_joint_panel.csv). Historical rank-magnitude diagnostic across token, H100, A100, with release/access groups and BTC movements. Not a price or causal impact index. Frozen CP54 and scheduled pilot unchanged. CI exact regeneration.
 
 [Historical synthesis and closeout](../reports/final_historical_synthesis_ja.md). Separate bounded retrospective completion from the scheduled pilot and future prospective study.
+
+## CP54d token catalogue support
+
+[Japanese report](token_support_2027/README.md). Three exact version snapshots, two fixed catalogue comparisons with scope/context sensitivity. CP46 raw SHA-256 matched; derived replay in CI, optional raw replay. No effective-rate certification, prospective observation or forecast. Frozen CP54 and earlier supplements unchanged.

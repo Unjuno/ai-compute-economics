@@ -1,0 +1,3025 @@
+{
+  "schema_version": 1,
+  "scope": "CATALOG_FIELD_COMPARISON_ONLY",
+  "snapshots": [
+    {
+      "schema_version": 1,
+      "label": "2026-11-22",
+      "commit": "42eeda8546f949960615f1bb32ca0b32101c5a3e",
+      "kind": "CP25_reconstructed_first_parent_Sunday_cutoff",
+      "raw_sha256": "a7c6fe9ba2118e2b3b602ea4986820f7382d11471578e99feedd18dadc2d1637",
+      "raw_bytes": 5093909,
+      "stats": {
+        "all_keys": 7100,
+        "price_key_rows": 4972,
+        "duplicate_properties": 0,
+        "duplicate_affected_keys": 0,
+        "nonobject": 0,
+        "wrong_mode": 2605,
+        "missing_provider": 0,
+        "invalid_or_nonpositive_base_pair": 303,
+        "duplicate_excluded": 0,
+        "basic": 4192,
+        "screened": 4116,
+        "explicit_text_both_basic": 388,
+        "alias_basic": 0,
+        "https_source_basic": 3282,
+        "strict_endpoint_candidate": 339
+      },
+      "scope_flag_counts": {
+        "explicit_nontext_output": 3,
+        "incompatible_literal_unit": 72,
+        "realtime_only": 1
+      }
+    },
+    {
+      "schema_version": 1,
+      "label": "2026-11-29",
+      "commit": "505f16fe8c6c6bb01ac64bd330b7c816ddcb7aab",
+      "kind": "CP25_reconstructed_first_parent_Sunday_cutoff",
+      "raw_sha256": "7f5b74ac812e6ca15131fa0853bb9a1dec5084f8a1bd06ff06e0fbc64caf30e0",
+      "raw_bytes": 5220016,
+      "stats": {
+        "all_keys": 7194,
+        "price_key_rows": 5044,
+        "duplicate_properties": 0,
+        "duplicate_affected_keys": 0,
+        "nonobject": 0,
+        "wrong_mode": 2632,
+        "missing_provider": 0,
+        "invalid_or_nonpositive_base_pair": 304,
+        "duplicate_excluded": 0,
+        "basic": 4258,
+        "screened": 4180,
+        "explicit_text_both_basic": 393,
+        "alias_basic": 0,
+        "https_source_basic": 3349,
+        "strict_endpoint_candidate": 342
+      },
+      "scope_flag_counts": {
+        "explicit_nontext_output": 3,
+        "incompatible_literal_unit": 74,
+        "realtime_only": 1
+      }
+    },
+    {
+      "schema_version": 1,
+      "label": "2026-12-08_CP46_ad_hoc",
+      "commit": "af4d2c511ecc5681cac744740589f98ca99da7dd",
+      "kind": "CP46_ad_hoc_capture",
+      "raw_sha256": "c19ed638cc2a62542d20585fe72934c60d157c686c8363581238102579a4c1f5",
+      "raw_bytes": 5393596,
+      "stats": {
+        "all_keys": 7345,
+        "price_key_rows": 5102,
+        "duplicate_properties": 0,
+        "duplicate_affected_keys": 0,
+        "nonobject": 0,
+        "wrong_mode": 2737,
+        "missing_provider": 0,
+        "invalid_or_nonpositive_base_pair": 307,
+        "duplicate_excluded": 0,
+        "basic": 4301,
+        "screened": 4221,
+        "explicit_text_both_basic": 403,
+        "alias_basic": 0,
+        "https_source_basic": 3396,
+        "strict_endpoint_candidate": 351
+      },
+      "scope_flag_counts": {
+        "explicit_nontext_output": 3,
+        "incompatible_literal_unit": 76,
+        "realtime_only": 1
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "0-1",
+      "from": "2026-11-22",
+      "to": "2026-11-29",
+      "kind": "reconstructed_sunday_cutoff_link",
+      "basic_exits": 0,
+      "basic_entries": 66,
+      "same_raw_key_provider_or_mode_changed": 0,
+      "matched_metadata_changed": 334,
+      "price_changes_with_metadata_change": 1,
+      "strict_loss_reasons_overlapping": {
+        "scope": 76,
+        "unknown_text": 3804,
+        "alias": 0,
+        "no_https_source": 910,
+        "metadata_changed": 334
+      },
+      "basic": {
+        "n": 4192,
+        "providers": 104,
+        "unchanged": 4191,
+        "cut": 0,
+        "rise": 1,
+        "mixed": 0,
+        "scenarios": [
+          {
+            "input_share": 0,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585
+          },
+          {
+            "input_share": 0.5,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585
+          },
+          {
+            "input_share": 0.75,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585,
+            "provider_detail": [
+              {
+                "provider": "abliteration",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ai21",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aiand",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aihubmix",
+                "n": 72,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "amazon_nova",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anthropic",
+                "n": 24,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anyscale",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure",
+                "n": 210,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_ai",
+                "n": 114,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_text",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "baseten",
+                "n": 33,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock",
+                "n": 275,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_converse",
+                "n": 599,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_mantle",
+                "n": 419,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bigmodel",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cerebras",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "clf_ai_gateway",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cloudflare",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cognition",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere_chat",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "coralbricks",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "crusoe",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "darkbloom",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "dashscope",
+                "n": 28,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "databricks",
+                "n": 74,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepinfra",
+                "n": 140,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepseek",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "empiriolabs",
+                "n": 91,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fal_ai",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fireworks_ai",
+                "n": 330,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "friendliai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gemini",
+                "n": 37,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "github_copilot",
+                "n": 24,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gmi",
+                "n": 122,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gradient_ai",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "groq",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "hostinger_router",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "hyperbolic",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inception",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inferenceapis",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "kyma",
+                "n": 83,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "lambda_ai",
+                "n": 20,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "libertai",
+                "n": 11,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "llamagate",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "meta",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "minimax",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "mistral",
+                "n": 49,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "moonshot",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "morph",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nebius",
+                "n": 64,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nlp_cloud",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "novita",
+                "n": 130,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nscale",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "oci",
+                "n": 41,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openai",
+                "n": 104,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "opencode_go",
+                "n": 23,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openinfer",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openrouter",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ovhcloud",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "perplexity",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "pinstripes",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "prism",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwen_ai_platform",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwencloud",
+                "n": 25,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "refuseless",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "replicate",
+                "n": 82,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "resetdata",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sail",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sambanova",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sarvam",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scaleway",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scx-ai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "snowflake",
+                "n": 31,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "streamlake",
+                "n": 26,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tencent",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tensormesh",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-inception",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-openai",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "together_ai",
+                "n": 80,
+                "changed": 1,
+                "log_pp": 0.4458436799
+              },
+              {
+                "provider": "v0",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vercel_ai_gateway",
+                "n": 89,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai",
+                "n": 30,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-ai21_models",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-anthropic_models",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-deepseek_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-language-models",
+                "n": 26,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-llama_models",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-minimax_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-mistral_models",
+                "n": 19,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-moonshot_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-openai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-qwen_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-text-models",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-zai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vispark",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "volcengine",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wally",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wandb",
+                "n": 34,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "watsonx",
+                "n": 30,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xai",
+                "n": 36,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xiaomi_mimo",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zai",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zerogpu",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              }
+            ]
+          },
+          {
+            "input_share": 1,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585
+          }
+        ]
+      },
+      "screened": {
+        "n": 4116,
+        "providers": 104,
+        "unchanged": 4115,
+        "cut": 0,
+        "rise": 1,
+        "mixed": 0,
+        "scenarios": [
+          {
+            "input_share": 0,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585
+          },
+          {
+            "input_share": 0.5,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585
+          },
+          {
+            "input_share": 0.75,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585,
+            "provider_detail": [
+              {
+                "provider": "abliteration",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ai21",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aiand",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aihubmix",
+                "n": 72,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "amazon_nova",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anthropic",
+                "n": 24,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anyscale",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure",
+                "n": 210,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_ai",
+                "n": 114,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_text",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "baseten",
+                "n": 33,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock",
+                "n": 275,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_converse",
+                "n": 599,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_mantle",
+                "n": 419,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bigmodel",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cerebras",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "clf_ai_gateway",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cloudflare",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cognition",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere_chat",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "coralbricks",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "crusoe",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "darkbloom",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "dashscope",
+                "n": 28,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "databricks",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepinfra",
+                "n": 140,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepseek",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "empiriolabs",
+                "n": 91,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fal_ai",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fireworks_ai",
+                "n": 330,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "friendliai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gemini",
+                "n": 34,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "github_copilot",
+                "n": 24,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gmi",
+                "n": 122,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gradient_ai",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "groq",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "hostinger_router",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "hyperbolic",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inception",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inferenceapis",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "kyma",
+                "n": 83,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "lambda_ai",
+                "n": 20,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "libertai",
+                "n": 11,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "llamagate",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "meta",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "minimax",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "mistral",
+                "n": 49,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "moonshot",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "morph",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nebius",
+                "n": 64,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nlp_cloud",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "novita",
+                "n": 130,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nscale",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "oci",
+                "n": 41,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openai",
+                "n": 104,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "opencode_go",
+                "n": 23,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openinfer",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openrouter",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ovhcloud",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "perplexity",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "pinstripes",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "prism",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwen_ai_platform",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwencloud",
+                "n": 25,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "refuseless",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "replicate",
+                "n": 82,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "resetdata",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sail",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sambanova",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sarvam",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scaleway",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scx-ai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "snowflake",
+                "n": 31,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "streamlake",
+                "n": 26,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tencent",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tensormesh",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-inception",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-openai",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "together_ai",
+                "n": 80,
+                "changed": 1,
+                "log_pp": 0.4458436799
+              },
+              {
+                "provider": "v0",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vercel_ai_gateway",
+                "n": 89,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai",
+                "n": 28,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-ai21_models",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-anthropic_models",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-deepseek_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-language-models",
+                "n": 25,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-llama_models",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-minimax_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-mistral_models",
+                "n": 19,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-moonshot_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-openai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-qwen_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-text-models",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-zai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vispark",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "volcengine",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wally",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wandb",
+                "n": 34,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "watsonx",
+                "n": 30,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xai",
+                "n": 36,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xiaomi_mimo",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zai",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zerogpu",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              }
+            ]
+          },
+          {
+            "input_share": 1,
+            "change_percent": 0.0042870504,
+            "log_pp": 0.0042869585
+          }
+        ]
+      },
+      "strict": {
+        "n": 277,
+        "providers": 14,
+        "unchanged": 277,
+        "cut": 0,
+        "rise": 0,
+        "mixed": 0,
+        "scenarios": [
+          {
+            "input_share": 0,
+            "change_percent": 0,
+            "log_pp": 0
+          },
+          {
+            "input_share": 0.5,
+            "change_percent": 0,
+            "log_pp": 0
+          },
+          {
+            "input_share": 0.75,
+            "change_percent": 0,
+            "log_pp": 0,
+            "provider_detail": [
+              {
+                "provider": "azure",
+                "n": 104,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_ai",
+                "n": 29,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "baseten",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_converse",
+                "n": 39,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "databricks",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepseek",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gemini",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "meta",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openai",
+                "n": 52,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-language-models",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-llama_models",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vispark",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wally",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              }
+            ]
+          },
+          {
+            "input_share": 1,
+            "change_percent": 0,
+            "log_pp": 0
+          }
+        ]
+      }
+    },
+    {
+      "pair": "1-2",
+      "from": "2026-11-29",
+      "to": "2026-12-08_CP46_ad_hoc",
+      "kind": "reconstructed_to_ad_hoc_not_weekly",
+      "basic_exits": 0,
+      "basic_entries": 43,
+      "same_raw_key_provider_or_mode_changed": 0,
+      "matched_metadata_changed": 604,
+      "price_changes_with_metadata_change": 28,
+      "strict_loss_reasons_overlapping": {
+        "scope": 79,
+        "unknown_text": 3865,
+        "alias": 0,
+        "no_https_source": 909,
+        "metadata_changed": 604
+      },
+      "basic": {
+        "n": 4258,
+        "providers": 106,
+        "unchanged": 4227,
+        "cut": 7,
+        "rise": 24,
+        "mixed": 0,
+        "scenarios": [
+          {
+            "input_share": 0,
+            "change_percent": 0.2780396237,
+            "log_pp": 0.2776538085
+          },
+          {
+            "input_share": 0.5,
+            "change_percent": 0.3564147065,
+            "log_pp": 0.3557810544
+          },
+          {
+            "input_share": 0.75,
+            "change_percent": 0.4327830735,
+            "log_pp": 0.4318492609,
+            "provider_detail": [
+              {
+                "provider": "abliteration",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ai21",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aiand",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aihubmix",
+                "n": 72,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "amazon_nova",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anthropic",
+                "n": 24,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anyscale",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure",
+                "n": 210,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_ai",
+                "n": 114,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_text",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "baseten",
+                "n": 33,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock",
+                "n": 275,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_converse",
+                "n": 600,
+                "changed": 6,
+                "log_pp": 0.1218204338
+              },
+              {
+                "provider": "bedrock_mantle",
+                "n": 419,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bigmodel",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cerebras",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "clf_ai_gateway",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cloudflare",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cognition",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere_chat",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "coralbricks",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "crusoe",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "darkbloom",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "dashscope",
+                "n": 28,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "databricks",
+                "n": 77,
+                "changed": 7,
+                "log_pp": 2.8535605171
+              },
+              {
+                "provider": "deepinfra",
+                "n": 140,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepseek",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "empiriolabs",
+                "n": 91,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fal_ai",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fireworks_ai",
+                "n": 337,
+                "changed": 1,
+                "log_pp": -0.0998433937
+              },
+              {
+                "provider": "friendliai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gemini",
+                "n": 37,
+                "changed": 2,
+                "log_pp": 3.7467415165
+              },
+              {
+                "provider": "github_copilot",
+                "n": 24,
+                "changed": 2,
+                "log_pp": 5.7762265047
+              },
+              {
+                "provider": "gmi",
+                "n": 122,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gradient_ai",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "groq",
+                "n": 6,
+                "changed": 3,
+                "log_pp": 24.8671330834
+              },
+              {
+                "provider": "hostinger_router",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "huawei_maas",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "hyperbolic",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inception",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inferenceapis",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "kyma",
+                "n": 83,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "lambda_ai",
+                "n": 20,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "libertai",
+                "n": 11,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "llamagate",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "meta",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "minimax",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "mistral",
+                "n": 49,
+                "changed": 2,
+                "log_pp": -0.6291864483
+              },
+              {
+                "provider": "moonshot",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "morph",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nebius",
+                "n": 64,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nlp_cloud",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "novita",
+                "n": 130,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nscale",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "oci",
+                "n": 41,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openai",
+                "n": 104,
+                "changed": 3,
+                "log_pp": 0.9834420778
+              },
+              {
+                "provider": "opencode_go",
+                "n": 23,
+                "changed": 1,
+                "log_pp": 3.0136833937
+              },
+              {
+                "provider": "openinfer",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openrouter",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ovhcloud",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "perplexity",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "perplexity_orchestrator",
+                "n": 47,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "pinstripes",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "prism",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwen_ai_platform",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwencloud",
+                "n": 25,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "refuseless",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "replicate",
+                "n": 82,
+                "changed": 1,
+                "log_pp": 0.8453014397
+              },
+              {
+                "provider": "resetdata",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sail",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sambanova",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sarvam",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scaleway",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scx-ai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "snowflake",
+                "n": 31,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "streamlake",
+                "n": 26,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tencent",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tensormesh",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-inception",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-openai",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "together_ai",
+                "n": 81,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "v0",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vercel_ai_gateway",
+                "n": 89,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai",
+                "n": 31,
+                "changed": 2,
+                "log_pp": 4.4719172939
+              },
+              {
+                "provider": "vertex_ai-ai21_models",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-anthropic_models",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-deepseek_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-language-models",
+                "n": 26,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-llama_models",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-minimax_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-mistral_models",
+                "n": 19,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-moonshot_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-openai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-qwen_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-text-models",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-zai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vispark",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "volcengine",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wally",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wandb",
+                "n": 34,
+                "changed": 1,
+                "log_pp": -0.1747747661
+              },
+              {
+                "provider": "watsonx",
+                "n": 30,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xai",
+                "n": 38,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xiaomi_mimo",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zai",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zerogpu",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              }
+            ]
+          },
+          {
+            "input_share": 1,
+            "change_percent": 0.5827329494,
+            "log_pp": 0.5810416283
+          }
+        ]
+      },
+      "screened": {
+        "n": 4179,
+        "providers": 106,
+        "unchanged": 4155,
+        "cut": 5,
+        "rise": 19,
+        "mixed": 0,
+        "scenarios": [
+          {
+            "input_share": 0,
+            "change_percent": 0.2562990261,
+            "log_pp": 0.2559711403
+          },
+          {
+            "input_share": 0.5,
+            "change_percent": 0.335003375,
+            "log_pp": 0.3344434888
+          },
+          {
+            "input_share": 0.75,
+            "change_percent": 0.4118027952,
+            "log_pp": 0.4109572082,
+            "provider_detail": [
+              {
+                "provider": "abliteration",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ai21",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aiand",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "aihubmix",
+                "n": 72,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "amazon_nova",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anthropic",
+                "n": 24,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "anyscale",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure",
+                "n": 210,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_ai",
+                "n": 114,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_text",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "baseten",
+                "n": 33,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock",
+                "n": 275,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_converse",
+                "n": 600,
+                "changed": 6,
+                "log_pp": 0.1218204338
+              },
+              {
+                "provider": "bedrock_mantle",
+                "n": 419,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bigmodel",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cerebras",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "clf_ai_gateway",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cloudflare",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cognition",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "cohere_chat",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "coralbricks",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "crusoe",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "darkbloom",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "dashscope",
+                "n": 28,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "databricks",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepinfra",
+                "n": 140,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepseek",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "empiriolabs",
+                "n": 91,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fal_ai",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "fireworks_ai",
+                "n": 337,
+                "changed": 1,
+                "log_pp": -0.0998433937
+              },
+              {
+                "provider": "friendliai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gemini",
+                "n": 34,
+                "changed": 2,
+                "log_pp": 4.0773363562
+              },
+              {
+                "provider": "github_copilot",
+                "n": 24,
+                "changed": 2,
+                "log_pp": 5.7762265047
+              },
+              {
+                "provider": "gmi",
+                "n": 122,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gradient_ai",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "groq",
+                "n": 6,
+                "changed": 3,
+                "log_pp": 24.8671330834
+              },
+              {
+                "provider": "hostinger_router",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "huawei_maas",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "hyperbolic",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inception",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "inferenceapis",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "kyma",
+                "n": 83,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "lambda_ai",
+                "n": 20,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "libertai",
+                "n": 11,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "llamagate",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "meta",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "minimax",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "mistral",
+                "n": 49,
+                "changed": 2,
+                "log_pp": -0.6291864483
+              },
+              {
+                "provider": "moonshot",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "morph",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nebius",
+                "n": 64,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nlp_cloud",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "novita",
+                "n": 130,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "nscale",
+                "n": 14,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "oci",
+                "n": 41,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openai",
+                "n": 104,
+                "changed": 3,
+                "log_pp": 0.9834420778
+              },
+              {
+                "provider": "opencode_go",
+                "n": 23,
+                "changed": 1,
+                "log_pp": 3.0136833937
+              },
+              {
+                "provider": "openinfer",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openrouter",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "ovhcloud",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "perplexity",
+                "n": 16,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "perplexity_orchestrator",
+                "n": 47,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "pinstripes",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "prism",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwen_ai_platform",
+                "n": 27,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "qwencloud",
+                "n": 25,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "refuseless",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "replicate",
+                "n": 82,
+                "changed": 1,
+                "log_pp": 0.8453014397
+              },
+              {
+                "provider": "resetdata",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sail",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sambanova",
+                "n": 8,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "sarvam",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scaleway",
+                "n": 12,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "scx-ai",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "snowflake",
+                "n": 31,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "streamlake",
+                "n": 26,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tencent",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "tensormesh",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-inception",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "text-completion-openai",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "together_ai",
+                "n": 81,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "v0",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vercel_ai_gateway",
+                "n": 89,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai",
+                "n": 29,
+                "changed": 2,
+                "log_pp": 4.7803253832
+              },
+              {
+                "provider": "vertex_ai-ai21_models",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-anthropic_models",
+                "n": 40,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-deepseek_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-language-models",
+                "n": 25,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-llama_models",
+                "n": 6,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-minimax_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-mistral_models",
+                "n": 19,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-moonshot_models",
+                "n": 1,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-openai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-qwen_models",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-text-models",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-zai_models",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vispark",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "volcengine",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wally",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wandb",
+                "n": 34,
+                "changed": 1,
+                "log_pp": -0.1747747661
+              },
+              {
+                "provider": "watsonx",
+                "n": 30,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xai",
+                "n": 38,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "xiaomi_mimo",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zai",
+                "n": 15,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "zerogpu",
+                "n": 13,
+                "changed": 0,
+                "log_pp": 0
+              }
+            ]
+          },
+          {
+            "input_share": 1,
+            "change_percent": 0.563172326,
+            "log_pp": 0.5615924396
+          }
+        ]
+      },
+      "strict": {
+        "n": 273,
+        "providers": 14,
+        "unchanged": 273,
+        "cut": 0,
+        "rise": 0,
+        "mixed": 0,
+        "scenarios": [
+          {
+            "input_share": 0,
+            "change_percent": 0,
+            "log_pp": 0
+          },
+          {
+            "input_share": 0.5,
+            "change_percent": 0,
+            "log_pp": 0
+          },
+          {
+            "input_share": 0.75,
+            "change_percent": 0,
+            "log_pp": 0,
+            "provider_detail": [
+              {
+                "provider": "azure",
+                "n": 98,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "azure_ai",
+                "n": 29,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "baseten",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "bedrock_converse",
+                "n": 31,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "databricks",
+                "n": 4,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "deepseek",
+                "n": 2,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "gemini",
+                "n": 17,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "meta",
+                "n": 7,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "openai",
+                "n": 45,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai",
+                "n": 11,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-language-models",
+                "n": 9,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vertex_ai-llama_models",
+                "n": 5,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "vispark",
+                "n": 3,
+                "changed": 0,
+                "log_pp": 0
+              },
+              {
+                "provider": "wally",
+                "n": 10,
+                "changed": 0,
+                "log_pp": 0
+              }
+            ]
+          },
+          {
+            "input_share": 1,
+            "change_percent": 0,
+            "log_pp": 0
+          }
+        ]
+      }
+    }
+  ],
+  "changed_pair_rows": 32,
+  "checks": {
+    "independent_log_geometric_scenarios": 24,
+    "direction_partition": true,
+    "matched_support_partition": true,
+    "endpoint_counts": true
+  },
+  "production_predictions": 0,
+  "scheduled_observation_successes_added": 0,
+  "verified_effective_tariff_changes": 0,
+  "verified_fixed_revision_pairs": 0
+}
