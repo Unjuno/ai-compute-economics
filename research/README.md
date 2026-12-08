@@ -109,3 +109,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54f event-linked GPU price and mix diagnostics
 
 [Japanese report](event_mix_2027/README.md). 112 H4 common post anchors, 97 equal-length pre/post anchors; all 292 event rows retained with support or exclusion. Group mean signs change after preceding-window comparison; all post windows overlap later registered events. Six generated outputs and CI replay. No causal or predictive claim, prior frozen registry unchanged.
+
+## CP54g prospective support diagnostic
+
+[Japanese report](prospective_support_2027/README.md). All 80 overlapping historical annual windows, two candidate calendars and four actual ad-hoc receipts. Verified private-cache bridge and outcome-link support ledger, no production forecasts. The actual weekly cache acceptance awaits pilot. Existing frozen registry unchanged.

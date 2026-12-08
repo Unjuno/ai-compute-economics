@@ -111,3 +111,16 @@ FAILまたはUNCERTAINとして成果に含める。
 
 自動実行の有効状態・対象・次回日時は、実際の設定受領書と
 `research/execution_status.json` を正とする。この手順書だけでは定期処理は有効にならない。
+
+## 7. CP54g 共通比較支持の診断（本番発行なし）
+
+[CP54g報告](../research/prospective_support_2027/README.md)の通り、収集・保存・private-cache検証後は、各ソースの運用成功と実際の比較可能リンクを区別する。過去の各回の不変受領書、元bytes、コード、設定を検証できる別々の累積private storeに保持する。単一週のキャッシュだけから年間の支持数を計算しない。
+
+```sh
+node research/prospective_support_2027/audit.mjs --check
+node research/prospective_support_2027/audit.mjs --stores /absolute/private/core-cache /absolute/private/gpu-cache
+```
+
+後者は既存収集器のstatus（verify込み）と選択受領書/元bytesハッシュを照合し、CP54b/d比較とBTC平均を計算する読み取り専用診断。ネットワーク再取得なし。受領書hash・集計・留保理由のみを公開可能な範囲で追加保存し、原レスポンス・private cacheパスは公開しない。累積cacheが復元不能ならその事実を留保理由とし、古い受領書を再作成しない。実週次cacheの受入検証はpilotの実取得後に行う。
+
+候補暦の支持数は発行済み予測数ではなく、比較可能性の診断。初期4週pilotと最終定義の凍結前は本番予測を発行しない。40対応週は運用目標。取得が完了しても経済的比較不能な場合は留保する。

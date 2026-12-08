@@ -78,6 +78,15 @@ jobs:
         run: node research/gpu_mix_2027/analyze.mjs --check
       - name: Recompute CP54f event-linked GPU component windows
         run: node research/event_mix_2027/analyze.mjs --check
+      - name: Recompute CP54g historical and prospective support diagnostics
+        run: node research/prospective_support_2027/audit.mjs --check
+      - name: Smoke test read-only private-cache support bridge
+        run: |
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          mkdir "$tmp/core" "$tmp/gpu"
+          node research/prospective_support_2027/audit.mjs --stores "$tmp/core" "$tmp/gpu" > "$tmp/report.json"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["production_enabled"] is False and len(r["slots"]) == 208 and len(r["link_details"]) == 204 and all(v["complete"] == 0 for v in r["source_counts"].values()) and all(v["candidate"] == 0 for v in r["links"])' "$tmp/report.json"
       - name: Independently verify frozen numerical results
         run: python -m src.research verify --numerical
       - name: Rebuild frozen research outputs in an isolated tree

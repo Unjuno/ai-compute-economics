@@ -1,0 +1,3 @@
+# CP54g — historical calendar support replay and prospective evidence bridge
+
+Design locked at dbe2665c44a664045f82a22029dc87419e158be6. All 80 overlapping historical 52-level-week windows and two candidate calendars; common support min 38/37, 40+ in 70/69 of 80 windows. Optimistic historical support only, not probability or power. Four actual ad-hoc receipts and BTC seven-day baseline linked to CP54b/d, no scheduled successes. Implemented source-slot -> adjacent link -> feature/target support diagnostics, with verified private-cache bridge, synthetic checks and independent real CP54d comparisons. Actual weekly cache acceptance pending pilot. No production issuance or scoring. See [report](../../research/prospective_support_2027/README.md). Frozen registry preserved.

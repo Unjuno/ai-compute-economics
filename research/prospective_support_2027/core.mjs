@@ -78,7 +78,7 @@ function evaluate(plan,slots,links,asOf){
  for(const x of slots){req(sources.includes(x.source)&&byWeek.has(x.week_label)&&["complete","planned","open","missed"].includes(x.state)&&Number.isInteger(x.attempts)&&x.attempts>=0,"slot identity");const k=x.source+"|"+x.week_label;req(!S.has(k),"duplicate slot");
   const w=weeks[byWeek.get(x.week_label)-1],close=instant(w.close),deadline=instant(w.deadline);
   if(x.state==="complete"){req(hex(x.receipt_sha256)&&instant(x.finished_utc)<=now&&instant(x.finished_utc)>close-1000000000n&&instant(x.finished_utc)<=deadline&&x.attempts>0,"selected receipt timing");}
-  else{req(x.receipt_sha256===null&&x.finished_utc===null,"unselected receipt fields");req(x.state===(now<close?"planned":now<=deadline?"open":"missed"),"slot timing state")}
+  else{req(x.receipt_sha256===null&&x.finished_utc===null,"unselected receipt fields");req(x.state===(now<=close-1000000000n?"planned":now<=deadline?"open":"missed"),"slot timing state")}
   S.set(k,x);
  }
  const sourceFor={token:"litellm_catalog",h100:"gpu_market_h100_a100",a100:"gpu_market_h100_a100",btc:"coinmetrics_btc"};
