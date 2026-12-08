@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "checkpoint": "54d",
+  "status": "SPECIFICATION_LOCKED_BEFORE_PAIR_CALCULATION",
+  "parent_commit": "7a767e1c3facd91aa8e00267a3ef71fa26feaa81",
+  "upstream": {
+    "repository": "BerriAI/litellm",
+    "path": "model_prices_and_context_window.json",
+    "license": "MIT for upstream source; provider tariffs and names retain their terms. No upstream raw bodies published in research repository.",
+    "source_scope": "Third-party catalogue fields, not provider-certified rates, bills or immutable model revisions."
+  },
+  "snapshots": [
+    {
+      "label": "2026-11-22",
+      "commit": "42eeda8546f949960615f1bb32ca0b32101c5a3e",
+      "kind": "CP25_reconstructed_first_parent_Sunday_cutoff"
+    },
+    {
+      "label": "2026-11-29",
+      "commit": "505f16fe8c6c6bb01ac64bd330b7c816ddcb7aab",
+      "kind": "CP25_reconstructed_first_parent_Sunday_cutoff"
+    },
+    {
+      "label": "2026-12-08_CP46_ad_hoc",
+      "commit": "af4d2c511ecc5681cac744740589f98ca99da7dd",
+      "kind": "CP46_ad_hoc_capture",
+      "original_receipt_sha256": "3289aee1dd68aac9afe98824b9bdd1fa1f8a09f2d1807d58d05d5711052a183d",
+      "expected_raw_sha256": "c19ed638cc2a62542d20585fe72934c60d157c686c8363581238102579a4c1f5",
+      "expected_bytes": 5393596,
+      "expected_keys": 7345,
+      "expected_price_key_rows": 5102
+    }
+  ],
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "rules": {
+    "basic": "Exact raw key with provider nonempty string, mode chat/completion, strictly positive finite numeric input_cost_per_token and output_cost_per_token. Exclude duplicate top-level keys or keys containing any duplicate nested object property; never coerce strings or missing to zero.",
+    "scope": "Reject explicit nontext-only input or output modalities; malformed nonempty modality/endpoint metadata; realtime-only endpoints; non-null character-cost, DBU-price or billable-unit price fields; legacy Vertex Gemini 1.0/1.5 or gemini-pro family; explicit non-USD currency. Unknown modalities are allowed only in screened descriptive subset.",
+    "strict": "Screened at both endpoints; explicit input and output modality lists contain text, no nonempty alias_of, source https URL at both, full canonical non-base-price metadata SHA256 identical. Same key/provider/mode required. Strict means stable recorded context, NOT verified fixed revision or effective tariff. No key-name date heuristic or model revision claims.",
+    "metadata": "Canonical objects with sorted keys recursively, array order retained, exclude only input_cost_per_token/output_cost_per_token. Different metadata including adjunct prices, limits, source, capabilities, deprecation is a context change. No assumptions from missing metadata.",
+    "pairs": "Intersect exact key+provider+mode with eligible endpoints; report entries/exits, provider/mode changes and changed base-price rows. Do not link different names. Separate basic, screened, strict and strict-loss reasons; list all changed basic pairs with metadata/scope flags. Retain aliases as catalog rows only in broad cases; no dedup by inferred identities.",
+    "index": "For each subset use 0/50/75/100% input token shares. For each matched key form positive cost = share*input+(1-share)*output. Mean log ratios within provider, equal-weight geometric mean across providers. No usage weights, no zero fill, no causal effect. Do not chain pairs (different dates/capture regimes). Price direction classify independently of share. Record changed counts by provider and contribution for primary 75% scenario.",
+    "clock": "Historical snapshots re-read now from pinned versions, not point-in-time receipts for original dates. Third snapshot re-read against actual CP46 raw SHA and receipt, not a scheduled success. Second pair is not a weekly link. Production comparison requires verified cache receipt selection, agreed scope and pilot, not implemented here.",
+    "replay": "Publish only derived per-key basic records: price literals, provider/mode, flags, explicit modality/source/alias booleans, metadata fingerprint; no raw bodies. Offline deterministic analysis and checks; optional raw replay from three pinned files with exact hashes. Use Node22+, CPU binary64. Explicitly no new production forecasts."
+  },
+  "outputs": [
+    "snapshots normalized derived facts and source receipts",
+    "pair summaries and per-change audit",
+    "reproducible script with independent log/geometric and partition checks",
+    "Japanese report and CI"
+  ],
+  "stop": "Compute both predefined pairs and all four fixed shares once. No search for a favorable sign or subset. CP01–54, CP54a–c preserved."
+}
