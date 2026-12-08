@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "interpretation": "Deterministic normalization of existing stage labels only; no new source verification, exact revision or availability certification. General release_reported does not imply unrestricted access or production readiness.",
+  "stage_rules": {
+    "announcement_only": {
+      "channel": "announcement",
+      "access_stage": "announced",
+      "timing_semantics": "no_access_start_inference",
+      "access_population_claim": "not_established"
+    },
+    "announcement_or_rollout": {
+      "channel": "mixed_or_uncertain",
+      "access_stage": "announcement_or_rollout",
+      "timing_semantics": "ambiguous",
+      "access_population_claim": "not_established"
+    },
+    "api_access_expansion": {
+      "channel": "api",
+      "access_stage": "access_expansion_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "changed_access_scope"
+    },
+    "api_available": {
+      "channel": "api",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "api_available_by_date": {
+      "channel": "api",
+      "access_stage": "available_by_reported",
+      "timing_semantics": "upper_bound_day",
+      "access_population_claim": "unspecified"
+    },
+    "api_available_interrupted": {
+      "channel": "api",
+      "access_stage": "interrupted_access_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "availability_not_continuous"
+    },
+    "api_channel_expansion": {
+      "channel": "api",
+      "access_stage": "access_expansion_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "changed_access_scope"
+    },
+    "api_enterprise": {
+      "channel": "api",
+      "access_stage": "limited_access_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "restricted"
+    },
+    "api_ga": {
+      "channel": "api",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "api_limited_access": {
+      "channel": "api",
+      "access_stage": "limited_access_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "restricted"
+    },
+    "api_limited_preview": {
+      "channel": "api",
+      "access_stage": "limited_preview_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "restricted"
+    },
+    "api_paid_preview": {
+      "channel": "api",
+      "access_stage": "preview_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "preview_terms_apply"
+    },
+    "api_preview": {
+      "channel": "api",
+      "access_stage": "preview_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "preview_terms_apply"
+    },
+    "api_release": {
+      "channel": "api",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "api_research_preview": {
+      "channel": "api",
+      "access_stage": "preview_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "preview_terms_apply"
+    },
+    "api_snapshot": {
+      "channel": "api",
+      "access_stage": "revision_snapshot_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "api_stable_release": {
+      "channel": "api",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "developer_model_release": {
+      "channel": "unspecified",
+      "access_stage": "release_report_only",
+      "timing_semantics": "channel_not_established",
+      "access_population_claim": "not_established"
+    },
+    "hosted_available": {
+      "channel": "hosted_service",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "hosted_available_by_date": {
+      "channel": "hosted_service",
+      "access_stage": "available_by_reported",
+      "timing_semantics": "upper_bound_day",
+      "access_population_claim": "unspecified"
+    },
+    "hosted_closed_weights": {
+      "channel": "hosted_service",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "hosted_ga": {
+      "channel": "hosted_service",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "hosted_limited_access": {
+      "channel": "hosted_service",
+      "access_stage": "limited_access_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "restricted"
+    },
+    "hosted_release": {
+      "channel": "hosted_service",
+      "access_stage": "release_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "unspecified"
+    },
+    "hosted_release_private_api_preview": {
+      "channel": "mixed_or_uncertain",
+      "access_stage": "hosted_and_private_api_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "private_api_not_public_api"
+    },
+    "hosted_research_preview": {
+      "channel": "hosted_service",
+      "access_stage": "preview_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "preview_terms_apply"
+    },
+    "hosted_rollout": {
+      "channel": "hosted_service",
+      "access_stage": "rollout_reported",
+      "timing_semantics": "interval_start_not_certified",
+      "access_population_claim": "rollout_scope_unmapped"
+    },
+    "hosted_subscriber_release": {
+      "channel": "hosted_service",
+      "access_stage": "limited_access_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "restricted"
+    },
+    "legacy_open_announcement": {
+      "channel": "announcement",
+      "access_stage": "announced",
+      "timing_semantics": "no_access_start_inference",
+      "access_population_claim": "not_established"
+    },
+    "model_card_reported_release": {
+      "channel": "unspecified",
+      "access_stage": "release_report_only",
+      "timing_semantics": "channel_not_established",
+      "access_population_claim": "not_established"
+    },
+    "model_release_index_date": {
+      "channel": "unspecified",
+      "access_stage": "release_report_only",
+      "timing_semantics": "channel_not_established",
+      "access_population_claim": "not_established"
+    },
+    "open_model_api_preview_reported": {
+      "channel": "mixed_or_uncertain",
+      "access_stage": "open_family_api_preview_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "api_preview_not_weight_availability"
+    },
+    "open_weights_available": {
+      "channel": "weights",
+      "access_stage": "download_reported",
+      "timing_semantics": "claimed_event_day",
+      "access_population_claim": "license_and_eligibility_unmapped"
+    },
+    "open_weights_available_by_date": {
+      "channel": "weights",
+      "access_stage": "download_by_reported",
+      "timing_semantics": "upper_bound_day",
+      "access_population_claim": "license_and_eligibility_unmapped"
+    },
+    "service_release": {
+      "channel": "unspecified",
+      "access_stage": "service_release_report_only",
+      "timing_semantics": "channel_not_established",
+      "access_population_claim": "not_established"
+    },
+    "weights_download_available_by_date": {
+      "channel": "weights",
+      "access_stage": "download_by_reported",
+      "timing_semantics": "upper_bound_day",
+      "access_population_claim": "license_and_eligibility_unmapped"
+    }
+  }
+}
