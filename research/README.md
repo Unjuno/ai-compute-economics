@@ -65,3 +65,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP39–43 bounded v2.0 delivery
 
 [Integrated Japanese manuscript](../reports/final_research_v2_0_ja.md) and [dashboard](../data/collection_43/dashboard.html). The registry includes all five new collections; CP39 design is pinned and later collection files are co-published atomically at CP43. `python data/collection_43/build_v2.py --check` and `python data/collection_43/verify_v2.py` use Python 3.12 standard library; integrated numerical and reproduce commands include them. CP41 optional source-cache extraction verifies the original EIA and Mittal bytes separately. Do not treat bounded delivery as causal identification or a verified market-wide index.
+
+## CP44 official provider tariff history
+
+[Report](../reports/bedrock_tariff_versions_ja.md). CP44 uses exact official AWS version files and separate term date and publication time. Run `python data/collection_44/build_bedrock.py --check` and `python data/collection_44/verify_bedrock.py`. Both included in the cumulative research control plane; optional original-file cache checks are separate. CP43 and historical outputs retained. No actual paid tariff or historical real-time-vintage validation.

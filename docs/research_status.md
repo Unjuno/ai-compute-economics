@@ -1,3 +1,9 @@
+# Research status — CP44 official provider tariff history
+
+[Report](../reports/bedrock_tariff_versions_ja.md) / [collection](../data/collection_44/README.md). 31 official AWS Bedrock regional versions (30 historical plus one new baseline); 14,618 historical observations; 13,533 comparisons; 14 secondary same-metadata amount-text-only changes, 0 strict. All term dates reset to the indexed month begin; publication later. CP29 58 residual Bedrock rows checked, no exact pair confirmations or mask update. CP43 CI both jobs passed. No live historical vintage or effective day certification. New December baseline is a single capture, not a running collection.
+
+---
+
 # Research status — bounded v2.0 CP43 delivery
 
 [Integrated report](../reports/final_research_v2_0_ja.md) · [Final gates](../data/collection_42/final_gates.csv) · [Dashboard](../data/collection_43/dashboard.html). CP39–43 co-published with design separately pinned before computation. 890 candidate dispositions, 292 event profiles, 459 reaction summaries and 93 contrasts. All three primary nonoverlap phase contrasts change sign. EIA 392 state/sector/month rows, Mittal 363 quote coverage groups; 0/14 facility causal gates ready. CP37 0/3 predictive improvement. Bounded delivery complete; causal, paid-price and live prediction goals not met. CP35–38 preserved. Full CI status is external to frozen package. Reopen only for a new evidence gate or prospective design.

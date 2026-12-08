@@ -1,0 +1,49 @@
+{
+  "checkpoint": 44,
+  "region": "us-east-1",
+  "historical_versions": 30,
+  "captured_historical_versions": 30,
+  "historical_rate_observations": 14618,
+  "all_rate_observations": 15724,
+  "historical_first_rates": 78,
+  "historical_last_rates": 1082,
+  "latest_observed_version": "20261204184017",
+  "latest_observed_rates": 1106,
+  "latest_publication_date": "2026-12-04T18:40:17Z",
+  "adjacent_monthly_transitions": 29,
+  "matched_rate_transitions": 13533,
+  "unchanged_amount": 13502,
+  "zero_transitions": 0,
+  "entry_rate_keys": 1007,
+  "exit_rate_keys": 3,
+  "positive_amount_changed": 31,
+  "classes": {
+    "other_description_changed": 17,
+    "secondary_amount_text_only": 14
+  },
+  "strict": {
+    "n": 0,
+    "cuts": 0,
+    "rises": 0,
+    "distinct_skus": 0,
+    "token_unit_rows": 0,
+    "term_date_status": {}
+  },
+  "secondary": {
+    "n": 14,
+    "cuts": 13,
+    "rises": 1,
+    "distinct_skus": 14,
+    "token_unit_rows": 7,
+    "term_date_status": {
+      "equals_current_version_begin": 14
+    }
+  },
+  "historical_term_dates_equal_version_begin": 14618,
+  "historical_term_dates_before_begin": 0,
+  "historical_term_dates_after_begin": 0,
+  "remaining_cp29_bedrock_rows": 58,
+  "remaining_cp29_literal_context_rows": 1,
+  "new_confirmed_fixed_revision_price_pairs": 0,
+  "limits": "Versioned provider list-price records and SKU-rate comparisons, not billed rates or day-level price change proof. Monthly file validity and term dates may be reset; publication dates later than month start. December capture is a prospective baseline only. No existing catalogue mask updated."
+}

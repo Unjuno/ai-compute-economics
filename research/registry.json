@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "active_checkpoint": 43,
-  "parent_commit": "00f7711242ef9815a58a92b8a57a42c840d4a343",
-  "latest_report": "reports/final_research_v2_0_ja.md",
-  "inventory_sha256": "16e8f83c0f3bd1b585e0c2e191130d05b7ad6b3a1a7168eb63bda428d92941bc",
-  "inventory_files": 455,
+  "active_checkpoint": 44,
+  "parent_commit": "bb89a818115f3440dc746c30deafb85bab98d921",
+  "latest_report": "reports/bedrock_tariff_versions_ja.md",
+  "inventory_sha256": "8eb829b2d11c558ce0885aa03894c686b5399140bc3dbbdb2a918973ad9b89d6",
+  "inventory_files": 471,
   "checkpoints": [
     {
       "number": 1,
@@ -236,33 +236,39 @@
     },
     {
       "number": 39,
-      "commit": "00f7711242ef9815a58a92b8a57a42c840d4a343",
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
       "title": "CP39 candidate dispositions and event impact database",
       "collection": "data/collection_39"
     },
     {
       "number": 40,
-      "commit": null,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
       "title": "CP40 price reaction and nonoverlap phase diagnostics",
       "collection": "data/collection_40"
     },
     {
       "number": 41,
-      "commit": null,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
       "title": "CP41 regional electricity and GPU coverage audit",
       "collection": "data/collection_41"
     },
     {
       "number": 42,
-      "commit": null,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
       "title": "CP42 v2.0 integrated evidence gates",
       "collection": "data/collection_42"
     },
     {
       "number": 43,
-      "commit": null,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
       "title": "CP43 bounded v2.0 research package",
       "collection": "data/collection_43"
+    },
+    {
+      "number": 44,
+      "commit": null,
+      "title": "CP44 official Bedrock regional SKU price-list history",
+      "collection": "data/collection_44"
     }
   ],
   "documented_collection_doc_updates": [
@@ -270,8 +276,8 @@
     "data/collection_20/README.md",
     "data/collection_21/README.md"
   ],
-  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved. CP38 selected facility-level primary-document evidence separates actual, plans and capacity bases; zero causal-ready units; original source bodies not archived. CP39-43 deliver a bounded candidate audit, event price-context DB, nonoverlap phase diagnostics, EIA state electricity context, regional quote coverage, reproducible report and offline dashboard. All causal identification and real-time forecast gates remain unresolved; 0/3 CP37 passes and 0/14 causal-ready facilities. No whole-market certification.",
-  "dataset_register_sha256": "3f6118acc8e65e1eb0784326a016efd95679c8b9336c397ac6b73de0947e1b93",
+  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved. CP38 selected facility-level primary-document evidence separates actual, plans and capacity bases; zero causal-ready units; original source bodies not archived. CP39-43 deliver a bounded candidate audit, event price-context DB, nonoverlap phase diagnostics, EIA state electricity context, regional quote coverage, reproducible report and offline dashboard. All causal identification and real-time forecast gates remain unresolved; 0/3 CP37 passes and 0/14 causal-ready facilities. No whole-market certification. CP44 adds AWS us-east-1 30 historical price-list versions and one captured baseline; 14 amount-only description diagnostics, 0 literal strict changes, no exact effective-day or fixed model revision proof. No CP29 mask update or live forecasting certification.",
+  "dataset_register_sha256": "59ef9c8abd680cbc94ad2241f9c6c41a137c5bec2a41aba9cf4da874e0d7a071",
   "staged_inputs": [
     {
       "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
@@ -289,6 +295,6 @@
       "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
     }
   ],
-  "research_version": "2.0-bounded-research",
-  "phase_status": "bounded_v2_delivery_complete_identification_unresolved"
+  "research_version": "2.1-bedrock-tariff-evidence",
+  "phase_status": "cp44_provider_tariff_history_complete_effective_date_gate_unmet"
 }

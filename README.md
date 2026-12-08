@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## Provider tariff evidence — CP44
+
+[日本語報告書](reports/bedrock_tariff_versions_ja.md) · [Official version audit](data/collection_44/README.md). AWS Bedrock us-east-1: 30 historical monthly versions and one December capture; 14,618 historical rate observations, 13,533 matched comparisons, 14 price-literal-only secondary changes, 0 strict. All historical term dates equal month start; publication later. No exact day, fixed-revision pair, invoice or live forecast proof. CP43 retained.
+
 ## Bounded research v2.0 — CP43
 
 [統合研究報告書](reports/final_research_v2_0_ja.md) · [Offline dashboard](data/collection_43/dashboard.html) · [Candidate and event DB](data/collection_39/README.md) · [Research gates](data/collection_42/final_gates.csv). 890 candidate dispositions, 292 event profiles, 459 descriptive price reaction summaries, 93 contrasts, 392 EIA electricity observations and 363 regional quote coverage groups. No causal individual-model rank or live prediction validation. Open dashboard HTML locally. Coin Metrics CC BY-NC 4.0; source terms retained.

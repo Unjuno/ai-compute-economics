@@ -1,0 +1,40 @@
+{
+  "checkpoint": 44,
+  "design_commit": "52827bbe8b16d6090cdea8eb39246a81bf4e6ef8",
+  "secondary_design_commit": "bb89a818115f3440dc746c30deafb85bab98d921",
+  "inputs": {
+    "design.json": "effe9d341b07f9e472fbb9efbcae8571c9db321612206fa48710e94eaccfa404",
+    "description_diagnostic.json": "dc992b09cd4be9219f695b6754b08b4266c1665e907b6a07bf3511d449fc2216",
+    "source_receipts.json": "4b57896ea83c4aed210b26f9b3b55cc99b5563a7964100bd80d4ca5921e938b0",
+    "version_index.json": "3766b8054053187862fc695d3071a5fcd5b10c1d359e7f07f9c1a6c73dce1eb8",
+    "rate_panel.json.gz": "24875dc23089ab02646f30ce82245b641f083a8f9c1668b443e2c63a14099243"
+  },
+  "cp29_input_sha256": "57ec3c4c550bd1f0bb95ef1a82f2c1ee8c3778f714632cdb41f1592aebfb5cd3",
+  "outputs": [
+    {
+      "file": "versions.csv",
+      "bytes": 4472,
+      "sha256": "c63d49be485cc02e8246d34917000ad07dc78b88f8ca59db4b7ad7fd06720c9e"
+    },
+    {
+      "file": "monthly_transitions.csv",
+      "bytes": 2517,
+      "sha256": "f161acd2874c3f7d749d263fbf9f44fc00c310779b21f1a0f5365cbfb3987e35"
+    },
+    {
+      "file": "changed_rates.csv",
+      "bytes": 14210,
+      "sha256": "01d3ff7b0b3c541b98a259beaa4a7943434b6fbe7e21ebba435fba6a99caac25"
+    },
+    {
+      "file": "cp29_literal_context.csv",
+      "bytes": 13836,
+      "sha256": "4b2e56b4d0d4d2a84ddb2eb2d8537fc2c0a9715fe246d87aa2a63c580d261411"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 1600,
+      "sha256": "4c8acb22faa852d0d8e33396b5e3b3d428d329d9b803d107b84671419daba008"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "formatVersion" : "v1.0",
+  "disclaimer" : "This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com. All Free Tier prices are also subject to the terms included at https://aws.amazon.com/free/",
+  "publicationDate" : "2026-12-04T18:40:17Z",
+  "offerCode" : "AmazonBedrock",
+  "currentVersion" : "20261204184017",
+  "versions" : {
+    "20230928150907" : {
+      "versionEffectiveBeginDate" : "2023-09-28T00:00:00Z",
+      "versionEffectiveEndDate" : "2023-10-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20230928150907/index.json"
+    },
+    "20231020005353" : {
+      "versionEffectiveBeginDate" : "2023-10-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2023-11-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20231020005353/index.json"
+    },
+    "20231128195208" : {
+      "versionEffectiveBeginDate" : "2023-11-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2023-11-29T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20231128195208/index.json"
+    },
+    "20231221223942" : {
+      "versionEffectiveBeginDate" : "2023-11-29T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-02-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20231221223942/index.json"
+    },
+    "20240313022259" : {
+      "versionEffectiveBeginDate" : "2024-02-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-03-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240313022259/index.json"
+    },
+    "20240319192807" : {
+      "versionEffectiveBeginDate" : "2024-03-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-04-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240319192807/index.json"
+    },
+    "20240423222737" : {
+      "versionEffectiveBeginDate" : "2024-04-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-05-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240423222737/index.json"
+    },
+    "20240529225846" : {
+      "versionEffectiveBeginDate" : "2024-05-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-06-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240529225846/index.json"
+    },
+    "20240619214054" : {
+      "versionEffectiveBeginDate" : "2024-06-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-07-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240619214054/index.json"
+    },
+    "20240801182800" : {
+      "versionEffectiveBeginDate" : "2024-07-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-08-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240801182800/index.json"
+    },
+    "20240906161209" : {
+      "versionEffectiveBeginDate" : "2024-08-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-09-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240906161209/index.json"
+    },
+    "20240925173857" : {
+      "versionEffectiveBeginDate" : "2024-09-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-10-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20240925173857/index.json"
+    },
+    "20241028183924" : {
+      "versionEffectiveBeginDate" : "2024-10-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-11-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20241028183924/index.json"
+    },
+    "20241201191632" : {
+      "versionEffectiveBeginDate" : "2024-11-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2024-12-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20241201191632/index.json"
+    },
+    "20250109155921" : {
+      "versionEffectiveBeginDate" : "2024-12-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-01-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250109155921/index.json"
+    },
+    "20250201173643" : {
+      "versionEffectiveBeginDate" : "2025-01-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-02-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250201173643/index.json"
+    },
+    "20250301001739" : {
+      "versionEffectiveBeginDate" : "2025-02-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-03-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250301001739/index.json"
+    },
+    "20250327134630" : {
+      "versionEffectiveBeginDate" : "2025-03-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-04-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250327134630/index.json"
+    },
+    "20250502183321" : {
+      "versionEffectiveBeginDate" : "2025-04-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-05-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250502183321/index.json"
+    },
+    "20250521150903" : {
+      "versionEffectiveBeginDate" : "2025-05-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-06-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250521150903/index.json"
+    },
+    "20250627234939" : {
+      "versionEffectiveBeginDate" : "2025-06-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-07-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250627234939/index.json"
+    },
+    "20250804203903" : {
+      "versionEffectiveBeginDate" : "2025-07-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-08-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250804203903/index.json"
+    },
+    "20250829202233" : {
+      "versionEffectiveBeginDate" : "2025-08-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-09-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250829202233/index.json"
+    },
+    "20250926191349" : {
+      "versionEffectiveBeginDate" : "2025-09-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-10-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20250926191349/index.json"
+    },
+    "20251030003751" : {
+      "versionEffectiveBeginDate" : "2025-10-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-11-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20251030003751/index.json"
+    },
+    "20251128182851" : {
+      "versionEffectiveBeginDate" : "2025-11-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2025-12-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20251128182851/index.json"
+    },
+    "20251223190155" : {
+      "versionEffectiveBeginDate" : "2025-12-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-01-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20251223190155/index.json"
+    },
+    "20260128220111" : {
+      "versionEffectiveBeginDate" : "2026-01-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-02-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260128220111/index.json"
+    },
+    "20260313162108" : {
+      "versionEffectiveBeginDate" : "2026-02-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-03-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260313162108/index.json"
+    },
+    "20260326230352" : {
+      "versionEffectiveBeginDate" : "2026-03-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-04-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260326230352/index.json"
+    },
+    "20260504235304" : {
+      "versionEffectiveBeginDate" : "2026-04-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-05-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260504235304/index.json"
+    },
+    "20260603142155" : {
+      "versionEffectiveBeginDate" : "2026-05-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-06-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260603142155/index.json"
+    },
+    "20260619225109" : {
+      "versionEffectiveBeginDate" : "2026-06-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-07-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260619225109/index.json"
+    },
+    "20260804165549" : {
+      "versionEffectiveBeginDate" : "2026-07-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-08-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260804165549/index.json"
+    },
+    "20260915152020" : {
+      "versionEffectiveBeginDate" : "2026-08-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-09-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260915152020/index.json"
+    },
+    "20260930230255" : {
+      "versionEffectiveBeginDate" : "2026-09-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-10-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20260930230255/index.json"
+    },
+    "20261102165015" : {
+      "versionEffectiveBeginDate" : "2026-10-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-11-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20261102165015/index.json"
+    },
+    "20261129014822" : {
+      "versionEffectiveBeginDate" : "2026-11-01T00:00:00Z",
+      "versionEffectiveEndDate" : "2026-12-01T00:00:00Z",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20261129014822/index.json"
+    },
+    "20261204184017" : {
+      "versionEffectiveBeginDate" : "2026-12-01T00:00:00Z",
+      "versionEffectiveEndDate" : "",
+      "offerVersionUrl" : "/offers/v1.0/aws/AmazonBedrock/20261204184017/index.json"
+    }
+  }
+}
