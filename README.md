@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## Research goal — v2.0
+
+[研究ゴール・終了条件（日本語）](docs/research_goal_ja.md). Proposed scope, acceptance gates and CP39–43 roadmap; not a completed research release.
+
 ## Mining-to-AI facility evidence — checkpoint 38
 
 [日本語報告書](reports/mining_ai_conversion_ja.md) · [Sources and gates](data/collection_38/README.md). 14 primary issuer documents, 48 facts, 14 facility/control-candidate gates; 0 causal-ready units. Actual, planned, gross and critical IT capacity separated. Full original bodies not archived. No global price effect inferred.

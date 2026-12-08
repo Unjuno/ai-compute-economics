@@ -2,6 +2,7 @@
 
 This directory is the stable entry point for the append-only research branch. Do not confuse the legacy refresh pipeline (`src.pipeline`, `analysis.full`, generated `docs/status.md`) with the fixed historical study.
 
+- [Research goal and acceptance gates (Japanese)](../docs/research_goal_ja.md): proposed v2.0 scope and planned CP39–43.
 - [Dataset register](datasets.csv): path, grain, period, units, usage status, provenance and limitations.
 - `registry.json`: historical checkpoint commit pins, active checkpoint, and hash of the frozen-file inventory.
 - `frozen_inventory.csv`: exact SHA-256/size of each frozen collection file and additional legacy dependency. Root README and generated status reports are not frozen research input.

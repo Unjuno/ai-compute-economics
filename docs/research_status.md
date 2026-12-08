@@ -1,3 +1,9 @@
+# Research goal — proposed v2.0
+
+[研究ゴール・終了条件](research_goal_ja.md). CP39–43 is a proposed execution roadmap, not completed work. CP38 remains the active frozen research checkpoint. CP38 legacy and frozen-research jobs passed (run 47948108244).
+
+---
+
 # Research status — CP38 mining-to-AI facility evidence
 
 [Report](../reports/mining_ai_conversion_ja.md) / [collection](../data/collection_38/README.md). 14 official documents, 48 records, 14 facility gates, 0 causal-ready. Document index vs opened text distinguished, source bodies not archived. CP37 found no robust incremental predictive value. CP38 provides evidence of actual conversion stages but no matched regional outcome/control or actual power meter panel. Future acquisition: matched region-specific GPU offers/transactions, facility conversion capacity and operating dates, metered power and admissible controls. No causal claim or automatic main merge.
