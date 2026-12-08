@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## Historical analysis closeout — CP54c
+
+[過去標本の最終統合評価（日本語）](reports/final_historical_synthesis_ja.md) · [新しい統合分析](research/joint_market_2027/README.md). 124 common weeks, 269 registered event rows, 17 checked regressions; joint price-movement magnitude and BTC context. No evidence of stronger same-week movement on main-event registered weeks or robust added hash association. The bounded retrospective analytical scope is closed; actual 2027 prospective evaluation, real paid prices, fixed-composition prices and causality remain unresolved. No new production forecasts or main merge.
+
 ## Long-term research roadmap — 2027–2029
 
 [長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Current preparation complete through CP54: bounded source audits, ad-hoc baselines, fixed-task evidence evaluator, hypothetical power allocation, causal gates and synthetic forecast contract. Weekly observation task configured for Dec2026–Dec2027; no scheduled observations or production forecasts yet.

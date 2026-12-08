@@ -95,3 +95,5 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54c bounded joint market movement analysis
 
 [Japanese report](joint_market_2027/README.md), [results](joint_market_2027/summary.json), [weekly panel](joint_market_2027/weekly_joint_panel.csv). Historical rank-magnitude diagnostic across token, H100, A100, with release/access groups and BTC movements. Not a price or causal impact index. Frozen CP54 and scheduled pilot unchanged. CI exact regeneration.
+
+[Historical synthesis and closeout](../reports/final_historical_synthesis_ja.md). Separate bounded retrospective completion from the scheduled pilot and future prospective study.

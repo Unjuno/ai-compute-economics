@@ -112,3 +112,5 @@ Node.js 22+、CPU binary64、標準ライブラリのみ、外部API/学習/速�
 node research/joint_market_2027/analyze.mjs --check
 ```
 [設計](design.json)・[全結果](summary.json)・[週次パネル](weekly_joint_panel.csv)。入力のGit blob SHA-1（既存CP37入力のSHA-256も）を照合。CP43のHTMLは固定JSONブロックだけを解析し、スクリプトを実行しない。BTC元データと派生物は[Coin Metrics Community Data CC BY-NC 4.0](../../data/collection_36/NOTICE.md)・その他入力は元出典条件に従う。mainへのマージ、サイト公開、商用利用許諾なし。
+
+[過去標本の最終統合評価](../../reports/final_historical_synthesis_ja.md) — CP43/CP36/CP37と今回の指標をまとめ、固定過去分析の終了条件を記録した。
