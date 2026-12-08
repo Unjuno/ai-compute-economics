@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "checkpoint": 54,
+  "status": "PREPARATION_ONLY_AWAITING_FOUR_WEEK_PILOT",
+  "production_enabled": false,
+  "fixture_mode": "SYNTHETIC_TEST_ONLY",
+  "price_outcomes": {
+    "token_sensitivity": {
+      "unit": "log_percentage_points",
+      "price_definition": "Separate fixed-source token-price sensitivity index changes; actual future normalization/revision/coverage protocol remains to be locked."
+    },
+    "h100_sxm_rented_offer": {
+      "unit": "log_percentage_points",
+      "price_definition": "Separate H100 SXM rented-state same-source observed-strata offer proxy changes; not paid contract prices or complete market capacity."
+    },
+    "a100_sxm4_rented_offer": {
+      "unit": "log_percentage_points",
+      "price_definition": "Separate A100 SXM4 rented-state same-source observed-strata offer proxy changes; not paid contract prices or utilization."
+    }
+  },
+  "recipes": {
+    "zero_return": {
+      "role": "baseline",
+      "kind": "synthetic_zero_change",
+      "required_input_roles": [
+        "lagged_price"
+      ]
+    },
+    "own_history": {
+      "role": "baseline",
+      "kind": "synthetic_own_history_placeholder",
+      "required_input_roles": [
+        "lagged_price"
+      ]
+    },
+    "own_history_btc_price": {
+      "role": "baseline",
+      "kind": "synthetic_own_history_btc_placeholder",
+      "required_input_roles": [
+        "lagged_price",
+        "btc_price"
+      ]
+    },
+    "hashrate_augmented": {
+      "role": "candidate",
+      "kind": "synthetic_hashrate_placeholder",
+      "required_input_roles": [
+        "lagged_price",
+        "btc_price",
+        "btc_hashrate"
+      ]
+    }
+  },
+  "candidate_model": "hashrate_augmented",
+  "baseline_models": [
+    "zero_return",
+    "own_history",
+    "own_history_btc_price"
+  ],
+  "temporal_contract": "Every input actual available time and completed observation end must be <= issued; issued <= saved < target_start < target_end. Same weekly target and issued origin for paired scoring. Target is seven UTC days starting Monday 00:00. Source timestamp attestation and real publication must be independently established before production.",
+  "identity_contract": "Canonical design, definition and recipe hashes; semantic prediction slot ID excludes value so revised values cannot overwrite the same slot; separate full-body SHA-256. Duplicate slots rejected.",
+  "missing_contract": "Missing target/model/baseline or unclosed/unavailable target receives explicit exclusion reason; zero actual value remains an observation. Baseline MAE zero yields undefined relative gain, not infinity.",
+  "operational_minimum_paired_targets": 40,
+  "operational_target_is_power_guarantee": false,
+  "proposed_scientific_gate": {
+    "relative_MAE_improvement_percent_at_least": 5,
+    "paired_loss_CI_nominal_confidence": 0.95,
+    "paired_loss_CI_lower_positive": true,
+    "primary_outcome_Holm_adjusted_p_below": 0.05,
+    "primary_outcome_count": 3,
+    "RMSE_no_worse": true,
+    "status": "NOT_SCORED_DEPENDENCE_AND_FINAL_DESIGN_NOT_LOCKED"
+  },
+  "not_implemented": [
+    "Production issue/publication or a real prediction model",
+    "Real origin/training/feature design lock before pilot",
+    "Dependence-adjusted CI, p-values, Holm calculation or formal power",
+    "A trusted timestamp service or independent source-clock attestation"
+  ],
+  "current_production_predictions": 0,
+  "historical_CP37": "Frozen pseudo-OOS result not rescored under this prospective contract.",
+  "proposed_primary_baseline": "own_history_btc_price",
+  "other_baseline_role": "zero_return and own_history are diagnostic comparisons; final family and protocol must be locked after pilot before scoring.",
+  "horizon_limit": "Preparation-only not-yet-started seven-day target-window contract. Inputs from a Sunday-labeled week may be captured on Tuesday; the next eligible Monday-start target is then later than the immediately following in-progress calendar week. Exact forecast origin, lead time, return denominator and target definition must be locked after the pilot before production. Not automatically the same one-week-ahead horizon as CP37 and not comparable to CP37 performance."
+}

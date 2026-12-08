@@ -1,3 +1,9 @@
+# Research status — CP51–54 evaluation readiness
+
+[Report](../reports/evaluation_readiness_ja.md) · [Execution state](../research/execution_status.json). Fixed-task evaluator:16 synthetic cases and2 comparisons. Power allocation:9 hypothetical cases. Causal feasibility:27 requirements,0/14 facilities ready. Forecast contract:15 boundary tests,16 synthetic records,0 production predictions.588 frozen files,139 datasets; all prior546 frozen files preserved. The52-run weekly task is configured; first run2026-12-15 morning JST. Four-week pilot, real task measurement, calibration, actual forecasting and final2027 evaluation remain pending.
+
+---
+
 # Research status — CP45–50 prospective foundation
 
 [Report](../reports/prospective_foundation_ja.md) · [Execution state](../research/execution_status.json) · [Operations](prospective_operations_ja.md). Bounded provider availability audit, event-stage overlay and12-case primary audit, real source/GPU baselines, BTC access/vintage audit complete.546 frozen files,129 datasets. Four-week pilot and2027 scoring remain pending; first weekly task run Dec15 morning JST. No new causal identification or successful forecast claimed. Previous entries below are historical snapshots.

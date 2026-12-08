@@ -1,0 +1,50 @@
+{
+  "checkpoint": 54,
+  "mode": "SYNTHETIC_TEST_ONLY",
+  "inputs": [
+    {
+      "file": "design.json",
+      "bytes": 4195,
+      "sha256": "b8e6594d89cc5e049c90757e34f85b4ec3aa5c8223c76362ac5e6dd5335cc201"
+    },
+    {
+      "file": "production_predictions.json",
+      "bytes": 89,
+      "sha256": "e6929b2e1222a03b43d73d3a018b9e7c1dd135ec9418f460c078be02f793ec47"
+    },
+    {
+      "file": "forecast_contract.py",
+      "bytes": 10976,
+      "sha256": "f2083706760d998dcaebf05ca62e89f0d5d4ab831ce3ea9bc58fe2afea53e7d7"
+    },
+    {
+      "file": "synthetic_fixture.py",
+      "bytes": 2743,
+      "sha256": "4e6f1aaa2a354331ef9f68996aabdef93fbcd748b4eb110bbfd737759d911c78"
+    },
+    {
+      "file": "test_contract.py",
+      "bytes": 6693,
+      "sha256": "39c31f2803e0c0c595c9d8b0f87d9ef3ebcb964b67b9c42322f2b31bee972a8c"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "synthetic_fixture.json",
+      "bytes": 34153,
+      "sha256": "2743bc35d9ecb3f94d449319c600d0ae1a168332567300b5f9495e852b3a3476"
+    },
+    {
+      "file": "synthetic_scores.json",
+      "bytes": 4289,
+      "sha256": "0ef60a376dfc4e0b2c657750ca41eca647f74e725da1a9da4082f85e93ab1c73"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 1012,
+      "sha256": "4ea808f69aef990b64f2d57d61db99d983a8c48bd10a610018564b729acaa01c"
+    }
+  ],
+  "network": false,
+  "production_forecasting": false
+}

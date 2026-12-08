@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "plan_id": "long-term-2027-v0.1",
-  "status": "in_progress_baselines_and_audits",
+  "plan_id": "long-term-2027-v0.3",
+  "status": "in_progress_current_preparation_through_cp54_complete_future_gates_pending",
   "created_jst": "2026-12-08",
   "baseline": {
     "checkpoint": 44,
@@ -40,7 +40,8 @@
         "prospective weekly source receipts and separate vintage ledger; four-week pilot",
         "core source schema, cost/rate/license checks, replayable validation"
       ],
-      "gate": "all selected sources have access/coverage/time/identity/unit/rights decision; pilot 4 scheduled receipts per core source; operational activation separate; keep failures"
+      "gate": "all selected sources have access/coverage/time/identity/unit/rights decision; pilot 4 scheduled receipts per core source; operational activation separate; keep failures",
+      "execution_status_2026_12_08": "provider audit and collectors verified; ad-hoc baseline captured; four scheduled pilot weeks pending"
     },
     {
       "id": "P2",
@@ -53,7 +54,8 @@
         "predeclared competing SKU/provider exposures and common-calendar comparison",
         "CP29 residual tariff priorities and CP39 held candidate audit by declared evidence budget"
       ],
-      "gate": "all newly accepted records have traceable dated source and classification; exact fixed-revision match or explicit ambiguity; top residual priority set decided before retrieval; no unsupported model-level ranking"
+      "gate": "all newly accepted records have traceable dated source and classification; exact fixed-revision match or explicit ambiguity; top residual priority set decided before retrieval; no unsupported model-level ranking",
+      "execution_status_2026_12_08": "292-event stage overlay and predeclared 12-candidate bounded audit complete; exact revision and tariff effective time unresolved"
     },
     {
       "id": "P3",
@@ -66,7 +68,8 @@
         "BTC price/hashrate/difficulty/mining-economics and power context separately",
         "facility timing and conversion quantity evidence, matched regional markets if possible"
       ],
-      "gate": "region/product/quantity basis and date support audited; causal facility gate only if real conversion timing, actual quantity, outcome and admissible controls exist; missing sources remain explicit"
+      "gate": "region/product/quantity basis and date support audited; causal facility gate only if real conversion timing, actual quantity, outcome and admissible controls exist; missing sources remain explicit",
+      "execution_status_2026_12_08": "same-market GPU baseline and mining access audit complete; difficulty unavailable, mining revenue unresolved; facility causal gates unmet"
     },
     {
       "id": "P4",
@@ -79,7 +82,8 @@
         "quality-adjusted successful-task cost where comparable observations exist",
         "supply-demand and electricity/capital scenario model with unit checks"
       ],
-      "gate": "fixed task/revision/success criterion, actual token use and price basis known; otherwise only labeled proxy/simulation; no direct ASIC-to-GPU equivalence"
+      "gate": "fixed task/revision/success criterion, actual token use and price basis known; otherwise only labeled proxy/simulation; no direct ASIC-to-GPU equivalence",
+      "execution_status_2026_12_08": "fixed-task evaluator and nine hypothetical power scenarios complete; real quality/cost measurement and calibration absent"
     },
     {
       "id": "P5",
@@ -92,7 +96,8 @@
         "forward prediction evaluation interim audit without parameter selection on holdout",
         "independent numeric checks and uncertainty/power review"
       ],
-      "gate": "no causal estimate without admissible design and sufficient support; CP37 remains frozen; no confirmatory forecast conclusion before scheduled final holdout ends"
+      "gate": "no causal estimate without admissible design and sufficient support; CP37 remains frozen; no confirmatory forecast conclusion before scheduled final holdout ends",
+      "execution_status_2026_12_08": "27 causal gates and synthetic forecast contract complete; no real production forecasts or causal estimates; power/inference pending"
     },
     {
       "id": "P6",
@@ -105,7 +110,8 @@
         "final prospective holdout scoring after target cutoff",
         "paper manuscript, downloadable datasets subject to source terms, dashboard, reproducibility review"
       ],
-      "gate": "all mandatory deliverables or explicit missing-evidence receipts; verified source hashes and reproducibility CI; prediction/causal hypothesis gates reported separately; no main merge/public deployment without separate approval"
+      "gate": "all mandatory deliverables or explicit missing-evidence receipts; verified source hashes and reproducibility CI; prediction/causal hypothesis gates reported separately; no main merge/public deployment without separate approval",
+      "execution_status_2026_12_08": "future year-end package and actual holdout scoring pending; preparation not final v3.0 release"
     }
   ],
   "evaluation": {
@@ -117,9 +123,12 @@
     ],
     "prediction": {
       "baseline": "zero return, own-history, own-history + BTC price; compare added hashrate and separately predeclared event/exposure features on identical dates",
-      "primary": "one-week ahead MAE; RMSE secondary; frozen origins and predictions; proposed relative MAE improvement >=5%, positive paired loss CI lower bound, Holm p<0.05 across primary outcomes, RMSE no worse; carry CP37 criteria separately; alternative spec must be locked before evaluation",
+      "primary": "MAE on a frozen same-origin unstarted seven-day target; RMSE secondary. Final issue origin, lead, return denominator, target definition and recipes fixed after pilot and before first production target. Not automatically the same horizon as CP37. Proposed relative MAE improvement >=5%, positive paired loss CI lower bound, Holm p<0.05 across primary outcomes, RMSE no worse. CP54 tests arithmetic/contract only; scientific inference not implemented.",
       "minimum_operational_weeks": 40,
-      "power": "pre-score power/precision assessment using training-only dependence and meaningful effect assumptions; 40-week rule is reporting guard not proof of power"
+      "power": "pre-score power/precision assessment using training-only dependence and meaningful effect assumptions; 40-week rule is reporting guard not proof of power",
+      "proposed_last_target_week_ending_utc": "2027-12-05",
+      "calendar_gate": "Exact evaluation calendar fixed after pilot before scoring; all included targets end no later than study cutoff; absent or unpublished values remain missing, never scored early.",
+      "proposed_last_target_end_exclusive_utc": "2027-12-06T00:00:00Z"
     },
     "causal": {
       "requirements": "fixed treatment/exposure, effective dates, credible comparison, adequate pre/post common support, overlap/anticipation/spillovers and confounding checks, ex ante estimand and dependence-adjusted uncertainty",
@@ -142,7 +151,7 @@
     "quarterly": "review design and priorities; document any change before affected computation; no rewrite of frozen results",
     "budget": "Public permitted endpoints and existing non-billable CPU; bounded reads only. User authorized continuation of the plan on2026-12-08. Weekly task configured within52labels; no paid contract, auth bypass or main merge.",
     "publication": "draft PR only; licenses/source terms retained, including Coin Metrics CC BY-NC 4.0; no commercial redistribution grant",
-    "stop": "delivery may close with UNCERTAIN identification or FAIL predictive result. New acquisition requires an explicit evidence gate. No promised future background work."
+    "stop": "Delivery may close with UNCERTAIN identification or FAIL predictive result. New acquisition requires an explicit evidence gate. Weekly continuation is configured for 52 runs; successful execution is checked per run and is not guaranteed by configuration."
   },
   "execution_update_jst": "2026-12-08",
   "execution_state_file": "research/execution_status.json"

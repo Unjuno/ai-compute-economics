@@ -1,0 +1,532 @@
+{
+  "arithmetic": "Exact Fraction rational values; CSV presentation rounds to six decimals",
+  "calibration": "NONE",
+  "checkpoint": 52,
+  "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+  "results": [
+    {
+      "binding_constraints": [
+        "facility_power",
+        "ai_hardware",
+        "btc_zero"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "10000",
+        "ai_fixed_task_per_s": "10",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "0",
+        "btc_hash_per_s": "0",
+        "btc_net_USD_per_IT_J": "1/90000000",
+        "btc_net_USD_per_facility_kWh": "2/55",
+        "btc_upper_W": "10000",
+        "contribution_USD": "4/5",
+        "electricity_cost_USD": "6/5",
+        "facility_energy_J": "43200000",
+        "facility_energy_kWh": "12",
+        "facility_power_unused_W": "0",
+        "facility_power_used_W": "12000",
+        "gross_contribution_USD": "2"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "2/5"
+        },
+        {
+          "ai_IT_power_W": "2500/3",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "7/15"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "4/5"
+        }
+      ],
+      "id": "ai_priority",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "10000",
+          "0"
+        ]
+      ],
+      "purpose": "AI higher contribution per facility joule; AI equipment and facility cap bind"
+    },
+    {
+      "binding_constraints": [
+        "facility_power",
+        "btc_hardware_availability"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "2500/3",
+        "ai_fixed_task_per_s": "5/6",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "10000",
+        "btc_hash_per_s": "10000000000",
+        "btc_net_USD_per_IT_J": "19/360000000",
+        "btc_net_USD_per_facility_kWh": "19/110",
+        "btc_upper_W": "10000",
+        "contribution_USD": "59/30",
+        "electricity_cost_USD": "6/5",
+        "facility_energy_J": "43200000",
+        "facility_energy_kWh": "12",
+        "facility_power_unused_W": "0",
+        "facility_power_used_W": "12000",
+        "gross_contribution_USD": "19/6"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "19/10"
+        },
+        {
+          "ai_IT_power_W": "2500/3",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "59/30"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "4/5"
+        }
+      ],
+      "id": "btc_priority",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "2500/3",
+          "10000"
+        ]
+      ],
+      "purpose": "Reverse the ordering using a hypothetical BTC output contribution"
+    },
+    {
+      "binding_constraints": [
+        "facility_power",
+        "ai_demand"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "3000",
+        "ai_fixed_task_per_s": "3",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "3000",
+        "btc_IT_power_W": "84000/11",
+        "btc_hash_per_s": "84000000000/11",
+        "btc_net_USD_per_IT_J": "1/90000000",
+        "btc_net_USD_per_facility_kWh": "2/55",
+        "btc_upper_W": "10000",
+        "contribution_USD": "6/11",
+        "electricity_cost_USD": "6/5",
+        "facility_energy_J": "43200000",
+        "facility_energy_kWh": "12",
+        "facility_power_unused_W": "0",
+        "facility_power_used_W": "12000",
+        "gross_contribution_USD": "96/55"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "2/5"
+        },
+        {
+          "ai_IT_power_W": "2500/3",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "7/15"
+        },
+        {
+          "ai_IT_power_W": "3000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "6/25"
+        },
+        {
+          "ai_IT_power_W": "3000",
+          "btc_IT_power_W": "84000/11",
+          "contribution_USD": "6/11"
+        }
+      ],
+      "id": "ai_demand_cap",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "3000",
+          "84000/11"
+        ]
+      ],
+      "purpose": "Demand constrains usable AI equipment even when hardware exists"
+    },
+    {
+      "binding_constraints": [
+        "ai_hardware",
+        "btc_hardware_availability"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "10000",
+        "ai_fixed_task_per_s": "10",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "10000",
+        "btc_hash_per_s": "10000000000",
+        "btc_net_USD_per_IT_J": "1/90000000",
+        "btc_net_USD_per_facility_kWh": "2/55",
+        "btc_upper_W": "10000",
+        "contribution_USD": "6/5",
+        "electricity_cost_USD": "23/10",
+        "facility_energy_J": "82800000",
+        "facility_energy_kWh": "23",
+        "facility_power_unused_W": "7000",
+        "facility_power_used_W": "23000",
+        "gross_contribution_USD": "7/2"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "2/5"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "4/5"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "6/5"
+        }
+      ],
+      "id": "excess_facility_power",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "10000",
+          "10000"
+        ]
+      ],
+      "purpose": "Both equipment caps bind while shared power remains unused"
+    },
+    {
+      "binding_constraints": [
+        "facility_power",
+        "ai_zero",
+        "btc_zero"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "0",
+        "ai_fixed_task_per_s": "0",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "0",
+        "btc_hash_per_s": "0",
+        "btc_net_USD_per_IT_J": "1/90000000",
+        "btc_net_USD_per_facility_kWh": "2/55",
+        "btc_upper_W": "10000",
+        "contribution_USD": "0",
+        "electricity_cost_USD": "0",
+        "facility_energy_J": "0",
+        "facility_energy_kWh": "0",
+        "facility_power_unused_W": "0",
+        "facility_power_used_W": "0",
+        "gross_contribution_USD": "0"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        }
+      ],
+      "id": "zero_facility_power",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "purpose": "Zero shared power permits only zero allocation"
+    },
+    {
+      "binding_constraints": [
+        "ai_zero",
+        "btc_zero"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "0",
+        "ai_fixed_task_per_s": "0",
+        "ai_net_USD_per_IT_J": "-1/22500000",
+        "ai_net_USD_per_facility_kWh": "-2/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "0",
+        "btc_hash_per_s": "0",
+        "btc_net_USD_per_IT_J": "-1/20000000",
+        "btc_net_USD_per_facility_kWh": "-9/55",
+        "btc_upper_W": "10000",
+        "contribution_USD": "0",
+        "electricity_cost_USD": "0",
+        "facility_energy_J": "0",
+        "facility_energy_kWh": "0",
+        "facility_power_unused_W": "12000",
+        "facility_power_used_W": "0",
+        "gross_contribution_USD": "0"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "-9/5"
+        },
+        {
+          "ai_IT_power_W": "2500/3",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "-29/15"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "-8/5"
+        }
+      ],
+      "id": "both_negative_margin",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "purpose": "Electricity exceeds hypothetical gross contribution for both uses"
+    },
+    {
+      "binding_constraints": [
+        "btc_hardware_availability",
+        "ai_zero"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "0",
+        "ai_fixed_task_per_s": "0",
+        "ai_net_USD_per_IT_J": "0",
+        "ai_net_USD_per_facility_kWh": "0",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "10000",
+        "btc_hash_per_s": "10000000000",
+        "btc_net_USD_per_IT_J": "1/90000000",
+        "btc_net_USD_per_facility_kWh": "2/55",
+        "btc_upper_W": "10000",
+        "contribution_USD": "2/5",
+        "electricity_cost_USD": "11/10",
+        "facility_energy_J": "39600000",
+        "facility_energy_kWh": "11",
+        "facility_power_unused_W": "1000",
+        "facility_power_used_W": "11000",
+        "gross_contribution_USD": "3/2"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "2/5"
+        },
+        {
+          "ai_IT_power_W": "2500/3",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "2/5"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        }
+      ],
+      "id": "ai_break_even",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": true,
+      "optimal_vertices": [
+        [
+          "0",
+          "10000"
+        ],
+        [
+          "2500/3",
+          "10000"
+        ]
+      ],
+      "purpose": "AI marginal contribution is exactly zero; deterministic representative leaves it idle"
+    },
+    {
+      "binding_constraints": [
+        "facility_power",
+        "btc_hardware_availability"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "2500/3",
+        "ai_fixed_task_per_s": "5/6",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "10000",
+        "btc_hash_per_s": "10000000000",
+        "btc_net_USD_per_IT_J": "11/540000000",
+        "btc_net_USD_per_facility_kWh": "1/15",
+        "btc_upper_W": "10000",
+        "contribution_USD": "4/5",
+        "electricity_cost_USD": "6/5",
+        "facility_energy_J": "43200000",
+        "facility_energy_kWh": "12",
+        "facility_power_unused_W": "0",
+        "facility_power_used_W": "12000",
+        "gross_contribution_USD": "2"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "11/15"
+        },
+        {
+          "ai_IT_power_W": "2500/3",
+          "btc_IT_power_W": "10000",
+          "contribution_USD": "4/5"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "4/5"
+        }
+      ],
+      "id": "equal_facility_margins",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": true,
+      "optimal_vertices": [
+        [
+          "2500/3",
+          "10000"
+        ],
+        [
+          "10000",
+          "0"
+        ]
+      ],
+      "purpose": "Equal positive facility-energy contribution has multiple optimal allocations"
+    },
+    {
+      "binding_constraints": [
+        "facility_power",
+        "btc_hardware_availability"
+      ],
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "exact": {
+        "ai_IT_power_W": "16250/3",
+        "ai_fixed_task_per_s": "65/12",
+        "ai_net_USD_per_IT_J": "1/45000000",
+        "ai_net_USD_per_facility_kWh": "1/15",
+        "ai_upper_W": "10000",
+        "btc_IT_power_W": "5000",
+        "btc_hash_per_s": "5000000000",
+        "btc_net_USD_per_IT_J": "19/360000000",
+        "btc_net_USD_per_facility_kWh": "19/110",
+        "btc_upper_W": "5000",
+        "contribution_USD": "83/60",
+        "electricity_cost_USD": "6/5",
+        "facility_energy_J": "43200000",
+        "facility_energy_kWh": "12",
+        "facility_power_unused_W": "0",
+        "facility_power_used_W": "12000",
+        "gross_contribution_USD": "31/12"
+      },
+      "feasible_vertices": [
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "0"
+        },
+        {
+          "ai_IT_power_W": "0",
+          "btc_IT_power_W": "5000",
+          "contribution_USD": "19/20"
+        },
+        {
+          "ai_IT_power_W": "16250/3",
+          "btc_IT_power_W": "5000",
+          "contribution_USD": "83/60"
+        },
+        {
+          "ai_IT_power_W": "10000",
+          "btc_IT_power_W": "0",
+          "contribution_USD": "4/5"
+        }
+      ],
+      "id": "asic_availability_half",
+      "limits": "Exact conditional contribution under assumptions, not measured operating profit, an investment recommendation, a forecast, or ASIC/GPU compute substitution.",
+      "multiple_optimal_vertices": false,
+      "optimal_vertices": [
+        [
+          "16250/3",
+          "5000"
+        ]
+      ],
+      "purpose": "BTC preferred but only half of ASIC nameplate capacity is available"
+    }
+  ],
+  "scenario_count": 9,
+  "schema_version": 1
+}

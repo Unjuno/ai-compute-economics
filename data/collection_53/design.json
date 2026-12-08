@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "checkpoint": 53,
+  "date_jst": "2026-12-08",
+  "scope": "Preparation-only causal feasibility gate matrix from frozen evidence; no source acquisition, fitted effects or power estimate.",
+  "source_paths": {
+    "CP37": "data/collection_37/summary.json",
+    "CP38": "data/collection_38/summary.json",
+    "CP38_sites": "data/collection_38/identification_gates.csv",
+    "CP41_sites": "data/collection_41/facility_final_gates.csv",
+    "CP41_sources": "data/collection_41/source_access_gates.csv",
+    "CP42": "data/collection_42/final_gates.csv",
+    "CP43": "data/collection_43/manifest.json",
+    "CP43_panel": "data/collection_43/compute_index_panel.csv",
+    "CP45": "data/collection_45/summary.json",
+    "CP46": "data/collection_46/baseline_summary.json",
+    "CP47": "data/collection_47/summary.json",
+    "CP48": "data/collection_48/summary.json",
+    "CP49": "data/collection_49/summary.json",
+    "CP50": "data/collection_50/summary.json"
+  },
+  "requirements": [
+    "estimand",
+    "treatment_timing",
+    "units_measurement",
+    "comparison_controls",
+    "pre_post_support",
+    "overlap",
+    "anticipation",
+    "spillovers",
+    "power_precision"
+  ],
+  "designs": [
+    {
+      "design_id": "model_release_price_effect",
+      "proposed_estimand": "Mean four-week change in a predeclared fixed-revision SKU tariff or same-market GPU quote following a specified access-stage exposure, relative to its eligible non-exposed counterfactual; estimate outcomes separately. This is a proposal, not an identified effect.",
+      "unit": "fixed SKU/provider/region/tier/week or GPU-market-model/week; not org-day as an independent randomized treatment",
+      "scope": "The three legacy price outcome families; no automatic market-wide or paid-price interpretation."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "proposed_estimand": "Effect of confirmed physical mining-to-AI conversion on the treated site's operational capacity and a matched local GPU-market price/quantity over a specified post-period, relative to no conversion. MW, GPU counts and prices remain separate outcomes.",
+      "unit": "site plus operational conversion episode and its matched local market; selected 14 facility groups are not automatically 14 eligible clusters",
+      "scope": "Selected disclosed facilities only; no inference from state-wide retail electricity averages to site meter prices."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "proposed_estimand": "Effect of a separately justified exogenous mining-profitability or power-allocation shock on matched regional AI capacity/offer prices through shared resources. Aggregate hashrate is an endogenous network estimate, not a prevalidated treatment or instrument.",
+      "unit": "predeclared regional resource market/period with an independently identified shock; currently unspecified",
+      "scope": "Mechanism proposal only; no direct ASIC-to-GPU or hashrate-to-power conversion."
+    }
+  ],
+  "gate_rows": [
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "estimand",
+      "status": "PROPOSED_NOT_LOCKED",
+      "evidence_ids": [
+        "CP43",
+        "CP48"
+      ],
+      "next_required_evidence": "Choose exact outcome revision/price definition, access stage, eligible population and horizon before estimation."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "treatment_timing",
+      "status": "PARTIAL_NOT_CERTIFIED",
+      "evidence_ids": [
+        "CP45",
+        "CP47",
+        "CP48"
+      ],
+      "next_required_evidence": "Stage assertions separate some dates, but exact immutable revision, market-effective tariff day and first universal access remain unverified."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "units_measurement",
+      "status": "PARTIAL_PROXY_ONLY",
+      "evidence_ids": [
+        "CP43",
+        "CP45",
+        "CP49"
+      ],
+      "next_required_evidence": "Fix unit/region/tier/SKU and measurement regime; distinguish posted rates from paid prices and missing strata from zero."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "comparison_controls",
+      "status": "MISSING",
+      "evidence_ids": [
+        "CP42",
+        "CP43"
+      ],
+      "next_required_evidence": "Justify an unexposed comparison or valid source of treatment variation; H100-A100 difference is not automatically a counterfactual."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "pre_post_support",
+      "status": "UNKNOWN_ELIGIBLE_SUPPORT",
+      "evidence_ids": [
+        "CP43",
+        "CP46",
+        "CP49"
+      ],
+      "next_required_evidence": "Count pre/post observations on comparable products and admissible controls after exact timing is fixed; current capture windows do not establish this support."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "overlap",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP42",
+        "CP43"
+      ],
+      "next_required_evidence": "Map all concurrent releases/exposures; define interference/co-treatment rules before outcome selection."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "anticipation",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP47",
+        "CP48"
+      ],
+      "next_required_evidence": "Separate announcement, preview, rollout and general access; test the admissible no-anticipation assumption without tuning on outcomes."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "spillovers",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP42",
+        "CP43"
+      ],
+      "next_required_evidence": "Specify cross-provider/model substitution and exposure mapping; a shared worldwide price shock is not local treatment variation."
+    },
+    {
+      "design_id": "model_release_price_effect",
+      "requirement": "power_precision",
+      "status": "UNKNOWN",
+      "evidence_ids": [
+        "CP37",
+        "CP46"
+      ],
+      "next_required_evidence": "Specify meaningful minimum effect, clustering/dependence and precision/power using pre-evaluation evidence; 40 weeks is no power proof."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "estimand",
+      "status": "PROPOSED_NOT_LOCKED",
+      "evidence_ids": [
+        "CP38",
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Define physical displaced mining capacity, actual new AI capacity, local outcome, treatment episode and estimand separately."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "treatment_timing",
+      "status": "INCOMPLETE",
+      "evidence_ids": [
+        "CP38_sites",
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Obtain actual mining cessation/AI operation dates and quantities; contracts, plans and delivery snapshots are different stages."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "units_measurement",
+      "status": "PARTIAL_CONTEXT_ONLY",
+      "evidence_ids": [
+        "CP38",
+        "CP41_sources"
+      ],
+      "next_required_evidence": "Use comparable gross/critical-IT MW and site/region quantities; state electricity prices and quote counts are not site prices or GPU capacity."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "comparison_controls",
+      "status": "MISSING",
+      "evidence_ids": [
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Obtain a credible eligible counterfactual matched to regional market and site exposure."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "pre_post_support",
+      "status": "UNKNOWN_ELIGIBLE_SUPPORT",
+      "evidence_ids": [
+        "CP41_sites",
+        "CP41_sources"
+      ],
+      "next_required_evidence": "Acquire same-market GPU prices and quantities with sufficient pre/post periods and comparability."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "overlap",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP38",
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Separate construction, expansion and conversion within multi-site aggregates; do not double-count nested milestones."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "anticipation",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP38",
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Define announcements and contracted future capacity separately from operational treatment; account for anticipatory investment."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "spillovers",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP41_sources"
+      ],
+      "next_required_evidence": "Specify regional power and capacity spillovers; nearby sites and other GPU markets may be affected."
+    },
+    {
+      "design_id": "facility_conversion_effect",
+      "requirement": "power_precision",
+      "status": "UNKNOWN",
+      "evidence_ids": [
+        "CP38",
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Establish effective independent cluster count, variation, minimum effect and dependence-adjusted precision before claiming power."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "estimand",
+      "status": "PROPOSED_NOT_LOCKED",
+      "evidence_ids": [
+        "CP37",
+        "CP50"
+      ],
+      "next_required_evidence": "Define manipulable shock and outcome population; no causal coefficient from endogenous global hashrate alone."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "treatment_timing",
+      "status": "MISSING_IDENTIFIED_SHOCK",
+      "evidence_ids": [
+        "CP46",
+        "CP50"
+      ],
+      "next_required_evidence": "Acquire independently justified shock timing and actual source availability; daily network labels are not announcement or treatment times."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "units_measurement",
+      "status": "PARTIAL_MISSING_ECONOMICS",
+      "evidence_ids": [
+        "CP49",
+        "CP50"
+      ],
+      "next_required_evidence": "Measure mining revenue/cost, local power or physical conversion, AI capacity and quote definitions; DiffMean/RevUSD are unacquired here."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "comparison_controls",
+      "status": "MISSING",
+      "evidence_ids": [
+        "CP38",
+        "CP41_sites"
+      ],
+      "next_required_evidence": "Provide exposure variation and admissible comparison independent of simultaneous BTC/AI demand shocks."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "pre_post_support",
+      "status": "INSUFFICIENT_PROSPECTIVE_SUPPORT",
+      "evidence_ids": [
+        "CP37",
+        "CP46",
+        "CP49",
+        "CP50"
+      ],
+      "next_required_evidence": "Historical pseudo-OOS and seven-day ad-hoc snapshots do not supply an unused prospective sample or matched causal panel."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "overlap",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP41_sources",
+        "CP50"
+      ],
+      "next_required_evidence": "Separate BTC-price, fee/subsidy, hardware-efficiency, regional relocation and AI-demand changes."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "anticipation",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP38",
+        "CP50"
+      ],
+      "next_required_evidence": "Specify expectations/announcements and delayed capital responses before treating mining changes as surprises."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "spillovers",
+      "status": "UNRESOLVED",
+      "evidence_ids": [
+        "CP41_sources",
+        "CP49"
+      ],
+      "next_required_evidence": "Map global mining response and local power/facility spillovers; avoid interpreting aggregate correlations as local displacement."
+    },
+    {
+      "design_id": "mining_resource_channel",
+      "requirement": "power_precision",
+      "status": "UNKNOWN",
+      "evidence_ids": [
+        "CP37",
+        "CP46",
+        "CP50"
+      ],
+      "next_required_evidence": "Independent-shock count, first-stage support and error dependence are unknown; no numerical power claim."
+    }
+  ],
+  "decision_rule": "Withhold causal estimation unless every required condition is independently SATISFIED in a future dated design; proposed/partial/unknown is not satisfied.",
+  "power": {
+    "status": "UNKNOWN",
+    "minimum_effect": null,
+    "cluster_structure": null,
+    "variance_dependence": null,
+    "operational_week_target_is_not_power": true
+  },
+  "historical_constraints": "Preserve CP37 no robust incremental prediction improvement, 0/14 facility readiness and individual-event causal nonidentification. New stage/context evidence does not certify causal readiness.",
+  "baseline_source_commit": "f73b857355f8433919800ded71d9fcb248dd5915"
+}

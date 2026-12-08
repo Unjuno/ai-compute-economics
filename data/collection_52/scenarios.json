@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+  "calibration": "NONE; no CP36/CP49 or vendor measurement used",
+  "unit_conversion_J_per_kWh": "3600000",
+  "unit_conversion_basis": "Exact unit definition, not an empirical estimate",
+  "scenarios": [
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/24000000000000",
+        "output_unit": "hash"
+      },
+      "id": "ai_priority",
+      "purpose": "AI higher contribution per facility joule; AI equipment and facility cap bind"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/12000000000000",
+        "output_unit": "hash"
+      },
+      "id": "btc_priority",
+      "purpose": "Reverse the ordering using a hypothetical BTC output contribution"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "3"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/24000000000000",
+        "output_unit": "hash"
+      },
+      "id": "ai_demand_cap",
+      "purpose": "Demand constrains usable AI equipment even when hardware exists"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "30000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/24000000000000",
+        "output_unit": "hash"
+      },
+      "id": "excess_facility_power",
+      "purpose": "Both equipment caps bind while shared power remains unused"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "0",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/24000000000000",
+        "output_unit": "hash"
+      },
+      "id": "zero_facility_power",
+      "purpose": "Zero shared power permits only zero allocation"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "3/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/24000000000000",
+        "output_unit": "hash"
+      },
+      "id": "both_negative_margin",
+      "purpose": "Electricity exceeds hypothetical gross contribution for both uses"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/30000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/24000000000000",
+        "output_unit": "hash"
+      },
+      "id": "ai_break_even",
+      "purpose": "AI marginal contribution is exactly zero; deterministic representative leaves it idle"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "11/216000000000000",
+        "output_unit": "hash"
+      },
+      "id": "equal_facility_margins",
+      "purpose": "Equal positive facility-energy contribution has multiple optimal allocations"
+    },
+    {
+      "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+      "duration_s": "3600",
+      "facility_power_cap_W": "12000",
+      "electricity_USD_per_kWh": "1/10",
+      "ai": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1",
+        "PUE": "6/5",
+        "throughput_per_J": "1/1000",
+        "throughput_unit": "fixed_task/J",
+        "gross_contribution_USD_per_output": "1/18000",
+        "output_unit": "fixed_task",
+        "demand_output_per_s": "20"
+      },
+      "btc": {
+        "devices": "10",
+        "device_IT_power_W": "1000",
+        "availability": "1/2",
+        "PUE": "11/10",
+        "throughput_per_J": "1000000",
+        "throughput_unit": "hash/J",
+        "gross_contribution_USD_per_output": "1/12000000000000",
+        "output_unit": "hash"
+      },
+      "id": "asic_availability_half",
+      "purpose": "BTC preferred but only half of ASIC nameplate capacity is available"
+    }
+  ]
+}

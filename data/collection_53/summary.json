@@ -1,0 +1,26 @@
+{
+  "checkpoint": 53,
+  "delivery_status": "PASS_PREPARATION_ONLY",
+  "candidate_designs": 3,
+  "requirement_rows": 27,
+  "causal_ready_designs": 0,
+  "facility_rows_preserved": 14,
+  "causal_ready_facilities": 0,
+  "new_causal_estimates": 0,
+  "power_evaluation": "UNKNOWN",
+  "production_forecasts_added": 0,
+  "historical_facts": {
+    "cp37_test_weeks": 69,
+    "cp37_primary_outcomes": 3,
+    "cp37_no_robust_improvement": 3,
+    "cp38_ready_facilities": 0,
+    "cp45_fixed_revision_ready_provider_families": 0,
+    "cp46_scheduled_weeks": 0,
+    "cp48_stage_assertions": 19,
+    "cp48_causal_ready_events_added": 0,
+    "cp49_missing_possible_stratum_days": 14,
+    "cp50_difficulty_observations": 0,
+    "cp50_revenue_observations": 0
+  },
+  "limits": "A complete gate register is not a satisfied scientific design. No new estimates, formal power, valid counterfactual or whole-market certification. All 14 legacy facility gates remain unchanged."
+}

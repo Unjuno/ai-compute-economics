@@ -158,6 +158,11 @@ def verify_forward_foundation(root):
         "data/collection_48/verify_stage_audit.py",
         "data/collection_49/verify_gpu_baseline.py",
         "data/collection_50/verify_mining.py",
+        "data/collection_51/verify_protocol.py",
+        "data/collection_52/verify_scenarios.py",
+        "data/collection_53/verify_gates.py",
+        "data/collection_54/test_contract.py",
+        "data/collection_54/verify_contract.py",
     ):
         run_python(root, [script])
 
@@ -261,13 +266,18 @@ def reproduce(root=ROOT):
             ("data/collection_48/build_stage_audit.py", "data/collection_48/manifest.json"),
             ("data/collection_49/build_gpu_baseline.py", "data/collection_49/manifest.json"),
             ("data/collection_50/build_mining.py", "data/collection_50/manifest.json"),
+            ("data/collection_51/build_protocol.py", "data/collection_51/manifest.json"),
+            ("data/collection_52/build_scenarios.py", "data/collection_52/manifest.json"),
+            ("data/collection_53/build_gates.py", "data/collection_53/manifest.json"),
+            ("data/collection_54/build_contract.py", "data/collection_54/manifest.json"),
         ):
             run_python(d, [script, "--check"])
-            checked += len(json.loads((d / manifest).read_bytes())["outputs"])
+            metadata = json.loads((d / manifest).read_bytes())
+            checked += len(metadata["outputs"] if "outputs" in metadata else metadata["output_files"])
         verify_forward_foundation(d)
     # Never write to original collection paths.
     verify(root)
-    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, CP36 BTC hashrate extension, and CP37 retrospective prediction comparison (numerical tolerance), and CP38 curated evidence verification, and CP39–43 bounded v2.0 report/data/dashboard and CP44 Bedrock price-list audit and CP45–50 source capability/event-stage/prospective baseline/access audits; external source acquisition not rebuilt"}
+    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, CP36 BTC hashrate extension, and CP37 retrospective prediction comparison (numerical tolerance), and CP38 curated evidence verification, and CP39–43 bounded v2.0 report/data/dashboard and CP44 Bedrock price-list audit and CP45–50 source capability/event-stage/prospective baseline/access audits and CP51–54 fixed-task cost/scenario/causal-gate/forecast-contract preparation; external source acquisition and future observations not rebuilt"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

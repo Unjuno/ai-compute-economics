@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "protocol_id": "cp51-fixed-task-cost-v1",
+  "required_bundle": [
+    "artifact_class",
+    "protocol_id",
+    "experiment_id",
+    "task_group",
+    "tasks",
+    "prompt_ref",
+    "model",
+    "execution",
+    "decoding",
+    "trials",
+    "currency",
+    "cost_scope",
+    "pricing_context"
+  ],
+  "artifact_classes": [
+    "SYNTHETIC_TEST_ONLY",
+    "RESEARCH_MEASUREMENT"
+  ],
+  "field_statuses": [
+    "known",
+    "unknown",
+    "not_applicable"
+  ],
+  "required_execution": [
+    "mode",
+    "hardware",
+    "backend",
+    "hardware_clock",
+    "batch_size"
+  ],
+  "required_decoding": [
+    "temperature",
+    "top_p",
+    "max_output_tokens",
+    "seed",
+    "reasoning_effort"
+  ],
+  "required_trial": [
+    "trial_id",
+    "task_group_id",
+    "task_id",
+    "task_revision",
+    "input_sha256",
+    "repeat_index",
+    "attempts",
+    "inter_attempt_wait_seconds"
+  ],
+  "required_attempt": [
+    "attempt_id",
+    "attempt_index",
+    "status",
+    "output_text",
+    "started_utc",
+    "finished_utc",
+    "elapsed_seconds",
+    "usage",
+    "measurement_ref",
+    "cost"
+  ],
+  "attempt_statuses": [
+    "completed",
+    "timeout",
+    "api_error"
+  ],
+  "required_usage": [
+    "input_tokens",
+    "output_tokens",
+    "cache_read_tokens",
+    "cache_write_tokens",
+    "output_includes_reasoning",
+    "other_billable_units"
+  ],
+  "required_cost": [
+    "kind",
+    "currency",
+    "amount",
+    "scope",
+    "allocation",
+    "evidence_ref"
+  ],
+  "cost_kinds": [
+    "invoice_allocated",
+    "provider_reported_charge",
+    "posted_rate_estimate",
+    "unknown"
+  ],
+  "validator": "exact_text_after_strip",
+  "max_attempts_per_trial": 2,
+  "evidence_hash": "SHA-256 of the exact UTF-8 body string in the evidence store, not a claim of an original provider web-page hash.",
+  "unknown_policy": "Missing mandatory keys are REJECT; explicit unknown values are UNCERTAIN where supported; not_applicable must have a reason and cannot substitute for opaque execution metadata.",
+  "required_pricing_context": [
+    "region",
+    "service_tier",
+    "processing_mode"
+  ],
+  "required_rate": [
+    "kind",
+    "currency",
+    "scope",
+    "provider",
+    "model_id",
+    "model_revision",
+    "pricing_context",
+    "rate_unit",
+    "price_version",
+    "source_locator",
+    "captured_utc",
+    "effective_start_utc",
+    "effective_end_utc",
+    "per_tokens",
+    "input_rate",
+    "output_rate",
+    "fee_per_attempt"
+  ]
+}

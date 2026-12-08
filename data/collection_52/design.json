@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "checkpoint": 52,
+  "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+  "status": "simulation_scaffold_only_not_empirically_calibrated",
+  "goal": "Isolate the shared facility-power channel between two separate installed device pools; no ASIC/GPU compute conversion",
+  "model": "Two nonnegative continuous IT-power allocations; fixed separate hardware/availability caps, AI demand cap, additive fixed-PUE facility power, linear fixed output contribution and electricity tariff",
+  "solver": "Exact rational feasible-corner enumeration; independent marginal-facility-contribution ordering and manual solutions",
+  "scenario_count": 9,
+  "calibration_data": [],
+  "estimated_parameters": [],
+  "observed_benchmarks": [],
+  "exclusions": [
+    "Capital purchases and conversion costs",
+    "Hardware conversion or interchangeable compute",
+    "Lead times and construction",
+    "Network difficulty, BTC price and fees changing endogenously",
+    "AI task-quality measurement or demand elasticity",
+    "Integer dispatch, startup costs, minimum loads and instantaneous peak feasibility",
+    "Network/bandwidth/cooling constraints beyond fixed PUE",
+    "Fixed overhead independent of load, tax, depreciation, financing, reliability, and contracts"
+  ],
+  "H": "For each explicitly hypothetical case, feasible-corner enumeration returns the same optimal contribution and deterministic representative as the independently derived ordering solution.",
+  "T": "Nine finite exact-rational cases; all feasible corners checked, hand-derived exact allocations/objectives matched; inputs/hash/schema and all output bytes checked offline.",
+  "D": {
+    "PASS": "Exact equality of corner optimum, independent ordering, manual reference, energy/currency identities, and feasibility for all nine cases",
+    "FAIL": "Any mismatch, infeasible allocation, unit-domain violation, or undeclared measurement/calibration input",
+    "UNCERTAIN": "Any claim about actual profitability, conversion feasibility, market effect, or calibrated prediction remains unsupported"
+  },
+  "C": [
+    "Nonlinear PUE or utilization-dependent output efficiency",
+    "Indivisible machines/startup costs",
+    "Demand-dependent contribution",
+    "Changing power prices or BTC difficulty/rewards",
+    "Shared bottlenecks other than the registered power constraint"
+  ],
+  "U": {
+    "arithmetic": "Fraction arithmetic is exact for rational assumptions; display rounding is separately identified",
+    "measurement": "No measurement or sampling performed",
+    "model_and_parameter_uncertainty": "Unknown; no empirical probability distribution or independence assumption",
+    "combined_standard_uncertainty_u_c": "Not calculated",
+    "coverage_factor_k": "Not applicable; no calibrated uncertainty distribution"
+  },
+  "runtime": "Python 3.11+ standard library; Fraction exact arithmetic and Decimal for display only; CPU-only, no external optimizer, backend/ABI/GPU requirement",
+  "preservation": "CP01–50 are not mutated; no investments, contracts, deployments, or resource purchases"
+}

@@ -1,0 +1,60 @@
+{
+  "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+  "method": "Manual fractions in README; independent of computed results",
+  "rows": [
+    {
+      "id": "ai_priority",
+      "ai_IT_power_W": "10000",
+      "btc_IT_power_W": "0",
+      "contribution_USD": "4/5"
+    },
+    {
+      "id": "btc_priority",
+      "ai_IT_power_W": "2500/3",
+      "btc_IT_power_W": "10000",
+      "contribution_USD": "59/30"
+    },
+    {
+      "id": "ai_demand_cap",
+      "ai_IT_power_W": "3000",
+      "btc_IT_power_W": "84000/11",
+      "contribution_USD": "6/11"
+    },
+    {
+      "id": "excess_facility_power",
+      "ai_IT_power_W": "10000",
+      "btc_IT_power_W": "10000",
+      "contribution_USD": "6/5"
+    },
+    {
+      "id": "zero_facility_power",
+      "ai_IT_power_W": "0",
+      "btc_IT_power_W": "0",
+      "contribution_USD": "0"
+    },
+    {
+      "id": "both_negative_margin",
+      "ai_IT_power_W": "0",
+      "btc_IT_power_W": "0",
+      "contribution_USD": "0"
+    },
+    {
+      "id": "ai_break_even",
+      "ai_IT_power_W": "0",
+      "btc_IT_power_W": "10000",
+      "contribution_USD": "2/5"
+    },
+    {
+      "id": "equal_facility_margins",
+      "ai_IT_power_W": "2500/3",
+      "btc_IT_power_W": "10000",
+      "contribution_USD": "4/5"
+    },
+    {
+      "id": "asic_availability_half",
+      "ai_IT_power_W": "16250/3",
+      "btc_IT_power_W": "5000",
+      "contribution_USD": "83/60"
+    }
+  ]
+}

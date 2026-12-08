@@ -19,7 +19,7 @@ Python 3.11+ for metadata/hash checks; NumPy for numerical verification and Matp
 python -m src.research status
 python -m src.research verify
 python -m src.research verify --historical  # full git history required
-python -m src.research verify --numerical   # CP23–36 independent verification, NumPy
+python -m src.research verify --numerical   # cumulative CP23–54 checks; NumPy and Node 22+
 python -m src.research reproduce            # temporary directory, no source mutation
 # Optional locally cached primary bytes:
 python -m src.research verify --numerical --cache-root /workspace/ai-compute-collection
@@ -36,6 +36,15 @@ CI has separate legacy-pipeline and frozen-research jobs. The research job check
 3. Use exact identity or explicitly labelled candidate joins. Keep pricing definitions, market, cadence, source timing and license separated.
 4. Run independent verification, deterministic rebuild, legacy tests, and validate historical manifest at its own commit. The root README and docs/status.md are moving documents, not part of a historical snapshot's current-byte validity.
 5. Update inventory and registry only when consciously promoting a new checkpoint. New analysis can be added without promoting unvalidated external data. Do not force-push or merge to main automatically.
+
+## CP51–54 evaluation readiness
+
+[Integrated Japanese report](../reports/evaluation_readiness_ja.md). The cumulative verifier and
+isolated rebuild include the fixed-task evidence protocol, exact hypothetical power-allocation
+scenarios, causal feasibility register, and synthetic forecast contract. CP54's 15 boundary tests
+run with the numerical checks. Actual task runs, production forecasts and new causal estimates
+remain zero. The prior 546 frozen files are unchanged. The scheduled pilot and final 2027 evaluation
+must be completed with real observations; see [execution status](execution_status.json).
 
 The historical GPU input is pinned separately at `research/pinned_inputs/gpu_h100_series_cp23.csv`. Numerical verification and reproduction stage its exact bytes at the legacy path only in a temporary tree. This prevents later live-source regeneration from mutating the research input. The historical manifest checks verify this copy against the CP23 commit. Direct legacy checkpoint commands expect their original paths; use the control plane when working with refreshed data.
 

@@ -5,7 +5,11 @@ Auditable public data on GPU rental quotes, LLM API tariffs, and model release/a
 
 ## Long-term research roadmap — 2027–2029
 
-[長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Execution begun through CP50: bounded source audits and ad-hoc baselines. Weekly observation task configured for Dec2026–Dec2027; no scheduled observations or forecasts yet.
+[長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Current preparation complete through CP54: bounded source audits, ad-hoc baselines, fixed-task evidence evaluator, hypothetical power allocation, causal gates and synthetic forecast contract. Weekly observation task configured for Dec2026–Dec2027; no scheduled observations or production forecasts yet.
+
+## Evaluation readiness — CP51–54
+
+[日本語統合報告](reports/evaluation_readiness_ja.md) · [実行状態](research/execution_status.json). All task-cost examples and forecast tests are synthetic; all 9 power-allocation scenarios are hypothetical. Three causal designs have 27 evidence gates, with 0/14 facilities ready. Forecast production is blocked pending the four-week pilot and final design. Arithmetic and reproducibility success do not establish predictive or causal success. CP01–50 remain preserved.
 
 ## Prospective research foundation — CP45–50
 

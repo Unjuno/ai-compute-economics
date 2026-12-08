@@ -1,0 +1,72 @@
+{
+  "CP37": {
+    "path": "data/collection_37/summary.json",
+    "bytes": 29053,
+    "sha256": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4"
+  },
+  "CP38": {
+    "path": "data/collection_38/summary.json",
+    "bytes": 1110,
+    "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+  },
+  "CP38_sites": {
+    "path": "data/collection_38/identification_gates.csv",
+    "bytes": 1696,
+    "sha256": "d6d2a9688a68c5dfd419c86524e3b4ed2413370a61c55fce4557b0f8619f98e0"
+  },
+  "CP41_sites": {
+    "path": "data/collection_41/facility_final_gates.csv",
+    "bytes": 2609,
+    "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+  },
+  "CP41_sources": {
+    "path": "data/collection_41/source_access_gates.csv",
+    "bytes": 1597,
+    "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+  },
+  "CP42": {
+    "path": "data/collection_42/final_gates.csv",
+    "bytes": 1406,
+    "sha256": "5edcf036f259430c11ddc4f826445c31f51317b1c5a7ec17bce1877d76b52bd8"
+  },
+  "CP43": {
+    "path": "data/collection_43/manifest.json",
+    "bytes": 4476,
+    "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+  },
+  "CP43_panel": {
+    "path": "data/collection_43/compute_index_panel.csv",
+    "bytes": 24658,
+    "sha256": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f"
+  },
+  "CP45": {
+    "path": "data/collection_45/summary.json",
+    "bytes": 4242,
+    "sha256": "b981fc21fecb784e1d208c986506d3a89f46dd879df3483261af5ecdc8281269"
+  },
+  "CP46": {
+    "path": "data/collection_46/baseline_summary.json",
+    "bytes": 4540,
+    "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+  },
+  "CP47": {
+    "path": "data/collection_47/summary.json",
+    "bytes": 1642,
+    "sha256": "2148e827a9b04a2cb93c495b3522052840e4728d7757b819dcba29cf31e0a9e7"
+  },
+  "CP48": {
+    "path": "data/collection_48/summary.json",
+    "bytes": 1730,
+    "sha256": "4577850fe7533f8f627ee721f916028d61e5e1fd044efc7a2122316fd08fc32f"
+  },
+  "CP49": {
+    "path": "data/collection_49/summary.json",
+    "bytes": 3576,
+    "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+  },
+  "CP50": {
+    "path": "data/collection_50/summary.json",
+    "bytes": 1918,
+    "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+  }
+}
