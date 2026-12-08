@@ -101,3 +101,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54d token catalogue support
 
 [Japanese report](token_support_2027/README.md). Three exact version snapshots, two fixed catalogue comparisons with scope/context sensitivity. CP46 raw SHA-256 matched; derived replay in CI, optional raw replay. No effective-rate certification, prospective observation or forecast. Frozen CP54 and earlier supplements unchanged.
+
+## CP54e GPU rental-state composition decomposition
+
+[Japanese report](gpu_mix_2027/README.md). 248 historical model-week links, exact symmetric state-price/mix decomposition, fixed-state-weight/Fisher-type sensitivity; separate CP49 12 daily links. No fine-stratum constant-quality index, forecast or causal inference. CI exact replay; prior frozen registry unchanged.

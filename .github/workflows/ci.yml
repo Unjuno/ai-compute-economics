@@ -74,6 +74,8 @@ jobs:
         run: node research/joint_market_2027/analyze.mjs --check
       - name: Recompute CP54d token catalogue support and price links
         run: node research/token_support_2027/audit.mjs --check
+      - name: Recompute CP54e GPU rental-state price and mix decomposition
+        run: node research/gpu_mix_2027/analyze.mjs --check
       - name: Independently verify frozen numerical results
         run: python -m src.research verify --numerical
       - name: Rebuild frozen research outputs in an isolated tree
