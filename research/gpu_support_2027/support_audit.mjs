@@ -16,7 +16,7 @@ function audit(r,d){
   const rounded=x=>Number(x.toFixed(10));
   const close=(a,b)=>Math.abs(a-b)<=1e-12*Math.max(1,Math.abs(a),Math.abs(b));
   const groups=d.models.flatMap(model=>d.states.map(state=>({model,state})));
-  const failure=(state,reason)=>({kind:r.kind,week_label_utc:r.week_label_utc,operational_state:state,production_enabled:false,groups:groups.map(g=>({...g,state_label:g.state,status:"WITHHELD",reasons:[reason],candidate_price:null}))});
+  const failure=(state,reason)=>({kind:r.kind,week_label_utc:r.week_label_utc,operational_state:state,production_enabled:false,groups:groups.map(g=>({model:g.model,rented:g.state,status:"WITHHELD",reasons:[reason],candidate_price:null,reported_strata:[],source_instance_jobs:[],full_count_label_signature:[],full_market_coverage_certified:false,constant_composition_certified:false,paid_price_certified:false}))});
   require(r.schema_version===1&&r.source===d.source&&hex(r.source_config_sha256)&&hex(r.collector_sha256)&&hex(r.shared_collector_sha256),"receipt identity");
   require(r.kind==="weekly"||r.kind==="ad_hoc","receipt kind");
   require(r.kind==="weekly"?d.planned_weeks.includes(r.week_label_utc):r.week_label_utc===null,"receipt week identity");
@@ -45,7 +45,7 @@ function audit(r,d){
     labels[kind]=metric.source_series_labels;
     const seen=new Set();
     for(const l of labels[kind]){
-      require(l&&l.__name__===d.metrics[kind]&&d.models.includes(l.gpu_name)&&d.states.includes(l.rented)&&l.verified==="yes"&&possible.includes(key([l.datacenter,l.gpu_count_range])),"source stratum identity");
+      require(l&&Object.values(l).every(v=>typeof v==="string")&&l.__name__===d.metrics[kind]&&d.models.includes(l.gpu_name)&&d.states.includes(l.rented)&&l.verified==="yes"&&possible.includes(key([l.datacenter,l.gpu_count_range])),"source stratum identity");
       const k=key([l.gpu_name,l.rented,l.datacenter,l.gpu_count_range]);require(!seen.has(k),"duplicate source stratum");seen.add(k);
     }
   }
@@ -115,7 +115,7 @@ function compare(a,b,d){
     // Use original receipt decimal text converted to binary64, not the rounded display levels.
     const mean=r=>{const rows=r.metadata.daily.filter(z=>z.gpu_name===x.model&&z.rented===x.rented);return rows.reduce((s,z)=>s+Number(z.offer_proxy_usd_per_gpu_hour),0)/rows.length};
     let change=null,log=null;
-    if(!reasons.length){const q=mean(b)/mean(a);change=round(100*(q-1));log=round(100*Math.log(q))}
+    if(!reasons.length){const q=mean(b)/mean(a);const ordinary=100*(q-1),logarithmic=100*Math.log(q);if(!Number.isFinite(ordinary)||!Number.isFinite(logarithmic)||q<=0)reasons.push("NONFINITE_PRICE_CHANGE");else{change=round(ordinary);log=round(logarithmic)}}
     return {model:x.model,rented:x.rented,status:reasons.length?"WITHHELD":"DESCRIPTIVE_PROXY_PAIR_CANDIDATE",reasons:[...new Set(reasons)].sort(),from_price:x.candidate_price,to_price:y.candidate_price,ordinary_change_percent:change,log_change_percentage_points:log,constant_composition_certified:false,production_eligible:false};
   });
   return {status:"DESCRIPTIVE_SUPPORT_DIAGNOSTIC_ONLY",from_week:left.week_label_utc,to_week:right.week_label_utc,from_operational_state:left.operational_state,to_operational_state:right.operational_state,groups,production_enabled:false,limits:"Private-cache validation and earliest selected receipt per week are caller prerequisites; local timestamps and source labels do not attest market price, source method invariance or publication time."};
@@ -171,7 +171,8 @@ function selfTest(r,d){
   ok(pr.to_operational_state==="ON_TIME_PARTIAL"&&pr.groups.filter(x=>x.status==="DESCRIPTIVE_PROXY_PAIR_CANDIDATE").length===3,"partial distinct group support");
   const failed=clone(b);failed.status="failed";failed.metadata=null;
   ok(compare(a,failed,d).groups.every(x=>x.status==="WITHHELD"),"failed capture");
-  for(const edit of [x=>x.metadata.daily.pop(),x=>x.metadata.daily[1]=clone(x.metadata.daily[0]),x=>x.metadata.metrics.count.source_series_labels.push(clone(x.metadata.metrics.count.source_series_labels[0])),x=>x.metadata.observation_end_utc_exclusive="2026-12-22T00:00:00Z",x=>x.finished_utc="2026-12-01T00:00:00Z",x=>x.metadata.daily[0].missing_count_strata=[["unknown","1-3"]]]){
+  ok(compare(failed,b,d).groups.map(x=>[x.model,x.rented]).join(";")==="A100 SXM4,yes;A100 SXM4,no;H100 SXM,yes;H100 SXM,no","failed left receipt retains outcome identity");
+  for(const edit of [x=>x.metadata.daily.pop(),x=>x.metadata.daily[1]=clone(x.metadata.daily[0]),x=>x.metadata.metrics.count.source_series_labels.push(clone(x.metadata.metrics.count.source_series_labels[0])),x=>x.metadata.observation_end_utc_exclusive="2026-12-22T00:00:00Z",x=>x.finished_utc="2026-12-01T00:00:00Z",x=>x.metadata.daily[0].missing_count_strata=[["unknown","1-3"]],x=>x.metadata.metrics.count.source_series_labels[0].extra={bad:"not a label string"}]){
     const x=clone(b);edit(x);let rejected=false;try{audit(x,d)}catch{rejected=true}ok(rejected,"malformed receipt");
   }
   return n;
