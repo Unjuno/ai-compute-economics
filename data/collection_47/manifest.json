@@ -1,0 +1,60 @@
+{
+  "checkpoint": 47,
+  "baseline_commit": "a1d780b5b3fddd9c2e3a07736a5ee640d4117f1a",
+  "external_source_retrieval": false,
+  "inputs": [
+    {
+      "path": "data/collection_33/final_event_register.csv.gz",
+      "bytes": 15462,
+      "sha256": "54aca4f2d429113d07bdb4542c91ad07767972ee2a66478490839a4191090203"
+    },
+    {
+      "path": "data/collection_39/model_release_impact_database.csv.gz",
+      "bytes": 29893,
+      "sha256": "899cb2e9b4d4e2111132882d73eadb5d389c0f9c3713525f147a39f7cf5d3219"
+    },
+    {
+      "path": "data/collection_39/candidate_dispositions.csv.gz",
+      "bytes": 35572,
+      "sha256": "92b88e9e32295411bccc8edc97c0df12ef632278741c340ce11c49db7cbb5ad6"
+    },
+    {
+      "path": "data/collection_47/design.json",
+      "bytes": 5775,
+      "sha256": "0ec39cc38473f5b2fa0ed6efdb4c345bbe54aa77eafdad6f82138e190a8c7b51"
+    },
+    {
+      "path": "data/collection_47/stage_taxonomy.json",
+      "bytes": 7959,
+      "sha256": "e85519af64751c4e1543f1df67f0bd0527a20982b44b0cb44639f94bcefd8a79"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "event_claim_overlay.csv.gz",
+      "bytes": 18660,
+      "sha256": "6b1de5d6b197623914ff90be3153f5867547ac4639f645c80eb04d50e9d4170a"
+    },
+    {
+      "file": "candidate_priority.csv.gz",
+      "bytes": 39633,
+      "sha256": "1da51f734a71489e58c865feafe7be8c79ad8817b6379bd3c5fe314708ff4041"
+    },
+    {
+      "file": "priority_sample.csv",
+      "bytes": 8454,
+      "sha256": "946382c29678c6f079f8712422d242d7ba169490509719b3cf3d95f37c725b63"
+    },
+    {
+      "file": "cp48_targets.json",
+      "bytes": 3675,
+      "sha256": "99edb6d09057f2eb855e68e968096cdc61281c380d10e36e5e45b7e0e49ceb18"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 1642,
+      "sha256": "2148e827a9b04a2cb93c495b3522052840e4728d7757b819dcba29cf31e0a9e7"
+    }
+  ],
+  "verification_scope": "Record preservation, explicit stage taxonomy, unknown gates and deterministic source-priority selection; no primary-source recertification."
+}

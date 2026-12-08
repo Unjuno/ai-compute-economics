@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "inputs": [
+    {
+      "path": "source_receipts.json",
+      "bytes": 19487,
+      "sha256": "ce17df787d414fecd8bbd2a6d67bc9ee38392f70010f617c7a3a0eab3bddccf3"
+    },
+    {
+      "path": "source_evidence.json",
+      "bytes": 13993,
+      "sha256": "35051cf371d2f748e64affbafb002bf2b2f2fa3e14de461052ac9faac055f152"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "summary.json",
+      "bytes": 4242,
+      "sha256": "b981fc21fecb784e1d208c986506d3a89f46dd879df3483261af5ecdc8281269"
+    },
+    {
+      "path": "source_capabilities.csv",
+      "bytes": 1009,
+      "sha256": "d0b8fafdb26c97a903e8046dca383c57f3d0b0de194431b7a372570da91f5616"
+    }
+  ],
+  "environment": "Python 3.11+ standard library; no network, credentials, hardware benchmark or floating-point price conversion.",
+  "raw_sources": "Optional local capture cache; hashes and byte counts in source_receipts.json. Full source bodies not published.",
+  "independent_check": "verify_audit.py; --cache additionally checks exact acquired bodies and catalogue metadata independently.",
+  "limitations": "Checks reproduce records and structural invariants, not source truth, legal permission, completeness of history, causal identification or model revision equivalence."
+}

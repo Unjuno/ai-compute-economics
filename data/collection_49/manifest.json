@@ -1,0 +1,48 @@
+{
+  "inputs": [
+    {
+      "bytes": 43738,
+      "file": "baseline_receipt.json",
+      "sha256": "8c7fa5e50bb7a1e7a91fcfdb58b559574b8ebef9b7f78f986f9d5fcd07b75cce"
+    },
+    {
+      "bytes": 1627,
+      "file": "gpu_source.json",
+      "sha256": "2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147"
+    },
+    {
+      "bytes": 18475,
+      "file": "captured_software/050a907f3982021da1765f84a464e6c57dab4c19c28a81e9fa3f543f09f1494b.py",
+      "sha256": "050a907f3982021da1765f84a464e6c57dab4c19c28a81e9fa3f543f09f1494b"
+    },
+    {
+      "bytes": 30021,
+      "file": "captured_software/ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c.py",
+      "sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c"
+    },
+    {
+      "bytes": 1627,
+      "file": "captured_configs/2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147.json",
+      "sha256": "2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147"
+    }
+  ],
+  "outputs": [
+    {
+      "bytes": 7270,
+      "file": "gpu_daily.csv",
+      "sha256": "649e3c127bd6c01966a8a95cc03a361da195870b5d072bf628f8e9cd7e05f9cb"
+    },
+    {
+      "bytes": 954,
+      "file": "gpu_periods.csv",
+      "sha256": "d33fabb34b4b842c9d173e3fe755b511238f073411f3d5b87253df4278a7ed83"
+    },
+    {
+      "bytes": 3576,
+      "file": "summary.json",
+      "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+    }
+  ],
+  "reproduction": "Fixed observed-support derived facts; optional raw cache independently verifies original extraction",
+  "schema_version": 1
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "plan_id": "long-term-2027-v0.1",
-  "status": "proposed_not_started",
+  "status": "in_progress_baselines_and_audits",
   "created_jst": "2026-12-08",
   "baseline": {
     "checkpoint": 44,
@@ -26,7 +26,7 @@
     "monthly": "electricity/filings/official rates as actually published; do not fabricate monthly observations",
     "pilot": "first 4 scheduled weeks; fix forecast design, source eligibility, cost ceiling and timestamp rules before scoring",
     "evaluation": "after pilot, at least 40 eligible paired prospective forecast weeks for operational review; formal sample requirement from dependence/power calculation; all forecasts frozen before targets observed; no live prediction certification if not reached",
-    "execution": "no automation or future collection activated by this planning commit; requires separate implementation, permission and cost review"
+    "execution": "Weekly continuation configured: Tuesdays around08:00Asia/Tokyo, first2026-12-15,52runs. Setup confirmed, no scheduled run yet. Actual collection success and scientific forecast validation remain separate. Core/GPU collectors validated on ad-hoc baselines."
   },
   "phases": [
     {
@@ -140,8 +140,10 @@
   "governance": {
     "monthly": "review source coverage, costs, failures, next evidence gate; no adaptive holdout tuning",
     "quarterly": "review design and priorities; document any change before affected computation; no rewrite of frozen results",
-    "budget": "user has not specified staff time, compute, paid data or commercial intent; default public permitted sources and bounded acquisitions; paid or restricted access and recurring workflows require separate approval",
+    "budget": "Public permitted endpoints and existing non-billable CPU; bounded reads only. User authorized continuation of the plan on2026-12-08. Weekly task configured within52labels; no paid contract, auth bypass or main merge.",
     "publication": "draft PR only; licenses/source terms retained, including Coin Metrics CC BY-NC 4.0; no commercial redistribution grant",
     "stop": "delivery may close with UNCERTAIN identification or FAIL predictive result. New acquisition requires an explicit evidence gate. No promised future background work."
-  }
+  },
+  "execution_update_jst": "2026-12-08",
+  "execution_state_file": "research/execution_status.json"
 }

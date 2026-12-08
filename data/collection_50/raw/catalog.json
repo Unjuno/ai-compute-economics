@@ -1,0 +1,1 @@
+{"data":[{"asset":"btc","metrics":[{"metric":"HashRate","frequencies":[{"frequency":"1d","min_time":"2009-01-09T00:00:00.000000000Z","max_time":"2026-12-07T00:00:00.000000000Z","community":true}]},{"metric":"PriceUSD","frequencies":[{"frequency":"1d","min_time":"2010-07-18T00:00:00.000000000Z","max_time":"2026-12-07T00:00:00.000000000Z","community":true}]}]}]}

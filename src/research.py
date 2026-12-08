@@ -149,6 +149,18 @@ def verify_cp37(root):
     """Recompute CP37 predictions and independent checks from frozen inputs (Node 22+)."""
     subprocess.run(["node", "data/collection_37/forecast.mjs", "--check"], cwd=root, check=True)
 
+def verify_forward_foundation(root):
+    """Offline CP45 onward checks; no network and no future-week claims."""
+    for script in (
+        "data/collection_45/verify_audit.py",
+        "data/collection_46/verify_baseline.py",
+        "data/collection_47/verify_overlay.py",
+        "data/collection_48/verify_stage_audit.py",
+        "data/collection_49/verify_gpu_baseline.py",
+        "data/collection_50/verify_mining.py",
+    ):
+        run_python(root, [script])
+
 def materialize(root, destination, registry, inventory):
     """Copy frozen inputs, then stage historical path aliases in an isolated tree."""
     for x in inventory:
@@ -193,6 +205,7 @@ def numerical(root,cache_root=None):
     with tempfile.TemporaryDirectory(prefix="ace-frozen-verify-") as tmp:
         d=Path(tmp);materialize(root,d,r,inv)
         run_python(d,a);run_python(d,b);run_python(d,c25);run_python(d,c26);run_python(d,c27);run_python(d,c28);run_python(d,c29);run_python(d,c30);run_python(d,c31);run_python(d,c32);run_python(d,c33);run_python(d,c34);run_python(d,c35);run_python(d,c36);verify_cp37(d);run_python(d,["data/collection_38/verify_evidence.py"]);run_python(d,["data/collection_43/verify_v2.py"]);run_python(d,["data/collection_44/verify_bedrock.py"])
+        verify_forward_foundation(d)
 
 def reproduce(root=ROOT):
     root=Path(root).resolve()
@@ -241,9 +254,20 @@ def reproduce(root=ROOT):
         run_python(d,["data/collection_44/build_bedrock.py","--check"])
         run_python(d,["data/collection_44/verify_bedrock.py"])
         checked += len(json.loads((d/"data/collection_44/manifest.json").read_text())["outputs"])
+        for script, manifest in (
+            ("data/collection_45/build_audit.py", "data/collection_45/manifest.json"),
+            ("data/collection_46/build_baseline.py", "data/collection_46/baseline_manifest.json"),
+            ("data/collection_47/build_overlay.py", "data/collection_47/manifest.json"),
+            ("data/collection_48/build_stage_audit.py", "data/collection_48/manifest.json"),
+            ("data/collection_49/build_gpu_baseline.py", "data/collection_49/manifest.json"),
+            ("data/collection_50/build_mining.py", "data/collection_50/manifest.json"),
+        ):
+            run_python(d, [script, "--check"])
+            checked += len(json.loads((d / manifest).read_bytes())["outputs"])
+        verify_forward_foundation(d)
     # Never write to original collection paths.
     verify(root)
-    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, CP36 BTC hashrate extension, and CP37 retrospective prediction comparison (numerical tolerance), and CP38 curated evidence verification, and CP39–43 bounded v2.0 report/data/dashboard and CP44 Bedrock price-list audit; external source acquisition not rebuilt"}
+    return {"status":"PASS","rebuilt_output_files":checked,"working_tree_source_mutation":False,"scope":"CP23 composition/timing, CP24 lag calculations, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archived-price reconciliation/timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, CP36 BTC hashrate extension, and CP37 retrospective prediction comparison (numerical tolerance), and CP38 curated evidence verification, and CP39–43 bounded v2.0 report/data/dashboard and CP44 Bedrock price-list audit and CP45–50 source capability/event-stage/prospective baseline/access audits; external source acquisition not rebuilt"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

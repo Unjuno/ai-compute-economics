@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "locked_design_commit": "bf0f1b2bd5338746b958a1250e61bab787ddcb20",
+  "inputs": [
+    {
+      "path": "source_receipts.json",
+      "bytes": 23640,
+      "sha256": "82de0e5f331f155d9774d762504558e636458e7e49bb0a90f9ae7f4b4b12a802"
+    },
+    {
+      "path": "evidence_reviews.json",
+      "bytes": 28892,
+      "sha256": "83162007dde280d46d499569d268880c4eccbec8403fa0b49d38b7f8c083ec96"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 2272,
+      "sha256": "42f5305fb88abb0fcda3335ef35932f4720b8c6bd7bc370fcb405aa91278bb0f"
+    },
+    {
+      "path": "../collection_47/design.json",
+      "bytes": 5775,
+      "sha256": "0ec39cc38473f5b2fa0ed6efdb4c345bbe54aa77eafdad6f82138e190a8c7b51"
+    },
+    {
+      "path": "../collection_47/cp48_targets.json",
+      "bytes": 3675,
+      "sha256": "99edb6d09057f2eb855e68e968096cdc61281c380d10e36e5e45b7e0e49ceb18"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "reviewed_candidates.csv",
+      "bytes": 4438,
+      "sha256": "54e35556b39386b2732a6ea3c9576b09af96ae00b0fd6c9630fe34e3c7e3e00b"
+    },
+    {
+      "path": "stage_assertions.csv",
+      "bytes": 10670,
+      "sha256": "e28ce1734097940130f0d1074d50005bc38377a8ade5b572a9055382a3d44f16"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 1730,
+      "sha256": "4577850fe7533f8f627ee721f916028d61e5e1fd044efc7a2122316fd08fc32f"
+    }
+  ],
+  "environment": "Python 3.11+ standard library; offline, no model execution, GPU, numerical rate conversion, paid API or credentials.",
+  "verification": "verify_stage_audit.py does not import builder/recorder. Optional cache check hashes the web responses and checks cited line locators, not original HTML.",
+  "no_frozen_parent_mutation": true
+}

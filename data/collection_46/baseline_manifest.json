@@ -1,0 +1,33 @@
+{
+  "inputs": [
+    {
+      "bytes": 11454,
+      "file": "source_receipts.json",
+      "sha256": "b67685747aa37f9eed868bc9454622297afe3b9ac4ad1dc87e7bc89004811bbe"
+    },
+    {
+      "bytes": 988,
+      "file": "coinmetrics_btc_baseline.json",
+      "sha256": "b7a0bfff05e165e0ab559f9ba8d12016971116650a16eefc4189bbae65bad585"
+    },
+    {
+      "bytes": 26289,
+      "file": "captured_software/dba93bb2f7f0aabfb9e37c861d8ef6099271286df0135ebccfa2ff4d2414f2d9.py",
+      "sha256": "dba93bb2f7f0aabfb9e37c861d8ef6099271286df0135ebccfa2ff4d2414f2d9"
+    },
+    {
+      "bytes": 3837,
+      "file": "captured_configs/e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377.json",
+      "sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377"
+    }
+  ],
+  "outputs": [
+    {
+      "bytes": 4540,
+      "file": "baseline_summary.json",
+      "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+    }
+  ],
+  "reproduction": "Offline factual summary from retained immutable receipt bodies and licensed BTC payload; no reacquisition",
+  "schema_version": 1
+}

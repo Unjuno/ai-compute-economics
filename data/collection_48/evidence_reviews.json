@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "locked_design_commit": "bf0f1b2bd5338746b958a1250e61bab787ddcb20",
+  "reviewed_date_jst": "2026-12-08",
+  "reviews": [
+    {
+      "candidate_rank": 1,
+      "candidate_source_row": 13,
+      "organization": "Thinking Machines",
+      "model": "Inkling 2 Small",
+      "original_claimed_date": "2026-11-05",
+      "predeclared_urls": [
+        "https://thinkingmachines.ai/news/inkling-2-small/"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "The original day refers to hosted Tinker availability; a separately dated update reports downloadable weights one week later.",
+      "source_request_ids": [
+        "S01"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:23:36+00:00",
+      "source_publication_time_or_precision": "Article label 2026-11-05; update label 2026-11-12; no original publication clock retrieved.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "hosted_closed_weights",
+          "asserted_day": "2026-11-05",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "hosted_service",
+          "access_population": "Tinker users; exact eligibility not audited",
+          "model_label": "Inkling 2 Small",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S01",
+          "evidence_locator": "L3; L19–23",
+          "paraphrase": "The launch post reports Tinker Playground, fine-tuning and sampling access while weights are closed."
+        },
+        {
+          "stage": "open_weights_available",
+          "asserted_day": "2026-11-12",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "weights",
+          "access_population": "Download subject to model terms; actual downloader access not tested",
+          "model_label": "Inkling 2 Small",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S01",
+          "evidence_locator": "L17–18",
+          "paraphrase": "A later dated update reports that model weights can be downloaded."
+        }
+      ],
+      "remaining_uncertainty": "Do not treat the two stages as one shock, assert universal access, or infer a fixed weight-file hash.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 2,
+      "candidate_source_row": 125,
+      "organization": "xAI",
+      "model": "Grok Build 0.1",
+      "original_claimed_date": "2026-05-29",
+      "predeclared_urls": [
+        "https://x.ai/news/grok-build-0-1",
+        "https://docs.grok.com/developers/release-notes"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "Public-beta API day and an earlier early-access entry explain the date disagreement.",
+      "source_request_ids": [
+        "S02",
+        "S03"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:23:36+00:00",
+      "source_publication_time_or_precision": "Blog 29 May 2026; changelog May 19 in 2026 chronology; no original publication clock.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "early_access_reported",
+          "asserted_day": "2026-05-19",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "unspecified",
+          "access_population": "Early access; population and channel not specified in the selected entry",
+          "model_label": "Grok Build 0.1",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S03",
+          "evidence_locator": "L368–393 within 2026 section",
+          "paraphrase": "The changelog records an early-access release before the public-beta API post."
+        },
+        {
+          "stage": "api_preview",
+          "asserted_day": "2026-05-29",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "api",
+          "access_population": "Public beta; requires API access under provider terms",
+          "model_label": "grok-build-0.1",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S02",
+          "evidence_locator": "L2–11",
+          "paraphrase": "The dated announcement makes grok-build-0.1 available through the API in public beta."
+        }
+      ],
+      "remaining_uncertainty": "Early-access channel/population remain unspecified, and the API slug does not certify immutable weights.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 3,
+      "candidate_source_row": 244,
+      "organization": "OpenAI",
+      "model": "GPT-5.1-Codex-Max",
+      "original_claimed_date": "2025-11-19",
+      "predeclared_urls": [
+        "https://openai.com/index/gpt-5-1-codex-max/",
+        "https://developers.openai.com/api/docs/changelog"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "Codex subscription launch precedes the separately documented Responses API release.",
+      "source_request_ids": [
+        "S04",
+        "S05",
+        "S19"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:25:31+00:00",
+      "source_publication_time_or_precision": "Article 2025-11-19; dated API changelog entry 2025-12-04; no original publication clock.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "hosted_subscriber_release",
+          "asserted_day": "2025-11-19",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "hosted_service",
+          "access_population": "ChatGPT Plus, Pro, Business, Edu and Enterprise Codex users",
+          "model_label": "GPT-5.1-Codex-Max",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S04",
+          "evidence_locator": "L13; L58–61; L92–97",
+          "paraphrase": "The launch provides Codex access and explicitly says API access is forthcoming."
+        },
+        {
+          "stage": "api_release",
+          "asserted_day": "2025-12-04",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "api",
+          "access_population": "Responses API developers; exact eligibility not stated in the selected entry",
+          "model_label": "gpt-5.1-codex-max",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S19",
+          "evidence_locator": "L2156; L2228–2235",
+          "paraphrase": "The December changelog reports release of gpt-5.1-codex-max to the Responses API."
+        }
+      ],
+      "remaining_uncertainty": "Subscription availability is not API availability; eligibility and immutable revision remain unverified.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 4,
+      "candidate_source_row": 301,
+      "organization": "Mistral AI",
+      "model": "Magistral Medium 1.2",
+      "original_claimed_date": "2025-09-18",
+      "predeclared_urls": [
+        "https://docs.mistral.ai/resources/release-notes"
+      ],
+      "decision": "PARTIALLY_RESOLVED",
+      "reason": "The official release-note label is September 17, one day before the candidate date; the selected entry does not establish an actual access channel or population.",
+      "source_request_ids": [
+        "S06"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:23:49+00:00",
+      "source_publication_time_or_precision": "Dated release-note entry 2025-09-17; page publication/update clock not supplied.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "release_reported_channel_unspecified",
+          "asserted_day": "2025-09-17",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "unspecified",
+          "access_population": "Not established by the selected release-note entry",
+          "model_label": "Magistral Medium 1.2",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S06",
+          "evidence_locator": "L579–585",
+          "paraphrase": "The release notes report Magistral Medium 1.2 and Small 1.2 under September 17."
+        }
+      ],
+      "remaining_uncertainty": "An official release label does not prove API first access, timezone conversion, or a fixed deployed revision.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 5,
+      "candidate_source_row": 308,
+      "organization": "OpenAI",
+      "model": "GPT-5-Codex",
+      "original_claimed_date": "2025-09-15",
+      "predeclared_urls": [
+        "https://openai.com/index/introducing-upgrades-to-codex/",
+        "https://developers.openai.com/api/docs/changelog"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "The initial Codex subscriber date and a later explicitly dated API update are distinct.",
+      "source_request_ids": [
+        "S07",
+        "S05",
+        "S19",
+        "S20"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:25:31+00:00",
+      "source_publication_time_or_precision": "Article 2025-09-15 and update 2025-09-23; API changelog separately agrees on September 23.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "hosted_subscriber_release",
+          "asserted_day": "2025-09-15",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "hosted_service",
+          "access_population": "ChatGPT Plus, Pro, Business, Edu and Enterprise Codex users",
+          "model_label": "GPT-5-Codex",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S07",
+          "evidence_locator": "L13; L60–63",
+          "paraphrase": "The original post launches GPT-5-Codex across Codex surfaces for subscribers."
+        },
+        {
+          "stage": "api_release",
+          "asserted_day": "2025-09-23",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "api",
+          "access_population": "Developers using API keys; Responses API only",
+          "model_label": "gpt-5-codex",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S07",
+          "evidence_locator": "L58–59",
+          "paraphrase": "The dated update reports API-key availability and says the underlying model snapshot will be updated regularly."
+        }
+      ],
+      "remaining_uncertainty": "The source explicitly describes future snapshot updates, so a stable alias is not a fixed-revision treatment.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 6,
+      "candidate_source_row": 392,
+      "organization": "ByteDance",
+      "model": "Seed 1.6",
+      "original_claimed_date": "2025-06-11",
+      "predeclared_urls": [
+        "https://seed.bytedance.com/en/seed1_6/"
+      ],
+      "decision": "UNCERTAIN_INSUFFICIENT_EVIDENCE",
+      "reason": "The fixed Seed URL returned only a current site/navigation shell without a Seed 1.6 release statement or historical day.",
+      "source_request_ids": [
+        "S08"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:23:49+00:00",
+      "source_publication_time_or_precision": "No relevant publication date in returned text.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [],
+      "remaining_uncertainty": "The 2025-06-11 candidate day and actual API/weights access remain unverified; no substitute URL was searched.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 7,
+      "candidate_source_row": 394,
+      "organization": "Mistral AI",
+      "model": "Magistral Medium 1.1",
+      "original_claimed_date": "2025-06-10",
+      "predeclared_urls": [
+        "https://mistral.ai/news/magistral",
+        "https://docs.mistral.ai/resources/release-notes"
+      ],
+      "decision": "PARTIALLY_RESOLVED",
+      "reason": "June 10 describes the initial Magistral Medium preview; the specific 1.1 release appears under July 24. The latter entry does not specify its access channel.",
+      "source_request_ids": [
+        "S09",
+        "S06"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:23:49+00:00",
+      "source_publication_time_or_precision": "Original article 2025-06-10; 1.1 release-note entry 2025-07-24; no original publication clock.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "api_preview",
+          "asserted_day": "2025-06-10",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "api",
+          "access_population": "La Plateforme API preview users; exact eligibility not audited",
+          "model_label": "Magistral Medium (initial version, not established as 1.1)",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S09",
+          "evidence_locator": "L19–23; L83–91",
+          "paraphrase": "The initial Magistral announcement offers a Medium preview in Le Chat and the API."
+        },
+        {
+          "stage": "release_reported_channel_unspecified",
+          "asserted_day": "2025-07-24",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "unspecified",
+          "access_population": "Not established by the selected release-note entry",
+          "model_label": "Magistral Medium 1.1",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S06",
+          "evidence_locator": "L624–628",
+          "paraphrase": "The release-note entry dates Magistral Medium 1.1 and Small 1.1 to July 24."
+        }
+      ],
+      "remaining_uncertainty": "Do not relabel the initial Medium release as 1.1, or transfer Small weight availability to Medium.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 8,
+      "candidate_source_row": 423,
+      "organization": "Google",
+      "model": "Gemma 3n",
+      "original_claimed_date": "2025-05-20",
+      "predeclared_urls": [
+        "https://developers.googleblog.com/en/introducing-gemma-3n/",
+        "https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "The May day is an early preview; the June post separately announces the full release and downloadable model weights.",
+      "source_request_ids": [
+        "S10",
+        "S11"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:24:00+00:00",
+      "source_publication_time_or_precision": "Posts dated 2025-05-20 and 2025-06-26; no original publication clocks.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "hosted_research_preview",
+          "asserted_day": "2025-05-20",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "hosted_service",
+          "access_population": "Google AI Studio preview users; other local tooling also discussed",
+          "model_label": "Gemma 3n preview",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S10",
+          "evidence_locator": "L15–24; L64–71",
+          "paraphrase": "The initial post offers a preview in AI Studio and describes local-development tooling."
+        },
+        {
+          "stage": "open_weights_available",
+          "asserted_day": "2025-06-26",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "weights",
+          "access_population": "Download through listed repositories subject to model terms",
+          "model_label": "Gemma 3n E2B/E4B",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S11",
+          "evidence_locator": "L17; L24; L34; L117",
+          "paraphrase": "The developer guide announces full E2B/E4B release and links downloadable weights."
+        }
+      ],
+      "remaining_uncertainty": "This does not prove that no preview weights existed earlier, or identify immutable weight-file revisions.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 9,
+      "candidate_source_row": 626,
+      "organization": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "original_claimed_date": "2024-12-24",
+      "predeclared_urls": [
+        "https://arxiv.org/abs/2412.19437",
+        "https://api-docs.deepseek.com/news/news1226/"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "The selected official news date is December 26 and the paper first-submission clock is December 27; neither supports December 24 as the same event.",
+      "source_request_ids": [
+        "S12",
+        "S13"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:24:01+00:00",
+      "source_publication_time_or_precision": "Official news-index label 2024-12-26; arXiv v1 submission 2024-12-27T04:03:16 UTC.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "announcement_only",
+          "asserted_day": "2024-12-26",
+          "date_role": "source_news_index_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "announcement",
+          "access_population": "No first-access population inferred",
+          "model_label": "DeepSeek-V3",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S13",
+          "evidence_locator": "L17; L26–33; L46–58",
+          "paraphrase": "The official news index labels the V3 announcement December 26; the body discusses the model and API pricing."
+        },
+        {
+          "stage": "paper_submission",
+          "asserted_day": "2024-12-27",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": "2024-12-27T04:03:16+00:00",
+          "date_precision": "second_UTC",
+          "access_channel": "paper",
+          "access_population": "Public arXiv report; not model-access evidence",
+          "model_label": "DeepSeek-V3 Technical Report v1",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S12",
+          "evidence_locator": "L8–10; L34–35",
+          "paraphrase": "The author report records its first arXiv submission on December 27 at 04:03:16 UTC."
+        }
+      ],
+      "remaining_uncertainty": "The paper timestamp is not a weight/API release date. No original website vintage or immutable implementation is certified.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 10,
+      "candidate_source_row": 662,
+      "organization": "OpenAI",
+      "model": "o1",
+      "original_claimed_date": "2024-12-05",
+      "predeclared_urls": [
+        "https://openai.com/index/introducing-chatgpt-pro/",
+        "https://developers.openai.com/api/docs/changelog"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "ChatGPT Pro access and the later API changelog entry describe different distribution channels.",
+      "source_request_ids": [
+        "S14",
+        "S05",
+        "S20"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:25:31+00:00",
+      "source_publication_time_or_precision": "Article 2024-12-05; API changelog entry 2024-12-17; no original publication clock.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "hosted_subscriber_release",
+          "asserted_day": "2024-12-05",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "hosted_service",
+          "access_population": "ChatGPT Pro plan users described in the selected post",
+          "model_label": "o1 (not equated to o1 pro mode)",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S14",
+          "evidence_locator": "L13; L37–44",
+          "paraphrase": "The dated Pro announcement includes access to o1 and a separately described o1 pro mode."
+        },
+        {
+          "stage": "api_release",
+          "asserted_day": "2024-12-17",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "api",
+          "access_population": "API access population not established by this changelog excerpt",
+          "model_label": "o1",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S20",
+          "evidence_locator": "L2668; L2678–2699",
+          "paraphrase": "The December 17 changelog adds the o1 model and related API capabilities."
+        }
+      ],
+      "remaining_uncertainty": "Do not equate o1, o1-preview and o1 pro mode or infer unrestricted first API access.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 11,
+      "candidate_source_row": 721,
+      "organization": "Anthropic",
+      "model": "Claude 3.5 Haiku",
+      "original_claimed_date": "2024-10-22",
+      "predeclared_urls": [
+        "https://www.anthropic.com/news/3-5-models-and-computer-use",
+        "https://platform.claude.com/docs/en/release-notes/overview"
+      ],
+      "decision": "PARTIALLY_RESOLVED",
+      "reason": "October 22 is an announcement with future Haiku availability language. The selected release-note response did not include the historical Haiku entry, so the actual API release day is withheld.",
+      "source_request_ids": [
+        "S15",
+        "S16"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:24:13+00:00",
+      "source_publication_time_or_precision": "Article 2024-10-22; pricing-update note 2024-12-03 is a separate by-date context, not a certified tariff-effective day.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "announcement_only",
+          "asserted_day": "2024-10-22",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "announcement",
+          "access_population": "No actual Haiku user population inferred",
+          "model_label": "Claude 3.5 Haiku",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S15",
+          "evidence_locator": "L18–19; L44; L50; L65",
+          "paraphrase": "The post announces Haiku and describes API availability as forthcoming, rather than available that day."
+        }
+      ],
+      "remaining_uncertainty": "Current release-note extraction covers only recent entries. No third request was made for this candidate under the two-attempt limit. Planned October timing is not an observed release.",
+      "legacy_event_override": false
+    },
+    {
+      "candidate_rank": 12,
+      "candidate_source_row": 778,
+      "organization": "DeepSeek",
+      "model": "DeepSeek-V2.5",
+      "original_claimed_date": "2024-09-06",
+      "predeclared_urls": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V2.5",
+        "https://api-docs.deepseek.com/updates/"
+      ],
+      "decision": "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "reason": "The official API changelog reports September 5, rather than the candidate September 6; the current model card alone does not supply a historical weight-release clock.",
+      "source_request_ids": [
+        "S17",
+        "S18"
+      ],
+      "source_retrieved_utc": "2026-12-08T05:24:13+00:00",
+      "source_publication_time_or_precision": "API changelog entry 2024-09-05; no historical publication clock from the current model card.",
+      "exact_revision_or_unresolved": "UNRESOLVED: a marketing label, API alias, dated article, or mutable model repository is not an immutable deployed-model revision.",
+      "tariff_effective_day": "UNRESOLVED",
+      "classification": "manual_primary_source_interpretation",
+      "assertions": [
+        {
+          "stage": "api_release",
+          "asserted_day": "2024-09-05",
+          "date_role": "source_reported_event_day",
+          "event_timestamp_utc": null,
+          "date_precision": "day_source_timezone_unspecified",
+          "access_channel": "api",
+          "access_population": "Existing deepseek-chat/deepseek-coder users; actual account testing not performed",
+          "model_label": "DeepSeek-V2.5 via deepseek-chat/deepseek-coder",
+          "exact_immutable_revision": "UNRESOLVED",
+          "support_request_id": "S18",
+          "evidence_locator": "L307–312",
+          "paraphrase": "The dated entry upgrades both API aliases to DeepSeek V2.5 while preserving compatibility."
+        }
+      ],
+      "remaining_uncertainty": "The API aliases change their underlying models; the current model repository is not an immutable historical download receipt.",
+      "legacy_event_override": false
+    }
+  ],
+  "source_limit": "Web-extracted text, sometimes source-service rewritten; original HTML hashes unavailable. Interpretations and line locators retained, no full source body redistribution.",
+  "no_legacy_overrides": true
+}

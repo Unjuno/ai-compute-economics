@@ -2,7 +2,7 @@
 
 This directory is the stable entry point for the append-only research branch. Do not confuse the legacy refresh pipeline (`src.pipeline`, `analysis.full`, generated `docs/status.md`) with the fixed historical study.
 
-- [Long-term research roadmap 2027–2029 (Japanese)](../docs/long_term_roadmap_ja.md) and [structured plan](roadmap_2027.json): proposed execution, not a new frozen result.
+- [Long-term research roadmap 2027–2029 (Japanese)](../docs/long_term_roadmap_ja.md) and [structured plan](roadmap_2027.json): execution begun; current gates in [execution status](execution_status.json).
 - [Research goal and acceptance gates (Japanese)](../docs/research_goal_ja.md): proposed v2.0 scope and planned CP39–43.
 - [Dataset register](datasets.csv): path, grain, period, units, usage status, provenance and limitations.
 - `registry.json`: historical checkpoint commit pins, active checkpoint, and hash of the frozen-file inventory.
@@ -70,3 +70,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP44 official provider tariff history
 
 [Report](../reports/bedrock_tariff_versions_ja.md). CP44 uses exact official AWS version files and separate term date and publication time. Run `python data/collection_44/build_bedrock.py --check` and `python data/collection_44/verify_bedrock.py`. Both included in the cumulative research control plane; optional original-file cache checks are separate. CP43 and historical outputs retained. No actual paid tariff or historical real-time-vintage validation.
+
+## CP45–50 prospective foundation
+
+[Integrated report](../reports/prospective_foundation_ja.md) and [operations](../docs/prospective_operations_ja.md). New capability/event-stage audits and actual ad-hoc source/GPU baselines are independently verified. Dataset/inventory promotion includes capture-time code/config hashes; raw external bodies with restricted public redistribution are retained in a private archive. The core and GPU collectors have separate fixed configurations. Current weekly successes and prospective predictions are zero. The weekly task is configured, not a guarantee that future collections succeed.

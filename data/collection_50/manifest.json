@@ -1,0 +1,69 @@
+{
+  "checkpoint": 50,
+  "arithmetic": "Python Decimal precision 60; comparison percent rounded to 12 decimals only; original numeric strings unchanged",
+  "inputs": [
+    {
+      "path": "data/collection_50/design.json",
+      "bytes": 1780,
+      "sha256": "673ecbbcf9a51f06322dc25d4fe57a60f243978c4ffe0f9b011bc3175041ee3c"
+    },
+    {
+      "path": "data/collection_50/source_evidence.json",
+      "bytes": 3750,
+      "sha256": "fb3b20e66f9564820bbb13170c364e63b27a2846cbf725310f64571f06cb42e0"
+    },
+    {
+      "path": "data/collection_50/source_receipts.json",
+      "bytes": 4443,
+      "sha256": "80c4b70f6a7553fb86f8f6c9bf8de593c23938b8443ae9431c9a6cc9182f275a"
+    },
+    {
+      "path": "data/collection_50/raw/catalog.json",
+      "bytes": 362,
+      "sha256": "c432cdb75ccf72333dd3b5329953a5b34691067b06d4b9141f7d4ebbf3c6b3ff"
+    },
+    {
+      "path": "data/collection_50/raw/timeseries.json",
+      "bytes": 150,
+      "sha256": "6edd1270d735affe6dd91ce87d495c3aecbfedac983dacfa3b3d410477dadc5b"
+    },
+    {
+      "path": "data/collection_50/raw/timeseries_retry.json",
+      "bytes": 988,
+      "sha256": "b7a0bfff05e165e0ab559f9ba8d12016971116650a16eefc4189bbae65bad585"
+    },
+    {
+      "path": "data/collection_46/coinmetrics_btc_baseline.json",
+      "bytes": 988,
+      "sha256": "b7a0bfff05e165e0ab559f9ba8d12016971116650a16eefc4189bbae65bad585"
+    },
+    {
+      "path": "data/collection_46/source_receipts.json",
+      "bytes": 11454,
+      "sha256": "b67685747aa37f9eed868bc9454622297afe3b9ac4ad1dc87e7bc89004811bbe"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "daily_panel.csv",
+      "bytes": 2202,
+      "sha256": "50b1dde51f96bb66f8562b9a399144c0a9f57bfa739bf8780617e1be5b36327e"
+    },
+    {
+      "file": "metric_availability.csv",
+      "bytes": 748,
+      "sha256": "9022588d462dd0b3fc595383998dab5531b5e54e6f64a8c4695ba1dbed4d1b6a"
+    },
+    {
+      "file": "capture_vintage_comparison.csv",
+      "bytes": 3564,
+      "sha256": "3ffa9c6d0539077f2256b9924d8094289c06344afc351cd764959153a4d31540"
+    },
+    {
+      "file": "summary.json",
+      "bytes": 1918,
+      "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+    }
+  ],
+  "external_reacquisition_during_rebuild": false
+}

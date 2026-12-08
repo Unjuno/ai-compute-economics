@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "aws_bedrock_us_east_1": {
+      "adapter": "aws",
+      "description": "AWS official current Bedrock regional price-list vintage, us-east-1; information only, not invoices",
+      "entry_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json",
+      "allowed_hosts": ["pricing.us-east-1.amazonaws.com"],
+      "max_requests_per_attempt": 2,
+      "max_response_bytes": 16777216,
+      "license": "AWS pricing and website terms; full original bytes remain in private acquisition cache",
+      "raw_redistribution": "not_enabled",
+      "source_effective_time_meaning": "Indexed version window and per-term labels; not independently verified price-effective dates",
+      "units": "Original currency/unit/region/SKU retained; no mixed-unit aggregate"
+    },
+    "coinmetrics_btc": {
+      "adapter": "coinmetrics",
+      "description": "Coin Metrics Community BTC daily HashRate and PriceUSD, seven closed UTC days",
+      "entry_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+      "allowed_hosts": ["community-api.coinmetrics.io"],
+      "max_requests_per_attempt": 1,
+      "max_response_bytes": 1048576,
+      "license": "Coin Metrics Community CC BY-NC 4.0; attribution and source NOTICE required; commercial rights not granted",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "raw_redistribution": "only_with_CC_BY_NC_4_0_notice",
+      "source_effective_time_meaning": "Beginning-of-day labels; daily close/interval values are available no earlier than end of labeled UTC day, and actual availability is capture finish",
+      "units": {"HashRate": "TH/s", "PriceUSD": "USD/BTC"},
+      "metrics": ["HashRate", "PriceUSD"],
+      "excluded_metrics": "Difficulty/mining economics require separate metric availability, definition and rights audit"
+    },
+    "litellm_catalog": {
+      "adapter": "litellm",
+      "description": "LiteLLM catalog at exact current file-change commit discovered through public GitHub API; third-party tariff compilation",
+      "entry_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&per_page=1",
+      "allowed_hosts": ["api.github.com", "raw.githubusercontent.com"],
+      "max_requests_per_attempt": 2,
+      "max_response_bytes": 16777216,
+      "license": "LiteLLM MIT source license, retain upstream attribution; provider names and underlying tariffs retain their own terms",
+      "license_url": "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+      "raw_redistribution": "only_with_upstream_license_notice",
+      "source_effective_time_meaning": "Git committer timestamp is catalog history only, not push/deployment/market-price effective time",
+      "units": "Original catalog keys and billing units; no automatic fixed-revision or token-only comparability inference"
+    }
+  },
+  "excluded_pending_audit": [
+    "Azure: CP45 current quote capability does not establish historical version identity; separate adapter/design required",
+    "Google: authenticated billing catalog not enabled; do not invent credentials or scrape paid endpoints",
+    "GPU marketplace: source-specific row/market identity and collection adapter require separate implementation before original three price outcomes can be predicted"
+  ],
+  "network_policy": {
+    "authentication": "none; no keys or paid APIs",
+    "redirects": "rejected",
+    "timeout_seconds_per_socket_operation": 15,
+    "deadline_seconds_per_response": 45,
+    "automatic_retries": 0,
+    "concurrency": 1,
+    "error_storage": "error class/code and HTTP status only; no response body or arbitrary exception text",
+    "publication_policy": "collector writes raw bytes only outside repository; publishing requires separate rights review"
+  }
+}

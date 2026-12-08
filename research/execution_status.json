@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "updated_jst": "2026-12-08",
+  "authorization": "User requested continuing the saved long-term plan until finished.",
+  "active_frozen_checkpoint": 50,
+  "current_deliverable": "reports/prospective_foundation_ja.md",
+  "baseline_scope": "ad-hoc captures; no scheduled pilot or forecast results",
+  "checkpoints": {
+    "45": "COMPLETE_BOUNDED_PROVIDER_CAPABILITY_AUDIT",
+    "46": "IMPLEMENTED_AND_AD_HOC_BASELINE_VERIFIED_PILOT_PENDING",
+    "47": "COMPLETE_LEDGER_OVERLAY_AND_PREDECLARED_PRIORITY",
+    "48": "COMPLETE_BOUNDED_AUDIT_8_RESOLVED_3_PARTIAL_1_UNCERTAIN",
+    "49": "IMPLEMENTED_GPU_CAPTURE_AND_OBSERVED_SUPPORT_BASELINE",
+    "50": "COMPLETE_ACCESS_AUDIT_DIFFICULTY_DENIED_REVENUE_UNCERTAIN"
+  },
+  "scheduled_observation": {
+    "state": "CONFIGURED_NOT_YET_RUN",
+    "task_title": "AI計算資源の週次観測",
+    "timezone": "Asia/Tokyo",
+    "timing_mode": "flexible_schedule",
+    "first_run": "2026-12-15T08:00:00+09:00",
+    "cadence": "Tuesday mornings around08:00; within one hour per task scheduling",
+    "run_count": 52,
+    "last_scheduled_run_date_jst": "2027-12-07",
+    "first_week_label_utc": "2026-12-13",
+    "last_week_label_utc": "2027-12-05",
+    "actual_weekly_successes": 0,
+    "pilot_observed_weeks": 0,
+    "prospective_forecasts_saved": 0,
+    "core_sources": 3,
+    "gpu_extension_sources": 1,
+    "confirmation_time_utc": "2026-12-08T05:39:29.565536+00:00",
+    "collection_not_guaranteed_by_schedule": true
+  },
+  "private_acquisition_archive": {
+    "name": "ai_compute_sources_20261208_cp45_cp50.zip",
+    "bytes": 603388,
+    "sha256": "bacc055eb62844f74812c84b4f72bbe6ed3cd4a83fe96c706f848bcc163da763",
+    "payload_files": 28,
+    "source_bytes": 9174525,
+    "excluded_documentation_files": 50,
+    "persistence": "confirmed_saved_private_checkpoint",
+    "scope": "Factual API data and original capture software/config; full documentation/article bodies excluded",
+    "license": "Source-specific rights retained; no public raw redistribution grant"
+  },
+  "remaining": {
+    "four_week_pilot": "future data; fourth window ends2027-01-06T08:59:59+09:00",
+    "forecast_design_and_origins": "pending pilot and fixed comparable target definition",
+    "new_mining_metrics": "DiffMean anonymous access denied; RevUSD not individually tested",
+    "fixed_task_measurement": "no actual model task-run observations",
+    "causal_identification": "admissible treatment/control/timing/quantity still not established",
+    "final_2027_evaluation": "after final planned target/observation cutoff; not complete"
+  },
+  "goals_service": "Activation attempt unavailable; no active Codex Goal claimed. Weekly task setup confirmed separately."
+}

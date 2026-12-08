@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "checkpoint": 46,
+  "title": "Prospective source-vintage capture infrastructure and ad-hoc baseline",
+  "research_status": "implementation_and_baseline_only_pilot_not_complete",
+  "baseline_parent": "a1d780b5b3fddd9c2e3a07736a5ee640d4117f1a",
+  "scope": "Three bounded public source adapters; source snapshots and acquisition metadata, not normalized weekly price outcomes or forecasts",
+  "schedule": {
+    "first_week_ending_utc": "2026-12-13",
+    "last_week_ending_utc": "2027-12-05",
+    "week_count_per_source": 52,
+    "pilot_weeks": [
+      "2026-12-13",
+      "2026-12-20",
+      "2026-12-27",
+      "2027-01-03"
+    ],
+    "cutoff": "Sunday 23:59:59 UTC",
+    "on_time": "Request start strictly after cutoff; final validated capture no later than cutoff plus 48 hours",
+    "late": "Retain actual timestamps; cannot satisfy original on-time coverage target",
+    "ad_hoc": "No weekly label; excluded from every scheduled-success count",
+    "automation": "Not activated by collector code; operational scheduling and persistence owned separately"
+  },
+  "acceptance": {
+    "captured": "HTTP 200 with bounded exact bytes plus valid adapter identity/schema; partial BTC coverage is recorded separately",
+    "successful_weekly_slot": "At least one complete-coverage, on-time receipt; select earliest finish, hash tie-break; at most one count per source-week",
+    "failure": "Typed failure receipt; error text/body not copied; prior successes and all retries preserved",
+    "missing": "After window closes, explicit missing closure if no complete on-time capture; future windows cannot be closed",
+    "pilot": "Four scheduled complete slots for each selected source; baseline is not a substitute",
+    "forecast": "Not implemented/activated. At least 40 paired prospective weeks remains future design target, not a statistical power guarantee"
+  },
+  "provenance": {
+    "receipt_identity": "SHA-256 of canonical UTF-8 JSON receipt bytes; per-attempt UUID",
+    "raw_identity": "SHA-256 of exact response bytes; content-addressed deduplication preserves each request receipt",
+    "timestamps": [
+      "week_label_utc",
+      "actual_request_started_utc",
+      "actual_request_finished_utc",
+      "source_publication_utc_when_available",
+      "source_effective_labels",
+      "source_observation_labels",
+      "available_to_analysis_utc"
+    ],
+    "actual_availability": "Final successful validation/receipt time; a later-source date never substitutes for actual acquisition",
+    "clock_limit": "Operating-system UTC clock; not cryptographic trusted timestamp attestation. Git publication adds a separate upper bound when independently observed.",
+    "immutability": "Atomic link publication with no overwrite; modifications must append a new receipt/version, not rewrite history"
+  },
+  "source_decisions": {
+    "aws_bedrock_us_east_1": "Current index then exact indexed regional version; no original-body public redistribution enabled",
+    "coinmetrics_btc": "Only confirmed HashRate and PriceUSD, seven closed days; no DiffMean or revenue metric assumed available",
+    "litellm_catalog": "Public file commit lookup then exact commit raw JSON; revision/price-effective comparability remains separate",
+    "azure_google_gpu": "Not adapters in CP46; CP45 capability evidence does not imply operational integration"
+  },
+  "operating_budget": {
+    "requests_per_all_source_attempt_at_most": 5,
+    "automatic_retries": 0,
+    "concurrency": 1,
+    "socket_timeout_seconds": 15,
+    "response_deadline_seconds": 45,
+    "byte_caps_per_response": {
+      "aws": 16777216,
+      "coinmetrics": 1048576,
+      "litellm": 16777216
+    },
+    "paid_access": "No credentials/paid API calls; captured public endpoints only"
+  },
+  "H": "After activation, selected sources can provide complete, identifiable, on-time snapshots for at least 50 of 52 scheduled weeks per source.",
+  "T": "Four scheduled pilot weeks; retain every request attempt and missing closure; offline hash/schema/time checks and independent baseline review. No future data fabricated.",
+  "D": {
+    "implementation": "Tests and actual bounded baseline receipts plus independently replayable artifacts",
+    "operational_hypothesis": "PASS only after full 52-week evaluation with at least 50 complete on-time source slots; FAIL if final coverage below target; UNCERTAIN before evaluation",
+    "prediction_and_causality": "Not evaluated by CP46"
+  },
+  "C": [
+    "Source schema or access change",
+    "Publication lag exceeds window",
+    "Timestamp clock error",
+    "Catalog aliases change underlying models",
+    "Incomplete/paginated replies",
+    "Data license or permission changes"
+  ],
+  "U": {
+    "measured": "Exact captured byte integrity and local request timing",
+    "not_quantified": "True first public availability, source revisions, market coverage, alias identity, price-effective timing, clock attestation",
+    "combined_uncertainty": "Not calculated; heterogeneous errors have no established joint uncertainty model"
+  },
+  "runtime": "Python 3.11+ standard library, tested runtime recorded in each receipt; no GPU/hardware benchmark or external paid model execution",
+  "readme": "README.md"
+}

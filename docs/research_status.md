@@ -1,3 +1,9 @@
+# Research status — CP45–50 prospective foundation
+
+[Report](../reports/prospective_foundation_ja.md) · [Execution state](../research/execution_status.json) · [Operations](prospective_operations_ja.md). Bounded provider availability audit, event-stage overlay and12-case primary audit, real source/GPU baselines, BTC access/vintage audit complete.546 frozen files,129 datasets. Four-week pilot and2027 scoring remain pending; first weekly task run Dec15 morning JST. No new causal identification or successful forecast claimed. Previous entries below are historical snapshots.
+
+---
+
 # Research planning — 2027–2029 roadmap
 
 [Long-term roadmap](long_term_roadmap_ja.md) · [Structured plan](../research/roadmap_2027.json). CP44 remains the active frozen checkpoint; both CP44 CI jobs passed (run 47977280184). Next planned CP45–46: official provider tariff history and prospective observation foundation. No future collection or workflow activation in this planning commit.

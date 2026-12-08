@@ -1,0 +1,120 @@
+{
+  "ad_hoc_receipts": 3,
+  "captured_complete_sources": 3,
+  "checkpoint": 46,
+  "first_week_ending_utc": "2026-12-13",
+  "gate": {
+    "causal_identification": "NOT_ESTABLISHED",
+    "four_week_pilot": "PENDING_FUTURE_OBSERVATIONS",
+    "implementation_and_baseline": "PASS",
+    "real_time_forecast_validation": "NOT_STARTED"
+  },
+  "last_week_ending_utc": "2027-12-05",
+  "limits": "Code/hash/schema checks do not attest external clocks or true economic prices. AWS/LiteLLM raw source bytes are outside this public collection; optional cache verifies them. BTC values are provider estimates; no ASIC-to-GPU or hashrate-to-electricity conversion.",
+  "pilot_completed_weeks": 0,
+  "planned_weeks": 52,
+  "prospective_predictions": 0,
+  "raw_distinct_payloads": 5,
+  "raw_payload_bytes": 6946112,
+  "scheduled_weekly_receipts": 0,
+  "schema_version": 1,
+  "scope": "Actual ad-hoc baseline plus implemented prospective protocol; no scheduled week has closed",
+  "sources": [
+    {
+      "available_to_analysis_utc": "2026-12-08T05:21:03.880212Z",
+      "finished_utc": "2026-12-08T05:21:03.880212Z",
+      "metadata": {
+        "coverage": "complete",
+        "coverage_scope": "published single-region version only; not whole market or fixed-model revisions",
+        "product_rows": 1106,
+        "rate_rows": 1106,
+        "region": "us-east-1",
+        "source_effective_labels": [
+          "2026-12-01T00:00:00Z"
+        ],
+        "source_publication_utc": "2026-12-04T18:40:17Z",
+        "source_version": "20261204184017",
+        "source_version_window": {
+          "begin": "2026-12-01T00:00:00Z",
+          "end_exclusive": ""
+        },
+        "units": [
+          "1K tokens",
+          "1M tokens",
+          "1k tokens",
+          "API Calls",
+          "Custom Model Unit per Min",
+          "Fields per Image Processed",
+          "Fields per Minute Processed",
+          "Fields per Page Processed",
+          "Images Processed",
+          "Images processed",
+          "Minutes Processed",
+          "Model/month",
+          "Node transition",
+          "Pages Processed",
+          "Per 1000 requests",
+          "Requests",
+          "TextUnit",
+          "Tool Calls",
+          "hour",
+          "hours",
+          "image",
+          "seconds",
+          "video"
+        ]
+      },
+      "receipt_sha256": "3b71988f7e1c31b3e77cb0efa1c2ee14447dd10f922bcd31154a2b9693f2d4c3",
+      "source": "aws_bedrock_us_east_1",
+      "started_utc": "2026-12-08T05:20:49.249561Z",
+      "status": "captured"
+    },
+    {
+      "available_to_analysis_utc": "2026-12-08T05:21:10.066813Z",
+      "finished_utc": "2026-12-08T05:21:10.066813Z",
+      "metadata": {
+        "coverage": "complete",
+        "coverage_scope": "seven closed UTC days of two community metrics; revised estimates, no difficulty or electricity inference",
+        "daily_rows": 7,
+        "missing_dates": [],
+        "missing_metrics": [],
+        "observation_begin_utc": "2026-12-01T00:00:00Z",
+        "observation_end_utc_exclusive": "2026-12-08T00:00:00Z",
+        "source_effective_labels": [],
+        "source_observation_labels": [
+          "2026-12-01T00:00:00.000000000Z",
+          "2026-12-02T00:00:00.000000000Z",
+          "2026-12-03T00:00:00.000000000Z",
+          "2026-12-04T00:00:00.000000000Z",
+          "2026-12-05T00:00:00.000000000Z",
+          "2026-12-06T00:00:00.000000000Z",
+          "2026-12-07T00:00:00.000000000Z"
+        ],
+        "source_publication_utc": null,
+        "source_version": null
+      },
+      "receipt_sha256": "2d683f2cf766a83d0547ce7dda72fc7401873b5667975bb4847fcfa3c520a8f6",
+      "source": "coinmetrics_btc",
+      "started_utc": "2026-12-08T05:21:03.882815Z",
+      "status": "captured"
+    },
+    {
+      "available_to_analysis_utc": "2026-12-08T05:21:22.122496Z",
+      "finished_utc": "2026-12-08T05:21:22.122496Z",
+      "metadata": {
+        "catalog_keys": 7345,
+        "coverage": "complete",
+        "coverage_scope": "whole captured JSON file; economic comparability and validity require separate normalization/audit",
+        "source_committer_utc": "2026-12-07T23:28:45Z",
+        "source_effective_labels": [],
+        "source_publication_utc": null,
+        "source_version": "af4d2c511ecc5681cac744740589f98ca99da7dd",
+        "token_price_key_rows": 5102
+      },
+      "receipt_sha256": "3289aee1dd68aac9afe98824b9bdd1fa1f8a09f2d1807d58d05d5711052a183d",
+      "source": "litellm_catalog",
+      "started_utc": "2026-12-08T05:21:10.068562Z",
+      "status": "captured"
+    }
+  ]
+}

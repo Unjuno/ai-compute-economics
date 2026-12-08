@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "purpose": "CP48 review record schema; offline verifier enforces required fields, target identity, source scope and enums.",
+  "required_review_fields": [
+    "candidate_rank",
+    "candidate_source_row",
+    "organization",
+    "model",
+    "original_claimed_date",
+    "predeclared_urls",
+    "decision",
+    "reason",
+    "source_request_ids",
+    "source_retrieved_utc",
+    "source_publication_time_or_precision",
+    "exact_revision_or_unresolved",
+    "tariff_effective_day",
+    "classification",
+    "assertions",
+    "remaining_uncertainty",
+    "legacy_event_override"
+  ],
+  "allowed_decisions": [
+    "CONFIRMED_STAGE_AND_DAY",
+    "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+    "PARTIALLY_RESOLVED",
+    "UNCERTAIN_INSUFFICIENT_EVIDENCE"
+  ],
+  "allowed_stages": [
+    "hosted_closed_weights",
+    "open_weights_available",
+    "early_access_reported",
+    "api_preview",
+    "hosted_subscriber_release",
+    "api_release",
+    "release_reported_channel_unspecified",
+    "hosted_research_preview",
+    "announcement_only",
+    "paper_submission"
+  ],
+  "allowed_date_roles": [
+    "source_reported_event_day",
+    "source_news_index_day"
+  ],
+  "required_assertion_fields": [
+    "stage",
+    "asserted_day",
+    "date_role",
+    "event_timestamp_utc",
+    "date_precision",
+    "access_channel",
+    "access_population",
+    "model_label",
+    "exact_immutable_revision",
+    "support_request_id",
+    "evidence_locator",
+    "paraphrase"
+  ],
+  "classification_note": "Source-reported stages/dates, manual interpretation and incompleteness are not formal proof of universal access or immutable model identity.",
+  "decision_definition": {
+    "RESOLVED_DIFFERENT_STAGE_OR_DAY": "The selected sources explicitly distinguish a different stage/day or refute interpreting the original day as the same event; unresolved precision and identity remain stated.",
+    "PARTIALLY_RESOLVED": "A source date or announcement is located, but a channel/access-date component remains unsupported.",
+    "UNCERTAIN_INSUFFICIENT_EVIDENCE": "No relevant dated model statement in the bounded source views.",
+    "CONFIRMED_STAGE_AND_DAY": "The original claimed stage and day are both supported; unused if stage identity is not originally specified."
+  }
+}

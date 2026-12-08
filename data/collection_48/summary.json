@@ -1,0 +1,41 @@
+{
+  "checkpoint": 48,
+  "locked_design_commit": "bf0f1b2bd5338746b958a1250e61bab787ddcb20",
+  "audit_date_jst": "2026-12-08",
+  "delivery_status": "PASS_BOUNDED_SOURCE_STAGE_AUDIT",
+  "selected_candidates": 12,
+  "reviewed_candidates": 12,
+  "decision_counts": {
+    "PARTIALLY_RESOLVED": 3,
+    "RESOLVED_DIFFERENT_STAGE_OR_DAY": 8,
+    "UNCERTAIN_INSUFFICIENT_EVIDENCE": 1
+  },
+  "stage_assertions": 19,
+  "stage_counts": {
+    "announcement_only": 2,
+    "api_preview": 2,
+    "api_release": 4,
+    "early_access_reported": 1,
+    "hosted_closed_weights": 1,
+    "hosted_research_preview": 1,
+    "hosted_subscriber_release": 3,
+    "open_weights_available": 2,
+    "paper_submission": 1,
+    "release_reported_channel_unspecified": 2
+  },
+  "retrieval_attempts": 20,
+  "maximum_attempts": 24,
+  "distinct_requested_urls": 18,
+  "candidate_url_assignments": 21,
+  "raw_original_http_bodies_acquired": 0,
+  "tool_capture_records_hashed": 20,
+  "capture_start_utc": "2026-12-08T05:23:35+00:00",
+  "capture_end_utc": "2026-12-08T05:25:31+00:00",
+  "exact_immutable_revisions_established": 0,
+  "tariff_effective_days_certified": 0,
+  "causal_ready_events_added": 0,
+  "legacy_events_overridden": 0,
+  "interpretation": "A dated official assertion can separate channels and dates; it does not certify first universal access, original website vintage, immutable weights, tariff timing or a causal treatment.",
+  "selection_limit": "Twelve predeclared date-mismatch candidates from the existing register; neither a random nor exhaustive market sample.",
+  "representation_limit": "Hashes refer to saved web-tool JSON responses, not original HTML; selected views may be incomplete or rewritten. No original raw body redistributed."
+}

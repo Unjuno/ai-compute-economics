@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "reviewed_jst_date": "2026-12-08",
+  "documentation_exact_retrieval_time_recorded": false,
+  "documentation_note": "Primary repository files reviewed before Community data calls; Git blob IDs identify the reviewed definition files where recorded. Full documentation bodies are not republished.",
+  "metrics": {
+    "HashRate": {
+      "meaning": "Bitcoin network mean estimated hashrate for the labeled UTC day; derived from difficulty and block arrivals, not directly measured all-miner hardware throughput.",
+      "unit": "TH/s for BTC; 1 TH/s = 10^12 hash/s; 1 EH/s = 10^6 TH/s.",
+      "url": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/mining/hashrate.md",
+      "git_blob_sha": "531ad40c465a5e2822a5b4e50950fbc4414b8a74"
+    },
+    "PriceUSD": {
+      "meaning": "USD daily closing reference price; the row label marks the beginning of the UTC daily interval, not start-of-day availability.",
+      "unit": "USD/BTC, currency is not an SI unit.",
+      "url": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/market/priceusd.md"
+    },
+    "DiffMean": {
+      "meaning": "Mean protocol mining difficulty over the day; a dimensionless protocol-specific quantity, not directly comparable across unrelated hashing algorithms.",
+      "unit": "1 (dimensionless).",
+      "url": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/mining/diffmean.md",
+      "git_blob_sha": "24d4e7a3a4d75671fff1de9d1ed9b094c9e71a36"
+    },
+    "RevUSD": {
+      "meaning": "Daily sum of miner receipts from transaction fees plus newly issued native units, valued using PriceUSD; gross revenue before miner expenses.",
+      "unit": "USD total for the daily interval, not USD/second and not profit.",
+      "url": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/fees-and-revenue/revusd.md",
+      "git_blob_sha": "2b30696494cfb12ec8e95a701776501643e70323"
+    }
+  },
+  "timing": {
+    "url": "https://github.com/coinmetrics/docs-website/blob/master/market-data/market-data-faqs.md",
+    "meaning": "UpperCamelCase asset-metric timestamps follow the beginning-of-interval convention; actual receipt finish remains the earliest locally recorded input availability."
+  },
+  "api_catalog": {
+    "url": "https://github.com/coinmetrics/api-client-python/blob/master/coinmetrics/api_client.py",
+    "git_blob_sha": "d84bdb5c6c5d7021acc574b171f07fff97f6b359",
+    "method": "catalog_asset_metrics_v2",
+    "endpoint": "catalog-v2/asset-metrics",
+    "meaning": "Available-metric catalog supports asset/metric filters and lists per-frequency time ranges and Community status."
+  },
+  "community_license": {
+    "url": "https://github.com/coinmetrics/product-docs/blob/master/docs/access-our-data/api/README.md",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "meaning": "Community endpoint permits no-key non-commercial access; public availability is not a commercial use grant."
+  },
+  "hashprice_context": {
+    "url": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/mining/revhashrateusd.md",
+    "git_blob_sha": "b55fc424e6ee65fe292402620f8adea85e2cc49b",
+    "meaning": "The provider separately defines miner revenue per estimated hashpower; CP50 does not acquire that metric or represent a synthetic calculation as a provider quote."
+  },
+  "limitations": [
+    "No source measured uncertainty distribution is available for a combined numeric uncertainty estimate.",
+    "Price and HashRate two nearby capture vintages from the same provider are not independent measurement confirmations.",
+    "Network hashrate is neither electricity use nor AI GPU capacity."
+  ]
+}

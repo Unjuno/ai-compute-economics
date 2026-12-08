@@ -5,7 +5,11 @@ Auditable public data on GPU rental quotes, LLM API tariffs, and model release/a
 
 ## Long-term research roadmap — 2027–2029
 
-[長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Proposed 2027 v3.0 delivery and prospective vintage observation plan; CP45–56 are future checkpoints, not executed. No recurring workflow activated.
+[長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Execution begun through CP50: bounded source audits and ad-hoc baselines. Weekly observation task configured for Dec2026–Dec2027; no scheduled observations or forecasts yet.
+
+## Prospective research foundation — CP45–50
+
+[日本語統合報告](reports/prospective_foundation_ja.md) · [実行状態](research/execution_status.json) · [収集手順](docs/prospective_operations_ja.md). Official tariff capability audit;292-event stage overlay;12 predeclared candidate reviews (8 differences resolved,3 partial,1 uncertain);three core source captures plus GPU count/offer baseline. BTC difficulty denied and revenue unresolved; no fabricated values.52-week task configured; first pilot week ends2026-12-13. No causal or live-prediction claim.
 
 ## Provider tariff evidence — CP44
 

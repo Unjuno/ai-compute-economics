@@ -1,0 +1,52 @@
+{
+  "checkpoint": 50,
+  "scope": "bounded BTC mining-metric access audit and capture-vintage comparison",
+  "day_start": "2026-12-01",
+  "day_end": "2026-12-07",
+  "daily_rows": 7,
+  "request_count": 3,
+  "http_status_counts": {
+    "200": 2,
+    "403": 1
+  },
+  "available_requested_community_daily_metrics": [
+    "HashRate",
+    "PriceUSD"
+  ],
+  "observed_fields": 14,
+  "difficulty_observations": 0,
+  "miner_revenue_observations": 0,
+  "gross_hashpower_revenue_estimates": 0,
+  "vintage_compared_values": 14,
+  "vintage_numerical_changes": 0,
+  "vintage_numeric_text_changes": 0,
+  "same_raw_payload_bytes_as_CP46": true,
+  "seconds_between_capture_finishes": "654.534514",
+  "prior_capture_utc": "2026-12-08T05:21:10.066813Z",
+  "new_capture_utc": "2026-12-08T05:32:04.601327Z",
+  "descriptive_ranges": {
+    "HashRate_EH_per_s": {
+      "n": 7,
+      "minimum": "930.400921549011739314853271155086095454",
+      "median": "988.100208336177176242959852986387968182",
+      "maximum": "1053.011900778802897377022066821625468182"
+    },
+    "PriceUSD_per_BTC": {
+      "n": 7,
+      "minimum": "42835.4427263764",
+      "median": "47682.1211546406",
+      "maximum": "59596.6386637873"
+    }
+  },
+  "gates": {
+    "bounded_audit_and_delivery": "PASS",
+    "difficulty_acquisition": "FAIL_ANONYMOUS_COMMUNITY_ACCESS",
+    "revenue_acquisition": "UNCERTAIN_NOT_LISTED_NOT_INDIVIDUALLY_PROBED",
+    "gross_revenue_per_hashpower": "NOT_ESTIMATED_MISSING_REVENUE",
+    "net_profit": "NOT_MEASURED",
+    "electricity_or_AI_capacity": "NOT_INFERRED",
+    "forecast_or_causal_effect": "NOT_ESTIMATED"
+  },
+  "future_scheduled_weeks_observed": 0,
+  "limits": "DiffMean is explicitly denied in one combined request; RevUSD not individually denied. Missing values are not zero. Two nearby captures from the same provider do not establish stable final values or validate economic truth. No merge into prior frozen panels."
+}
