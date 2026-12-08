@@ -111,8 +111,22 @@ function gitBlob(b){return createHash('sha1').update(Buffer.from('blob '+b.lengt
 const input=d.inputs.map(f=>{const b=readFileSync(resolve(root,f.path));if(gitBlob(b)!==f.git_blob)throw Error('input pin mismatch '+f.path);return b.toString('utf8')});
 const out=analyze(...input,d);
 const csv=x=>{const ks=Object.keys(x[0]),esc=v=>{const s=v===null?"":typeof v==="object"?JSON.stringify(v):String(v);return /[",\n\r]/.test(s)?'"'+s.replaceAll('"','""')+'"':s};return ks.join(",")+"\n"+x.map(r=>ks.map(k=>esc(r[k])).join(",")).join("\n")+"\n"};
+function contrastCsv(x){
+ const ks=[...new Set(x.flatMap(r=>Object.keys(r)))],esc=v=>{const s=v==null?"":typeof v==="object"?JSON.stringify(v):String(v);return /[",\n\r]/.test(s)?'"'+s.replaceAll('"','""')+'"':s};
+ const rendered=ks.join(",")+"\n"+x.map(r=>ks.map(k=>esc(r[k])).join(",")).join("\n")+"\n";
+ // All fields in these contrast rows are numeric or comma-free fixed labels.
+ const lines=rendered.trimEnd().split("\n"),head=lines.shift().split(",");
+ if(head.length!==20||lines.length!==x.length||rendered.includes("undefined"))throw Error("contrast export schema");
+ for(let i=0;i<x.length;i++){const a=lines[i].split(","),r=x[i];if(a.length!==head.length)throw Error("contrast export width");
+  for(let j=0;j<head.length;j++){const k=head[j],v=r[k];if(a[j]!==String(v??""))throw Error("contrast field mismatch "+k)}
+  const prefix=r.subset==="post"?"":"net_";
+  for(const k of ["total","within","mix"])for(const suffix of ["_mean_difference","_median_difference"]){
+   const val=r[prefix+k+suffix];if(r.status==="DESCRIPTIVE"?!Number.isFinite(val):val!==null)throw Error("contrast eligibility mismatch");
+  }
+ }return rendered;
+}
 const json=x=>JSON.stringify(x,null,2)+"\n";
-const files={'summary.json':json(out.summary),'support.csv':csv(out.support),'windows.csv':csv(out.windows),'group_summaries.json':json(out.summaries),'contrasts.csv':csv(out.contrasts),'event_profiles.json':json(out.profiles)};
+const files={'summary.json':json(out.summary),'support.csv':csv(out.support),'windows.csv':csv(out.windows),'group_summaries.json':json(out.summaries),'contrasts.csv':contrastCsv(out.contrasts),'event_profiles.json':json(out.profiles)};
 if(process.argv.length!==3||process.argv[2]!=='--check')throw Error('use --check');
 for(const [f,s] of Object.entries(files))if(readFileSync(resolve(here,f),'utf8')!==s)throw Error('replay differs '+f);
 console.log('PASS CP54f: '+out.support.length+' calendar variants, '+out.windows.length+' GPU windows, '+out.profiles.length+' registry rows, '+out.summary.checks.length+' checks');
