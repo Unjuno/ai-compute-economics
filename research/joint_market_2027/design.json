@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "checkpoint": "54c",
+  "status": "DESIGN_LOCK_BEFORE_NEW_ANALYSIS_NOT_EXTERNAL_PREREGISTRATION",
+  "parent_commit": "85048e35bff92d19fac14a9ac891ad2b9068e1b1",
+  "question": "Does registered model-release/access activity coincide with stronger joint AI price movement, and is contemporaneous BTC hashrate movement associated with that magnitude after conditioning on BTC USD movement and source era?",
+  "input_files": [
+    {
+      "path": "data/collection_36/weekly_changes.csv",
+      "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856",
+      "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0"
+    },
+    {
+      "path": "data/collection_43/dashboard.html",
+      "git_blob": "2bd2b4cbd2388bd5cefc3de362b9f141e24615ca",
+      "definition": "CP43 embedded JSON event records from verified CP39 event DB, parse data block as JSON only; do not execute HTML/script"
+    }
+  ],
+  "sample": {
+    "period": "2024-06-02..2026-11-29",
+    "rules": "All weekly changes with complete finite token sensitivity/raw/dynamic, H100, A100, BTC hash and BTC USD. All GPU returns must come from CP36 exact-calendar within-regime changes; require both GPU regimes identical, retain gap, no imputation. Common sample across variants. CP36/37 remain frozen.",
+    "primary_outcomes": [
+      "token_sensitivity_log_pp",
+      "h100_offer_log_pp",
+      "a100_offer_log_pp"
+    ],
+    "variants": [
+      "token_raw_log_pp",
+      "token_dynamic_log_pp"
+    ],
+    "btc": [
+      "hashrate_eh_s_log_pp",
+      "btc_usd_log_pp"
+    ],
+    "expected_weekly_levels": 131,
+    "expected_common_primary_changes": 124,
+    "expected_event_records": 292
+  },
+  "events": {
+    "anchor": "UTC Sunday ending week of date; date precision and realized access not certified",
+    "roles": {
+      "open": "open_weight_release",
+      "closed": "closed_service_candidate",
+      "context": [
+        "open_family_service",
+        "other_market"
+      ],
+      "excluded": "out_of_scope"
+    },
+    "cohorts": [
+      "open_only",
+      "closed_only",
+      "mixed",
+      "other_registered",
+      "none_registered"
+    ],
+    "main_indicator": "open or closed presence, deduplicate calendar weeks; context-only retained in no-main reference; separate none_registered group for descriptive display; count unique organization/date among in-scope events (not independent shocks)."
+  },
+  "score": {
+    "definition": "Within each GPU source era and for each series separately, empirical midrank percentile of absolute weekly log price change: 100*(number smaller + .5*number equal)/n_era. Ties exact saved decimal. Equal market weight: token 1/2, H100 1/4, A100 1/4. Dimensionless historical joint movement score, not a price level, welfare, quality or causal impact measure. Full-sample rank calibration is deliberately retrospective.",
+    "btc_definition": "Same within-era midrank of absolute BTC USD and hashrate changes, divided by 10 for regression so slope per 10 percentile points.",
+    "threshold": "score >=75 predefined high-movement flag, not top quartile necessarily",
+    "direction": "counts of all positive, all negative, mixed positive/negative, one-sided with zeros, all zero; signed Pearson correlations on exact common sample, no causal implication"
+  },
+  "analysis": {
+    "primary": "OLS score on intercept, main event indicator, BTC hash absolute rank/10, BTC USD absolute rank/10, GPU era dummy. Report coefficient, partial R2 for adding hash to model with event, BTC USD and era; descriptive only, no forecast. Calendar Bartlett HAC4 nominal 95% normal intervals for event and hash; no significance claim or hypothesis fishing, no interpretation as causal effects.",
+    "sensitivities": [
+      "replace token sensitivity with raw, dynamic separately on same sample, same weights",
+      "equal three series weights",
+      "separate eras with fixed within-era rank calibration and omit era intercept if n>=25",
+      "leave-one-calendar-quarter-out retaining full-sample rank calibration; report min/max of event and hash slopes and sign counts"
+    ],
+    "group_summaries": "Five event groups plus main vs no-main, score median/IQR, n, high-flag frequency, median signed price returns, BTC magnitude medians, no-event reference not untreated",
+    "ranking": "Top 10 calendar weeks by primary movement score with event context and each signed return; ties earlier date. Not ranking of models or causal impacts. No selecting windows by sign, no tuning thresholds.",
+    "minimum_support": "n>=25 and full-rank fit; report withheld if not; HAC4 uses exact calendar distances and n/(n-p); leave-quarter-out descriptive sensitivity not sampling interval.",
+    "checks": "Validate source byte hashes or Git blob identities, calendar and exact common support, ranks average 50 within era and tie midrank, OLS independent QR vs normal equations, residual orthogonality, HAC diagonal quadratic independent calculation, event assignment and no skipped missing, fixed synthetic direction and rank tests; deterministic regeneration. Stop after fixed outputs, no extra exploration."
+  },
+  "limitations": [
+    "Revised source histories, incomplete event ledger; no timestamp vintages, unknown market-effective price times, GPU offer proxy variable composition, token alias and corrections, same week co-occurrence not timing or causality.",
+    "Rank magnitude index gives token equal market weight, deliberately not a market-size or consumption weighted measure. BTC is a separate covariate, not combined with AI price units.",
+    "CP37 locked forecast 0/3 not rescored; no production forecasts, no prospective observations; no new paid price evidence.",
+    "Coin Metrics Community Data CC BY-NC 4.0; inherited data rights retained. No new raw redistribution."
+  ],
+  "runtime": "Node.js 22+ CPU IEEE754 binary64; standard libraries, no network, no paid inference; deterministic displayed precision."
+}
