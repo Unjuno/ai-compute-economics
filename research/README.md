@@ -113,3 +113,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54g prospective support diagnostic
 
 [Japanese report](prospective_support_2027/README.md). All 80 overlapping historical annual windows, two candidate calendars and four actual ad-hoc receipts. Verified private-cache bridge and outcome-link support ledger, no production forecasts. The actual weekly cache acceptance awaits pilot. Existing frozen registry unchanged.
+
+## CP54h forecast error and power sensitivity
+
+[Japanese report](forecast_power_2027/README.md), [results](forecast_power_2027/result.json). Frozen CP36 lag-two retrospective replay, 65 common test weeks, paired-loss HAC and conditional power/MDE sensitivities. No calibrated finite-sample test or production forecast; zero-change benchmark retained, frozen registry unchanged.
