@@ -68,6 +68,8 @@ jobs:
         run: python -m src.research verify --historical
       - name: Recompute prospective calendar and missing-week support
         run: node research/preflight_2027/calendar_audit.mjs --check
+      - name: Check prospective GPU reported-strata support
+        run: node research/gpu_support_2027/support_audit.mjs --check
       - name: Independently verify frozen numerical results
         run: python -m src.research verify --numerical
       - name: Rebuild frozen research outputs in an isolated tree

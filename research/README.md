@@ -87,3 +87,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54a prospective calendar preflight
 
 [Japanese report and reproduction command](preflight_2027/README.md). Supplemental, unpromoted audit of the 52-week calendar and sharp missing-week support bounds. No new observations or forecasts; no change to the active frozen checkpoint. The standalone Node check is wired into the frozen-research CI job.
+
+## CP54b GPU support diagnostic
+
+[Japanese report](gpu_support_2027/README.md). Four actual ad-hoc levels, 154/168 reported stratum-days; adjacent-week proxy comparison gate and boundary tests in CI. This supplemental audit does not promote the frozen registry, add scheduled observations, or enable forecasts. Same reported strata is not a constant-composition index.

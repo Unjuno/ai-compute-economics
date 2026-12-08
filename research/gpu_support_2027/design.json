@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "status": "CANDIDATE_OBSERVED_STRATA_PROXY_ONLY",
+  "parent_commit": "35ff6c4fa1422b8fde3b7e0873eed696443608de",
+  "baseline_receipt_sha256": "8c7fa5e50bb7a1e7a91fcfdb58b559574b8ebef9b7f78f986f9d5fcd07b75cce",
+  "source_config_sha256": "2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147",
+  "source": "gpu_market_h100_a100",
+  "metrics": {
+    "count": "vastai_v2_gpu_count",
+    "p50": "vastai_v2_ondemand_price_median_dollars"
+  },
+  "models": [
+    "A100 SXM4",
+    "H100 SXM"
+  ],
+  "states": [
+    "yes",
+    "no"
+  ],
+  "datacenter": [
+    "yes",
+    "no"
+  ],
+  "bundle": [
+    "1-3",
+    "4-7",
+    "8+"
+  ],
+  "planned_weeks": [
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27",
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24",
+    "2027-01-31",
+    "2027-02-07",
+    "2027-02-14",
+    "2027-02-21",
+    "2027-02-28",
+    "2027-03-07",
+    "2027-03-14",
+    "2027-03-21",
+    "2027-03-28",
+    "2027-04-04",
+    "2027-04-11",
+    "2027-04-18",
+    "2027-04-25",
+    "2027-05-02",
+    "2027-05-09",
+    "2027-05-16",
+    "2027-05-23",
+    "2027-05-30",
+    "2027-06-06",
+    "2027-06-13",
+    "2027-06-20",
+    "2027-06-27",
+    "2027-07-04",
+    "2027-07-11",
+    "2027-07-18",
+    "2027-07-25",
+    "2027-08-01",
+    "2027-08-08",
+    "2027-08-15",
+    "2027-08-22",
+    "2027-08-29",
+    "2027-09-05",
+    "2027-09-12",
+    "2027-09-19",
+    "2027-09-26",
+    "2027-10-03",
+    "2027-10-10",
+    "2027-10-17",
+    "2027-10-24",
+    "2027-10-31",
+    "2027-11-07",
+    "2027-11-14",
+    "2027-11-21",
+    "2027-11-28",
+    "2027-12-05"
+  ],
+  "price_unit": "USD/GPU-hour",
+  "support_rule": "Seven complete days, same exact positive reported strata on every day, count and p50 full label identity (except metric name), single nonempty instance/job, no orphan or invalid positively supported price, exact config and collector versions across periods. Missing strata are unknown; zero-count support excluded conservatively. Same labels alone cannot establish constant weights.",
+  "production_enabled": false,
+  "source_blob_shas": {
+    "data/collection_49/baseline_receipt.json": "85ebbbaeabee557da0c97a986566473806687f1f",
+    "data/collection_49/summary.json": "43352381dcdf449e11576c4741247e8d7940a2b9",
+    "data/collection_49/gpu_source.json": "278c70190d71becb9151e1d7f053a105c04cbb6b",
+    "data/collection_46/planned_weeks.csv": "f79c885e1430a630cf208a4d199c5ebe37966409"
+  }
+}
