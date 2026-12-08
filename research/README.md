@@ -105,3 +105,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54e GPU rental-state composition decomposition
 
 [Japanese report](gpu_mix_2027/README.md). 248 historical model-week links, exact symmetric state-price/mix decomposition, fixed-state-weight/Fisher-type sensitivity; separate CP49 12 daily links. No fine-stratum constant-quality index, forecast or causal inference. CI exact replay; prior frozen registry unchanged.
+
+## CP54f event-linked GPU price and mix diagnostics
+
+[Japanese report](event_mix_2027/README.md). 112 H4 common post anchors, 97 equal-length pre/post anchors; all 292 event rows retained with support or exclusion. Group mean signs change after preceding-window comparison; all post windows overlap later registered events. Six generated outputs and CI replay. No causal or predictive claim, prior frozen registry unchanged.
