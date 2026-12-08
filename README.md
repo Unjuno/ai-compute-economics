@@ -3,6 +3,10 @@
 Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
 **Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
 
+## Long-term research roadmap — 2027–2029
+
+[長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Proposed 2027 v3.0 delivery and prospective vintage observation plan; CP45–56 are future checkpoints, not executed. No recurring workflow activated.
+
 ## Provider tariff evidence — CP44
 
 [日本語報告書](reports/bedrock_tariff_versions_ja.md) · [Official version audit](data/collection_44/README.md). AWS Bedrock us-east-1: 30 historical monthly versions and one December capture; 14,618 historical rate observations, 13,533 matched comparisons, 14 price-literal-only secondary changes, 0 strict. All historical term dates equal month start; publication later. No exact day, fixed-revision pair, invoice or live forecast proof. CP43 retained.

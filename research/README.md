@@ -2,6 +2,7 @@
 
 This directory is the stable entry point for the append-only research branch. Do not confuse the legacy refresh pipeline (`src.pipeline`, `analysis.full`, generated `docs/status.md`) with the fixed historical study.
 
+- [Long-term research roadmap 2027–2029 (Japanese)](../docs/long_term_roadmap_ja.md) and [structured plan](roadmap_2027.json): proposed execution, not a new frozen result.
 - [Research goal and acceptance gates (Japanese)](../docs/research_goal_ja.md): proposed v2.0 scope and planned CP39–43.
 - [Dataset register](datasets.csv): path, grain, period, units, usage status, provenance and limitations.
 - `registry.json`: historical checkpoint commit pins, active checkpoint, and hash of the frozen-file inventory.

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "plan_id": "long-term-2027-v0.1",
+  "status": "proposed_not_started",
+  "created_jst": "2026-12-08",
+  "baseline": {
+    "checkpoint": 44,
+    "commit": "b01ab39482b07e8004c62236138007a1d5b80706",
+    "verified_ci_run": 47977280184,
+    "frozen_files": 471,
+    "registered_datasets": 113,
+    "lifecycle_records": 292,
+    "candidate_rows": 890,
+    "historical_price_cutoff": "2026-11-29"
+  },
+  "target_review": "2027-12-08",
+  "goal": "Measure direction, magnitude, timing and persistence of model-release-related AI compute price and quantity changes; distinguish market mechanism, descriptive association, predictive performance, and causally identified effects. BTC mining, facility/electricity and quality are separate linked modules. No predetermined price direction.",
+  "prospective": {
+    "first_week_ending_utc": "2026-12-13",
+    "last_week_ending_utc": "2027-12-05",
+    "planned_week_labels": 52,
+    "minimum_successful_core_captures": 50,
+    "coverage_target_explanation": "Operational target per core source: at least 50/52 (96.15%); every missing scheduled capture gets an explicit receipt. Not power guarantee.",
+    "weekly_cutoff": "Sunday UTC 23:59:59, capture in following 48h when published; store observation and acquisition time separately; delayed or failed captures never backdated",
+    "primary_sources": "CP43/44 sources eligible for continued collection only after access, redistribution and cost checks; LiteLLM catalog history, GPU offer/quantity proxies, Coin Metrics BTC, official price-list versions; source-specific coverage and definitions",
+    "monthly": "electricity/filings/official rates as actually published; do not fabricate monthly observations",
+    "pilot": "first 4 scheduled weeks; fix forecast design, source eligibility, cost ceiling and timestamp rules before scoring",
+    "evaluation": "after pilot, at least 40 eligible paired prospective forecast weeks for operational review; formal sample requirement from dependence/power calculation; all forecasts frozen before targets observed; no live prediction certification if not reached",
+    "execution": "no automation or future collection activated by this planning commit; requires separate implementation, permission and cost review"
+  },
+  "phases": [
+    {
+      "id": "P1",
+      "checkpoints": "45–46",
+      "from": "2026-12",
+      "to": "2027-02",
+      "priority": "P0",
+      "deliverables": [
+        "official AWS/Azure/Google tariff capability and exact identity audit",
+        "prospective weekly source receipts and separate vintage ledger; four-week pilot",
+        "core source schema, cost/rate/license checks, replayable validation"
+      ],
+      "gate": "all selected sources have access/coverage/time/identity/unit/rights decision; pilot 4 scheduled receipts per core source; operational activation separate; keep failures"
+    },
+    {
+      "id": "P2",
+      "checkpoints": "47–48",
+      "from": "2027-02",
+      "to": "2027-04",
+      "priority": "P0",
+      "deliverables": [
+        "model event stage and exact revision/source timestamp ledger",
+        "predeclared competing SKU/provider exposures and common-calendar comparison",
+        "CP29 residual tariff priorities and CP39 held candidate audit by declared evidence budget"
+      ],
+      "gate": "all newly accepted records have traceable dated source and classification; exact fixed-revision match or explicit ambiguity; top residual priority set decided before retrieval; no unsupported model-level ranking"
+    },
+    {
+      "id": "P3",
+      "checkpoints": "49–50",
+      "from": "2027-04",
+      "to": "2027-06",
+      "priority": "P1",
+      "deliverables": [
+        "same-market GPU price/observed supply/rental-state panel",
+        "BTC price/hashrate/difficulty/mining-economics and power context separately",
+        "facility timing and conversion quantity evidence, matched regional markets if possible"
+      ],
+      "gate": "region/product/quantity basis and date support audited; causal facility gate only if real conversion timing, actual quantity, outcome and admissible controls exist; missing sources remain explicit"
+    },
+    {
+      "id": "P4",
+      "checkpoints": "51–52",
+      "from": "2027-06",
+      "to": "2027-08",
+      "priority": "P1",
+      "deliverables": [
+        "fixed-task model evaluation and token-use/time/cost protocol",
+        "quality-adjusted successful-task cost where comparable observations exist",
+        "supply-demand and electricity/capital scenario model with unit checks"
+      ],
+      "gate": "fixed task/revision/success criterion, actual token use and price basis known; otherwise only labeled proxy/simulation; no direct ASIC-to-GPU equivalence"
+    },
+    {
+      "id": "P5",
+      "checkpoints": "53–54",
+      "from": "2027-08",
+      "to": "2027-10",
+      "priority": "P0",
+      "deliverables": [
+        "causal design feasibility and overlap/anticipation/spillover checks",
+        "forward prediction evaluation interim audit without parameter selection on holdout",
+        "independent numeric checks and uncertainty/power review"
+      ],
+      "gate": "no causal estimate without admissible design and sufficient support; CP37 remains frozen; no confirmatory forecast conclusion before scheduled final holdout ends"
+    },
+    {
+      "id": "P6",
+      "checkpoints": "55–56",
+      "from": "2027-10",
+      "to": "2027-12",
+      "priority": "P0",
+      "deliverables": [
+        "v3.0 research release package, revised panel and provenance",
+        "final prospective holdout scoring after target cutoff",
+        "paper manuscript, downloadable datasets subject to source terms, dashboard, reproducibility review"
+      ],
+      "gate": "all mandatory deliverables or explicit missing-evidence receipts; verified source hashes and reproducibility CI; prediction/causal hypothesis gates reported separately; no main merge/public deployment without separate approval"
+    }
+  ],
+  "evaluation": {
+    "delivery": [
+      "all accepted rows traceable to evidence and transform",
+      "all missing observations explicitly distinguished from zero",
+      "independent checks and full CI pass for release",
+      "frozen snapshots and historical hashes unchanged"
+    ],
+    "prediction": {
+      "baseline": "zero return, own-history, own-history + BTC price; compare added hashrate and separately predeclared event/exposure features on identical dates",
+      "primary": "one-week ahead MAE; RMSE secondary; frozen origins and predictions; proposed relative MAE improvement >=5%, positive paired loss CI lower bound, Holm p<0.05 across primary outcomes, RMSE no worse; carry CP37 criteria separately; alternative spec must be locked before evaluation",
+      "minimum_operational_weeks": 40,
+      "power": "pre-score power/precision assessment using training-only dependence and meaningful effect assumptions; 40-week rule is reporting guard not proof of power"
+    },
+    "causal": {
+      "requirements": "fixed treatment/exposure, effective dates, credible comparison, adequate pre/post common support, overlap/anticipation/spillovers and confounding checks, ex ante estimand and dependence-adjusted uncertainty",
+      "power": "set effect size and precision/power target using training or external evidence; propose 80% design power where defensible; otherwise not identified or underpowered",
+      "stop": "if prerequisite absent after bounded source pass, report UNCERTAIN; do not search until significant"
+    }
+  },
+  "later": [
+    {
+      "year": 2028,
+      "goal": "expand market, regions, technology/quality and actual-payment evidence; replicate any identifiable results on new data; prospective sample expansion"
+    },
+    {
+      "year": 2029,
+      "goal": "structural compute economics model with calibrated energy/capex/demand/supply channels; compare scenarios; independently reproduce and publish where rights permit"
+    }
+  ],
+  "governance": {
+    "monthly": "review source coverage, costs, failures, next evidence gate; no adaptive holdout tuning",
+    "quarterly": "review design and priorities; document any change before affected computation; no rewrite of frozen results",
+    "budget": "user has not specified staff time, compute, paid data or commercial intent; default public permitted sources and bounded acquisitions; paid or restricted access and recurring workflows require separate approval",
+    "publication": "draft PR only; licenses/source terms retained, including Coin Metrics CC BY-NC 4.0; no commercial redistribution grant",
+    "stop": "delivery may close with UNCERTAIN identification or FAIL predictive result. New acquisition requires an explicit evidence gate. No promised future background work."
+  }
+}

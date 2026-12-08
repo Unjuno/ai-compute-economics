@@ -1,3 +1,9 @@
+# Research planning — 2027–2029 roadmap
+
+[Long-term roadmap](long_term_roadmap_ja.md) · [Structured plan](../research/roadmap_2027.json). CP44 remains the active frozen checkpoint; both CP44 CI jobs passed (run 47977280184). Next planned CP45–46: official provider tariff history and prospective observation foundation. No future collection or workflow activation in this planning commit.
+
+---
+
 # Research status — CP44 official provider tariff history
 
 [Report](../reports/bedrock_tariff_versions_ja.md) / [collection](../data/collection_44/README.md). 31 official AWS Bedrock regional versions (30 historical plus one new baseline); 14,618 historical observations; 13,533 comparisons; 14 secondary same-metadata amount-text-only changes, 0 strict. All term dates reset to the indexed month begin; publication later. CP29 58 residual Bedrock rows checked, no exact pair confirmations or mask update. CP43 CI both jobs passed. No live historical vintage or effective day certification. New December baseline is a single capture, not a running collection.
