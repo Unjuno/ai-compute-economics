@@ -1,0 +1,16 @@
+{
+  "checkpoint": 44,
+  "scope": "AWS AmazonBedrock official bulk price-list, us-east-1, USD. New official evidence; do not alter CP29 masks or CP43 frozen inputs.",
+  "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json",
+  "documentation": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/using-the-aws-price-list-bulk-api-fetching-price-list-files-manually.html",
+  "study_period": [
+    "2024-06-02",
+    "2026-11-29"
+  ],
+  "selection": "Every version whose indexed validity interval overlaps study period (30 monthly versions); latest Dec version separately for prospective baseline only, if accessible. Read one region; no cherry picking. Maximum 31 price-list downloads, <=16 MiB each; one attempt per file; record access failures; no gap interpolation.",
+  "identity": "Exact product SKU + offerTermCode + rateCode; require identical full product attributes, product family, unit, begin/end range, appliesTo and termAttributes, and description for strict comparisons. Positive USD OnDemand amounts; retain separate units, no assumption of input/output or model version from generic name. Primary change only between adjacent available indexed versions with strictly unchanged metadata; differences in terms or product identity separately flagged; no price ratio for entry/exit. Preserve all term effectiveDate values and file publicationDate separately from indexed validity month. Dates are source-reported, not first live availability or actual charged amount.",
+  "timing": "For changed matched rates classify term effectiveDate if within adjacent version interval; if earlier/same/after, flag as unresolved or retrospective. Version index monthly dates do not prove day of market change. Do not claim a historical real-time vintage.",
+  "comparison": "Compare by SKU exact stable identity and same measurement; primary monthly transition counts, magnitude, source-date audit. CP29 historical catalogue remaining Bedrock rows may be inspected for exact rate/model mapping but do not match by loose string or assume model revision. No causal regression, no mixed-token basket or marketplace-wide index, no forecast claim.",
+  "raw": "Archive SHA256, byte length, URL, capture UTC, version index and normalized factual rate rows (if data redistribution conditions uncertain store source receipts, derived summaries and minimal factual observations only; full raw version files stay local). Optional source replay verification using original cached bytes. Stop after fixed acquisition round.",
+  "decision": "PASS if complete/explicit missing version ledger, auditable same-SKU comparisons, independent arithmetic checks and frozen artifacts; exact effective price or fixed model revision remains UNCERTAIN unless supported. No main merge."
+}
