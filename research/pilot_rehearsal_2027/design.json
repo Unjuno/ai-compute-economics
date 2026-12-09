@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "checkpoint": "56",
+  "status": "SYNTHETIC_INTEGRATION_TEST_DESIGN_NOT_OBSERVATION",
+  "parent_commit": "b129259406b9230dc273cb6944e52f662d6df1c5",
+  "as_of_fixture_utc": "2027-01-27T00:01:00Z",
+  "scope": "offline integration of unchanged CP46/49 capture and verification, CP54g bridge and Node audit; do not persist synthetic receipts or call live sources",
+  "scenarios": [
+    {
+      "id": "complete",
+      "scheduled_fixture_weeks": 7,
+      "extra": "later BTC duplicate and an eighth-week BTC receipt not yet available at simulated as_of",
+      "expected": {
+        "complete": 28,
+        "missed": 0,
+        "planned": 180,
+        "pilot_complete": 16,
+        "candidate_links": 24,
+        "withheld_links": 0,
+        "pending_links": 180,
+        "common_supported": 2,
+        "common_withheld": 0,
+        "common_pending": 45
+      }
+    },
+    {
+      "id": "mixed",
+      "scheduled_fixture_weeks": 7,
+      "extra": "BTC week3 partial, AWS week4 failed, token metadata change week4, H100 rented source label change week5, missing closures on two incomplete slots",
+      "expected": {
+        "complete": 26,
+        "missed": 2,
+        "planned": 180,
+        "pilot_complete": 14,
+        "candidate_links": 20,
+        "withheld_links": 4,
+        "pending_links": 180,
+        "common_supported": 0,
+        "common_withheld": 2,
+        "common_pending": 45
+      }
+    },
+    {
+      "id": "corrupted_blob",
+      "expected": "nonzero exit, no successful report; synthetic temporary file only"
+    }
+  ],
+  "rules": "Check every slot and link partition, earliest complete receipt, future as-of filtering, actual calendar order, both outcome windows, supported numeric changes from constructed ratios, failure and missing records retained, audit read-only private-store snapshots, no raw bytes or private paths in successful audit output, production always disabled. Fixed mock timestamps apply only to synthetic test process, no change to actual collectors, configuration, schedule, or stored observations. Use Python3.12/Node22 in CI. No market claims."
+}
