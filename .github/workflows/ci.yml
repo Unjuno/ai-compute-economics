@@ -93,6 +93,10 @@ jobs:
         run: |
           node research/forecast_calibration_2027/analyze.mjs --check
           node research/forecast_calibration_2027/verify.mjs
+      - name: Recompute CP54j nine-contrast stress and hurdle diagnostics
+        run: |
+          node research/forecast_robust_2027/analyze.mjs --check
+          node research/forecast_robust_2027/verify.mjs
       - name: Independently verify frozen numerical results
         run: python -m src.research verify --numerical
       - name: Rebuild frozen research outputs in an isolated tree
