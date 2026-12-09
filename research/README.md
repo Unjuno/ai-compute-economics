@@ -2,6 +2,10 @@
 
 This directory is the stable entry point for the append-only research branch. Do not confuse the legacy refresh pipeline (`src.pipeline`, `analysis.full`, generated `docs/status.md`) with the fixed historical study.
 
+**Latest bounded completion (2026-12-09 JST): [Retrospective forecast evaluation, CP54h–l](../reports/forecast_retrospective_complete_ja.md).** CP54k closes claim-specific paired power and composite-null boundary diagnostics; CP54l closes structural signal/reversal refitting. Existing history does not establish M2 superiority to both M1 and zero-change forecasts. The scheduled pilot and future prospective evidence remain pending. The source-pool-centering/conditional-support limitation is recorded explicitly; conditional stress passes do not certify real-market error control.
+
+Reproduce the two final supplements with `node research/forecast_claim_2027/analyze.mjs --check`, `node research/forecast_claim_2027/verify.mjs`, `node research/forecast_refit_2027/analyze.mjs --check`, and `node research/forecast_refit_2027/verify.mjs`. The frozen-research CI job runs all four. [Machine-readable completion record](forecast_completion_2027.json) separates completed retrospective work from pending prospective evidence.
+
 - [Long-term research roadmap 2027–2029 (Japanese)](../docs/long_term_roadmap_ja.md) and [structured plan](roadmap_2027.json): execution begun; current gates in [execution status](execution_status.json).
 - [Research goal and acceptance gates (Japanese)](../docs/research_goal_ja.md): proposed v2.0 scope and planned CP39–43.
 - [Dataset register](datasets.csv): path, grain, period, units, usage status, provenance and limitations.

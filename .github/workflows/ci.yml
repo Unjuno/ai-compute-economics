@@ -101,6 +101,10 @@ jobs:
         run: |
           node research/forecast_claim_2027/analyze.mjs --check
           node research/forecast_claim_2027/verify.mjs
+      - name: Recompute CP54l structural signal and reversal refits
+        run: |
+          node research/forecast_refit_2027/analyze.mjs --check
+          node research/forecast_refit_2027/verify.mjs
       - name: Independently verify frozen numerical results
         run: python -m src.research verify --numerical
       - name: Rebuild frozen research outputs in an isolated tree
