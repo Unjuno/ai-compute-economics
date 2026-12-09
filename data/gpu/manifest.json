@@ -1,20 +1,20 @@
 [
   {
-    "archive": "data/gpu/archive/observed_index/46651b01e29f0a08d5b78eb5499113616cf6e14b4181c5f8d14f633d7c25248a.csv.gz",
-    "collected_at_utc": "2026-12-08T13:28:21+00:00",
+    "archive": "data/gpu/archive/observed_index/d942b3620a37d484f1ad31567cfd19bd7f51a190d46978fad74e4c3e046c0dfd.csv.gz",
+    "collected_at_utc": "2026-12-09T15:08:50+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/observed_index.csv",
-    "file_sha256": "46651b01e29f0a08d5b78eb5499113616cf6e14b4181c5f8d14f633d7c25248a",
+    "file_sha256": "d942b3620a37d484f1ad31567cfd19bd7f51a190d46978fad74e4c3e046c0dfd",
     "license": "CC BY 4.0",
-    "raw_file": "data/gpu/raw/46651b01e29f0a08d5b78eb5499113616cf6e14b4181c5f8d14f633d7c25248a.csv.gz",
+    "raw_file": "data/gpu/raw/d942b3620a37d484f1ad31567cfd19bd7f51a190d46978fad74e4c3e046c0dfd.csv.gz",
     "rows": 14,
     "source": "GPU Economy",
-    "source_sha256": "46651b01e29f0a08d5b78eb5499113616cf6e14b4181c5f8d14f633d7c25248a",
+    "source_sha256": "d942b3620a37d484f1ad31567cfd19bd7f51a190d46978fad74e4c3e046c0dfd",
     "source_url": "https://gpueconomy.com/price-index.csv"
   },
   {
     "archive": "data/gpu/archive/reconstructed_index/2135f359a6a3a02f4552b6899463d99ad9682d6a9cfdbaadff95b52c8aaf7494.csv.gz",
-    "collected_at_utc": "2026-12-08T13:28:21+00:00",
+    "collected_at_utc": "2026-12-09T15:08:50+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/reconstructed_index.csv",
     "file_sha256": "2135f359a6a3a02f4552b6899463d99ad9682d6a9cfdbaadff95b52c8aaf7494",
@@ -26,29 +26,29 @@
     "source_url": "https://gpueconomy.com/price-index-history.csv"
   },
   {
-    "archive": "data/gpu/archive/model_history/dc87cb5003f4479e578f1a143c833ee96e08c1c6cc22a70aeecb9a761212d59f.csv.gz",
-    "collected_at_utc": "2026-12-08T13:28:21+00:00",
+    "archive": "data/gpu/archive/model_history/fc9d943133c4b82ad0ce5acc737e46556202b7a8511b7150826fee643b8f99d5.csv.gz",
+    "collected_at_utc": "2026-12-09T15:08:50+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/model_history.csv",
-    "file_sha256": "9de34196dc0888b632d5a41b3198a2bc56982925cfb079150ed6831af7c809e4",
+    "file_sha256": "8cc40d26c0a4de26968c4d758807ea77d4295fa72a697e0f24478eb7a341552f",
     "license": "CC BY 4.0",
-    "raw_file": "data/gpu/raw/dc87cb5003f4479e578f1a143c833ee96e08c1c6cc22a70aeecb9a761212d59f.json.gz",
+    "raw_file": "data/gpu/raw/fc9d943133c4b82ad0ce5acc737e46556202b7a8511b7150826fee643b8f99d5.json.gz",
     "rows": 2432,
     "source": "GPU Economy",
-    "source_sha256": "dc87cb5003f4479e578f1a143c833ee96e08c1c6cc22a70aeecb9a761212d59f",
+    "source_sha256": "fc9d943133c4b82ad0ce5acc737e46556202b7a8511b7150826fee643b8f99d5",
     "source_url": "https://gpueconomy.com/history.json"
   },
   {
-    "archive": "data/gpu/archive/latest_quotes/2629b05c6121a287a2d0cc4129916bcf04ceb5b1caf0d5b0209c6adf318e2bf9.csv.gz",
-    "collected_at_utc": "2026-12-08T13:28:21+00:00",
+    "archive": "data/gpu/archive/latest_quotes/007f354527980b722e391a95459f3e7dae70b1fe14c917aa07dde81380929700.csv.gz",
+    "collected_at_utc": "2026-12-09T15:08:50+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/latest_quotes.csv",
-    "file_sha256": "2629b05c6121a287a2d0cc4129916bcf04ceb5b1caf0d5b0209c6adf318e2bf9",
+    "file_sha256": "007f354527980b722e391a95459f3e7dae70b1fe14c917aa07dde81380929700",
     "license": "CC BY 4.0",
-    "raw_file": "data/gpu/raw/2629b05c6121a287a2d0cc4129916bcf04ceb5b1caf0d5b0209c6adf318e2bf9.csv.gz",
+    "raw_file": "data/gpu/raw/007f354527980b722e391a95459f3e7dae70b1fe14c917aa07dde81380929700.csv.gz",
     "rows": 1398,
     "source": "GPU Economy",
-    "source_sha256": "2629b05c6121a287a2d0cc4129916bcf04ceb5b1caf0d5b0209c6adf318e2bf9",
+    "source_sha256": "007f354527980b722e391a95459f3e7dae70b1fe14c917aa07dde81380929700",
     "source_url": "https://gpueconomy.com/prices.csv"
   }
 ]
