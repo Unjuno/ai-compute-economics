@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "checkpoint": "58",
+  "date_jst": "2026-12-10",
+  "source_commit": "e45e3509ec1ca3022d3162427c157c2ba0d5a7f6",
+  "archive_sha256": "bacc055eb62844f74812c84b4f72bbe6ed3cd4a83fe96c706f848bcc163da763",
+  "archive_bytes": 603388,
+  "manifest_payload_hashes": 28,
+  "restored_files": 16,
+  "restored_bytes": 7099542,
+  "core": {
+    "git_blob": "c0cb697d9c54f05cecd5b21abfeb301517f1ab5d",
+    "receipts": 3,
+    "distinct_payload_blobs": 5,
+    "status": "PASS"
+  },
+  "gpu": {
+    "git_blob": "b7e95ffaf62e9499ae6cc41ad2595cb7e9547f78",
+    "receipts": 1,
+    "distinct_payload_blobs": 2,
+    "status": "PASS"
+  },
+  "core_config_git_blob": "f29988b535da018579b486607eac3f4fbf20206e",
+  "gpu_config_git_blob": "278c70190d71becb9151e1d7f053a105c04cbb6b",
+  "gpu_source_reconstruction": "Applied exact line differences between captured GPU blob 785273aa42b0df4e310e5d56d7843e8729e458a5 and fetched current GPU blob; reconstructed bytes independently matched Git blob SHA1 before isolated execution",
+  "as_of_for_status_utc": "2026-12-09T19:17:00Z",
+  "ad_hoc_receipts": 4,
+  "planned_slots": 208,
+  "scheduled_successes": 0,
+  "forecast_ready": false,
+  "source_mutation": false,
+  "python": "3.13.5",
+  "live_http_requests": 0,
+  "limits": "Local offline byte and semantic verification; no actual scheduled execution or independent source/clock attestation; does not replace historical CP57 record."
+}

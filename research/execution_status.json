@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_jst": "2026-12-08",
+  "updated_jst": "2026-12-10",
   "authorization": "User requested continuing the saved long-term plan until finished.",
   "active_frozen_checkpoint": 54,
   "current_deliverable": "reports/evaluation_readiness_ja.md",
@@ -15,7 +15,11 @@
     "51": "COMPLETE_SYNTHETIC_FIXED_TASK_EVALUATOR_NO_MEASUREMENTS",
     "52": "COMPLETE_HYPOTHETICAL_POWER_MODEL_NO_CALIBRATION",
     "53": "COMPLETE_CAUSAL_GATE_REGISTER_ALL_ESTIMATES_WITHHELD",
-    "54": "COMPLETE_SYNTHETIC_FORECAST_CONTRACT_PRODUCTION_BLOCKED"
+    "54": "COMPLETE_SYNTHETIC_FORECAST_CONTRACT_PRODUCTION_BLOCKED",
+    "55": "PUBLIC_RETROSPECTIVE_INTEGRATED",
+    "56": "SYNTHETIC_NONEMPTY_CACHE_REHEARSAL_CI_PASS",
+    "57": "ACTUAL_AD_HOC_ARCHIVE_RESTORED_AND_CI_PASS",
+    "58": "CURRENT_VERIFIER_REAL_AD_HOC_REPLAY_PASS_WEEKLY_RUNNER_PENDING_CI"
   },
   "scheduled_observation": {
     "state": "CONFIGURED_NOT_YET_RUN",
@@ -90,5 +94,18 @@
     "regenerated_outputs": 134,
     "source_mutation": false,
     "scope": "Local validation; published-head CI is keyed to the commit in GitHub Actions."
+  },
+  "latest_operational_preflight": {
+    "report": "research/weekly_operations_2027/README.md",
+    "actual_ad_hoc_receipts_replayed": 4,
+    "actual_scheduled_receipts_added": 0,
+    "current_gpu_verified": true,
+    "cp57_ci": {
+      "commit": "326746a4693d3bac5bbc113f9ce8b5ddd2be08e6",
+      "run_id": 48244340173,
+      "all_jobs": "success"
+    },
+    "weekly_stage_and_verify_copy": "Implemented; synthetic CI and actual scheduled run separately required",
+    "remote_persistence": "First scheduled cumulative archive save and re-retrieval pending"
   }
 }

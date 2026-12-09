@@ -139,3 +139,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP57 actual private archive restoration
 
 [Report](private_archive_2027/README.md), [actual baseline result](private_archive_2027/baseline_result.json). Verified the original private ZIP and all 28 payload hashes, restored and round-tripped 16 core/GPU files, replayed the four real ad-hoc receipts with pinned capture-time verifiers. New byte-transport utility and synthetic round-trip CI; no private raw data published, no scheduled success or production forecast.
+
+## CP58 weekly operations
+
+[Current-code real archive replay and weekly staging](weekly_operations_2027/README.md). Current GPU and core verifiers pass on the four actual ad-hoc receipts; a single-attempt coordinator stages and checks cumulative archives. The first scheduled capture and private-service round trip remain future evidence. No frozen-input or forecast gate change.
