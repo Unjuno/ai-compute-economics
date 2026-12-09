@@ -1,0 +1,13 @@
+model,contrast,component,difference_pp,open_group_mean,closed_group_mean,n_open,n_closed,date_shift,horizon,source_subset
+A100 SXM4,paired_post,total,-0.55658325,-0.79924767,-0.24266442,20,23,0,4,paired_net
+A100 SXM4,paired_post,within,0.36575030,-0.16869615,-0.53444645,20,23,0,4,paired_net
+A100 SXM4,paired_post,mix,-0.92233356,-0.63055152,0.29178204,20,23,0,4,paired_net
+A100 SXM4,paired_post_minus_pre,total,3.66376199,4.18533285,0.52157086,20,23,0,4,paired_net
+A100 SXM4,paired_post_minus_pre,within,4.54049314,4.75410783,0.21361469,20,23,0,4,paired_net
+A100 SXM4,paired_post_minus_pre,mix,-0.87673114,-0.56877498,0.30795616,20,23,0,4,paired_net
+H100 SXM,paired_post,total,-2.16919119,-2.12486706,0.04432413,20,23,0,4,paired_net
+H100 SXM,paired_post,within,-1.37749092,-1.99857422,-0.6210833,20,23,0,4,paired_net
+H100 SXM,paired_post,mix,-0.79170027,-0.12629284,0.66540743,20,23,0,4,paired_net
+H100 SXM,paired_post_minus_pre,total,1.95533177,1.17989429,-0.77543748,20,23,0,4,paired_net
+H100 SXM,paired_post_minus_pre,within,2.47085265,1.28703515,-1.1838175,20,23,0,4,paired_net
+H100 SXM,paired_post_minus_pre,mix,-0.51552089,-0.10714086,0.40838003,20,23,0,4,paired_net

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  Cite this software/research package with the exact Git commit used, and
+  separately credit the upstream data sources and their applicable licenses.
+  The MIT software license does not relicense third-party datasets or figures.
+type: software
+title: "AI Compute Economics: frozen evidence and retrospective evaluation"
+authors:
+  - name: "Unjuno"
+repository-code: "https://github.com/Unjuno/ai-compute-economics"
+url: "https://github.com/Unjuno/ai-compute-economics/tree/research/checkpoint-02-expanded-ledger-tpi"
+version: "CP55-publication"
+date-released: 2026-12-09
+license: MIT
+abstract: >-
+  Reproducible research infrastructure for GPU rental quotes, LLM API tariff
+  catalogues, model release/access events, and Bitcoin hashrate context.
+  This version presents bounded retrospective research with frozen inputs,
+  source-specific provenance, independent verification, and reproducible figures.
+  It does not establish causal model-release effects, market-wide paid-price
+  indices, or validated prospective forecasting performance. Coin Metrics
+  Community data and adaptations retain CC BY-NC 4.0 terms; other inputs retain
+  their documented source-specific rights.
+keywords:
+  - AI economics
+  - GPU rental prices
+  - API tariffs
+  - reproducible research
+  - forecast evaluation

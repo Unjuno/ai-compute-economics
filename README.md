@@ -1,209 +1,104 @@
 # AI Compute Economics
 
-Auditable public data on GPU rental quotes, LLM API tariffs, and model release/access events, including open-weight and closed-service candidates.
-**Data first; analysis is exploratory.** Initial full-data release: v0.3, 2026-12-05 JST.
+**Reproducible evidence on AI compute prices, model releases, and Bitcoin network context.**
 
-## Historical analysis closeout — CP54c
+[日本語](README.ja.md) · [Figure and data guide](publication/FIGURE_GUIDE.md) · [Reproduce](docs/REPRODUCING.md) · [Research index](research/README.md) · [Cite](CITATION.cff)
 
-[過去標本の最終統合評価（日本語）](reports/final_historical_synthesis_ja.md) · [新しい統合分析](research/joint_market_2027/README.md). 124 common weeks, 269 registered event rows, 17 checked regressions; joint price-movement magnitude and BTC context. No evidence of stronger same-week movement on main-event registered weeks or robust added hash association. The bounded retrospective analytical scope is closed; actual 2027 prospective evaluation, real paid prices, fixed-composition prices and causality remain unresolved. No new production forecasts or main merge.
+This project asks how LLM API tariff catalogues and GPU rental offers change around model releases, and whether Bitcoin price and hashrate add useful forecasting information. It preserves source definitions, missing observations, historical snapshots and the calculations needed to audit each conclusion.
 
-## Long-term research roadmap — 2027–2029
+**Current delivery: CP55, 9 December 2026.** The bounded retrospective studies and their public presentation are complete. The latest package is on the [research branch](https://github.com/Unjuno/ai-compute-economics/tree/research/checkpoint-02-expanded-ledger-tpi); [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1) tracks integration into the default branch. Check the PR state before assuming `main` contains this version. See the [completion record](research/forecast_completion_2027.json) and [publication checkpoint](docs/checkpoints/55-publication.md).
 
-[長期研究計画（日本語）](docs/long_term_roadmap_ja.md) · [Machine-readable roadmap](research/roadmap_2027.json). Current preparation complete through CP54: bounded source audits, ad-hoc baselines, fixed-task evidence evaluator, hypothetical power allocation, causal gates and synthetic forecast contract. Weekly observation task configured for Dec2026–Dec2027; no scheduled observations or production forecasts yet.
+## What the evidence supports
 
-## Evaluation readiness — CP51–54
+| Question | Result and boundary |
+|---|---|
+| What moved historically? | Frozen weekly catalogue and GPU offer proxies can be described alongside BTC price and network hashrate. These are different measurements, with source breaks and missing weeks. |
+| Did open model releases reduce GPU prices more than closed releases? | The descriptive group contrast changes sign when the preceding window is included on the same matched anchors. Overlapping events and composition changes prevent a causal interpretation. |
+| Did adding hashrate improve forecasts? | In the same 65 historical evaluation weeks, the hashrate model did **not** beat the zero-change benchmark in any of the three series. This is a fixed-vintage retrospective comparison. |
+| Is the future evaluation already complete? | No. Synthetic diagnostics and their verification software are complete; the final prospective specification, pre-issued forecasts and their future outcome evaluation remain pending. |
 
-[日本語統合報告](reports/evaluation_readiness_ja.md) · [実行状態](research/execution_status.json). All task-cost examples and forecast tests are synthetic; all 9 power-allocation scenarios are hypothetical. Three causal designs have 27 evidence gates, with 0/14 facilities ready. Forecast production is blocked pending the four-week pilot and final design. Arithmetic and reproducibility success do not establish predictive or causal success. CP01–50 remain preserved.
+The complete evidence is in the [historical synthesis](reports/final_historical_synthesis_ja.md), [integrated research report](reports/final_research_v2_0_ja.md), and [retrospective forecast report](reports/forecast_retrospective_complete_ja.md) (Japanese).
 
-## Prospective research foundation — CP45–50
+## 1. Prices and network context have different measurement scopes
 
-[日本語統合報告](reports/prospective_foundation_ja.md) · [実行状態](research/execution_status.json) · [収集手順](docs/prospective_operations_ja.md). Official tariff capability audit;292-event stage overlay;12 predeclared candidate reviews (8 differences resolved,3 partial,1 uncertain);three core source captures plus GPU count/offer baseline. BTC difficulty denied and revenue unresolved; no fabricated values.52-week task configured; first pilot week ends2026-12-13. No causal or live-prediction claim.
+![Four historical panels show the token catalogue sensitivity index, H100 and A100 rented-offer proxies, BTC price, and Bitcoin hashrate. GPU gaps and source changes are unconnected.](docs/figures/market_history.svg)
 
-## Provider tariff evidence — CP44
+**131 weekly calendar slots, 2 June 2024–29 November 2026.** The token sensitivity index moves from 100 to 84.13. GPU panels show USD per GPU-hour for rented-offer proxies; each GPU has 127 observed weeks and four missing weeks. Solid and dashed segments distinguish acquisition regimes. BTC panels use weekly means of daily price closes and network hashrate estimates. These levels do not establish a relationship between mining capacity and AI compute supply.
 
-[日本語報告書](reports/bedrock_tariff_versions_ja.md) · [Official version audit](data/collection_44/README.md). AWS Bedrock us-east-1: 30 historical monthly versions and one December capture; 14,618 historical rate observations, 13,533 matched comparisons, 14 price-literal-only secondary changes, 0 strict. All historical term dates equal month start; publication later. No exact day, fixed-revision pair, invoice or live forecast proof. CP43 retained.
+The token series is a historical catalogue sensitivity measure, not a constant-quality paid-price index. The GPU series is not an invoice price or a constant-composition index. The token axis starts at 80 and is labelled accordingly; the other level panels start at zero. Sources and definitions: [CP36](data/collection_36/README.md), with [Coin Metrics attribution](data/collection_36/NOTICE.md).
 
-## Bounded research v2.0 — CP43
+[SVG](docs/figures/market_history.svg) · [PNG](docs/figures/market_history.png) · [CSV: all 655 series-week rows, including missing values](publication/tables/market_history.csv)
 
-[統合研究報告書](reports/final_research_v2_0_ja.md) · [Offline dashboard](data/collection_43/dashboard.html) · [Candidate and event DB](data/collection_39/README.md) · [Research gates](data/collection_42/final_gates.csv). 890 candidate dispositions, 292 event profiles, 459 descriptive price reaction summaries, 93 contrasts, 392 EIA electricity observations and 363 regional quote coverage groups. No causal individual-model rank or live prediction validation. Open dashboard HTML locally. Coin Metrics CC BY-NC 4.0; source terms retained.
+## 2. Release-window comparisons depend on the preceding period
 
-## Research goal — v2.0
+![On the same 20 open-only and 23 closed-only anchors, the mean open-minus-closed total contrast reverses sign after subtracting the preceding window, for both A100 and H100.](docs/figures/release_windows.svg)
 
-[研究ゴール・終了条件（日本語）](docs/research_goal_ja.md). Proposed scope, acceptance gates and CP39–43 roadmap; not a completed research release.
+This comparison uses the same **20 open-only and 23 closed-only anchor weeks** for both displays. The post window contains the anchor-week change and four following changes; the pre window contains the five preceding changes. The open-minus-closed total contrast changes from **−0.56 to +3.66 percentage points for A100**, and from **−2.17 to +1.96 for H100**, after subtracting each anchor's pre window.
 
-## Mining-to-AI facility evidence — checkpoint 38
+These are descriptive means, without a confidence interval or an independent-event interpretation. All 112 supported post windows in the wider comparison contain other registered event clusters. The total is decomposed into within-rental-state price and rental-state composition contributions. This composite offer proxy differs from the rented-offer series in Figure 1; neither is a fixed-quality price index. [CP54f methods and limits](research/event_mix_2027/README.md).
 
-[日本語報告書](reports/mining_ai_conversion_ja.md) · [Sources and gates](data/collection_38/README.md). 14 primary issuer documents, 48 facts, 14 facility/control-candidate gates; 0 causal-ready units. Actual, planned, gross and critical IT capacity separated. Full original bodies not archived. No global price effect inferred.
+[SVG](docs/figures/release_windows.svg) · [PNG](docs/figures/release_windows.png) · [CSV: 12 plotted contrasts](publication/tables/release_windows.csv)
 
-## BTC next-week forecast diagnostic — checkpoint 37
+## 3. A simple forecast benchmark remains difficult to beat
 
-[日本語報告書](reports/btc_forecast_ja.md) · [Design and results](data/collection_37/README.md). 69 common test weeks on a locked expanding-origin design; 0/3 outcomes meet the exploratory signal gate. Revised-source pseudo-out-of-sample only; no real-time forecasting claim. CP36 retained.
+![Mean absolute error is smallest for M0, the zero-change forecast, in token sensitivity, H100 and A100. The hashrate model M2 does not beat M0.](docs/figures/forecast_errors.svg)
 
-## BTC hashrate extension — checkpoint 36
+All models use the same **65 target weeks, 6 July 2025–29 November 2026**. M0 predicts zero weekly change. M1 uses an intercept and the two-week lags of the outcome's weekly log change and BTC price's weekly log change. M2 adds the two-week lag of hashrate's weekly log change. Training ends at least two weeks before each target and requires at least 52 eligible rows. These are weekly log-change models, not dollar-price forecasts.
 
-[BTCハッシュレートとAI価格の追加分析（日本語）](reports/btc_hashrate_ja.md) · [Data and methods](data/collection_36/README.md) · [Primary and sensitivity estimates](data/collection_36/regressions.csv) · [BTC event context](data/collection_36/btc_event_cohorts.csv)
+| Series | M0: zero change | M1: BTC baseline | M2: add hashrate |
+|---|---:|---:|---:|
+| Token catalogue sensitivity | **0.0516** | 0.2346 | 0.2462 |
+| H100 rented-offer proxy | **3.5793** | 3.6916 | 3.7277 |
+| A100 rented-offer proxy | **3.6623** | 3.7460 | 3.7286 |
 
-Coin Metrics Community BTC hashrate and USD price: 952 daily observations, 131 study weeks through 2026-11-29, with three primary conditional associations on the same 121 weeks. All 475 CP35 windows retain BTC context; previous collections are preserved. A100's pooled negative association is borderline after the three-test adjustment and is not clear in the backfill-only era. No stable causal mining-to-AI substitution, energy-demand estimate or forecasting claim. Source licensing, calendar-gap tests, independent verification and frozen-research CI are included.
+Values are mean absolute errors in **log percentage points**; lower is better. The panels have independent vertical scales. A100's M2 improves slightly on M1, but still loses to M0. A later-captured historical data vintage was used, so this is not evidence of what an investor or operator could have forecast in real time. No significance claim follows from these bars. [CP54h](research/forecast_power_2027/README.md), [CP54k](research/forecast_claim_2027/README.md).
 
-## Final exploratory research v1.0 — checkpoint 35
+[SVG](docs/figures/forecast_errors.svg) · [PNG](docs/figures/forecast_errors.png) · [CSV: nine MAEs](publication/tables/forecast_errors.csv)
 
-[最終研究報告書（日本語）](reports/final_research_v1_0_ja.md) · [Individual event profiles](data/collection_34/model_event_profiles.csv.gz) · [Common-support summary](data/collection_35/joint_cohort_summary.csv) · [Acquisition and identification gates](data/collection_33/final_acquisition_gaps.csv) · [Research control plane](research/README.md)
+## 4. Synthetic detection rates do not certify a market advantage
 
-CP33–35 close the bounded exploratory study: 292 lifecycle records, 76 separately defined series, 12,572 calendar windows, 6,043 group summaries, and 475 common-support weekly windows. All 94 main-role five-link common-support weeks overlap other registered org/day events. No individual causal attribution, verified paid GPU-rate series or market-wide constant-quality price index. Original historical outputs remain preserved. Reopen only with relevant new evidence or a predeclared testable comparison design.
+![In a synthetic experiment with equal 5, 10 and 20 percent loss-difference shifts, joint comparison selection rates differ across token, H100 and A100. Error bars show pointwise Monte Carlo intervals.](docs/figures/claim_detection.svg)
 
-## Previous research checkpoint — 32
+A market claim requires the hashrate model to pass **both** comparisons: against M1 and against M0. This figure presents the fixed primary CP54k `pooled4` scenario and marginal-envelope intersection-union procedure. Each setting has **8,000 accepted synthetic samples**, selecting the first **40 supported weeks within 46 calendar positions**. The injected shift is 5%, 10% or 20% of that market's historical M0 error, applied equally to the two loss differences.
 
-[GPU契約売上・容量時間の分析（日本語）](reports/gpu_revenue_yield_ja.md) · [Data and methods](data/collection_32/README.md) · [Research status](docs/research_status.md)
+At the 10% setting, both comparisons pass in **0.5625% of token samples, 61.6% of H100 samples, and 21.7375% of A100 samples**. Error bars are pointwise 95% Wilson Monte Carlo intervals, not total uncertainty or simultaneous coverage. Source-pool centering does not guarantee equal conditional expected loss after support selection: the shifts are experimental parameters, not certified true risk improvements. See the [interpretation correction](research/forecast_claim_2027/interpretation_addendum.json) and [full methods](research/forecast_claim_2027/README.md).
 
-CP32 pairs Exascale reserved recognized revenue with issuer-standardized contracted capacity-hours in three nonoverlapping periods, audits theoretical performance-mix sensitivity and new contract contexts, and preserves HIVE total/unit-rate discrepancy. No actual invoice price, market-wide index or causal effect.
+[SVG](docs/figures/claim_detection.svg) · [PNG](docs/figures/claim_detection.png) · [CSV: nine rates, joint counts and interval bounds](publication/tables/claim_detection.csv)
 
-## Previous research checkpoint — 31
+## Reproduce the figures
 
-[GPU契約価格の一次資料監査（日本語）](reports/gpu_contract_price_ja.md) · [Data and methods](data/collection_31/README.md) · [Research status](docs/research_status.md)
+Use **Python 3.12** and the pinned packages. After cloning the research branch and installing dependencies, figure reconstruction uses checked-in inputs offline; no GPU or API key is needed.
 
-CP31 records 24 GPU contract and rate disclosure contexts from eleven SEC filing pages. Direct unit rates, implied capacity-hour fees, annualized run rates, contingent fees, projection contexts and unknowns are distinct. No actual paid-price index or causal estimate.
-
-## Previous research checkpoint — 30
-
-[GPU価格・数量・貸出状態（日本語）](reports/gpu_market_quantity_ja.md) · [Data and methods](data/collection_30/README.md) · [Research status](docs/research_status.md)
-
-CP30 acquires public marketplace aggregate counts for five GPU models and matched H100/A100 offer-price strata, analyzes observed quantity/price co-movement and registered model-release associations, and explicitly handles data gaps and source-instance regimes. Observed rental state is not processor utilization; price proxy is not a paid contract rate. No causal estimate.
-
-## Previous research checkpoint — 29
-
-[固定モデル版・実効料金・課金範囲（日本語）](reports/comparability_ja.md) · [Data and methods](data/collection_29/README.md) · [Research status](docs/research_status.md)
-
-CP29 adds first-parent adjacent boundary searches, official case grading and explicit billing/modality scope diagnostics. 405/712 repricing records have context; 307 remain. Only one case meets strict fixed-revision/date/rate evidence, so no open/closed inference from that sample. Previous cadence panels retained.
-
-## Previous research checkpoint — 28
-
-[料金実効日と記録時点（日本語）](reports/record_timing_ja.md) · [Data and methods](data/collection_28/README.md) · [Research status](docs/research_status.md)
-
-CP28 extends the weekly repricing evidence ledger with 33 additional selected commits and archive-compilation comparisons. 359/712 changes now have evidence context, not market-effective price validation; 353 remain. Distinguish 146 selected source-fix and 42 timing sensitivities; official Gemini date permits a separate contribution-placement diagnostic. CP26 other-cadence and GPU joins unchanged.
-
-## Previous research checkpoint — 27
-
-[価格変動の出典監査・課金単位・提供元感度（日本語）](reports/repricing_provenance_ja.md) · [Data and methods](data/collection_27/README.md) · [Research status](docs/research_status.md)
-
-CP27 inventories all 712 positive stable-key pair changes on the pinned first-parent weekly history. Selected source evidence covers 216 transitions by context, not market-effective price validation. It adds 21 fix sensitivity keys (141 total), a character-billing exclusion and all-label deletion diagnostics. CP26 cross-cadence source joins remain unchanged; no causal estimate.
-
-## Previous research checkpoint — 26
-
-[全価格比較の取得履歴更新（日本語）](reports/cross_cadence_integration_ja.md) · [Data and methods](data/collection_26/README.md) · [Research status](docs/research_status.md)
-
-CP26 extends the CP25 pinned-main first-parent history to 30 month-end and 29 Friday cutoffs, recalculates the GPU/event and quality comparison joins, and updates the aggregate TPI comparison. All three cadences are now available on one pinned history, while legacy outputs and external series remain separate. No identified causal effect or market-effective tariff history.
-
-## Previous research checkpoint — 25
-
-[上流履歴の再構築・価格記録不具合（日本語）](reports/history_reconstruction_ja.md) · [Data and methods](data/collection_25/README.md) · [Research status](docs/research_status.md)
-
-CP25 reconstructs all 131 weekly catalogues on pinned upstream main first-parent ancestry. Fourteen weeks differ from CP05; the new Novita fix audit confirms 77 exact source transitions. Both histories and all sensitivity results remain separate; neither proves historical effective tariffs. Month-end/Friday/quality analyses retain CP23 provenance.
-
-## Previous research checkpoint — 24
-
-[分布ラグ分析・上流価格修正監査（日本語）](reports/lag_diagnostics_ja.md) · [Research control plane](research/README.md) · [Current research status](docs/research_status.md)
-
-CP24 identifies exact upstream catalogue fix transitions and evaluates dynamic price associations with correction, date, definition and quarter-deletion sensitivity. The raw catalogue remains unchanged; neutralized indices are sensitivity diagnostics, not corrected market prices.
-
-Use `python -m src.research status` and `python -m src.research verify` for the frozen research branch. The legacy commands below are separate and do not reproduce all research checkpoints.
-
-## Previous research checkpoint — 23
-
-[統合結果（日本語）](reports/integration_ja.md) · [Data, methods, code and unresolved items](data/collection_23/README.md)
-
-CP23 integrates available frozen prices, release/access events, time-regime repairs, catalogue entry/exit/repricing accounting, external TPI overlap, selected official tariff changes, and a separate quality-price diagnostic. No source series are spliced. No causal effect, true transaction prices, or precise response lag is established.
-
-## Previous research checkpoint — 22
-
-[最終情報リサーチ・未解決事項](reports/final_research_ja.md) · [Source audit and reproducibility](data/collection_22/README.md)
-
-The current research register has 289 lifecycle records and 16 separate GPU series. These are not independent shocks or markets. External TPI history is now acquired, but historical composition and correction timing remain unresolved. CP22 corrects transaction-price and observation-time interpretations. No identified causal release effect or reliable response lag is claimed.
-
-The v0.3 snapshot and findings below are retained as earlier work; the final research report supersedes their scope and any conflicting interpretations.
-
-## Read the findings
-
-- [日本語の分析レポート](reports/analysis_ja.md)
-- [English findings](reports/analysis_en.md)
-- [Methods, variables, and units](docs/methodology.md)
-- [Independent source verification](verification/SOURCE_AUDIT.md)
-- [Dataset status](docs/status.md)
-
-The initial full snapshot contains 2,336 GPU model-week observations, 112 H100 index
-observations in two separate series, 3,337 archived API price observations, 23 verified
-release dates, and a current LiteLLM catalog snapshot.
-
-In that snapshot, 400 of 500 repeatedly observed provider/API-name series show identical
-input/output tariffs in all captures. There are 100 standard-price cuts, 52 increases, and 9 mixed changes.
-Most repricing is concentrated in one provider. GPU panel medians and matched indices
-can move in opposite directions.
-
-![Three selected release comparisons](reports/figures/release_comparison.png)
-
-These comparisons do not establish that releases caused price changes. The same API
-name can route to a newer model; archive captures are typically a month apart.
-
-## Data you can use
-
-| Dataset | Location | Meaning |
-|---|---|---|
-| GPU indices and model histories | [data/gpu](data/gpu) | USD/GPU-hour; direct/reconstructed kept separate |
-| Full archived API tariffs | [observations.csv](data/broadrouter/observations.csv) | Provider/name captures, units, flags, archive URLs |
-| Current LiteLLM catalog | [latest.csv](data/tokens/latest.csv) | USD/million input and output tokens; aliases retained |
-| Model releases | [model_releases.csv](data/events/model_releases.csv) | Primary source, date precision and event type |
-| All comparisons | [full_results](analysis/full_results) | Transitions, coverage, monthly links, events and sensitivities |
-| Original pilot | [data/pilot](data/pilot) | v0.2 manual values subsequently reconciled |
-
-Each source has a manifest and content-addressed raw snapshot. Normalized API exports
-omit quoted provider-page excerpts. These are list prices, not paid rates, hardware
-resale prices, or quality-adjusted intelligence prices.
-
-## Reproduce the legacy v0.3 snapshot offline
-
-Python 3.11+; no external Python packages needed for validation and statistics.
-
-~~~bash
-python -m unittest discover -s tests -v
-python -m src.pipeline validate
-python -m verification.reproduce
-python -m analysis.full
-python -m analysis.report
-~~~
-
-To regenerate the publication figures:
-
-~~~bash
+```sh
+git clone --branch research/checkpoint-02-expanded-ledger-tpi https://github.com/Unjuno/ai-compute-economics.git
+cd ai-compute-economics
+python3.12 -m venv .venv
+. .venv/bin/activate
 python -m pip install -r requirements-analysis.txt
-python -m analysis.render
-~~~
+python -m publication.build --check
+python -m publication.verify
+```
 
-No API key, GPU, browser, network, or external model call is needed to reproduce
-checked-in analysis. The independent source audit is pinned to original hashes.
+The first check rebuilds into an isolated temporary directory and requires byte-identical figures, tables, provenance notes and manifest. The second independently checks the numerical tables against frozen inputs, file hashes, SVG/PNG structure and publication links. [The figure guide](publication/FIGURE_GUIDE.md) documents every transformation; [the manifest](publication/manifest.json) records exact source and output hashes. Rendering uses Matplotlib 3.10.8, Agg and bundled DejaVu Sans; numerical values use CPU binary64.
 
-## Refresh legacy current-source datasets
+For the complete historical and supplemental checks, use [REPRODUCING.md](docs/REPRODUCING.md), including **Node.js 22** and full Git history. CI separates `publication`, `frozen-research` and the legacy `reproduce` job; require all three on the exact commit under review. These are reproducibility checks, not a benchmark of computation speed or scientific validity.
 
-On the research branch, do not run a refresh over frozen dependencies; use an isolated worktree and compare against the research inventory.
+## Repository map and completion boundary
 
+| Path | Purpose |
+|---|---|
+| [publication/FIGURE_GUIDE.md](publication/FIGURE_GUIDE.md) | Figure sources, transformations, units, uncertainty and reuse conditions |
+| [publication/tables](publication/tables) | Exact plotted values in four CSV files |
+| [research/README.md](research/README.md) | Registered frozen study, supplemental analyses and change policy |
+| [research/datasets.csv](research/datasets.csv) | Dataset grain, period, provenance and limitations |
+| [reports](reports) | Detailed reports, predominantly in Japanese |
+| [data/collection_43](data/collection_43) | Earlier integrated research package and downloadable dashboard |
+| [docs/REPRODUCING.md](docs/REPRODUCING.md) | Figure-only, full research, legacy and optional raw-source checks |
 
-~~~bash
-python -m src.pipeline collect
-python -m analysis.full
-python -m analysis.report
-python -m analysis.render
-~~~
+Completed: bounded retrospective evidence, synthetic evaluation diagnostics, reproducible public figures, and reviewable source/verification code. Pending work and evidence: the final prospective specification, scheduled observations, forecasts issued before their targets, future outcome evaluation, transaction-level effective prices, and a design identifying causal release effects. A configured collector or a simulation pass does not complete those future tasks. [Machine-readable status](research/forecast_completion_2027.json).
 
-The collector identifies its User-Agent as requested by the source. Public HTTPS access
-is needed for refresh. GitHub Actions is configured for 02:23 UTC / 11:23 JST daily;
-inspect Actions for actual execution and repository write permissions.
+The older checkpoint-by-checkpoint landing page is preserved in [the pre-publication commit](https://github.com/Unjuno/ai-compute-economics/blob/921323d420c3eec4e300b6a27ad139e8153295ef/README.md).
 
-A separate optional LiteLLM backfill reconstructs catalog history. It is not part of
-the v0.3 historical findings; a catalog commit date is not a price-effective date.
-Events are curated from primary sources, not inferred from upload timestamps.
+## Citation and rights
 
-## Contribute and cite
-
-[Contributing](CONTRIBUTING.md) · [Sources](docs/sources.md) · [Corrections](docs/corrections.md)
-
-Original code: MIT. GPU Economy and BroadRouter compilations retain CC BY 4.0 terms;
-providers' page text and trademarks retain their own rights. Credit the linked price
-sources and Internet Archive captures. This project is independent and unaffiliated.
+Use [CITATION.cff](CITATION.cff) and record the exact Git commit. No DOI or peer-reviewed publication is claimed. Original project software uses [MIT](LICENSE); third-party datasets and their adaptations retain source-specific terms. In particular, Coin Metrics Community data and adaptations retain **CC BY-NC 4.0** and attribution requirements. GPU Economy compilation terms must not be assumed to cover the separate 500.farm-derived series. Review [source notes](docs/sources.md), collection notices and the [figure guide](publication/FIGURE_GUIDE.md) before reuse.
