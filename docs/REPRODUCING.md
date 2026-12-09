@@ -4,12 +4,12 @@
 
 ## 1. Select the research version
 
-The default branch and the research branch have different scopes. The research package lives on `research/checkpoint-02-expanded-ledger-tpi` and is proposed for `main` in [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1). A successful branch build does not mean that the default branch has been updated.
+The complete public research package is available on the default `main` branch after [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1) was merged. The merge retains the original checkpoint commits needed for historical verification. Select the exact commit of the result you intend to reproduce; the legacy refresh pipeline and frozen research remain separate verification scopes within the same repository.
 
 Use a full clone, then record the checked-out commit:
 
 ```sh
-git clone --branch research/checkpoint-02-expanded-ledger-tpi https://github.com/Unjuno/ai-compute-economics.git
+git clone https://github.com/Unjuno/ai-compute-economics.git
 cd ai-compute-economics
 git rev-parse HEAD
 ```

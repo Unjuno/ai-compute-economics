@@ -6,7 +6,7 @@ Date: 2026-12-09 JST. Source research snapshot: `921323d420c3eec4e300b6a27ad139e
 
 Make the completed bounded retrospective research readable and reproducible from the public repository's entry page. This is a presentation and verification checkpoint. It does not introduce new market observations, model fits, simulations, forecasts, causal estimates or a promotion of the frozen-data registry.
 
-The existing public repository has a separate research branch and an open integration PR. This checkpoint is delivered on `research/checkpoint-02-expanded-ledger-tpi` through [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1). A successful branch build does not itself update the default branch. The [research change policy](../../research/README.md) prohibits automatic main merges and force pushes.
+This checkpoint was first delivered on the research branch and is now integrated into `main` through [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1), merge commit `a67201570ca0eebd13471844a21f125b5906de6e`. Integration followed the user's instruction to complete the current public package. A merge commit preserves both the existing main changes and the frozen checkpoint ancestry; no history was rewritten. The [research change policy](../../research/README.md) remains unchanged.
 
 ## Deliverables
 

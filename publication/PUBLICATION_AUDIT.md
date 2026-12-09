@@ -2,7 +2,11 @@
 
 Audit date: 2026-12-09 JST. Baseline: research commit `921323d420c3eec4e300b6a27ad139e8153295ef`. This document records a read-only publication audit; it is not a new statistical study or a legal clearance.
 
-## Repository and review state
+## Integration update
+
+After this baseline audit, [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1) was merged into `main` at commit `a67201570ca0eebd13471844a21f125b5906de6e`. Its parents retain the then-current main `d4b0daf4a2ce8d48d6054e0efb5b255b34bd0db3` and verified research head `7810b791473827e66f431003041067645459594b`. The public package is now available from the default repository entry point. The earlier branch heads, draft state and divergence below are historical audit observations, not the current integration state.
+
+## Repository and review state at baseline
 
 The repository is public and its default branch is `main`. At inspection, main was `d4b0daf4a2ce8d48d6054e0efb5b255b34bd0db3`, while the research branch was `921323d420c3eec4e300b6a27ad139e8153295ef`.
 

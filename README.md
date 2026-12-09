@@ -6,7 +6,7 @@
 
 This project asks how LLM API tariff catalogues and GPU rental offers change around model releases, and whether Bitcoin price and hashrate add useful forecasting information. It preserves source definitions, missing observations, historical snapshots and the calculations needed to audit each conclusion.
 
-**Current delivery: CP55, 9 December 2026.** The bounded retrospective studies and their public presentation are complete. The latest package is on the [research branch](https://github.com/Unjuno/ai-compute-economics/tree/research/checkpoint-02-expanded-ledger-tpi); [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1) tracks integration into the default branch. Check the PR state before assuming `main` contains this version. See the [completion record](research/forecast_completion_2027.json) and [publication checkpoint](docs/checkpoints/55-publication.md).
+**Current delivery: CP55, 9 December 2026.** The bounded retrospective studies and their public presentation are complete. The package is published on the default [`main` branch](https://github.com/Unjuno/ai-compute-economics), integrated through [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1). The merge preserves the full historical checkpoint ancestry. See the [completion record](research/forecast_completion_2027.json) and [publication checkpoint](docs/checkpoints/55-publication.md).
 
 ## What the evidence supports
 
@@ -67,10 +67,10 @@ At the 10% setting, both comparisons pass in **0.5625% of token samples, 61.6% o
 
 ## Reproduce the figures
 
-Use **Python 3.12** and the pinned packages. After cloning the research branch and installing dependencies, figure reconstruction uses checked-in inputs offline; no GPU or API key is needed.
+Use **Python 3.12** and the pinned packages. After cloning the repository and installing dependencies, figure reconstruction uses checked-in inputs offline; no GPU or API key is needed.
 
 ```sh
-git clone --branch research/checkpoint-02-expanded-ledger-tpi https://github.com/Unjuno/ai-compute-economics.git
+git clone https://github.com/Unjuno/ai-compute-economics.git
 cd ai-compute-economics
 python3.12 -m venv .venv
 . .venv/bin/activate

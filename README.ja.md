@@ -6,7 +6,7 @@
 
 LLM APIの料金カタログとGPU貸出オファーは、モデル公開の前後でどう変わるか。BTC価格とハッシュレートを加えると、予測は改善するか。このリポジトリは、測定対象・欠測・取得時点・計算過程を保存し、その問いに答えられる範囲を明示します。
 
-**現行版：CP55、2026年12月9日。** 限定した回顧研究と公開用の図表・説明を完成させた版です。最新成果は[研究ブランチ](https://github.com/Unjuno/ai-compute-economics/tree/research/checkpoint-02-expanded-ledger-tpi)にあり、既定ブランチへの統合は[PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1)で管理します。`main`への反映はPRの状態で確認してください。[完了記録](research/forecast_completion_2027.json)／[公開整備の記録](docs/checkpoints/55-publication.md)。
+**現行版：CP55、2026年12月9日。** 限定した回顧研究と公開用の図表・説明を完成させた版です。成果は[PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1)を通じて既定の[`main`ブランチ](https://github.com/Unjuno/ai-compute-economics)へ統合済みです。検証に必要な過去のコミット履歴も保持しています。[完了記録](research/forecast_completion_2027.json)／[公開整備の記録](docs/checkpoints/55-publication.md)。
 
 ## 1. 本論：分かったことと、未確定のこと
 
@@ -72,7 +72,7 @@ LLM APIの料金カタログとGPU貸出オファーは、モデル公開の前�
 Python 3.12と固定した依存パッケージを使います。取得と環境構築の後は、保存済み入力だけで再現でき、GPUやAPIキーは不要です。
 
 ```sh
-git clone --branch research/checkpoint-02-expanded-ledger-tpi https://github.com/Unjuno/ai-compute-economics.git
+git clone https://github.com/Unjuno/ai-compute-economics.git
 cd ai-compute-economics
 python3.12 -m venv .venv
 . .venv/bin/activate
