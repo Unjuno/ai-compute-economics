@@ -65,6 +65,10 @@ LLM APIの料金カタログとGPU貸出オファーは、モデル公開の前�
 
 [SVG](docs/figures/claim_detection.svg) · [PNG](docs/figures/claim_detection.png) · [CSV：同時通過数・割合・区間](publication/tables/claim_detection.csv)
 
+### 追加研究CP60：外部データによる価格測定の再検証（2026年12月10日）
+
+[外部データ測定ブリッジ](research/measurement_bridge_2027/README.md)を追加。公開Zhuデータ21,791料金行、85/85 payload hashを検証。2025年1月～2026年7月の共通月ラベルで、本研究感度指数−3.22%、外部対応モデル指数−10.30%、外部品質調整指数−52.80%。原データから独自対応キー連鎖・9品質回帰を計算し、共通品質範囲への限定で品質係数が逆転することも確認した。実効料金・タスク費用・モデル公開の因果効果は別の測定問題。CP55の凍結図表は変更しない。
+
 ## 2. 再現と利用
 
 ### 最短の図表再現

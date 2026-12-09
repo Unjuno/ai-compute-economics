@@ -1,0 +1,1518 @@
+{
+  "archive": {
+    "bytes": 4226504,
+    "manifest_sha256": "7892e6de33db5054d52df7d8776de39f9655220e4a9047e366be123495665a84",
+    "sha256": "7560ba942b61be85b9d9c4504ea5ac332fe1dbc693998cef7cf1e6c98efbacf7",
+    "verified_payloads": 85
+  },
+  "checkpoint": "60",
+  "design_commit": "abd7f60d6a1a8fbaa243afe439423c6afe8a0ac8",
+  "independent_matched_chain": {
+    "10:1": {
+      "endpoint_equal_pct": -5.262943895157831,
+      "links": [
+        {
+          "log_endpoint_equal": -0.004506046967766667,
+          "log_provider_equal": 0.0009658627182323171,
+          "month": "2025-02",
+          "n_matched": 342,
+          "n_providers": 13
+        },
+        {
+          "log_endpoint_equal": -0.011184588901648288,
+          "log_provider_equal": -0.012246740336866884,
+          "month": "2025-03",
+          "n_matched": 387,
+          "n_providers": 13
+        },
+        {
+          "log_endpoint_equal": -0.014222591900692574,
+          "log_provider_equal": -0.0012751289290276102,
+          "month": "2025-04",
+          "n_matched": 442,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.01225540776102039,
+          "log_provider_equal": -0.0012455295828166426,
+          "month": "2025-05",
+          "n_matched": 523,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0037081128568849007,
+          "log_provider_equal": 0.00033062391729177693,
+          "month": "2025-06",
+          "n_matched": 529,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.016250696678903914,
+          "log_provider_equal": -0.007831220872974992,
+          "month": "2025-07",
+          "n_matched": 609,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.004223852424264043,
+          "log_provider_equal": 0.0039628418673633625,
+          "month": "2025-08",
+          "n_matched": 616,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.003176627689077237,
+          "log_provider_equal": 0.0002702586835625004,
+          "month": "2025-09",
+          "n_matched": 683,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": 0.015881391625337186,
+          "log_provider_equal": -0.004572843133528419,
+          "month": "2025-10",
+          "n_matched": 765,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.0007992329995383083,
+          "log_provider_equal": -6.885622646398333e-05,
+          "month": "2025-11",
+          "n_matched": 825,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.0064121266528792634,
+          "log_provider_equal": -0.0017841840414350206,
+          "month": "2025-12",
+          "n_matched": 854,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.0031244284301333203,
+          "log_provider_equal": -0.0018267517877917172,
+          "month": "2026-01",
+          "n_matched": 961,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0003678472920367402,
+          "log_provider_equal": 0.0034171105937371086,
+          "month": "2026-02",
+          "n_matched": 993,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.002542136187936385,
+          "log_provider_equal": -0.0002379892971020799,
+          "month": "2026-03",
+          "n_matched": 974,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.0003519629236445714,
+          "log_provider_equal": -3.3119421848168646e-05,
+          "month": "2026-04",
+          "n_matched": 1019,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0019203165378546478,
+          "log_provider_equal": 0.0001701645015269185,
+          "month": "2026-05",
+          "n_matched": 1091,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.01761081238583271,
+          "log_provider_equal": -0.023053169476044647,
+          "month": "2026-06",
+          "n_matched": 1236,
+          "n_providers": 19
+        },
+        {
+          "log_endpoint_equal": 0.005916920976159705,
+          "log_provider_equal": 0.0004502730167878017,
+          "month": "2026-07",
+          "n_matched": 1350,
+          "n_providers": 20
+        }
+      ],
+      "provider_equal_pct": -4.362807414512781
+    },
+    "1:1": {
+      "endpoint_equal_pct": -2.796687080287273,
+      "links": [
+        {
+          "log_endpoint_equal": -0.0027909095895028127,
+          "log_provider_equal": 0.001171896080847785,
+          "month": "2025-02",
+          "n_matched": 342,
+          "n_providers": 13
+        },
+        {
+          "log_endpoint_equal": -0.002711687371047104,
+          "log_provider_equal": -0.011253701907932099,
+          "month": "2025-03",
+          "n_matched": 387,
+          "n_providers": 13
+        },
+        {
+          "log_endpoint_equal": -0.010917180294999381,
+          "log_provider_equal": -0.0009787816816206342,
+          "month": "2025-04",
+          "n_matched": 442,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.007149655482765219,
+          "log_provider_equal": -0.000800552338769408,
+          "month": "2025-05",
+          "n_matched": 523,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.009750417213617918,
+          "log_provider_equal": 0.0008693697465032663,
+          "month": "2025-06",
+          "n_matched": 529,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.01653831226305311,
+          "log_provider_equal": -0.007857913632918129,
+          "month": "2025-07",
+          "n_matched": 609,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0075409778004665124,
+          "log_provider_equal": 0.004248669894661247,
+          "month": "2025-08",
+          "n_matched": 616,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0036373123420862783,
+          "log_provider_equal": 0.000309452457604002,
+          "month": "2025-09",
+          "n_matched": 683,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": 0.012737502841431375,
+          "log_provider_equal": -0.003410996446834521,
+          "month": "2025-10",
+          "n_matched": 765,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.0002911693352871554,
+          "log_provider_equal": -2.5085077444852046e-05,
+          "month": "2025-11",
+          "n_matched": 825,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.004807678462743658,
+          "log_provider_equal": -0.0017650901916031376,
+          "month": "2025-12",
+          "n_matched": 854,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.0032207937727414255,
+          "log_provider_equal": -0.0024143049101860814,
+          "month": "2026-01",
+          "n_matched": 961,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0005758390876806174,
+          "log_provider_equal": 0.0026389125608495562,
+          "month": "2026-02",
+          "n_matched": 993,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.0036889868217215237,
+          "log_provider_equal": -0.00034535497542837026,
+          "month": "2026-03",
+          "n_matched": 974,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.0003213222894475856,
+          "log_provider_equal": -3.0236163352764773e-05,
+          "month": "2026-04",
+          "n_matched": 1019,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0018822461297407621,
+          "log_provider_equal": 0.00016679097852072543,
+          "month": "2026-05",
+          "n_matched": 1091,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.022623873461266392,
+          "log_provider_equal": -0.023462931501085058,
+          "month": "2026-06",
+          "n_matched": 1236,
+          "n_providers": 19
+        },
+        {
+          "log_endpoint_equal": 0.010571882163162573,
+          "log_provider_equal": 0.00080451188953041,
+          "month": "2026-07",
+          "n_matched": 1350,
+          "n_providers": 20
+        }
+      ],
+      "provider_equal_pct": -4.125998908558217
+    },
+    "3:1": {
+      "endpoint_equal_pct": -4.031237785810013,
+      "links": [
+        {
+          "log_endpoint_equal": -0.0035995883917998087,
+          "log_provider_equal": 0.0010747523680323394,
+          "month": "2025-02",
+          "n_matched": 342,
+          "n_providers": 13
+        },
+        {
+          "log_endpoint_equal": -0.007194519281151009,
+          "log_provider_equal": -0.011779097410418536,
+          "month": "2025-03",
+          "n_matched": 387,
+          "n_providers": 13
+        },
+        {
+          "log_endpoint_equal": -0.012706560299819685,
+          "log_provider_equal": -0.0011392088544665924,
+          "month": "2025-04",
+          "n_matched": 442,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.009879823053321368,
+          "log_provider_equal": -0.0010384922886779004,
+          "month": "2025-05",
+          "n_matched": 523,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.007195720789676632,
+          "log_provider_equal": 0.0006415871056360928,
+          "month": "2025-06",
+          "n_matched": 529,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.016315857232170328,
+          "log_provider_equal": -0.007837268233069362,
+          "month": "2025-07",
+          "n_matched": 609,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.005585196664970787,
+          "log_provider_equal": 0.003976659432610674,
+          "month": "2025-08",
+          "n_matched": 616,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0034125964541130917,
+          "log_provider_equal": 0.00029033425238655225,
+          "month": "2025-09",
+          "n_matched": 683,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": 0.014658335952274169,
+          "log_provider_equal": -0.0039071264421231605,
+          "month": "2025-10",
+          "n_matched": 765,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.000677373603432732,
+          "log_provider_equal": -5.835768826566458e-05,
+          "month": "2025-11",
+          "n_matched": 825,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.005647257596124419,
+          "log_provider_equal": -0.0017835524978018086,
+          "month": "2025-12",
+          "n_matched": 854,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.0030182852497512,
+          "log_provider_equal": -0.002017511981547789,
+          "month": "2026-01",
+          "n_matched": 961,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.00040041644461642225,
+          "log_provider_equal": 0.0029963694251530578,
+          "month": "2026-02",
+          "n_matched": 993,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.0030938180291413685,
+          "log_provider_equal": -0.0002896365590526425,
+          "month": "2026-03",
+          "n_matched": 974,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": -0.00036122005932868903,
+          "log_provider_equal": -3.399051070790785e-05,
+          "month": "2026-04",
+          "n_matched": 1019,
+          "n_providers": 17
+        },
+        {
+          "log_endpoint_equal": 0.0019961314271275394,
+          "log_provider_equal": 0.00017688266626024574,
+          "month": "2026-05",
+          "n_matched": 1091,
+          "n_providers": 18
+        },
+        {
+          "log_endpoint_equal": -0.020512141218668886,
+          "log_provider_equal": -0.023290323718212505,
+          "month": "2026-06",
+          "n_matched": 1236,
+          "n_providers": 19
+        },
+        {
+          "log_endpoint_equal": 0.008610605207502777,
+          "log_provider_equal": 0.000655260260999366,
+          "month": "2026-07",
+          "n_matched": 1350,
+          "n_providers": 20
+        }
+      ],
+      "provider_equal_pct": -4.243600119049902
+    }
+  },
+  "independent_quality_fits": {
+    "blend_10to1": {
+      "blend": "10:1",
+      "distinct_quality_models": [
+        18,
+        117
+      ],
+      "fwl_check_abs_error": 0.0,
+      "gram": {
+        "dd": 25.047602483648994,
+        "dq": 33.613076533587,
+        "dy": -9.632421502463863,
+        "qq": 134.8920196371104,
+        "qy": 25.251625396498877
+      },
+      "n_end": 147,
+      "n_start": 33,
+      "provider_month_counts": [
+        {
+          "end": 110,
+          "provider": "artificial_analysis",
+          "start": 19
+        },
+        {
+          "end": 22,
+          "provider": "azure",
+          "start": 5
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 3
+        },
+        {
+          "end": 4,
+          "provider": "mistral",
+          "start": 3
+        },
+        {
+          "end": 10,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta",
+      "quality_adjusted_log": -0.9551950124862519,
+      "quality_adjusted_pct": -61.52628913033684,
+      "quality_coefficient": 0.4252191390566133,
+      "quality_range_by_month": [
+        [
+          -1.0097,
+          0.3657
+        ],
+        [
+          -1.0097,
+          2.8191
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.3845646108745091,
+      "time_only_pct": -31.92530384842475,
+      "weights": "equal"
+    },
+    "blend_1to1": {
+      "blend": "1:1",
+      "distinct_quality_models": [
+        18,
+        117
+      ],
+      "fwl_check_abs_error": 1.1102230246251565e-16,
+      "gram": {
+        "dd": 25.047602483648994,
+        "dq": 33.613076533587,
+        "dy": -2.6537683163744945,
+        "qq": 134.8920196371104,
+        "qy": 43.59432463301276
+      },
+      "n_end": 147,
+      "n_start": 33,
+      "provider_month_counts": [
+        {
+          "end": 110,
+          "provider": "artificial_analysis",
+          "start": 19
+        },
+        {
+          "end": 22,
+          "provider": "azure",
+          "start": 5
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 3
+        },
+        {
+          "end": 4,
+          "provider": "mistral",
+          "start": 3
+        },
+        {
+          "end": 10,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta",
+      "quality_adjusted_log": -0.8107632646921031,
+      "quality_adjusted_pct": -55.548134868381915,
+      "quality_coefficient": 0.5252095156579488,
+      "quality_range_by_month": [
+        [
+          -1.0097,
+          0.3657
+        ],
+        [
+          -1.0097,
+          2.8191
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.10594899524243356,
+      "time_only_pct": -10.052947581801167,
+      "weights": "equal"
+    },
+    "main": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        18,
+        117
+      ],
+      "fwl_check_abs_error": 0.0,
+      "gram": {
+        "dd": 25.047602483648994,
+        "dq": 33.613076533587,
+        "dy": -5.958684405744707,
+        "qq": 134.8920196371104,
+        "qy": 35.21548367051972
+      },
+      "n_end": 147,
+      "n_start": 33,
+      "provider_month_counts": [
+        {
+          "end": 110,
+          "provider": "artificial_analysis",
+          "start": 19
+        },
+        {
+          "end": 22,
+          "provider": "azure",
+          "start": 5
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 3
+        },
+        {
+          "end": 4,
+          "provider": "mistral",
+          "start": 3
+        },
+        {
+          "end": 10,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta",
+      "quality_adjusted_log": -0.8837631495828591,
+      "quality_adjusted_pct": -58.67750452085229,
+      "quality_coefficient": 0.4812848249263783,
+      "quality_range_by_month": [
+        [
+          -1.0097,
+          0.3657
+        ],
+        [
+          -1.0097,
+          2.8191
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.23789440165518916,
+      "time_only_pct": -21.171407161189173,
+      "weights": "equal"
+    },
+    "provider_month_equal": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        18,
+        117
+      ],
+      "fwl_check_abs_error": 0.0,
+      "gram": {
+        "dd": 2.5,
+        "dq": 2.707937583732057,
+        "dy": -1.0038542303459566,
+        "qq": 6.3021071727635585,
+        "qy": -0.6949744151897566
+      },
+      "n_end": 147,
+      "n_start": 33,
+      "provider_month_counts": [
+        {
+          "end": 110,
+          "provider": "artificial_analysis",
+          "start": 19
+        },
+        {
+          "end": 22,
+          "provider": "azure",
+          "start": 5
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 3
+        },
+        {
+          "end": 4,
+          "provider": "mistral",
+          "start": 3
+        },
+        {
+          "end": 10,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta",
+      "quality_adjusted_log": -0.5276975953117707,
+      "quality_adjusted_pct": -41.00382621646194,
+      "quality_coefficient": 0.11646862166549748,
+      "quality_range_by_month": [
+        [
+          -1.0097,
+          0.3657
+        ],
+        [
+          -1.0097,
+          2.8191
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.40154169213838264,
+      "time_only_pct": -33.07125849055012,
+      "weights": "provider_month_equal"
+    },
+    "same_subset_eci": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        11,
+        80
+      ],
+      "fwl_check_abs_error": 4.440892098500626e-16,
+      "gram": {
+        "dd": 15.56439393939394,
+        "dq": 266.53390151515157,
+        "dy": -4.75198918700182,
+        "qq": 12522.358222601011,
+        "qy": 299.1736013198112
+      },
+      "n_end": 102,
+      "n_start": 20,
+      "provider_month_counts": [
+        {
+          "end": 77,
+          "provider": "artificial_analysis",
+          "start": 11
+        },
+        {
+          "end": 18,
+          "provider": "azure",
+          "start": 4
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 2
+        },
+        {
+          "end": 6,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "openai"
+      ],
+      "quality": "eci",
+      "quality_adjusted_log": -1.1241974802334083,
+      "quality_adjusted_pct": -67.50868880470917,
+      "quality_coefficient": 0.047819294988635574,
+      "quality_range_by_month": [
+        [
+          117.91,
+          132.87
+        ],
+        [
+          125.83,
+          161.53
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.30531154669468985,
+      "time_only_pct": -26.3106238189865,
+      "weights": "equal"
+    },
+    "same_subset_theta_alt_z": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        16,
+        116
+      ],
+      "fwl_check_abs_error": 1.1102230246251565e-16,
+      "gram": {
+        "dd": 22.3486568986569,
+        "dq": 32.77941903196418,
+        "dy": -5.779057453346488,
+        "qq": 148.82285034017443,
+        "qy": 34.5492134438795
+      },
+      "n_end": 145,
+      "n_start": 29,
+      "provider_month_counts": [
+        {
+          "end": 109,
+          "provider": "artificial_analysis",
+          "start": 17
+        },
+        {
+          "end": 22,
+          "provider": "azure",
+          "start": 4
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 3
+        },
+        {
+          "end": 3,
+          "provider": "mistral",
+          "start": 2
+        },
+        {
+          "end": 10,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta_alt_z",
+      "quality_adjusted_log": -0.8849915597832004,
+      "quality_adjusted_pct": -58.72823433091512,
+      "quality_coefficient": 0.42707636949893213,
+      "quality_range_by_month": [
+        [
+          -2.379272554231084,
+          -1.0281515919550905
+        ],
+        [
+          -2.2073134555953398,
+          1.8339420704344769
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.2585863427745314,
+      "time_only_pct": -22.785764074271896,
+      "weights": "equal"
+    },
+    "same_subset_theta_for_eci": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        11,
+        80
+      ],
+      "fwl_check_abs_error": 1.1102230246251565e-16,
+      "gram": {
+        "dd": 15.56439393939394,
+        "dq": 20.661832196969698,
+        "dy": -4.75198918700182,
+        "qq": 82.7475514392803,
+        "qy": 19.3882546305339
+      },
+      "n_end": 102,
+      "n_start": 20,
+      "provider_month_counts": [
+        {
+          "end": 77,
+          "provider": "artificial_analysis",
+          "start": 11
+        },
+        {
+          "end": 18,
+          "provider": "azure",
+          "start": 4
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 2
+        },
+        {
+          "end": 6,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "openai"
+      ],
+      "quality": "theta",
+      "quality_adjusted_log": -0.9219610698603873,
+      "quality_adjusted_pct": -60.22617167851643,
+      "quality_coefficient": 0.4645171836454064,
+      "quality_range_by_month": [
+        [
+          -0.74,
+          0.3657
+        ],
+        [
+          -0.6092,
+          2.8191
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.30531154669468985,
+      "time_only_pct": -26.3106238189865,
+      "weights": "equal"
+    },
+    "same_subset_theta_z": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        16,
+        116
+      ],
+      "fwl_check_abs_error": 3.3306690738754696e-16,
+      "gram": {
+        "dd": 22.3486568986569,
+        "dq": 29.588484129888684,
+        "dy": -5.779057453346488,
+        "qq": 121.55545034046906,
+        "qy": 35.17462079938846
+      },
+      "n_end": 145,
+      "n_start": 29,
+      "provider_month_counts": [
+        {
+          "end": 109,
+          "provider": "artificial_analysis",
+          "start": 17
+        },
+        {
+          "end": 22,
+          "provider": "azure",
+          "start": 4
+        },
+        {
+          "end": 1,
+          "provider": "deepseek",
+          "start": 3
+        },
+        {
+          "end": 3,
+          "provider": "mistral",
+          "start": 2
+        },
+        {
+          "end": 10,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "deepseek",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta_z",
+      "quality_adjusted_log": -0.9468351445440445,
+      "quality_adjusted_pct": -61.2033058203465,
+      "quality_coefficient": 0.519845364978366,
+      "quality_range_by_month": [
+        [
+          -2.052618393565655,
+          -0.8014552352516235
+        ],
+        [
+          -1.7869959116284921,
+          1.6786707784554304
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.2585863427745314,
+      "time_only_pct": -22.785764074271896,
+      "weights": "equal"
+    },
+    "theta_overlap": {
+      "blend": "3:1",
+      "distinct_quality_models": [
+        18,
+        17
+      ],
+      "fwl_check_abs_error": 5.551115123125783e-17,
+      "gram": {
+        "dd": 14.386507936507936,
+        "dq": 3.6175494444444447,
+        "dy": -8.16023566401027,
+        "qq": 9.258369193388889,
+        "qy": -9.237576516992071
+      },
+      "n_end": 28,
+      "n_start": 30,
+      "provider_month_counts": [
+        {
+          "end": 17,
+          "provider": "artificial_analysis",
+          "start": 19
+        },
+        {
+          "end": 5,
+          "provider": "azure",
+          "start": 5
+        },
+        {
+          "end": 2,
+          "provider": "mistral",
+          "start": 3
+        },
+        {
+          "end": 4,
+          "provider": "openai",
+          "start": 3
+        }
+      ],
+      "providers": [
+        "artificial_analysis",
+        "azure",
+        "mistral",
+        "openai"
+      ],
+      "quality": "theta",
+      "quality_adjusted_log": -0.35079058580641626,
+      "quality_adjusted_pct": -29.586880651683277,
+      "quality_coefficient": -0.8606887521705051,
+      "quality_range_by_month": [
+        [
+          -1.0097,
+          0.3657
+        ],
+        [
+          -1.0097,
+          0.3657
+        ]
+      ],
+      "status": "DESCRIPTIVE",
+      "time_only_log": -0.5672144831827075,
+      "time_only_pct": -43.28970846564819,
+      "weights": "equal"
+    },
+    "theta_overlap_bounds": [
+      -1.0097,
+      0.3657
+    ]
+  },
+  "limits": [
+    "Monthly labels are not identical timestamps or market populations",
+    "Exact catalogue key is not proof of unchanged model quality",
+    "Author's frozen benchmark values may postdate price observations",
+    "Provider FE and time dummy do not identify causal effects",
+    "Upstream published index values are read, not re-estimated IRT",
+    "Paid aggregate endpoints are rounded public summaries, not gateway microdata",
+    "No actual fixed-task billing or success outcomes"
+  ],
+  "panel": {
+    "crosswalk": {
+      "ambiguous_keys_excluded": 160,
+      "candidate_keys_tier12": 560,
+      "usable_strict_keys": 390
+    },
+    "monthly_filter_counts": {
+      "2025-01": {
+        "all": 374,
+        "eligible_unique": 356,
+        "wayback_primary_observed": 368
+      },
+      "2025-02": {
+        "all": 414,
+        "eligible_unique": 394,
+        "wayback_primary_observed": 408
+      },
+      "2025-03": {
+        "all": 491,
+        "eligible_unique": 458,
+        "wayback_primary_observed": 486
+      },
+      "2025-04": {
+        "all": 586,
+        "eligible_unique": 539,
+        "wayback_primary_observed": 582
+      },
+      "2025-05": {
+        "all": 628,
+        "eligible_unique": 579,
+        "wayback_primary_observed": 625
+      },
+      "2025-06": {
+        "all": 682,
+        "eligible_unique": 631,
+        "wayback_primary_observed": 679
+      },
+      "2025-07": {
+        "all": 724,
+        "eligible_unique": 662,
+        "wayback_primary_observed": 721
+      },
+      "2025-08": {
+        "all": 777,
+        "eligible_unique": 703,
+        "wayback_primary_observed": 774
+      },
+      "2025-09": {
+        "all": 917,
+        "eligible_unique": 832,
+        "wayback_primary_observed": 913
+      },
+      "2025-10": {
+        "all": 970,
+        "eligible_unique": 876,
+        "wayback_primary_observed": 965
+      },
+      "2025-11": {
+        "all": 1063,
+        "eligible_unique": 955,
+        "wayback_primary_observed": 1058
+      },
+      "2025-12": {
+        "all": 1094,
+        "eligible_unique": 979,
+        "wayback_primary_observed": 1089
+      },
+      "2026-01": {
+        "all": 1192,
+        "eligible_unique": 1060,
+        "wayback_primary_observed": 1186
+      },
+      "2026-02": {
+        "all": 1228,
+        "eligible_unique": 1074,
+        "wayback_primary_observed": 1224
+      },
+      "2026-03": {
+        "all": 1225,
+        "eligible_unique": 1069,
+        "wayback_primary_observed": 1219
+      },
+      "2026-04": {
+        "all": 1342,
+        "eligible_unique": 1171,
+        "wayback_primary_observed": 1336
+      },
+      "2026-05": {
+        "all": 1497,
+        "eligible_unique": 1277,
+        "wayback_primary_observed": 1491
+      },
+      "2026-06": {
+        "all": 1604,
+        "eligible_unique": 1390,
+        "wayback_primary_observed": 1598
+      },
+      "2026-07": {
+        "all": 1714,
+        "eligible_unique": 1487,
+        "wayback_primary_observed": 1707
+      },
+      "2026-08": {
+        "all": 1056,
+        "eligible_unique": 22,
+        "wayback_primary_observed": 24
+      }
+    },
+    "quality_and_task_support": {
+      "2025-01": {
+        "distinct_quality_models": 18,
+        "positive_task_token_proxy": 1,
+        "providers": 6,
+        "strict_joined_endpoints": 34,
+        "task_token_proxy_measured_in_row": 0
+      },
+      "2026-07": {
+        "distinct_quality_models": 118,
+        "positive_task_token_proxy": 49,
+        "providers": 13,
+        "strict_joined_endpoints": 164,
+        "task_token_proxy_measured_in_row": 42
+      },
+      "2026-08": {
+        "distinct_quality_models": 16,
+        "positive_task_token_proxy": 16,
+        "providers": 1,
+        "strict_joined_endpoints": 16,
+        "task_token_proxy_measured_in_row": 16
+      }
+    },
+    "raw_rows": 21791
+  },
+  "periods": {
+    "end": "2026-07",
+    "links": 18,
+    "months": 19,
+    "start": "2025-01"
+  },
+  "project_blob": "c108c6e2eecb2d47a1b1c8699cd3c8cc8741d638",
+  "runtime": {
+    "duckdb": "1.4.4",
+    "python": "3.12",
+    "threads": 1
+  },
+  "schema_version": 1,
+  "scope": "bounded retrospective external-data diagnostic; no causal estimate, actual invoice or new prospective forecast",
+  "source_comparison": {
+    "august_sensitivity": {
+      "e2_matched_chain": {
+        "change_pct": -14.253921058424146,
+        "end": 66.799132295112,
+        "start": 77.90342499582566
+      },
+      "e3b_w13": {
+        "change_pct": -68.40299999999999,
+        "end": 31.597,
+        "start": 100.0
+      },
+      "index_baseline": {
+        "change_pct": -82.795,
+        "end": 17.205,
+        "start": 100.0
+      },
+      "index_excluded": {
+        "change_pct": -62.804,
+        "end": 37.196,
+        "start": 100.0
+      },
+      "token_dynamic": {
+        "change_pct": -4.02983658328242,
+        "end": 71.2895031626,
+        "start": 74.2829861121
+      },
+      "token_raw": {
+        "change_pct": -29.541806495854694,
+        "end": 61.0019845726,
+        "start": 86.5789790211
+      },
+      "token_sensitivity": {
+        "change_pct": -3.696731248378393,
+        "end": 84.9247175343,
+        "start": 88.1846677015
+      }
+    },
+    "main": {
+      "e2_matched_chain": {
+        "change_pct": -10.302577224663779,
+        "end": 69.8773644749727,
+        "start": 77.90342499582566
+      },
+      "e3b_w13": {
+        "change_pct": -52.79899999999999,
+        "end": 47.201,
+        "start": 100.0
+      },
+      "index_baseline": {
+        "change_pct": -73.74300000000001,
+        "end": 26.257,
+        "start": 100.0
+      },
+      "index_excluded": {
+        "change_pct": -43.753,
+        "end": 56.247,
+        "start": 100.0
+      },
+      "token_dynamic": {
+        "change_pct": 1.8207046889027634,
+        "end": 75.6354599233,
+        "start": 74.2829861121
+      },
+      "token_raw": {
+        "change_pct": -25.19498270461684,
+        "end": 64.7654202309,
+        "start": 86.5789790211
+      },
+      "token_sensitivity": {
+        "change_pct": -3.22367508252418,
+        "end": 85.3418805422,
+        "start": 88.1846677015
+      }
+    },
+    "monthly_levels": [
+      {
+        "e2_matched_chain": 77.90342499582566,
+        "e3b_w13": 100.0,
+        "index_baseline": 100.0,
+        "index_excluded": 100.0,
+        "month": "2025-01",
+        "project_week_ending": "2025-01-26",
+        "token_dynamic": 74.2829861121,
+        "token_raw": 86.5789790211,
+        "token_sensitivity": 88.1846677015
+      },
+      {
+        "e2_matched_chain": 78.02597875074059,
+        "e3b_w13": 86.484,
+        "index_baseline": 78.635,
+        "index_excluded": 94.681,
+        "month": "2025-02",
+        "project_week_ending": "2025-02-23",
+        "token_dynamic": 75.7856426525,
+        "token_raw": 89.1328852552,
+        "token_sensitivity": 88.8205190057
+      },
+      {
+        "e2_matched_chain": 77.02137739907201,
+        "e3b_w13": 84.496,
+        "index_baseline": 79.353,
+        "index_excluded": 104.437,
+        "month": "2025-03",
+        "project_week_ending": "2025-03-30",
+        "token_dynamic": 76.5198591579,
+        "token_raw": 88.4881998275,
+        "token_sensitivity": 88.1780928785
+      },
+      {
+        "e2_matched_chain": 73.9913042879549,
+        "e3b_w13": 79.086,
+        "index_baseline": 69.501,
+        "index_excluded": 99.615,
+        "month": "2025-04",
+        "project_week_ending": "2025-04-27",
+        "token_dynamic": 88.1617207421,
+        "token_raw": 88.1183178727,
+        "token_sensitivity": 88.1525846145
+      },
+      {
+        "e2_matched_chain": 72.13439122476221,
+        "e3b_w13": 72.145,
+        "index_baseline": 58.937,
+        "index_excluded": 93.607,
+        "month": "2025-05",
+        "project_week_ending": "2025-05-25",
+        "token_dynamic": 84.6429672863,
+        "token_raw": 85.349632259,
+        "token_sensitivity": 85.8236821195
+      },
+      {
+        "e2_matched_chain": 71.68030359906675,
+        "e3b_w13": 73.418,
+        "index_baseline": 55.02,
+        "index_excluded": 90.868,
+        "month": "2025-06",
+        "project_week_ending": "2025-06-29",
+        "token_dynamic": 85.3152480376,
+        "token_raw": 85.2447014762,
+        "token_sensitivity": 85.806955721
+      },
+      {
+        "e2_matched_chain": 67.51209154403263,
+        "e3b_w13": 72.095,
+        "index_baseline": 53.129,
+        "index_excluded": 89.674,
+        "month": "2025-07",
+        "project_week_ending": "2025-07-27",
+        "token_dynamic": 83.65751972,
+        "token_raw": 85.2447014762,
+        "token_sensitivity": 85.806955721
+      },
+      {
+        "e2_matched_chain": 69.51045590790753,
+        "e3b_w13": 64.681,
+        "index_baseline": 47.276,
+        "index_excluded": 80.958,
+        "month": "2025-08",
+        "project_week_ending": "2025-08-31",
+        "token_dynamic": 85.8672150844,
+        "token_raw": 84.3898385281,
+        "token_sensitivity": 85.1456790067
+      },
+      {
+        "e2_matched_chain": 71.28107529398751,
+        "e3b_w13": 51.879,
+        "index_baseline": 36.004,
+        "index_excluded": 64.714,
+        "month": "2025-09",
+        "project_week_ending": "2025-09-28",
+        "token_dynamic": 96.5790510232,
+        "token_raw": 84.6273297546,
+        "token_sensitivity": 85.343460012
+      },
+      {
+        "e2_matched_chain": 72.06990730567053,
+        "e3b_w13": 49.799,
+        "index_baseline": 32.993,
+        "index_excluded": 61.553,
+        "month": "2025-10",
+        "project_week_ending": "2025-10-26",
+        "token_dynamic": 90.3844169926,
+        "token_raw": 75.6053045343,
+        "token_sensitivity": 85.5101910492
+      },
+      {
+        "e2_matched_chain": 71.6177270132121,
+        "e3b_w13": 48.376,
+        "index_baseline": 31.933,
+        "index_excluded": 59.827,
+        "month": "2025-11",
+        "project_week_ending": "2025-11-30",
+        "token_dynamic": 91.8321873706,
+        "token_raw": 75.5586248982,
+        "token_sensitivity": 85.4573960155
+      },
+      {
+        "e2_matched_chain": 70.06271687726235,
+        "e3b_w13": 44.862,
+        "index_baseline": 28.523,
+        "index_excluded": 55.322,
+        "month": "2025-12",
+        "project_week_ending": "2025-12-28",
+        "token_dynamic": 85.7971637395,
+        "token_raw": 74.4279236121,
+        "token_sensitivity": 85.6831567935
+      },
+      {
+        "e2_matched_chain": 70.10211353993907,
+        "e3b_w13": 44.195,
+        "index_baseline": 27.537,
+        "index_excluded": 54.359,
+        "month": "2026-01",
+        "project_week_ending": "2026-01-25",
+        "token_dynamic": 83.1231523181,
+        "token_raw": 64.9292801398,
+        "token_sensitivity": 85.6376268317
+      },
+      {
+        "e2_matched_chain": 70.51893113135891,
+        "e3b_w13": 45.219,
+        "index_baseline": 27.793,
+        "index_excluded": 55.69,
+        "month": "2026-02",
+        "project_week_ending": "2026-02-22",
+        "token_dynamic": 84.7557828411,
+        "token_raw": 65.1041764782,
+        "token_sensitivity": 85.678381695
+      },
+      {
+        "e2_matched_chain": 70.68538931981698,
+        "e3b_w13": 45.898,
+        "index_baseline": 27.515,
+        "index_excluded": 56.202,
+        "month": "2026-03",
+        "project_week_ending": "2026-03-29",
+        "token_dynamic": 92.2124246914,
+        "token_raw": 65.0157708623,
+        "token_sensitivity": 85.5620381589
+      },
+      {
+        "e2_matched_chain": 70.79073103440045,
+        "e3b_w13": 44.572,
+        "index_baseline": 26.217,
+        "index_excluded": 54.404,
+        "month": "2026-04",
+        "project_week_ending": "2026-04-26",
+        "token_dynamic": 84.2913524395,
+        "token_raw": 65.0158557886,
+        "token_sensitivity": 85.5621499237
+      },
+      {
+        "e2_matched_chain": 71.59462891336452,
+        "e3b_w13": 45.944,
+        "index_baseline": 26.275,
+        "index_excluded": 55.477,
+        "month": "2026-05",
+        "project_week_ending": "2026-05-31",
+        "token_dynamic": 83.7794369146,
+        "token_raw": 65.0166194347,
+        "token_sensitivity": 85.563154897
+      },
+      {
+        "e2_matched_chain": 68.41555914637706,
+        "e3b_w13": 45.29,
+        "index_baseline": 25.643,
+        "index_excluded": 54.445,
+        "month": "2026-06",
+        "project_week_ending": "2026-06-28",
+        "token_dynamic": 74.9655532648,
+        "token_raw": 64.7654202309,
+        "token_sensitivity": 85.3418805422
+      },
+      {
+        "e2_matched_chain": 69.8773644749727,
+        "e3b_w13": 47.201,
+        "index_baseline": 26.257,
+        "index_excluded": 56.247,
+        "month": "2026-07",
+        "project_week_ending": "2026-07-26",
+        "token_dynamic": 75.6354599233,
+        "token_raw": 64.7654202309,
+        "token_sensitivity": 85.3418805422
+      },
+      {
+        "e2_matched_chain": 66.799132295112,
+        "e3b_w13": 31.597,
+        "index_baseline": 17.205,
+        "index_excluded": 37.196,
+        "month": "2026-08",
+        "project_week_ending": "2026-08-30",
+        "token_dynamic": 71.2895031626,
+        "token_raw": 61.0019845726,
+        "token_sensitivity": 84.9247175343
+      }
+    ],
+    "paid_context": {
+      "end_week_ending": "2026-11-29",
+      "gpu_cross_regime_change": "WITHHELD",
+      "gpu_end_regime": "vastai-exporter:8622",
+      "gpu_start_regime": "backfill",
+      "openrouter_paid_usd_per_million": {
+        "change_pct": -84.09090909090908,
+        "end": 0.14,
+        "start": 0.88
+      },
+      "project": {
+        "token_dynamic": {
+          "change_pct": -20.466120425729596,
+          "end": 73.199194151,
+          "start": 92.0352364839
+        },
+        "token_raw": {
+          "change_pct": -20.511008738093217,
+          "end": 59.1605983766,
+          "start": 74.4261531533
+        },
+        "token_sensitivity": {
+          "change_pct": -1.8141326029538885,
+          "end": 84.126749493,
+          "start": 85.6811186001
+        }
+      },
+      "reported_spend_multiple": 8.4,
+      "reported_token_multiple": 52,
+      "rounded_price_times_quantity": 8.272727272727273,
+      "start_week_ending": "2026-01-11"
+    },
+    "upstream_task_common_window": {
+      "e2": {
+        "change_pct": -7.287543125200225,
+        "end": 107.64359385482416,
+        "start": 116.10477974948674
+      },
+      "e3b": {
+        "change_pct": -14.666,
+        "end": 85.334,
+        "start": 100.0
+      },
+      "first_month": "2026-03",
+      "last_month": "2026-07",
+      "n_months": 5
+    }
+  }
+}

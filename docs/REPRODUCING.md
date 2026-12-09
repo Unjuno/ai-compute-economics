@@ -154,3 +154,7 @@ The publication package completes presentation and reproducibility of the bounde
 For the exact commit being reviewed, require all jobs defined by [ci.yml](../.github/workflows/ci.yml) to finish successfully. The existing `reproduce` job checks legacy outputs; `frozen-research` verifies the frozen history and supplemental analyses. The public figure gate adds the publication rebuild and checks. An old commit's green CI result does not establish that a later commit passed.
 
 The final publication report records observed checks. A different local environment may reveal a rendering difference; compare the exported numeric table and the recorded runtime before treating it as a changed scientific result.
+
+## 10. CP60 external measurement audit
+
+`python -m research.measurement_bridge_2027.verify` checks the saved aggregate and project pins offline. Optional raw replay uses the exact public external ZIP and DuckDB 1.4.4; see [CP60](../research/measurement_bridge_2027/README.md). It is a separate supplemental study, not a new CP55 figure input.

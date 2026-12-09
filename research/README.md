@@ -147,3 +147,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP59 publication closeout
 
 [Release scope and handoff](../docs/checkpoints/59-release-closeout.md). The scientific edition stays CP55; CP58 operational rehearsal CI passed. This is the public retrospective stopping point; future observations are separate evidence. No frozen data or analysis outputs changed.
+
+## CP60 external measurement bridge
+
+[External dataset and quality-support diagnostic](measurement_bridge_2027/README.md): actual pinned external archive replay, same-calendar comparisons, independent matched-endpoint chains and nine quality-fit sensitivities. No new causal effect or prospective forecast. CP55 numerical artifacts remain frozen.

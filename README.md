@@ -29,6 +29,10 @@ The token series is a historical catalogue sensitivity measure, not a constant-q
 
 [SVG](docs/figures/market_history.svg) · [PNG](docs/figures/market_history.png) · [CSV: all 655 series-week rows, including missing values](publication/tables/market_history.csv)
 
+### Supplemental external measurement audit (CP60, 10 December 2026)
+
+[CP60 external-data measurement bridge](research/measurement_bridge_2027/README.md) uses a hash-verified public Zhu dataset (21,791 price rows). Over the aligned 2025-01–2026-07 month labels, our fixed catalogue sensitivity changes −3.22%, the upstream matched-chain series −10.30%, and the upstream rolling quality-adjusted series −52.80%. Our separate raw-data matched chain and nine quality-fit sensitivities are reproducible. Quality overlap restriction reverses the fitted quality coefficient: do not treat the full-range estimate as a fixed-quality market truth. Paid-gateway summaries and task-cost proxies are separate measurements. The frozen CP55 figures remain unchanged.
+
 ## 2. Release-window comparisons depend on the preceding period
 
 ![On the same 20 open-only and 23 closed-only anchors, the mean open-minus-closed total contrast reverses sign after subtracting the preceding window, for both A100 and H100.](docs/figures/release_windows.svg)

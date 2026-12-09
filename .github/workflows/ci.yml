@@ -114,6 +114,8 @@ jobs:
         run: python -m research.private_archive_2027.selftest
       - name: Rehearse CP58 single-attempt weekly operation and archive copy acceptance
         run: python -m research.weekly_operations_2027.selftest
+      - name: Verify CP60 external measurement bridge saved arithmetic and pins
+        run: python -m research.measurement_bridge_2027.verify
       - name: Recompute CP54h historical paired errors and power sensitivities
         run: node research/forecast_power_2027/analyze.mjs --check
       - name: Recompute CP54i conditional calibration and refit simulations

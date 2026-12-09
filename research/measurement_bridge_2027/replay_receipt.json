@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "checkpoint": "60",
+  "date_jst": "2026-12-10",
+  "runtime": {
+    "python": "3.12.3",
+    "platform": "Linux x86_64",
+    "duckdb": "1.4.4",
+    "duckdb_wheel": "duckdb-1.4.4-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+    "duckdb_wheel_sha256": "b297eff642503fd435a9de5a9cb7db4eccb6f61d61a55b30d2636023f149855f",
+    "threads": 1
+  },
+  "upstream_archive_downloaded": true,
+  "manifest_members_verified": 85,
+  "byte_identical_replays": 2,
+  "file_sha256": {
+    "analyze.py": "93b668556346f5bb9245f1b44783b6c80a9b52c69808dc3e5068aabb56a8e330",
+    "result.json": "9248472fd7532950c3b0abf9e5e0d8b54f2cd180f5e5525ff007842031ab3dc7"
+  },
+  "scope": "Actual two offline computations from the pinned upstream release and project input; not independent third-party replication or original IRT re-estimation. No upstream source bodies redistributed."
+}
