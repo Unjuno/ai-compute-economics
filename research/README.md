@@ -121,3 +121,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54i conditional finite-sample calibration
 
 [Japanese report](forecast_calibration_2027/README.md), [results](forecast_calibration_2027/result.json). Joint calendar block simulation and coefficient-null refit; 51,000 accepted/structural runs. Both nominal and fixed pooled calibration fail the all-scenario criterion. No production forecast, frozen registry unchanged.
+
+## CP54j robust forecast evaluation candidates
+
+[Japanese report](forecast_robust_2027/README.md), [results](forecast_robust_2027/result.json). Nine contrasts with zero benchmark, envelope calibration and eight conditional stress environments, token hurdle diagnostics. 24-cell simulation gate passes only conditionally; power/real evaluation remain unresolved. Frozen registry and production stop unchanged.
