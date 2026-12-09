@@ -131,3 +131,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54j robust forecast evaluation candidates
 
 [Japanese report](forecast_robust_2027/README.md), [results](forecast_robust_2027/result.json). Nine contrasts with zero benchmark, envelope calibration and eight conditional stress environments, token hurdle diagnostics. 24-cell simulation gate passes only conditionally; power/real evaluation remain unresolved. Frozen registry and production stop unchanged.
+
+## CP56 nonempty pilot rehearsal
+
+[Japanese report and offline check](pilot_rehearsal_2027/README.md). The unchanged collectors, bridge and support audit are exercised with explicitly synthetic nonempty private stores, mixed failures and corrupted bytes. No new observations, forecasts or frozen registry changes. CI runs the rehearsal; actual archive restoration and first scheduled capture still need real evidence.
