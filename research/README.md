@@ -117,3 +117,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP54h forecast error and power sensitivity
 
 [Japanese report](forecast_power_2027/README.md), [results](forecast_power_2027/result.json). Frozen CP36 lag-two retrospective replay, 65 common test weeks, paired-loss HAC and conditional power/MDE sensitivities. No calibrated finite-sample test or production forecast; zero-change benchmark retained, frozen registry unchanged.
+
+## CP54i conditional finite-sample calibration
+
+[Japanese report](forecast_calibration_2027/README.md), [results](forecast_calibration_2027/result.json). Joint calendar block simulation and coefficient-null refit; 51,000 accepted/structural runs. Both nominal and fixed pooled calibration fail the all-scenario criterion. No production forecast, frozen registry unchanged.
