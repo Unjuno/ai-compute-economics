@@ -1,0 +1,160 @@
+{
+  "checkpoint": "54l",
+  "parent": "16d73cafc87e819d7d3a975abd0f8de03f7ee7dd",
+  "scope": "Predeclared conditional structural alternative and refit diagnostic; not prospective performance, causal inference, test-size certification, or a production model.",
+  "inputs": [
+    {
+      "id": "historical_forecasts",
+      "path": "research/forecast_power_2027/result.json",
+      "git_blob": "b98733b24440cf6ef7a12b4c6cb4207860ba08f8"
+    },
+    {
+      "id": "weekly_changes",
+      "path": "data/collection_36/weekly_changes.csv",
+      "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856",
+      "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0"
+    },
+    {
+      "id": "claim_critical_values",
+      "path": "research/forecast_claim_2027/result.json",
+      "git_blob": "6b0d771231770bbbdf7fc8562cce741fcfedf926"
+    },
+    {
+      "id": "coefficient_reference",
+      "path": "research/forecast_calibration_2027/result.json",
+      "git_blob": "e0d7f5661a68e30fe9caed2cabd58cedb4ca56f9"
+    }
+  ],
+  "outcomes": [
+    "token_sensitivity_log_pp",
+    "h100_offer_log_pp",
+    "a100_offer_log_pp"
+  ],
+  "component_order": [
+    "token_sensitivity_log_pp|hash_vs_btc",
+    "token_sensitivity_log_pp|hash_vs_zero",
+    "h100_offer_log_pp|hash_vs_btc",
+    "h100_offer_log_pp|hash_vs_zero",
+    "a100_offer_log_pp|hash_vs_btc",
+    "a100_offer_log_pp|hash_vs_zero"
+  ],
+  "method_ids": [
+    "marginal_envelope_iut",
+    "frozen_j_nine_envelope"
+  ],
+  "replicates_per_scenario": 1000,
+  "scenarios": [
+    {
+      "id": "iid_signal_0",
+      "innovation_block": 1,
+      "signal_strength": 0,
+      "reverse_at_first_target": false,
+      "seed": 543001
+    },
+    {
+      "id": "iid_signal_0p25",
+      "innovation_block": 1,
+      "signal_strength": 0.25,
+      "reverse_at_first_target": false,
+      "seed": 543002
+    },
+    {
+      "id": "iid_signal_0p5",
+      "innovation_block": 1,
+      "signal_strength": 0.5,
+      "reverse_at_first_target": false,
+      "seed": 543003
+    },
+    {
+      "id": "iid_signal_1",
+      "innovation_block": 1,
+      "signal_strength": 1,
+      "reverse_at_first_target": false,
+      "seed": 543004
+    },
+    {
+      "id": "iid_signal_0p5_reversal",
+      "innovation_block": 1,
+      "signal_strength": 0.5,
+      "reverse_at_first_target": true,
+      "seed": 543005
+    },
+    {
+      "id": "eligible_block4_signal_0",
+      "innovation_block": 4,
+      "signal_strength": 0,
+      "reverse_at_first_target": false,
+      "seed": 543006
+    },
+    {
+      "id": "eligible_block4_signal_0p25",
+      "innovation_block": 4,
+      "signal_strength": 0.25,
+      "reverse_at_first_target": false,
+      "seed": 543007
+    },
+    {
+      "id": "eligible_block4_signal_0p5",
+      "innovation_block": 4,
+      "signal_strength": 0.5,
+      "reverse_at_first_target": false,
+      "seed": 543008
+    },
+    {
+      "id": "eligible_block4_signal_1",
+      "innovation_block": 4,
+      "signal_strength": 1,
+      "reverse_at_first_target": false,
+      "seed": 543009
+    },
+    {
+      "id": "eligible_block4_signal_0p5_reversal",
+      "innovation_block": 4,
+      "signal_strength": 0.5,
+      "reverse_at_first_target": true,
+      "seed": 543010
+    }
+  ],
+  "generator": {
+    "fit": "On118 common lag2 eligible CP36 rows, fit each outcome on intercept, its own lag2 outcome and lag2 BTC price by OLS. Check coefficients against pinned CP54i to1e-8.",
+    "innovation": "Subtract the fitted values and center each coordinate of the118 joint3-outcome residual vectors. Innovation scale is population RMS over these118 centered vectors (denominator118). Joint iid draws preserve contemporaneous dependence. Circular block4 draws follow the compressed eligible residual sequence: four eligible rows, not four calendar weeks; wrap and block seams are artificial.",
+    "hash_standardization": "Center lag2 hashrate on its mean over the118 eligible rows and divide by population standard deviation over those rows. Same fixed observed standardized path in every replicate; unavailable exogenous raw values at latent dates use0 before standardization. This is a synthetic convention, not a missing-observation imputation for inference.",
+    "recursion": "Use130 calendar rows. Start first2 outcome vectors at observed values, replace missing initial coordinates with0. For t>=2, y_j,t=a_j+phi_j*y_j,t-2+b_j*BTC_t-2+s_t*sigma_j*H_t-2+epsilon_j,t. Latent values exist even at masked dates; evaluation and training retain original fixed mask. Require abs(phi_j)<1. Signal strengths are dimensionless units of residual standard deviation, not percentage MAE gains.",
+    "break": "Sign-reversal scenarios use+0.5 before2025-07-06 and-0.5 from that first target date onward, for all3 series. Other scenarios use a constant nonnegative strength for all3 series.",
+    "rng": "xorshift32, independent predeclared integer seeds per scenario; each accepted path consumes128 residual vectors; no rejection sampling, no sequential stopping; report degenerate statistics without replacing paths."
+  },
+  "forecasting": {
+    "models": "M0 predicts zero weekly change. M1 OLS intercept+own lag2+BTC lag2. M2 nests M1 and adds hashrate lag2, fit freshly at every historical evaluation origin.",
+    "training": "Only original118 eligible rows with training target index<=forecast_target_index-2; at least52 eligible observations. Do not use current/lag1 targets. Same65 forecast targets as CP54h.",
+    "windows": [
+      {
+        "id": "early46",
+        "selection": "First46 calendar positions of CP54h test span;42 eligible; use first40 supported outcomes with original calendar gaps."
+      },
+      {
+        "id": "late46",
+        "selection": "Last46 calendar positions of CP54h test span;37 eligible; WITHHOLD_SUPPORT_BELOW40, no test or40-observation confidence claim. Report descriptive error means only."
+      }
+    ],
+    "loss": "Absolute errors. B=loss(M1)-loss(M2); C=loss(M0)-loss(M2), positive means M2 improves. Each series claim requires both component scores strictly above their fixed CP54k critical values.",
+    "statistic": "Calendar Bartlett HAC bandwidth4, standard error sqrt(meat/[n*(n-1)]). Nonpositive/nonfinite variance withholds that market claim in that replicate; no path dropped from denominator.",
+    "gate": "At least40 common targets required before testing. Apply fixed40-support critical values only to early first40; never late37."
+  },
+  "outputs": {
+    "metrics": "Per scenario/window/series mean M0/M1/M2 MAE; mean paired loss differences B,C; mean relative per-path changes B/MAE(M1), C/MAE(M0); Monte Carlo standard error of means from independent path replicates; sample SD of path metrics. Per method/series B-rejection,C-rejection,conjunction selection,any-market andall-market selection frequencies with95% Wilson Monte Carlo intervals; degenerate count. Achieved effects are estimated descriptive simulation quantities.",
+    "audit_paths": "Save audit_paths.json containing full generated y, all65 origin forecasts and residual draw indices for replicate0 and replicate999 of each scenario. Fixed20 paths before results; result.json records exact audit SHA256.",
+    "baseline_checks": "Match390 historical M1/M2 values againstCP54h; check65 cutoff/counts; match CP54i coefficient fits and118 innovations; dense-HAC fixture and constant-shift/degenerate fixtures.",
+    "independent_verification": "Verify selected20 paths by independent batch Householder QR or NumPy lstsq on original training rows, independently regenerate recursion from saved residual draws, dense calendar HAC matrix, counts/Wilson/MCSE arithmetic and support withholding."
+  },
+  "interpretation": {
+    "coefficient_zero": "Zero direct hashrate coefficient is not the null of equal predictive risk between estimated M1 andM2 under absolute loss. Report selection frequency, never nominal Type I error for that scenario.",
+    "power": "Nonzero signal does not ensure positive expected loss improvements or a true composite alternative; report conditional selection frequency and achieved mean improvements, not uniform power at a specified economic effect.",
+    "limits": "Generator is fit to revised frozen history, fixed exogenous paths and fixed missingness; token sensitivity definition differs from strict prospective endpoint. Full-sample generator fit is allowed for conditional simulation, not a real-time forecast claim. Empirical iid/compressed-block innovations do not cover arbitrary dependence, variance shifts or structural price distributions. MC intervals omit generator/price measurement/model uncertainty and are not simultaneous confidence bands.",
+    "production_enabled": false,
+    "production_forecasts": 0,
+    "new_market_observations": 0,
+    "critical_values": "CP54k thresholds are fixed diagnostic comparators. Its source-pool centering does not establish zero conditional expected loss after support selection; no TypeI guarantee is transferred."
+  },
+  "license": "CP36 Coin Metrics CC BY-NC4.0 and inherited terms retained; no new original source acquisition.",
+  "extends_result_pin": "CP54k completed result is pinned before this design is committed; no refit simulation executed before commitment."
+}
