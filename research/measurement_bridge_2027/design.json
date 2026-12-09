@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "checkpoint": "60",
+  "date_jst": "2026-12-10",
+  "status": "Exploratory design fixed after archive/schema/support inspection; not prospective preregistration, not independent unseen data.",
+  "base_commit": "46d194a277b823b1eacc2ca4702d129ee4956bb8",
+  "objective": "Audit the measurement bridge from posted endpoint rates to benchmark-adjusted listed rates, paid-token unit values, and task-cost proxies. Do not infer causal event impacts or forecast superiority.",
+  "inputs": {
+    "project_panel": {
+      "path": "data/collection_36/aligned_weekly_levels.csv",
+      "git_blob": "c108c6e2eecb2d47a1b1c8699cd3c8cc8741d638"
+    },
+    "zhu_archive": {
+      "url": "https://huggingface.co/datasets/louisyzhu/price-of-intelligence/resolve/75dc755933fd77059d4b0c7b5b939d46e1629dc0/price-of-intelligence-v1.0.1.zip",
+      "hf_revision": "75dc755933fd77059d4b0c7b5b939d46e1629dc0",
+      "sha256": "7560ba942b61be85b9d9c4504ea5ac332fe1dbc693998cef7cf1e6c98efbacf7",
+      "bytes": 4226504,
+      "manifest_sha256": "7892e6de33db5054d52df7d8776de39f9655220e4a9047e366be123495665a84",
+      "manifest_payloads": 85,
+      "license": "CC BY 4.0 compilation; upstream terms retained",
+      "attribution": "Zhu, Yiven (Louis) (2026). The Price of Intelligence: a quality-adjusted price index for AI inference services, with the underlying panel and validity audit. DOI 10.5281/zenodo.22177190."
+    }
+  },
+  "window": {
+    "start": "2025-01",
+    "end": "2026-07",
+    "reason": "First month of published rolling hedonic index; exclude Aug due to partial month and source change (July 1487 positive listed rows vs Aug 592; August Wayback primary only 22 rows, 9 matched E1 links). Project last observed scheduled Sunday in each month; external monthly labels do not establish identical observation instant.",
+    "august": "Report endpoint sensitivity separately, not replace main window."
+  },
+  "own_matched_chain": {
+    "filter": "wayback, first_party, primary, observed, nondeprecated, nonfree, finite positive input/output; unique exact (model_id, reasoning_effort, provider, channel, source, month); exclude every duplicate group; no imputation; not certified fixed quality",
+    "blends_input_weights": [
+      "0.5",
+      "0.75",
+      "10/11"
+    ],
+    "links": "Adjacent calendar months only; matched endpoint mean log ratios, endpoint-equal and provider-equal; withhold empty link; 18 main links; report support."
+  },
+  "quality_fit": {
+    "scope": "two endpoint months Jan25/Jul26; same filtered positive records; strict exact tier1 crosswalk, priced, theta finite, unambiguous across tier1/2; exclude conflicts, not aliases certified; common provider strata only",
+    "target": "log weighted list price, provider fixed effects by within-provider weighted centering; compare time-only and time+quality on identical rows; no causal/CI claim",
+    "specs": [
+      "main: theta, endpoint equal, 3:1 input/output",
+      "provider-month equal weights",
+      "1:1 and 10:1 blends",
+      "common global quality range trimmed",
+      "alternative contaminated-anchor-exclusion theta and ECI, each compared on its own exact common subset"
+    ],
+    "threshold": "At least 10 distinct priced endpoints per period, at least 2 common providers, finite nonsingular within-provider Gram matrix; otherwise WITHHELD. Do not change after output.",
+    "quality_data": "fixed retrospective scores, sometimes post-launch; not a prospective metric. Do not estimate original IRT or claim independent reproduction of Zhu's hedonic model."
+  },
+  "task_support": "count positive tokens_per_task and actual measurement flag by endpoint month; read upstream saved per-task indices only on their shared calendar window; no paid fixed-task observations.",
+  "paid_context": "OpenRouter weekly Jan5/Nov23 starts, map to Jan11/Nov29 Sunday end; separately compare project series raw/sensitivity/dynamic; don't cross GPU source-regime break; paid spend/volume identity subject to rounded numbers; Requesty monthly, OECD/benchmark results separate windows; no row-level gateway data.",
+  "uncertainty": "Report missingness, counts, support, sensitivity, not confidence intervals for market inference. Freeze CP01–59 scientific artifacts; publish derived aggregate and factual metadata only, no source archive or raw pages."
+}
