@@ -143,3 +143,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP58 weekly operations
 
 [Current-code real archive replay and weekly staging](weekly_operations_2027/README.md). Current GPU and core verifiers pass on the four actual ad-hoc receipts; a single-attempt coordinator stages and checks cumulative archives. The first scheduled capture and private-service round trip remain future evidence. No frozen-input or forecast gate change.
+
+## CP59 publication closeout
+
+[Release scope and handoff](../docs/checkpoints/59-release-closeout.md). The scientific edition stays CP55; CP58 operational rehearsal CI passed. This is the public retrospective stopping point; future observations are separate evidence. No frozen data or analysis outputs changed.

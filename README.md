@@ -6,7 +6,7 @@
 
 This project asks how LLM API tariff catalogues and GPU rental offers change around model releases, and whether Bitcoin price and hashrate add useful forecasting information. It preserves source definitions, missing observations, historical snapshots and the calculations needed to audit each conclusion.
 
-**Current delivery: CP55, 9 December 2026.** The bounded retrospective studies and their public presentation are complete. The package is published on the default [`main` branch](https://github.com/Unjuno/ai-compute-economics), integrated through [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1). The merge preserves the full historical checkpoint ancestry. See the [completion record](research/forecast_completion_2027.json) and [publication checkpoint](docs/checkpoints/55-publication.md).
+**Publication closeout: CP59, 10 December 2026.** The scientific results and public figures remain the frozen CP55 edition (9 December 2026); CP56–58 complete the operational preflight. [Release scope and handoff](docs/checkpoints/59-release-closeout.md). The bounded retrospective studies and their public presentation are complete. The package is published on the default [`main` branch](https://github.com/Unjuno/ai-compute-economics), integrated through [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1). The merge preserves the full historical checkpoint ancestry. See the [completion record](research/forecast_completion_2027.json) and [publication checkpoint](docs/checkpoints/55-publication.md).
 
 ## What the evidence supports
 

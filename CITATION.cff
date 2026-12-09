@@ -9,8 +9,8 @@ authors:
   - name: "Unjuno"
 repository-code: "https://github.com/Unjuno/ai-compute-economics"
 url: "https://github.com/Unjuno/ai-compute-economics"
-version: "CP55-publication"
-date-released: 2026-12-09
+version: "CP59-publication-closeout"
+date-released: 2026-12-10
 license: MIT
 abstract: >-
   Reproducible research infrastructure for GPU rental quotes, LLM API tariff

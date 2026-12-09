@@ -135,7 +135,19 @@ A missing cache is not an observed zero, and an offline derived-data check is no
 
 The repository's software license does not grant blanket MIT rights over all data or figures. A figure carrying BTC-derived results retains the relevant source conditions; inspect the figure's provenance before reuse.
 
-## 8. Completion and CI evidence
+## 8. Operational preflight and closeout
+
+For the separate synthetic operational checks (no live collection or private cache required):
+
+```sh
+python -m research.pilot_rehearsal_2027.rehearse
+python -m research.private_archive_2027.selftest
+python -m research.weekly_operations_2027.selftest
+```
+
+See [CP59 release scope](checkpoints/59-release-closeout.md). Public figures and scientific results remain the CP55 fixed edition. Operational verification does not establish future observation success.
+
+## 9. Completion and CI evidence
 
 The publication package completes presentation and reproducibility of the bounded retrospective research. The scheduled pilot, pre-issued real forecasts, strict prospective price support and 2027 outcome evaluation remain future evidence requirements. See [the retrospective completion record](../research/forecast_completion_2027.json).
 

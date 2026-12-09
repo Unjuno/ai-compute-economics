@@ -3,7 +3,7 @@
   "updated_jst": "2026-12-10",
   "authorization": "User requested continuing the saved long-term plan until finished.",
   "active_frozen_checkpoint": 54,
-  "current_deliverable": "reports/evaluation_readiness_ja.md",
+  "current_deliverable": "docs/checkpoints/59-release-closeout.md",
   "baseline_scope": "CP45–50 ad-hoc empirical captures and bounded audits; CP51–54 synthetic/hypothetical/protocol preparation; no scheduled pilot or production forecast results",
   "checkpoints": {
     "45": "COMPLETE_BOUNDED_PROVIDER_CAPABILITY_AUDIT",
@@ -19,7 +19,8 @@
     "55": "PUBLIC_RETROSPECTIVE_INTEGRATED",
     "56": "SYNTHETIC_NONEMPTY_CACHE_REHEARSAL_CI_PASS",
     "57": "ACTUAL_AD_HOC_ARCHIVE_RESTORED_AND_CI_PASS",
-    "58": "CURRENT_VERIFIER_REAL_AD_HOC_REPLAY_PASS_WEEKLY_RUNNER_PENDING_CI"
+    "58": "CURRENT_VERIFIER_REAL_AD_HOC_REPLAY_RECORDED_AND_WEEKLY_RUNNER_CI_PASS",
+    "59": "PUBLICATION_CLOSEOUT_SCOPE_FROZEN_FINAL_COMMIT_CI_REQUIRED"
   },
   "scheduled_observation": {
     "state": "CONFIGURED_NOT_YET_RUN",
@@ -105,7 +106,25 @@
       "run_id": 48244340173,
       "all_jobs": "success"
     },
-    "weekly_stage_and_verify_copy": "Implemented; synthetic CI and actual scheduled run separately required",
-    "remote_persistence": "First scheduled cumulative archive save and re-retrieval pending"
+    "weekly_stage_and_verify_copy": "Implemented and synthetic CI passed at CP58; first actual scheduled run remains future evidence",
+    "remote_persistence": "First scheduled cumulative archive save and re-retrieval pending",
+    "cp58_ci": {
+      "commit": "d378801d3a60cacc6d33f5bbe5b2c5c295281a38",
+      "run_id": 48385179312,
+      "all_jobs": "success"
+    }
+  },
+  "publication_closeout": {
+    "version": "CP59-publication-closeout",
+    "date_jst": "2026-12-10",
+    "scientific_edition": "CP55 (frozen retrospective)",
+    "scope": "Close current public retrospective deliverable and hand off separately scheduled prospective observations. No new market observations, fits, results, or forecasts.",
+    "completion_report": "docs/checkpoints/59-release-closeout.md",
+    "base_commit": "d378801d3a60cacc6d33f5bbe5b2c5c295281a38",
+    "base_ci_run": 48385179312,
+    "completion_condition": "All three jobs succeed on the exact closeout commit; record commit and actual CI separately rather than self-reference in this file.",
+    "prospective_observations": "Existing 52-run task remains enabled, first scheduled 2026-12-15T08:00:00+09:00; no schedule changes or new task.",
+    "third_party_rights": "Source-specific terms; no blanket redistribution grant, no complete legal clearance, no raw private archives to Git",
+    "stop_rule": "Do not extend historical analyses merely to search for significance; use new data or a distinct prespecified question."
   }
 }
