@@ -135,3 +135,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP56 nonempty pilot rehearsal
 
 [Japanese report and offline check](pilot_rehearsal_2027/README.md). The unchanged collectors, bridge and support audit are exercised with explicitly synthetic nonempty private stores, mixed failures and corrupted bytes. No new observations, forecasts or frozen registry changes. CI runs the rehearsal; actual archive restoration and first scheduled capture still need real evidence.
+
+## CP57 actual private archive restoration
+
+[Report](private_archive_2027/README.md), [actual baseline result](private_archive_2027/baseline_result.json). Verified the original private ZIP and all 28 payload hashes, restored and round-tripped 16 core/GPU files, replayed the four real ad-hoc receipts with pinned capture-time verifiers. New byte-transport utility and synthetic round-trip CI; no private raw data published, no scheduled success or production forecast.

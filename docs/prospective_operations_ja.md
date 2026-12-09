@@ -132,3 +132,7 @@ node research/prospective_support_2027/audit.mjs --stores /absolute/private/core
 各定期実行では研究ブランチの最新HEADに加え、公開mainの新しいチェックポイントを確認する。今回の公開版以降の変更は履歴を保って同期し、研究ブランチに新しい観測がある場合は上書きせず差分を確認する。定期タスク自身がmainへ自動マージしない方針は維持する。
 
 以前の実観測を保存したprivateアーカイブから、coreとGPUの別々の累積storeを復元する。異なる週の同一hashのファイルは内容が同じ場合のみ共有し、receipt/config/software/bodyを検証する。取得後に両storeのverify/statusとCP54g `--stores` を実行し、予定週の取得状態、比較リンク、留保理由を確認する。実private archive保存・復元の成功証拠がない場合は明示的に保留し、合成試験成功で代用しない。公開Gitにprivate pathや原bodyを追加しない。
+
+## 9. CP57 非公開累積キャッシュの保存と再取得
+
+[CP57](../research/private_archive_2027/README.md)は実取得済みのCP46/49非公開ZIPを実際に復元し、固定取得時検証器で4受領書を再生した。これは予定週成功ではない。週次取得は両storeの検証後にCP57 `pack`、独立保存した外部SHAとともにprivate保管、次の実行で実際に再取得し `restore`、両storeの意味検証、CP54g監査の順に行う。原本を公開Gitに置かず、既存archiveを上書きしない。復元不能・容量超過・版変更・保存失敗は留保理由を記録する。CLI例と上限はCP57報告にある。

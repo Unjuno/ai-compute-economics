@@ -110,6 +110,8 @@ jobs:
           python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["production_enabled"] is False and len(r["slots"]) == 208 and len(r["link_details"]) == 204 and all(v["complete"] == 0 for v in r["source_counts"].values()) and all(v["candidate"] == 0 for v in r["links"])' "$tmp/report.json"
       - name: Rehearse CP56 nonempty private-cache integration and failure paths
         run: python -m research.pilot_rehearsal_2027.rehearse
+      - name: Rehearse CP57 private archive round trip and failure paths
+        run: python -m research.private_archive_2027.selftest
       - name: Recompute CP54h historical paired errors and power sensitivities
         run: node research/forecast_power_2027/analyze.mjs --check
       - name: Recompute CP54i conditional calibration and refit simulations

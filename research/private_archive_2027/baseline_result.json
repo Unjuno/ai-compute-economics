@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "checkpoint": "57",
+  "date_jst": "2026-12-09",
+  "base_commit": "3728c7d82c7204bc55d93e618685af82462fe515",
+  "scope": "Actual archived ad-hoc byte restoration and semantic replay; no live collection or scheduled observations",
+  "archive": {
+    "filename": "ai_compute_sources_20261208_cp45_cp50.zip",
+    "sha256": "bacc055eb62844f74812c84b4f72bbe6ed3cd4a83fe96c706f848bcc163da763",
+    "bytes": 603388,
+    "zip_members": 30,
+    "manifest_payload_files": 28,
+    "manifest_payload_bytes": 9174525,
+    "manifest_membership": "PASS",
+    "payload_hashes_verified": 28,
+    "excluded_documentation_fingerprints": 50,
+    "excluded_bodies_replayed": 0
+  },
+  "restored_stores": {
+    "core_files": 10,
+    "gpu_files": 6,
+    "roundtrip_files": 16,
+    "roundtrip_bytes": 7099542,
+    "roundtrip_hashes_match": 16,
+    "source_mutation": false,
+    "temporary_repack_persisted": false
+  },
+  "public_pins": {
+    "core_receipt_sha256": [
+      "2d683f2cf766a83d0547ce7dda72fc7401873b5667975bb4847fcfa3c520a8f6",
+      "3289aee1dd68aac9afe98824b9bdd1fa1f8a09f2d1807d58d05d5711052a183d",
+      "3b71988f7e1c31b3e77cb0efa1c2ee14447dd10f922bcd31154a2b9693f2d4c3"
+    ],
+    "gpu_receipt_git_blob": "85ebbbaeabee557da0c97a986566473806687f1f",
+    "runtime_config_git_blob_checks": [
+      {
+        "file": "CP46 capture code",
+        "blob": "f6a3087ffcda4b4c2057b784e8a4c8330e809a82"
+      },
+      {
+        "file": "CP49 GPU capture code",
+        "blob": "785273aa42b0df4e310e5d56d7843e8729e458a5"
+      },
+      {
+        "file": "CP49 shared core code (also current src/prospective.py)",
+        "blob": "c0cb697d9c54f05cecd5b21abfeb301517f1ab5d"
+      },
+      {
+        "file": "CP46 config",
+        "blob": "f29988b535da018579b486607eac3f4fbf20206e"
+      },
+      {
+        "file": "CP49 config",
+        "blob": "278c70190d71becb9151e1d7f053a105c04cbb6b"
+      }
+    ]
+  },
+  "semantic_replays": [
+    {
+      "runtime": "CP46 capture-time pinned core",
+      "status": "PASS",
+      "receipts": 3,
+      "distinct_payload_blobs": 5
+    },
+    {
+      "runtime": "current pinned core (same bytes as CP49 shared core)",
+      "status": "PASS",
+      "receipts": 3,
+      "distinct_payload_blobs": 5
+    },
+    {
+      "runtime": "CP49 capture-time pinned GPU + shared core",
+      "status": "PASS",
+      "receipts": 1,
+      "distinct_payload_blobs": 2
+    }
+  ],
+  "latest_gpu_verifier_on_real_cache": "NOT_RUN; local exact current GPU source unavailable",
+  "runtime": "Local Python 3.13.5, standard library, CPU; no network. CI synthetic integration separately uses Python 3.12 / Node22.",
+  "transport_code_sha256": "63c972a7e0cdd013dfeb24fa437163fd653fdf3340aa6898c66e266c3a79411b",
+  "local_transport_negative_cases": 8,
+  "local_negative_cases_passed": 8,
+  "live_http_requests": 0,
+  "scheduled_observations_added": 0,
+  "production_forecasts": 0,
+  "scope_limits": [
+    "No external source or timestamp attestation",
+    "Only 16 files restored to the cumulative core/GPU stores; other 12 payloads hash-verified, not re-evaluated",
+    "Original archive retrieved from private Library; not added to Git. Repacked archive was a temporary local test, not a new durable backup",
+    "Transport command verifies bytes, not receipt semantics; collector verifiers must be run separately",
+    "Original 50 documentation fingerprints do not include bodies"
+  ]
+}
