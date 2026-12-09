@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "inputs": [
+    {
+      "filename": "snapshot_0.json",
+      "derived_sha256": "ca9457ce8ef2e3443e9d999743acd2ac4aa10fa9f50c4940d8ebdd47bb0de687",
+      "source_commit": "42eeda8546f949960615f1bb32ca0b32101c5a3e",
+      "source_git_blob": "d7855512542e1fdead9723cfd77988f3321dd106",
+      "source_sha256": "a7c6fe9ba2118e2b3b602ea4986820f7382d11471578e99feedd18dadc2d1637",
+      "source_bytes": 5093909,
+      "source_url": "https://github.com/BerriAI/litellm/blob/42eeda8546f949960615f1bb32ca0b32101c5a3e/model_prices_and_context_window.json"
+    },
+    {
+      "filename": "snapshot_1.json",
+      "derived_sha256": "dd00152402e9da8d7e4f580b884991ad0e5ebb19b6084e00a59e42acb0d758c2",
+      "source_commit": "505f16fe8c6c6bb01ac64bd330b7c816ddcb7aab",
+      "source_git_blob": "cd0b3568deedc44cddfe30729d0f70601fa3b7d8",
+      "source_sha256": "7f5b74ac812e6ca15131fa0853bb9a1dec5084f8a1bd06ff06e0fbc64caf30e0",
+      "source_bytes": 5220016,
+      "source_url": "https://github.com/BerriAI/litellm/blob/505f16fe8c6c6bb01ac64bd330b7c816ddcb7aab/model_prices_and_context_window.json"
+    },
+    {
+      "filename": "snapshot_2.json",
+      "derived_sha256": "198d697cafbaa1c527ab0ceaf504a9387ab9fb2c5dd565e3e11f85f89bfeacaf",
+      "source_commit": "af4d2c511ecc5681cac744740589f98ca99da7dd",
+      "source_git_blob": "14541eb3695bc6666beeb0bcde6301e70c804eba",
+      "source_sha256": "c19ed638cc2a62542d20585fe72934c60d157c686c8363581238102579a4c1f5",
+      "source_bytes": 5393596,
+      "source_url": "https://github.com/BerriAI/litellm/blob/af4d2c511ecc5681cac744740589f98ca99da7dd/model_prices_and_context_window.json"
+    }
+  ],
+  "scope": "Pinned source versions. CP46 hash matches original receipt. Earlier cutoff versions re-read, not contemporaneous captures. Only derived facts redistributed."
+}

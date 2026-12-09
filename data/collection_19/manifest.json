@@ -1,0 +1,39 @@
+{
+  "source": "Huang, J. (2026). GPU Rental Value Curves: replication data for Underwriting GPU Depreciation. v1.6.1. DOI 10.5281/zenodo.22053861. CC BY 4.0.",
+  "source_url": "https://zenodo.org/api/records/22053861/files/gpu-rental-value-curves-v1.6.1.zip/content",
+  "source_zip_sha256": "c69b3bce8b85a5739cc3b2b1126f3b446e4a75a7e33aa7d88c4d9bf6d4d7aa3c",
+  "source_zip_md5": "30dc239dd5d6ea393ba885879600462f",
+  "source_table_sha256": "72e62bb008edb0b414a3c809549ac080eafebaef253c96cbe433f4cefefe5dec",
+  "source_license_sha256": "add8858b83cc9d7f323e441d4616174be9ee44cd9c47ff6eeea258a52032a099",
+  "source_rows": 185,
+  "target_rows": 122,
+  "coverage": {
+    "A100 SXM4": {
+      "rows": 26,
+      "first": "2024-06",
+      "last": "2026-07"
+    },
+    "H100 SXM": {
+      "rows": 26,
+      "first": "2024-06",
+      "last": "2026-07"
+    },
+    "RTX 3090": {
+      "rows": 26,
+      "first": "2024-06",
+      "last": "2026-07"
+    },
+    "RTX 4090": {
+      "rows": 26,
+      "first": "2024-06",
+      "last": "2026-07"
+    },
+    "RTX 5090": {
+      "rows": 18,
+      "first": "2025-02",
+      "last": "2026-07"
+    }
+  },
+  "output_sha256": "de4bc7ab9fb0838747806846d60a29da613f20feaf43311fd8df309b5b5f2c7a",
+  "exclusions": "Only value_curves_realized.csv author-derived observed aggregates; no raw machine data, fitted paths, or third-party OCPI. July 2026 underlying data ends July 28; flag partial month. One marketplace; not hyperscaler contracts. Source model labels not pooled."
+}

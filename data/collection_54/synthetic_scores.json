@@ -1,0 +1,98 @@
+{
+  "mode": "SYNTHETIC_TEST_ONLY",
+  "scores": [
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "baseline": "zero_return",
+      "candidate": "hashrate_augmented",
+      "paired_targets": 3,
+      "selected_target_ids": [
+        "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c"
+      ],
+      "excluded": [
+        {
+          "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+          "reason": "missing_target:SYNTHETIC_MISSING"
+        }
+      ],
+      "baseline_mae": "2.6666666666666666666666666666666666666666666666667",
+      "candidate_mae": "0.66666666666666666666666666666666666666666666666667",
+      "baseline_rmse": "3.3665016461206926511211286390232002368679663214932",
+      "candidate_rmse": "0.81649658092772603273242802490196379732198249355223",
+      "mean_absolute_loss_difference": "2",
+      "relative_mae_improvement_percent": "75",
+      "relative_gain_status": "DEFINED",
+      "operational_40_target_support": false,
+      "power_established": false,
+      "confidence_interval": null,
+      "holm_adjusted_p": null,
+      "scientific_gate": "NOT_EVALUATED_SYNTHETIC_ONLY_UNFIXED_DEPENDENCE_PROTOCOL"
+    },
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "baseline": "own_history",
+      "candidate": "hashrate_augmented",
+      "paired_targets": 3,
+      "selected_target_ids": [
+        "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c"
+      ],
+      "excluded": [
+        {
+          "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+          "reason": "missing_target:SYNTHETIC_MISSING"
+        }
+      ],
+      "baseline_mae": "1.3333333333333333333333333333333333333333333333333",
+      "candidate_mae": "0.66666666666666666666666666666666666666666666666667",
+      "baseline_rmse": "1.6329931618554520654648560498039275946439649871045",
+      "candidate_rmse": "0.81649658092772603273242802490196379732198249355223",
+      "mean_absolute_loss_difference": "0.66666666666666666666666666666666666666666666666667",
+      "relative_mae_improvement_percent": "50",
+      "relative_gain_status": "DEFINED",
+      "operational_40_target_support": false,
+      "power_established": false,
+      "confidence_interval": null,
+      "holm_adjusted_p": null,
+      "scientific_gate": "NOT_EVALUATED_SYNTHETIC_ONLY_UNFIXED_DEPENDENCE_PROTOCOL"
+    },
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "baseline": "own_history_btc_price",
+      "candidate": "hashrate_augmented",
+      "paired_targets": 3,
+      "selected_target_ids": [
+        "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c"
+      ],
+      "excluded": [
+        {
+          "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+          "reason": "missing_target:SYNTHETIC_MISSING"
+        }
+      ],
+      "baseline_mae": "1.0",
+      "candidate_mae": "0.66666666666666666666666666666666666666666666666667",
+      "baseline_rmse": "1.2247448713915890490986420373529456959829737403283",
+      "candidate_rmse": "0.81649658092772603273242802490196379732198249355223",
+      "mean_absolute_loss_difference": "0.33333333333333333333333333333333333333333333333333",
+      "relative_mae_improvement_percent": "33.333333333333333333333333333333333333333333333333",
+      "relative_gain_status": "DEFINED",
+      "operational_40_target_support": false,
+      "power_established": false,
+      "confidence_interval": null,
+      "holm_adjusted_p": null,
+      "scientific_gate": "NOT_EVALUATED_SYNTHETIC_ONLY_UNFIXED_DEPENDENCE_PROTOCOL"
+    }
+  ]
+}

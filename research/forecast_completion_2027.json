@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "as_of_jst": "2026-12-09",
+  "status": "COMPLETED_BOUNDED_RETROSPECTIVE_FORECAST_EVALUATION",
+  "primary_report": "reports/forecast_retrospective_complete_ja.md",
+  "last_supplement": "54l",
+  "active_frozen_checkpoint_unchanged": 54,
+  "new_market_observations": 0,
+  "production_forecasts": 0,
+  "production_enabled": false,
+  "new_causal_estimates": 0,
+  "historical_conclusion": "On65common fixed-vintage target weeks, M2 has not beaten both M1 and zero-changeM0 in any of token,H100,A100. No confirmed market-wide predictive or causal claim.",
+  "completed": {
+    "historical_predictions": {"path": "research/forecast_power_2027/result.json", "common_target_weeks": 65},
+    "conditional_calibration": {"path": "research/forecast_calibration_2027/result.json", "checkpoint": "54i"},
+    "nine_contrast_and_hurdle": {"path": "research/forecast_robust_2027/result.json", "checkpoint": "54j"},
+    "paired_market_claims": {
+      "path": "research/forecast_claim_2027/result.json",
+      "checkpoint": "54k",
+      "design_commit": "93140055b0ea8d4df6372c16722fdbd813948268",
+      "calibration_samples": 24000,
+      "validation_samples": 64000,
+      "null_cells_per_method": 72,
+      "independent_checks": 58003,
+      "independent_binomial_intervals": 2720,
+      "independent_dense_hac_comparisons": 150,
+      "interpretation_addendum": "research/forecast_claim_2027/interpretation_addendum.json"
+    },
+    "structural_refit": {
+      "path": "research/forecast_refit_2027/result.json",
+      "checkpoint": "54l",
+      "design_commit": "72173b7244e474c1287f4b4c40a0e367d0edc57f",
+      "simulated_paths": 10000,
+      "audit_paths": 20,
+      "independent_checks": 79310,
+      "historical_qr_prediction_values": 390,
+      "audit_qr_prediction_values": 7800,
+      "reconstructed_recursion_values": 7680,
+      "early_supported": 42,
+      "early_tested": 40,
+      "late_supported": 37,
+      "late_inference": "WITHHELD_SUPPORT_BELOW_40"
+    }
+  },
+  "verified_prior_ci": [
+    {"commit": "969443ded491af835f13955e8b6353a98be901d6", "run_id": 48198398717, "reproduce": "success", "frozen_research": "success"},
+    {"commit": "16d73cafc87e819d7d3a975abd0f8de03f7ee7dd", "run_id": 48205756377, "reproduce": "success", "frozen_research": "success"}
+  ],
+  "final_commit_ci_rule": "Require both reproduce and frozen-research jobs to succeed for the exact final head. This record deliberately does not self-attest its own future CI.",
+  "pending_future_evidence": [
+    "four-week actual weekly-cache pilot",
+    "strict prospective outcome support and data-vintage provenance",
+    "final model/origin/lead/return-denominator/economic-effect/inference definitions fixed before targets",
+    "actual forecasts durably issued before observations",
+    "final2027 prospective evaluation",
+    "separate causal identification and actual task/power measurements"
+  ],
+  "limits": [
+    "PointwiseWilson MonteCarlo intervals are not simultaneous or total-uncertainty bands.",
+    "Source-pool mean centering need not survive support conditioning/first40selection; synthetic-null labels are not certified equal predictive risk.",
+    "Structural direct-coefficient zero is not equal predictive risk; nonzero coefficient is not guaranteed positive risk improvement.",
+    "Structural token generator does not preserve exact-zero mass; residual-SD strength differs from historicalM0-MAE-percent shifts.",
+    "Current strict prospective token definitions differ from historical sensitivity series."
+  ],
+  "stop_condition": "Retrospective computational closure achieved; advance scheduled real observation and prospective evidence gates rather than declaring unavailable future outcomes completed.",
+  "license": "Inherited input terms including CP36 CoinMetrics CC BY-NC4.0 remain in force."
+}

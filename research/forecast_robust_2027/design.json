@@ -1,0 +1,216 @@
+{
+  "checkpoint": "54j",
+  "parent": "c2120144e9c357761571659859a4196a76754969",
+  "scope": "predeclared retrospective candidate comparison and conditional stress test; not final prospective protocol",
+  "inputs": [
+    {
+      "path": "research/forecast_power_2027/result.json",
+      "git_blob": "b98733b24440cf6ef7a12b4c6cb4207860ba08f8"
+    },
+    {
+      "path": "data/collection_36/weekly_changes.csv",
+      "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856",
+      "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0"
+    }
+  ],
+  "family": {
+    "outcomes": [
+      "token_sensitivity_log_pp",
+      "h100_offer_log_pp",
+      "a100_offer_log_pp"
+    ],
+    "contrasts": [
+      "btc_vs_zero",
+      "hash_vs_btc",
+      "hash_vs_zero"
+    ],
+    "loss": "absolute errors; positive = candidate lower loss; C=A+B identity per week; each within-outcome shift scaled by fixed historical zero-change MAE to maintain identity; historical relative MAE improvements use each actual comparison baseline",
+    "direction": "one-sided improvement, 9 tests; strong FWER not established by simulations",
+    "statistic": "calendar Bartlett HAC4 studentized mean, require positive finite variance; zero variance withheld; within each historical source pool center the two base contrasts separately, reconstruct sum",
+    "calibration": {
+      "accepted_each": 6000,
+      "scenarios": [
+        {
+          "id": "pooled4",
+          "pool": "all",
+          "block": 4
+        },
+        {
+          "id": "pooled8",
+          "pool": "all",
+          "block": 8
+        },
+        {
+          "id": "backfill4",
+          "pool": "backfill",
+          "block": 4
+        },
+        {
+          "id": "exporter4",
+          "pool": "exporter",
+          "block": 4
+        }
+      ],
+      "seeds": [
+        541001,
+        541002,
+        541003,
+        541004
+      ],
+      "candidates": "pooled max of nine positive scores 95% order statistic vs envelope maximum of 4 separately calibrated criticals; normal Bonferroni one-sided alpha=.05/9 (critical=2.5391848137 approximate, calculate by normal CDF inversion instead); no threshold retuning after validation"
+    },
+    "validation": {
+      "accepted_each": 8000,
+      "seeds": [
+        541101,
+        541102,
+        541103,
+        541104,
+        541105,
+        541106,
+        541107,
+        541108
+      ],
+      "scenarios": [
+        {
+          "id": "pooled4",
+          "pool": "all",
+          "block": 4
+        },
+        {
+          "id": "pooled8",
+          "pool": "all",
+          "block": 8
+        },
+        {
+          "id": "backfill4",
+          "pool": "backfill",
+          "block": 4
+        },
+        {
+          "id": "exporter4",
+          "pool": "exporter",
+          "block": 4
+        },
+        {
+          "id": "pooled2_new",
+          "pool": "all",
+          "block": 2
+        },
+        {
+          "id": "pooled12_new",
+          "pool": "all",
+          "block": 12
+        },
+        {
+          "id": "regime_splice_new",
+          "pool": "splice",
+          "block": 6
+        },
+        {
+          "id": "volatility_shift_new",
+          "pool": "all",
+          "block": 6,
+          "scale_last_half": 2
+        }
+      ],
+      "shifts_percent": [
+        {
+          "id": "global_null",
+          "a": [
+            0,
+            0,
+            0
+          ],
+          "b": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "mixed_partial",
+          "a": [
+            0,
+            10,
+            0
+          ],
+          "b": [
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "offset_partial",
+          "a": [
+            10,
+            -10,
+            0
+          ],
+          "b": [
+            -10,
+            5,
+            10
+          ]
+        },
+        {
+          "id": "joint_5",
+          "a": [
+            5,
+            5,
+            5
+          ],
+          "b": [
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "id": "joint_10",
+          "a": [
+            10,
+            10,
+            10
+          ],
+          "b": [
+            10,
+            10,
+            10
+          ]
+        },
+        {
+          "id": "joint_20",
+          "a": [
+            20,
+            20,
+            20
+          ],
+          "b": [
+            20,
+            20,
+            20
+          ]
+        }
+      ],
+      "null": "for each shift scenario true null contrasts are signed shifts <=0; report any null positive rejection and simultaneous all-positive rejection (power only when all 9 alternatives positive); Wilson 95% MC intervals; partial-null location-shift family only, not arbitrary joint distributions",
+      "gate": "candidate PASS only if all null-containing 8x3 cells Wilson upper <=.06; no selection of new critical from validation; do not claim theoretical or external validity"
+    },
+    "support": "46 calendar positions; sample joint circular blocks with missing slots intact; accept if at least 40, use first 40; keep original within-sample calendar gaps. Splice independently sample first 23 slots from centered backfill and next 23 from centered exporter; volatility shift multiply all vectors second half by 2. Selection conditional on support, not future availability probability. Fixed xorshift32 seeds, attempt cap 200000 per scenario, no sequential stopping or tuning."
+  },
+  "hurdle": {
+    "outcome": "token_sensitivity_log_pp",
+    "training": "same 65 CP54h target weeks, eligible common 118 rows, training target <= t-2 and >=52; no future values. Exact zero on frozen precision.",
+    "models": [
+      "unconditional_empirical",
+      "lag2_hurdle",
+      "lag2_hashsign_hurdle"
+    ],
+    "definition": "Empirical two-part distribution: change probability p=(group nonzero count+4*global nonzero rate)/(group count+4); conditional signed nonzero empirical distribution = mixture of group nonzero samples and global nonzero with 4 pseudo-observations (group zero nonzero count falls back to global). Groups lag2 change yes/no; hash extension splits by sign of lag2 hash change >=0 vs <0. Unconditional uses exact full training empirical distribution. Median of mixture (lower weighted median with small 1e-12 numerical tolerance) is MAE point forecast. Conditional magnitude forecast lower weighted median of absolute nonzero outcomes. No model selection; descriptive only, not in nine-test family.",
+    "metrics": "Brier event probability vs unconditional, log loss with clipping at 1e-12, full median MAE vs zero and CP54h base/hash, conditional magnitude MAE on actual nonzero weeks, nonzero point count, probability range, calibration bins [0,.25,.5,.75,1] right-closed last only; zero event base rate and regime breakdown. Independent exact recomputation of hurdle zero mass and training dates.",
+    "limitations": "CP36 historical exact zeros and definitions differ from CP54d strict prospective token support, no genuine forecast vintage or quality adjustment."
+  },
+  "decision_contract": "candidate only: annual common n>=40 is support gate not power. Provenance and pre-issued forecasts and fixed definitions required. No significance claim using a family failing stress gate. For useful M2 require both M2-M1 and M2-M0 positive comparisons and separately prespecified economic effect size, uncertainty interval lower bound on effect above economic threshold for strong practical claim (not implemented). No selecting best baseline after outcomes. Report estimate even if UNCERTAIN; negative evidence not equality. Actual forecast, model freeze, causal attribution blocked until required evidence.",
+  "license": "CP36 Coin Metrics CC BY-NC 4.0; inherited terms unchanged"
+}

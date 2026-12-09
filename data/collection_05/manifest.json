@@ -1,0 +1,71 @@
+{
+  "source": "LiteLLM catalog (MIT, exact notices included)",
+  "source_history": "GitHub path-filtered commit listing, 2024-05-25 through 2026-11-30 UTC; not first-parent history or tariff effective date",
+  "commit_listing_pages": 30,
+  "commit_listing_unique_commits": 2933,
+  "commit_listing_page_sha256": {
+    "commits_page_001.json": "6e8971630d682a5f3b73d482d3e86e6d315db3e45966a5cd7a3a5cebd8eaf415",
+    "commits_page_002.json": "d9616296b34edf7735a4a993ad1706c88bf35f4636bfa10c784d6317e56e903e",
+    "commits_page_003.json": "64d3849b203c630806d97f4c0e934c568384b5b9dc3ef6e83f77e296b6c3e081",
+    "commits_page_004.json": "706df568c1bac0a4f1e0cb20c7855f30b7559cc4a80178bc729e237628a3a142",
+    "commits_page_005.json": "a65d78939abdce1dcb9a01b237c6d08a127ad201f31bafee0dd72846992a2181",
+    "commits_page_006.json": "b1194cdf02b72ed631d715fa28163085f07617a84282ce5535734d455c3a6949",
+    "commits_page_007.json": "fbc79cbfeec846d95840e1dac629e57c87d482d1498083decc8ea46cfd2ccd2e",
+    "commits_page_008.json": "b034505e5a128abe7f993506373c769a23c28ff857e5f5b602d6f0229b0b423f",
+    "commits_page_009.json": "d1d3e4c1ebcff0da1095e3888875803866cd03f10a5530c9fe026d75101444e2",
+    "commits_page_010.json": "4057d4a065024fff7f81166db899637640ebd82e7b745eb4db443cf2992c8071",
+    "commits_page_011.json": "8b169c5327aad0dcbde733f2a66b663975c77f6d9c2580ef710190e8256a9d81",
+    "commits_page_012.json": "43104032aefcdcbf9cb1bbc620f9c74cdf765e9e6e309bf9adc50f515612508f",
+    "commits_page_013.json": "d9ce6687f18ad488f88175f9066e3aabfa9d90de2f41ce68196561c36ab63344",
+    "commits_page_014.json": "6c423667de6065ba8a9127eed4c88bb860b37e9d26a5b63ae030ce3ea1f88323",
+    "commits_page_015.json": "07ecd2e1f543934b4ab25a56fb943869c56d530f19ccd20db1691b42ba42508b",
+    "commits_page_016.json": "2ff6349f5a9ac90b9a85db2619bf27b582d9878bea5977d38be9b860b5e01c7a",
+    "commits_page_017.json": "d236fec05ac70b84ae64d3a8d6b04998f5aa0ae4337e2c5e25835decac6c06bf",
+    "commits_page_018.json": "ed1d7f746023683fb2f25d1f6aba5d5998c603fb544dc86cba97b4b1ae2fd61a",
+    "commits_page_019.json": "52c87d9367ba1da2a130f960e2cdd4099c71655910d618a9fa0bef0145123fac",
+    "commits_page_020.json": "90fee8b2b760a44ac9a8e217f947b70a051a3647b348f6a7ce078eb89a1205af",
+    "commits_page_021.json": "47e1b1cf47ddaf522a87d341cf3c7e680a790033e867ee781e88a9ba70b8e4de",
+    "commits_page_022.json": "145d43e1e726e155e439b1c7370d0315b2bd986b60e8bed4a44f3760fe9d7944",
+    "commits_page_023.json": "0aab52e0aa8a9f24f754feb44756f08facf8bf4c1d7a404636481fd9b5a9b516",
+    "commits_page_024.json": "9c3abd2281afcf81b10229a7a44619d0dc5cec6e0183a39a314b49ac12e12d00",
+    "commits_page_025.json": "bd48c79903016a8d4b5f8156590fb42c8af7e45c97d0ed6e3396cec336aea5a6",
+    "commits_page_026.json": "f5f54f19bcccfc336ab4b77c980245bfe47d75e251ab48b6c3dbee4d0c6233b3",
+    "commits_page_027.json": "a626c2698323b30dfca63933404f6056bd67f406d66ce7c01d5d55efaf2d8d52",
+    "commits_page_028.json": "baf250a20aa43074fffc6af15fff1bfa5b60f664784114cdbf64500fe3309bcf",
+    "commits_page_029.json": "9354486f58819f093696879380b7908a50e8667cf6fcc43c023560d70fd313f8",
+    "commits_page_030.json": "4c350ef08251c906d9b92a65d05c5cb1957df9ba87fa3088d38bdb4d5fa3fd6f"
+  },
+  "file_commit_history_sha256": "701745a6b6a19c6131fa2179a77bb639f240fdeae83a6db502c5a9bf001e3bba",
+  "first_week_ending": "2024-06-02",
+  "last_week_ending": "2026-11-29",
+  "weeks": 131,
+  "unique_snapshot_commits": 131,
+  "expanded_model_week_rows": 177805,
+  "price_run_rows": 6597,
+  "distinct_model_keys": 5700,
+  "distinct_provider_labels": 121,
+  "month_end_commit_matches": 30,
+  "month_end_commit_checks": 30,
+  "snapshot_manifest_sha256": "641952111f3faa2615146368514377348f97a376affe0594faa0ee58ddb386dc",
+  "parts": [
+    {
+      "file": "weekly_price_runs_2024.csv.gz",
+      "sha256": "618b0858c48143ff3069a17251a3355c2468983c4da60dd1f0fbca61c4ae2976",
+      "rows": 684,
+      "bytes": 7375
+    },
+    {
+      "file": "weekly_price_runs_2025.csv.gz",
+      "sha256": "1975f78dd466e496e94e2f67ce3a39419aa0911950e0f99e2790cde93666226c",
+      "rows": 1731,
+      "bytes": 18085
+    },
+    {
+      "file": "weekly_price_runs_2026.csv.gz",
+      "sha256": "d4a7531d004068b37ad6ea97f2eeb1c93f5c0c6f91174609f7059d3ef5e6201f",
+      "rows": 4182,
+      "bytes": 42641
+    }
+  ],
+  "verification": "Expanded all runs and compared all fields for every model/week to the downloaded normalized snapshots; exact equality."
+}

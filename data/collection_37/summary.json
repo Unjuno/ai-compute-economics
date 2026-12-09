@@ -1,0 +1,1155 @@
+{
+  "checkpoint": 37,
+  "input_sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0",
+  "eligible_weeks": 121,
+  "eligible_first": "2024-06-23",
+  "eligible_last": "2026-11-29",
+  "initial_training_weeks": 52,
+  "initial_train_end": "2025-06-15",
+  "test_weeks": 69,
+  "test_first": "2025-06-22",
+  "test_last": "2026-11-29",
+  "test_era_counts": {
+    "backfill": 38,
+    "vastai-exporter:8622": 31
+  },
+  "prediction_rows": 414,
+  "fit_checks": 1656,
+  "independent_checks": {
+    "method": "reorthogonalized QR vs pivoted normal equations; dense vs triangular calendar HAC; synthetic exact linear fit; historical-only training dates and mean model",
+    "max_absolute_prediction_discrepancy": "9.7700e-15",
+    "max_absolute_hac_meat_discrepancy": "3.9790e-13"
+  },
+  "primary": [
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 0.24156222,
+      "hash_mae": 0.25025013,
+      "relative_mae_reduction_pct": -3.59655221,
+      "baseline_rmse": 0.28923866,
+      "hash_rmse": 0.31261661,
+      "relative_rmse_reduction_pct": -8.08258214,
+      "mean_loss_improvement": -0.00868791,
+      "hac_se": 0.00612749,
+      "ci95_lower": -0.02069756,
+      "ci95_upper": 0.00332174,
+      "p": 0.15623209,
+      "holm_p": 0.31246418,
+      "rolling_mae_reduction_pct": -2.39684513,
+      "signal": "NO_ROBUST_IMPROVEMENT"
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 3.86970669,
+      "hash_mae": 3.9743836,
+      "relative_mae_reduction_pct": -2.70503476,
+      "baseline_rmse": 5.92610311,
+      "hash_rmse": 6.01631808,
+      "relative_rmse_reduction_pct": -1.522332,
+      "mean_loss_improvement": -0.10467691,
+      "hac_se": 0.05773223,
+      "ci95_lower": -0.21783,
+      "ci95_upper": 0.00847617,
+      "p": 0.06980931,
+      "holm_p": 0.20942793,
+      "rolling_mae_reduction_pct": -2.07344283,
+      "signal": "NO_ROBUST_IMPROVEMENT"
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 3.66215841,
+      "hash_mae": 3.66813543,
+      "relative_mae_reduction_pct": -0.16321038,
+      "baseline_rmse": 4.66246924,
+      "hash_rmse": 4.64588581,
+      "relative_rmse_reduction_pct": 0.35567912,
+      "mean_loss_improvement": -0.00597702,
+      "hac_se": 0.09394052,
+      "ci95_lower": -0.19009706,
+      "ci95_upper": 0.17814301,
+      "p": 0.9492682,
+      "holm_p": 0.9492682,
+      "rolling_mae_reduction_pct": -5.41036903,
+      "signal": "NO_ROBUST_IMPROVEMENT"
+    }
+  ],
+  "comparisons": [
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 0.24156222,
+      "hash_mae": 0.25025013,
+      "relative_mae_reduction_pct": -3.59655221,
+      "baseline_rmse": 0.28923866,
+      "hash_rmse": 0.31261661,
+      "relative_rmse_reduction_pct": -8.08258214,
+      "mean_loss_improvement": -0.00868791,
+      "hac_se": 0.00612749,
+      "ci95_lower": -0.02069756,
+      "ci95_upper": 0.00332174,
+      "p": 0.15623209,
+      "holm_p": 0.31246418,
+      "rolling_mae_reduction_pct": -2.39684513,
+      "signal": "NO_ROBUST_IMPROVEMENT"
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "baseline_mae": 0.30626055,
+      "hash_mae": 0.31718236,
+      "relative_mae_reduction_pct": -3.56618244,
+      "baseline_rmse": 0.3510879,
+      "hash_rmse": 0.38210098,
+      "relative_rmse_reduction_pct": -8.83342282
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "baseline_mae": 0.16225458,
+      "hash_mae": 0.16820416,
+      "relative_mae_reduction_pct": -3.66682018,
+      "baseline_rmse": 0.18738334,
+      "hash_rmse": 0.19635936,
+      "relative_rmse_reduction_pct": -4.79019445
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 3.86970669,
+      "hash_mae": 3.9743836,
+      "relative_mae_reduction_pct": -2.70503476,
+      "baseline_rmse": 5.92610311,
+      "hash_rmse": 6.01631808,
+      "relative_rmse_reduction_pct": -1.522332,
+      "mean_loss_improvement": -0.10467691,
+      "hac_se": 0.05773223,
+      "ci95_lower": -0.21783,
+      "ci95_upper": 0.00847617,
+      "p": 0.06980931,
+      "holm_p": 0.20942793,
+      "rolling_mae_reduction_pct": -2.07344283,
+      "signal": "NO_ROBUST_IMPROVEMENT"
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "baseline_mae": 1.91236053,
+      "hash_mae": 2.06599471,
+      "relative_mae_reduction_pct": -8.03374602,
+      "baseline_rmse": 2.41518493,
+      "hash_rmse": 2.51473778,
+      "relative_rmse_reduction_pct": -4.12195546
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "baseline_mae": 6.26903425,
+      "hash_mae": 6.31369902,
+      "relative_mae_reduction_pct": -0.71246645,
+      "baseline_rmse": 8.42716743,
+      "hash_rmse": 8.53308799,
+      "relative_rmse_reduction_pct": -1.25689402
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 3.66215841,
+      "hash_mae": 3.66813543,
+      "relative_mae_reduction_pct": -0.16321038,
+      "baseline_rmse": 4.66246924,
+      "hash_rmse": 4.64588581,
+      "relative_rmse_reduction_pct": 0.35567912,
+      "mean_loss_improvement": -0.00597702,
+      "hac_se": 0.09394052,
+      "ci95_lower": -0.19009706,
+      "ci95_upper": 0.17814301,
+      "p": 0.9492682,
+      "holm_p": 0.9492682,
+      "rolling_mae_reduction_pct": -5.41036903,
+      "signal": "NO_ROBUST_IMPROVEMENT"
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "baseline_mae": 3.5389253,
+      "hash_mae": 3.5640235,
+      "relative_mae_reduction_pct": -0.70920404,
+      "baseline_rmse": 4.62497437,
+      "hash_rmse": 4.62923403,
+      "relative_rmse_reduction_pct": -0.0921014
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "baseline_mae": 3.81321835,
+      "hash_mae": 3.79575651,
+      "relative_mae_reduction_pct": 0.45792922,
+      "baseline_rmse": 4.70802336,
+      "hash_rmse": 4.66621661,
+      "relative_rmse_reduction_pct": 0.88798938
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 0.13649977,
+      "hash_mae": 0.13977146,
+      "relative_mae_reduction_pct": -2.39684513,
+      "baseline_rmse": 0.22414506,
+      "hash_rmse": 0.24683077,
+      "relative_rmse_reduction_pct": -10.12099491,
+      "mean_loss_improvement": -0.00327169,
+      "hac_se": 0.00545624,
+      "ci95_lower": -0.01396571,
+      "ci95_upper": 0.00742234,
+      "p": 0.54875692
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "baseline_mae": 0.1817421,
+      "hash_mae": 0.18605816,
+      "relative_mae_reduction_pct": -2.37482514,
+      "baseline_rmse": 0.27341833,
+      "hash_rmse": 0.30534414,
+      "relative_rmse_reduction_pct": -11.67654278
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "baseline_mae": 0.08104143,
+      "hash_mae": 0.08303292,
+      "relative_mae_reduction_pct": -2.45737749,
+      "baseline_rmse": 0.142086,
+      "hash_rmse": 0.14601402,
+      "relative_rmse_reduction_pct": -2.76454076
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 3.74541988,
+      "hash_mae": 3.82307902,
+      "relative_mae_reduction_pct": -2.07344283,
+      "baseline_rmse": 5.37289147,
+      "hash_rmse": 5.43733916,
+      "relative_rmse_reduction_pct": -1.19949734,
+      "mean_loss_improvement": -0.07765914,
+      "hac_se": 0.04896198,
+      "ci95_lower": -0.17362286,
+      "ci95_upper": 0.01830458,
+      "p": 0.11271414
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "baseline_mae": 1.86331904,
+      "hash_mae": 1.9820109,
+      "relative_mae_reduction_pct": -6.3699156,
+      "baseline_rmse": 2.29013138,
+      "hash_rmse": 2.4020477,
+      "relative_rmse_reduction_pct": -4.88689536
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "baseline_mae": 6.05251123,
+      "hash_mae": 6.07987221,
+      "relative_mae_reduction_pct": -0.45205994,
+      "baseline_rmse": 7.60430854,
+      "hash_rmse": 7.66371358,
+      "relative_rmse_reduction_pct": -0.78120231
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "baseline_mae": 3.54137261,
+      "hash_mae": 3.73297394,
+      "relative_mae_reduction_pct": -5.41036903,
+      "baseline_rmse": 4.56022772,
+      "hash_rmse": 4.76234238,
+      "relative_rmse_reduction_pct": -4.43211786,
+      "mean_loss_improvement": -0.19160133,
+      "hac_se": 0.24249088,
+      "ci95_lower": -0.66687472,
+      "ci95_upper": 0.28367206,
+      "p": 0.42944688
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "baseline_mae": 3.44075124,
+      "hash_mae": 3.76745985,
+      "relative_mae_reduction_pct": -9.49526978,
+      "baseline_rmse": 4.48845482,
+      "hash_rmse": 4.92080299,
+      "relative_rmse_reduction_pct": -9.63245021
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "baseline_mae": 3.66471494,
+      "hash_mae": 3.69070088,
+      "relative_mae_reduction_pct": -0.70908503,
+      "baseline_rmse": 4.64669528,
+      "hash_rmse": 4.56059548,
+      "relative_rmse_reduction_pct": 1.85292558
+    }
+  ],
+  "metrics": [
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "zero",
+      "mae": 0.05290168,
+      "rmse": 0.1383939
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "mean",
+      "mae": 0.20713497,
+      "rmse": 0.23283427
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1",
+      "mae": 0.21016279,
+      "rmse": 0.23584695
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price",
+      "mae": 0.24156222,
+      "rmse": 0.28923866
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price_hash",
+      "mae": 0.25025013,
+      "rmse": 0.31261661
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "zero",
+      "mae": 0.05415273,
+      "rmse": 0.14641615
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "mean",
+      "mae": 0.25269662,
+      "rmse": 0.27204684
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1",
+      "mae": 0.25724143,
+      "rmse": 0.27631977
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price",
+      "mae": 0.30626055,
+      "rmse": 0.3510879
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price_hash",
+      "mae": 0.31718236,
+      "rmse": 0.38210098
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "zero",
+      "mae": 0.05136814,
+      "rmse": 0.12787543
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "mean",
+      "mae": 0.15128521,
+      "rmse": 0.17304238
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1",
+      "mae": 0.1524535,
+      "rmse": 0.17382245
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price",
+      "mae": 0.16225458,
+      "rmse": 0.18738334
+    },
+    {
+      "mode": "expanding",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price_hash",
+      "mae": 0.16820416,
+      "rmse": 0.19635936
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "zero",
+      "mae": 3.44698972,
+      "rmse": 5.33594898
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "mean",
+      "mae": 3.56662944,
+      "rmse": 5.43094514
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1",
+      "mae": 3.88442225,
+      "rmse": 6.0018522
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price",
+      "mae": 3.86970669,
+      "rmse": 5.92610311
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.9743836,
+      "rmse": 6.01631808
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "zero",
+      "mae": 1.52937774,
+      "rmse": 2.01945226
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "mean",
+      "mae": 1.62736304,
+      "rmse": 2.053299
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1",
+      "mae": 1.85914107,
+      "rmse": 2.29647536
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price",
+      "mae": 1.91236053,
+      "rmse": 2.41518493
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price_hash",
+      "mae": 2.06599471,
+      "rmse": 2.51473778
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "zero",
+      "mae": 5.79761086,
+      "rmse": 7.64034523
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "mean",
+      "mae": 5.9437947,
+      "rmse": 7.77704851
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1",
+      "mae": 6.36702499,
+      "rmse": 8.58567729
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price",
+      "mae": 6.26903425,
+      "rmse": 8.42716743
+    },
+    {
+      "mode": "expanding",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price_hash",
+      "mae": 6.31369902,
+      "rmse": 8.53308799
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "zero",
+      "mae": 3.59662618,
+      "rmse": 4.64254774
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "mean",
+      "mae": 3.65082267,
+      "rmse": 4.71131797
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1",
+      "mae": 3.67517749,
+      "rmse": 4.66978619
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price",
+      "mae": 3.66215841,
+      "rmse": 4.66246924
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.66813543,
+      "rmse": 4.64588581
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "zero",
+      "mae": 3.49698973,
+      "rmse": 4.67551942
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "mean",
+      "mae": 3.50553594,
+      "rmse": 4.70901479
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1",
+      "mae": 3.51164347,
+      "rmse": 4.59720214
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price",
+      "mae": 3.5389253,
+      "rmse": 4.62497437
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.5640235,
+      "rmse": 4.62923403
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "zero",
+      "mae": 3.71876118,
+      "rmse": 4.60180858
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "mean",
+      "mae": 3.82891608,
+      "rmse": 4.71413969
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1",
+      "mae": 3.87563855,
+      "rmse": 4.75724963
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price",
+      "mae": 3.81321835,
+      "rmse": 4.70802336
+    },
+    {
+      "mode": "expanding",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.79575651,
+      "rmse": 4.66621661
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "zero",
+      "mae": 0.05290168,
+      "rmse": 0.1383939
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "mean",
+      "mae": 0.12243076,
+      "rmse": 0.18719196
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1",
+      "mae": 0.12355178,
+      "rmse": 0.18933056
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price",
+      "mae": 0.13649977,
+      "rmse": 0.22414506
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price_hash",
+      "mae": 0.13977146,
+      "rmse": 0.24683077
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "zero",
+      "mae": 0.05415273,
+      "rmse": 0.14641615
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "mean",
+      "mae": 0.16451036,
+      "rmse": 0.22282424
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1",
+      "mae": 0.16541031,
+      "rmse": 0.22535853
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price",
+      "mae": 0.1817421,
+      "rmse": 0.27341833
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price_hash",
+      "mae": 0.18605816,
+      "rmse": 0.30534414
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "zero",
+      "mae": 0.05136814,
+      "rmse": 0.12787543
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "mean",
+      "mae": 0.07084932,
+      "rmse": 0.13088938
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1",
+      "mae": 0.07224133,
+      "rmse": 0.13240851
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price",
+      "mae": 0.08104143,
+      "rmse": 0.142086
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "token_sensitivity_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price_hash",
+      "mae": 0.08303292,
+      "rmse": 0.14601402
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "zero",
+      "mae": 3.44698972,
+      "rmse": 5.33594898
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "mean",
+      "mae": 3.52582473,
+      "rmse": 5.35870383
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1",
+      "mae": 3.74373292,
+      "rmse": 5.48904952
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price",
+      "mae": 3.74541988,
+      "rmse": 5.37289147
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.82307902,
+      "rmse": 5.43733916
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "zero",
+      "mae": 1.52937774,
+      "rmse": 2.01945226
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "mean",
+      "mae": 1.59613874,
+      "rmse": 2.02339502
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1",
+      "mae": 1.76063996,
+      "rmse": 2.16911418
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price",
+      "mae": 1.86331904,
+      "rmse": 2.29013138
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price_hash",
+      "mae": 1.9820109,
+      "rmse": 2.4020477
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "zero",
+      "mae": 5.79761086,
+      "rmse": 7.64034523
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "mean",
+      "mae": 5.89124628,
+      "rmse": 7.67443793
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1",
+      "mae": 6.17462106,
+      "rmse": 7.82913236
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price",
+      "mae": 6.05251123,
+      "rmse": 7.60430854
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "h100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price_hash",
+      "mae": 6.07987221,
+      "rmse": 7.66371358
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "zero",
+      "mae": 3.59662618,
+      "rmse": 4.64254774
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "mean",
+      "mae": 3.57728399,
+      "rmse": 4.60452343
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1",
+      "mae": 3.57464161,
+      "rmse": 4.59083655
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price",
+      "mae": 3.54137261,
+      "rmse": 4.56022772
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "all",
+      "n": 69,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.73297394,
+      "rmse": 4.76234238
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "zero",
+      "mae": 3.49698973,
+      "rmse": 4.67551942
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "mean",
+      "mae": 3.44754517,
+      "rmse": 4.59422895
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1",
+      "mae": 3.43596054,
+      "rmse": 4.49792788
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price",
+      "mae": 3.44075124,
+      "rmse": 4.48845482
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "backfill",
+      "n": 38,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.76745985,
+      "rmse": 4.92080299
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "zero",
+      "mae": 3.71876118,
+      "rmse": 4.60180858
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "mean",
+      "mae": 3.73631868,
+      "rmse": 4.61711115
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1",
+      "mae": 3.74463777,
+      "rmse": 4.70222096
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price",
+      "mae": 3.66471494,
+      "rmse": 4.64669528
+    },
+    {
+      "mode": "rolling52",
+      "outcome": "a100_offer_log_pp",
+      "regime": "vastai-exporter:8622",
+      "n": 31,
+      "model": "ar1_btc_price_hash",
+      "mae": 3.69070088,
+      "rmse": 4.56059548
+    }
+  ],
+  "limits": "Pseudo-out-of-sample on a frozen revised source vintage, retrospectively selected complete weeks. No genuine historical information set, causal effect, investment forecast, or guaranteed live skill. Price outcomes are proxy list/offer changes. Training combines valid within-regime changes; era summaries are descriptive. Normal HAC intervals exclude measurement error, and 52 rows is an operational guard."
+}

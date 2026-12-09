@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Local independent cadence acquisition and propagation checks",
+  "checks": {
+    "month_and_friday_snapshots": 59,
+    "cross_cadence_same_cutoff_hashes": "PASS",
+    "index_rows": 416,
+    "baseline_windows": 1391,
+    "scenario_groupings": 5564,
+    "source_periods": 595,
+    "monthly_quality_joins": 165,
+    "official_tariff_pairs": 3,
+    "external_tpi_aggregate_comparisons": 8,
+    "historical_collection_blobs": 225,
+    "historical_manifest_entries": 61,
+    "isolated_rebuilt_output_files": 27,
+    "unit_tests": 31
+  },
+  "limitations": "No CI execution claim; no true price-effective history, complete correction audit or causal identification."
+}

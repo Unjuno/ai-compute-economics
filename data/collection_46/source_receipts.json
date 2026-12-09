@@ -1,0 +1,238 @@
+{
+  "receipts": [
+    {
+      "receipt": {
+        "attempt_id": "1e7d7155fe9847b082b95f5a1f35a50c",
+        "available_to_analysis_utc": "2026-12-08T05:21:10.066813Z",
+        "collector_sha256": "dba93bb2f7f0aabfb9e37c861d8ef6099271286df0135ebccfa2ff4d2414f2d9",
+        "error_code": null,
+        "finished_utc": "2026-12-08T05:21:10.066813Z",
+        "kind": "ad_hoc",
+        "license": "Coin Metrics Community CC BY-NC 4.0; attribution and source NOTICE required; commercial rights not granted",
+        "limits": "Capture finish is earliest validated local availability; source effective/publication/observation labels are not interchangeable. SHA-256 is integrity checking, not trusted timestamp attestation.",
+        "metadata": {
+          "coverage": "complete",
+          "coverage_scope": "seven closed UTC days of two community metrics; revised estimates, no difficulty or electricity inference",
+          "daily_rows": 7,
+          "missing_dates": [],
+          "missing_metrics": [],
+          "observation_begin_utc": "2026-12-01T00:00:00Z",
+          "observation_end_utc_exclusive": "2026-12-08T00:00:00Z",
+          "source_effective_labels": [],
+          "source_observation_labels": [
+            "2026-12-01T00:00:00.000000000Z",
+            "2026-12-02T00:00:00.000000000Z",
+            "2026-12-03T00:00:00.000000000Z",
+            "2026-12-04T00:00:00.000000000Z",
+            "2026-12-05T00:00:00.000000000Z",
+            "2026-12-06T00:00:00.000000000Z",
+            "2026-12-07T00:00:00.000000000Z"
+          ],
+          "source_publication_utc": null,
+          "source_version": null
+        },
+        "raw_redistribution": "only_with_CC_BY_NC_4_0_notice",
+        "requests": [
+          {
+            "body_sha256": "b7a0bfff05e165e0ab559f9ba8d12016971116650a16eefc4189bbae65bad585",
+            "bytes": 988,
+            "content_type": "application/json",
+            "etag": null,
+            "finished_utc": "2026-12-08T05:21:10.063301Z",
+            "http_date": "Tue, 08 Dec 2026 05:21:09 GMT",
+            "http_status": 200,
+            "last_modified": null,
+            "response_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD&frequency=1d&start_time=2026-12-01&end_time=2026-12-07&page_size=100",
+            "started_utc": "2026-12-08T05:21:03.883065Z",
+            "status": "captured",
+            "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD&frequency=1d&start_time=2026-12-01&end_time=2026-12-07&page_size=100"
+          }
+        ],
+        "runtime": {
+          "clock_timezone": "UTC",
+          "dependencies": "Python standard library only",
+          "implementation": "CPython",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+          "python": "3.12.16"
+        },
+        "schema_version": 1,
+        "source": "coinmetrics_btc",
+        "source_config_sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377",
+        "started_utc": "2026-12-08T05:21:03.882815Z",
+        "status": "captured",
+        "timeliness": "ad_hoc",
+        "week_label_utc": null
+      },
+      "receipt_sha256": "2d683f2cf766a83d0547ce7dda72fc7401873b5667975bb4847fcfa3c520a8f6"
+    },
+    {
+      "receipt": {
+        "attempt_id": "e1f2070b1d8048caad82ed89d70f35d3",
+        "available_to_analysis_utc": "2026-12-08T05:21:22.122496Z",
+        "collector_sha256": "dba93bb2f7f0aabfb9e37c861d8ef6099271286df0135ebccfa2ff4d2414f2d9",
+        "error_code": null,
+        "finished_utc": "2026-12-08T05:21:22.122496Z",
+        "kind": "ad_hoc",
+        "license": "LiteLLM MIT source license, retain upstream attribution; provider names and underlying tariffs retain their own terms",
+        "limits": "Capture finish is earliest validated local availability; source effective/publication/observation labels are not interchangeable. SHA-256 is integrity checking, not trusted timestamp attestation.",
+        "metadata": {
+          "catalog_keys": 7345,
+          "coverage": "complete",
+          "coverage_scope": "whole captured JSON file; economic comparability and validity require separate normalization/audit",
+          "source_committer_utc": "2026-12-07T23:28:45Z",
+          "source_effective_labels": [],
+          "source_publication_utc": null,
+          "source_version": "af4d2c511ecc5681cac744740589f98ca99da7dd",
+          "token_price_key_rows": 5102
+        },
+        "raw_redistribution": "only_with_upstream_license_notice",
+        "requests": [
+          {
+            "body_sha256": "5722ad78c1e270822f831992c9715361bb546627ac46d5c966dee5b85f4d80cf",
+            "bytes": 17695,
+            "content_type": "application/json; charset=utf-8",
+            "etag": "W/\"1d34ee13697be1ee2eacd53bce609f1b7d6626321a856bf87c4b3adfb549c60f\"",
+            "finished_utc": "2026-12-08T05:21:16.199060Z",
+            "http_date": "Tue, 08 Dec 2026 05:21:16 GMT",
+            "http_status": 200,
+            "last_modified": "Mon, 07 Dec 2026 23:28:45 GMT",
+            "response_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&per_page=1",
+            "started_utc": "2026-12-08T05:21:10.068745Z",
+            "status": "captured",
+            "url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&per_page=1"
+          },
+          {
+            "body_sha256": "c19ed638cc2a62542d20585fe72934c60d157c686c8363581238102579a4c1f5",
+            "bytes": 5393596,
+            "content_type": "text/plain; charset=utf-8",
+            "etag": "\"ca2890771dd8d499da7caec9482743c52364767e69719de0498cc3058da0d83d\"",
+            "finished_utc": "2026-12-08T05:21:22.061714Z",
+            "http_date": "Tue, 08 Dec 2026 05:21:21 GMT",
+            "http_status": 200,
+            "last_modified": null,
+            "response_url": "https://raw.githubusercontent.com/BerriAI/litellm/af4d2c511ecc5681cac744740589f98ca99da7dd/model_prices_and_context_window.json",
+            "started_utc": "2026-12-08T05:21:16.200778Z",
+            "status": "captured",
+            "url": "https://raw.githubusercontent.com/BerriAI/litellm/af4d2c511ecc5681cac744740589f98ca99da7dd/model_prices_and_context_window.json"
+          }
+        ],
+        "runtime": {
+          "clock_timezone": "UTC",
+          "dependencies": "Python standard library only",
+          "implementation": "CPython",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+          "python": "3.12.16"
+        },
+        "schema_version": 1,
+        "source": "litellm_catalog",
+        "source_config_sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377",
+        "started_utc": "2026-12-08T05:21:10.068562Z",
+        "status": "captured",
+        "timeliness": "ad_hoc",
+        "week_label_utc": null
+      },
+      "receipt_sha256": "3289aee1dd68aac9afe98824b9bdd1fa1f8a09f2d1807d58d05d5711052a183d"
+    },
+    {
+      "receipt": {
+        "attempt_id": "26d49434fad247f5ba19095a2645a0df",
+        "available_to_analysis_utc": "2026-12-08T05:21:03.880212Z",
+        "collector_sha256": "dba93bb2f7f0aabfb9e37c861d8ef6099271286df0135ebccfa2ff4d2414f2d9",
+        "error_code": null,
+        "finished_utc": "2026-12-08T05:21:03.880212Z",
+        "kind": "ad_hoc",
+        "license": "AWS pricing and website terms; full original bytes remain in private acquisition cache",
+        "limits": "Capture finish is earliest validated local availability; source effective/publication/observation labels are not interchangeable. SHA-256 is integrity checking, not trusted timestamp attestation.",
+        "metadata": {
+          "coverage": "complete",
+          "coverage_scope": "published single-region version only; not whole market or fixed-model revisions",
+          "product_rows": 1106,
+          "rate_rows": 1106,
+          "region": "us-east-1",
+          "source_effective_labels": [
+            "2026-12-01T00:00:00Z"
+          ],
+          "source_publication_utc": "2026-12-04T18:40:17Z",
+          "source_version": "20261204184017",
+          "source_version_window": {
+            "begin": "2026-12-01T00:00:00Z",
+            "end_exclusive": ""
+          },
+          "units": [
+            "1K tokens",
+            "1M tokens",
+            "1k tokens",
+            "API Calls",
+            "Custom Model Unit per Min",
+            "Fields per Image Processed",
+            "Fields per Minute Processed",
+            "Fields per Page Processed",
+            "Images Processed",
+            "Images processed",
+            "Minutes Processed",
+            "Model/month",
+            "Node transition",
+            "Pages Processed",
+            "Per 1000 requests",
+            "Requests",
+            "TextUnit",
+            "Tool Calls",
+            "hour",
+            "hours",
+            "image",
+            "seconds",
+            "video"
+          ]
+        },
+        "raw_redistribution": "not_enabled",
+        "requests": [
+          {
+            "body_sha256": "3766b8054053187862fc695d3071a5fcd5b10c1d359e7f07f9c1a6c73dce1eb8",
+            "bytes": 9583,
+            "content_type": "application/octet-stream",
+            "etag": "\"e79948f7f99b65dde90c0aed485e94a7\"",
+            "finished_utc": "2026-12-08T05:20:57.847575Z",
+            "http_date": "Tue, 08 Dec 2026 05:20:58 GMT",
+            "http_status": 200,
+            "last_modified": "Fri, 04 Dec 2026 18:40:39 GMT",
+            "response_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json",
+            "started_utc": "2026-12-08T05:20:49.253892Z",
+            "status": "captured",
+            "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json"
+          },
+          {
+            "body_sha256": "96c6718608137b94ec5eb9cd7b457ad766e39f4ba697d41511e79098cc512761",
+            "bytes": 1524250,
+            "content_type": "application/octet-stream",
+            "etag": "\"598e8605b65731003bd41f7b5192e6be\"",
+            "finished_utc": "2026-12-08T05:21:03.846227Z",
+            "http_date": "Tue, 08 Dec 2026 05:17:08 GMT",
+            "http_status": 200,
+            "last_modified": "Fri, 04 Dec 2026 18:40:31 GMT",
+            "response_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261204184017/us-east-1/index.json",
+            "started_utc": "2026-12-08T05:20:57.850381Z",
+            "status": "captured",
+            "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261204184017/us-east-1/index.json"
+          }
+        ],
+        "runtime": {
+          "clock_timezone": "UTC",
+          "dependencies": "Python standard library only",
+          "implementation": "CPython",
+          "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+          "python": "3.12.16"
+        },
+        "schema_version": 1,
+        "source": "aws_bedrock_us_east_1",
+        "source_config_sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377",
+        "started_utc": "2026-12-08T05:20:49.249561Z",
+        "status": "captured",
+        "timeliness": "ad_hoc",
+        "week_label_utc": null
+      },
+      "receipt_sha256": "3b71988f7e1c31b3e77cb0efa1c2ee14447dd10f922bcd31154a2b9693f2d4c3"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "actual ad-hoc baseline; no scheduled observations"
+}

@@ -1,0 +1,61 @@
+{
+  "research_cutoff": "2026-12-06 JST; price cutoff 2026-11-29; CP33 source recheck 2026-12-07",
+  "prior_event_records": 289,
+  "additional_events": 3,
+  "total_events": 292,
+  "broad_role_counts": {
+    "open_weight_release": 106,
+    "open_family_service": 16,
+    "closed_service_candidate": 149,
+    "other_market": 16,
+    "out_of_scope": 5
+  },
+  "core_role_counts": {
+    "other_market": 128,
+    "open_family_service": 16,
+    "open_weight_release": 50,
+    "closed_service_candidate": 93,
+    "out_of_scope": 5
+  },
+  "unique_org_days": 270,
+  "candidate_rows": 890,
+  "candidate_any_tracked_context": 789,
+  "candidate_without_tracked_context": 101,
+  "inside_price_cutoff_candidates": 889,
+  "inside_price_cutoff_without_context": 100,
+  "closed_access_candidate_rows": 284,
+  "closed_access_any_tracked_context": 241,
+  "input_hashes": {
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+    "data/collection_06/epoch_candidate_ledger.csv.gz": "1ef63595832eef81f64b2f8c4cff3cb96813dedb1c519b7fb152ddb3aa6e519e",
+    "data/collection_16/candidate_review_queue.csv.gz": "4bf60ee5bfbbb38874375b1e60f80412ac272b5220f8128a91d85eec773dd402",
+    "data/collection_20/access_candidate_context_queue.csv.gz": "aa3f3b8fdca01f7aace76561d7042d8f5af60cfb4f8f6ce333617fccef65fd59"
+  },
+  "outputs": [
+    {
+      "file": "supplemental_events.csv",
+      "rows": 3,
+      "bytes": 1376,
+      "sha256": "70a37ea88f866a8d5ea842d69d6c747789e151dc7758eb0256c4780ad42632e7"
+    },
+    {
+      "file": "final_event_register.csv.gz",
+      "rows": 292,
+      "bytes": 15462,
+      "sha256": "54aca4f2d429113d07bdb4542c91ad07767972ee2a66478490839a4191090203"
+    },
+    {
+      "file": "candidate_context_audit.csv.gz",
+      "rows": 890,
+      "bytes": 16353,
+      "sha256": "af649011913457ea7442aac8a9a5c46a74e6fd0faaf082bc0ef47d97ab5e88b2"
+    },
+    {
+      "file": "final_acquisition_gaps.csv",
+      "rows": 7,
+      "bytes": 2111,
+      "sha256": "9c9f665398bab25dd87494ccad66aa450f119c89cf2a33d71bc985651d615e4e"
+    }
+  ],
+  "limits": "Source evidence context only. Not a full model-population audit. CP33 three official indexed article reviews, no new raw article body; access-stage conservative. SWE-2.1 other market. Existing CP24\u201332 analyses unchanged, CP34 recomputes individual event windows with CP33 register. The 307 unreviewed tariff changes are not silently considered resolved. Stop exploratory acquisition here unless new relevant evidence arises."
+}

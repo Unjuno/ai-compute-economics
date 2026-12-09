@@ -1,0 +1,6 @@
+gpu_source,period_start,reason,provider_median_price,provider_count
+getdeploying_amd-mi300x,2026-07-27,mixed_sampling_regime_transition_week,2.9962,5
+getdeploying_nvidia-a100,2026-07-27,mixed_sampling_regime_transition_week,1.8456,35
+getdeploying_nvidia-b200,2026-07-27,mixed_sampling_regime_transition_week,6.19,17
+getdeploying_nvidia-h100,2026-07-27,mixed_sampling_regime_transition_week,3.355,40
+getdeploying_nvidia-h200,2026-07-27,mixed_sampling_regime_transition_week,4.29,26

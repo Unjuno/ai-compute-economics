@@ -1,0 +1,133 @@
+# Research control plane
+
+This directory is the stable entry point for the append-only research branch. Do not confuse the legacy refresh pipeline (`src.pipeline`, `analysis.full`, generated `docs/status.md`) with the fixed historical study.
+
+**Public presentation, CP55 (2026-12-09 JST): [English overview](../README.md), [Japanese overview](../README.ja.md), [four-figure guide](../publication/FIGURE_GUIDE.md), and [reproduction instructions](../docs/REPRODUCING.md).** The public package presents existing frozen results with four SVG/PNG figures, four plotted CSV tables, six source pins and an independent verifier. It adds no observations, model fits or forecasts and does not promote the frozen registry. The separate `publication` CI job checks deterministic figure replay and numerical/link correspondence. [Checkpoint](../docs/checkpoints/55-publication.md). Default-branch integration is tracked in [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1).
+
+**Latest bounded completion (2026-12-09 JST): [Retrospective forecast evaluation, CP54h–l](../reports/forecast_retrospective_complete_ja.md).** CP54k closes claim-specific paired power and composite-null boundary diagnostics; CP54l closes structural signal/reversal refitting. Existing history does not establish M2 superiority to both M1 and zero-change forecasts. The scheduled pilot and future prospective evidence remain pending. The source-pool-centering/conditional-support limitation is recorded explicitly; conditional stress passes do not certify real-market error control.
+
+Reproduce the two final supplements with `node research/forecast_claim_2027/analyze.mjs --check`, `node research/forecast_claim_2027/verify.mjs`, `node research/forecast_refit_2027/analyze.mjs --check`, and `node research/forecast_refit_2027/verify.mjs`. The frozen-research CI job runs all four. [Machine-readable completion record](forecast_completion_2027.json) separates completed retrospective work from pending prospective evidence.
+
+- [Long-term research roadmap 2027–2029 (Japanese)](../docs/long_term_roadmap_ja.md) and [structured plan](roadmap_2027.json): execution begun; current gates in [execution status](execution_status.json).
+- [Research goal and acceptance gates (Japanese)](../docs/research_goal_ja.md): proposed v2.0 scope and planned CP39–43.
+- [Dataset register](datasets.csv): path, grain, period, units, usage status, provenance and limitations.
+- `registry.json`: historical checkpoint commit pins, active checkpoint, and hash of the frozen-file inventory.
+- `frozen_inventory.csv`: exact SHA-256/size of each frozen collection file and additional legacy dependency. Root README and generated status reports are not frozen research input.
+- [Research status and next work](../docs/research_status.md): maintained narrative, separate from the legacy generated table.
+- [Final exploratory v1.0 report](../reports/final_research_v1_0_ja.md).
+- [BTC hashrate extension](../reports/btc_hashrate_ja.md): CP36, preserving the CP35 exploratory v1.0 snapshot.
+
+## One command interface
+
+Python 3.11+ for metadata/hash checks; NumPy for numerical verification and Matplotlib 3.10.8 for CP36 figures (current pinned dependencies: `requirements-analysis.txt`). Earlier checkpoints record their original runtime separately. PyArrow 20.0.0 only for the optional external quality archive check. Pin the tested Python 3.12/CPU environment if requiring byte-identical regeneration. No network or credentials in offline mode.
+
+```sh
+python -m src.research status
+python -m src.research verify
+python -m src.research verify --historical  # full git history required
+python -m src.research verify --numerical   # cumulative CP23–54 checks; NumPy and Node 22+
+python -m src.research reproduce            # temporary directory, no source mutation
+# Optional locally cached primary bytes:
+python -m src.research verify --numerical --cache-root /workspace/ai-compute-collection
+```
+
+The reproduce command rebuilds CP23 decomposition/timing, CP24 lag diagnostics, CP25 history comparison, CP26 cross-cadence integration, CP27 provider sensitivity, CP28 archive reconciliation and timing sensitivity, CP29 comparability diagnostics, CP30 GPU market quantity/price analysis, CP31 contract-rate context, CP32 recognized revenue/capacity yield, CP33–35 final event/source/common-support comparisons, and the CP36 BTC hashrate extension in an isolated temporary copy, and compares recorded hashes. It does not reacquire external TPI, quality, first-parent catalogue or BTC sources, or regenerate the selected source-fix audit; use their documented commands and preserved source bytes for that. The upstream correction sensitivity file is a fixed input unless the optional raw source audit is rerun. A failure stops the workflow; never silently replace the active snapshot. Existing v0.3 validation remains separate.
+
+CI has separate legacy-pipeline and frozen-research jobs. The research job checks historical pins with full git history, runs the numerical verifiers, and compares isolated regenerated outputs with their recorded hashes. A legacy-pipeline success alone does not establish that the research job passed.
+
+## Change policy
+
+1. Acquire external bytes with explicit license, source URL, capture interval, hash and failure receipt. Never treat an inaccessible source as zero or invent missing history.
+2. Add a collection/checkpoint, preserve old numerical outputs and exact pins. Correct misleading prose with explicit correction records; do not edit prior data silently.
+3. Use exact identity or explicitly labelled candidate joins. Keep pricing definitions, market, cadence, source timing and license separated.
+4. Run independent verification, deterministic rebuild, legacy tests, and validate historical manifest at its own commit. The root README and docs/status.md are moving documents, not part of a historical snapshot's current-byte validity.
+5. Update inventory and registry only when consciously promoting a new checkpoint. New analysis can be added without promoting unvalidated external data. Do not force-push or merge to main automatically.
+
+## CP51–54 evaluation readiness
+
+[Integrated Japanese report](../reports/evaluation_readiness_ja.md). The cumulative verifier and
+isolated rebuild include the fixed-task evidence protocol, exact hypothetical power-allocation
+scenarios, causal feasibility register, and synthetic forecast contract. CP54's 15 boundary tests
+run with the numerical checks. Actual task runs, production forecasts and new causal estimates
+remain zero. The prior 546 frozen files are unchanged. The scheduled pilot and final 2027 evaluation
+must be completed with real observations; see [execution status](execution_status.json).
+
+The historical GPU input is pinned separately at `research/pinned_inputs/gpu_h100_series_cp23.csv`. Numerical verification and reproduction stage its exact bytes at the legacy path only in a temporary tree. This prevents later live-source regeneration from mutating the research input. The historical manifest checks verify this copy against the CP23 commit. Direct legacy checkpoint commands expect their original paths; use the control plane when working with refreshed data.
+
+CP28 also pins the previously tracked BroadRouter observation CSV and its acquisition manifest, staging both at their historical paths in the temporary tree. This does not verify the underlying archived pages.
+
+CP30 optional source-cache verification includes captured public 500.farm aggregate responses. Offline reproduction reuses frozen weekly/monthly period aggregates; it does not reacquire raw market snapshots.
+
+CP31 optional source-cache verification checks captured SEC HTML and reviewed source-span hashes. Offline reproduction uses the frozen manually reviewed contract-evidence table.
+
+CP32 optional raw checks use nine newly captured SEC filing bodies and two unchanged CP31 captures. Offline reconstruction operates on frozen reviewed evidence and does not reacquire filings.
+
+## Exploratory v1.0 close
+
+CP33 and CP34 are immutable intermediate collection commits; CP35 promotes their frozen inventories together with the final analysis in one research branch update. The final report is the primary entry point. For all-model profiles, join event IDs to CP34 calendar links and unique windows; CP35 common-support summary does not imply independent observations. Stop exploratory acquisition unless a documented CP33 evidence gate or predeclared design can be advanced. No background refresh of the frozen study.
+
+## CP36 extension
+
+The user-requested BTC hashrate extension adds a separately documented design, source receipts and reproducible analysis. It preserves CP35 data and conclusions as a historical snapshot. Hashrate is a Bitcoin network estimate, not a GPU capacity or electricity-use measurement; aligned calendar associations do not identify causal effects. Reproduction reads frozen BTC observations and does not refresh them from the network.
+
+## CP37 retrospective forecast comparison
+
+[Report](../reports/btc_forecast_ja.md). The CP37 design was committed before calculation. Same past-only training and forecast weeks; 52-eligible-week rolling sensitivity. Node.js 22+ required for CP37 `verify --numerical` and `reproduce`; `node data/collection_37/forecast.mjs --check` runs the standalone check. CP37 is a frozen-vintage pseudo-out-of-sample diagnostic, not a point-in-time backtest. CP35/36 are unchanged.
+
+## CP38 facility evidence gate
+
+[Report](../reports/mining_ai_conversion_ja.md) and [evidence collection](../data/collection_38/README.md). Selected primary disclosures separate cessation, construction, contracted and delivered/billable capacity. `python data/collection_38/verify_evidence.py` validates curated files, source mapping and arithmetic, not full original-source bytes. CP38 is included in the control plane; no causal-ready control/outcome panel.
+
+## CP39–43 bounded v2.0 delivery
+
+[Integrated Japanese manuscript](../reports/final_research_v2_0_ja.md) and [dashboard](../data/collection_43/dashboard.html). The registry includes all five new collections; CP39 design is pinned and later collection files are co-published atomically at CP43. `python data/collection_43/build_v2.py --check` and `python data/collection_43/verify_v2.py` use Python 3.12 standard library; integrated numerical and reproduce commands include them. CP41 optional source-cache extraction verifies the original EIA and Mittal bytes separately. Do not treat bounded delivery as causal identification or a verified market-wide index.
+
+## CP44 official provider tariff history
+
+[Report](../reports/bedrock_tariff_versions_ja.md). CP44 uses exact official AWS version files and separate term date and publication time. Run `python data/collection_44/build_bedrock.py --check` and `python data/collection_44/verify_bedrock.py`. Both included in the cumulative research control plane; optional original-file cache checks are separate. CP43 and historical outputs retained. No actual paid tariff or historical real-time-vintage validation.
+
+## CP45–50 prospective foundation
+
+[Integrated report](../reports/prospective_foundation_ja.md) and [operations](../docs/prospective_operations_ja.md). New capability/event-stage audits and actual ad-hoc source/GPU baselines are independently verified. Dataset/inventory promotion includes capture-time code/config hashes; raw external bodies with restricted public redistribution are retained in a private archive. The core and GPU collectors have separate fixed configurations. Current weekly successes and prospective predictions are zero. The weekly task is configured, not a guarantee that future collections succeed.
+
+## CP54a prospective calendar preflight
+
+[Japanese report and reproduction command](preflight_2027/README.md). Supplemental, unpromoted audit of the 52-week calendar and sharp missing-week support bounds. No new observations or forecasts; no change to the active frozen checkpoint. The standalone Node check is wired into the frozen-research CI job.
+
+## CP54b GPU support diagnostic
+
+[Japanese report](gpu_support_2027/README.md). Four actual ad-hoc levels, 154/168 reported stratum-days; adjacent-week proxy comparison gate and boundary tests in CI. This supplemental audit does not promote the frozen registry, add scheduled observations, or enable forecasts. Same reported strata is not a constant-composition index.
+
+## CP54c bounded joint market movement analysis
+
+[Japanese report](joint_market_2027/README.md), [results](joint_market_2027/summary.json), [weekly panel](joint_market_2027/weekly_joint_panel.csv). Historical rank-magnitude diagnostic across token, H100, A100, with release/access groups and BTC movements. Not a price or causal impact index. Frozen CP54 and scheduled pilot unchanged. CI exact regeneration.
+
+[Historical synthesis and closeout](../reports/final_historical_synthesis_ja.md). Separate bounded retrospective completion from the scheduled pilot and future prospective study.
+
+## CP54d token catalogue support
+
+[Japanese report](token_support_2027/README.md). Three exact version snapshots, two fixed catalogue comparisons with scope/context sensitivity. CP46 raw SHA-256 matched; derived replay in CI, optional raw replay. No effective-rate certification, prospective observation or forecast. Frozen CP54 and earlier supplements unchanged.
+
+## CP54e GPU rental-state composition decomposition
+
+[Japanese report](gpu_mix_2027/README.md). 248 historical model-week links, exact symmetric state-price/mix decomposition, fixed-state-weight/Fisher-type sensitivity; separate CP49 12 daily links. No fine-stratum constant-quality index, forecast or causal inference. CI exact replay; prior frozen registry unchanged.
+
+## CP54f event-linked GPU price and mix diagnostics
+
+[Japanese report](event_mix_2027/README.md). 112 H4 common post anchors, 97 equal-length pre/post anchors; all 292 event rows retained with support or exclusion. Group mean signs change after preceding-window comparison; all post windows overlap later registered events. Six generated outputs and CI replay. No causal or predictive claim, prior frozen registry unchanged.
+
+## CP54g prospective support diagnostic
+
+[Japanese report](prospective_support_2027/README.md). All 80 overlapping historical annual windows, two candidate calendars and four actual ad-hoc receipts. Verified private-cache bridge and outcome-link support ledger, no production forecasts. The actual weekly cache acceptance awaits pilot. Existing frozen registry unchanged.
+
+## CP54h forecast error and power sensitivity
+
+[Japanese report](forecast_power_2027/README.md), [results](forecast_power_2027/result.json). Frozen CP36 lag-two retrospective replay, 65 common test weeks, paired-loss HAC and conditional power/MDE sensitivities. No calibrated finite-sample test or production forecast; zero-change benchmark retained, frozen registry unchanged.
+
+## CP54i conditional finite-sample calibration
+
+[Japanese report](forecast_calibration_2027/README.md), [results](forecast_calibration_2027/result.json). Joint calendar block simulation and coefficient-null refit; 51,000 accepted/structural runs. Both nominal and fixed pooled calibration fail the all-scenario criterion. No production forecast, frozen registry unchanged.
+
+## CP54j robust forecast evaluation candidates
+
+[Japanese report](forecast_robust_2027/README.md), [results](forecast_robust_2027/result.json). Nine contrasts with zero benchmark, envelope calibration and eight conditional stress environments, token hurdle diagnostics. 24-cell simulation gate passes only conditionally; power/real evaluation remain unresolved. Frozen registry and production stop unchanged.

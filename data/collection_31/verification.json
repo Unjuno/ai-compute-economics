@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "Local CP31 original source and independent arithmetic checks",
+  "checks": {
+    "sec_filing_bodies": 11,
+    "source_spans": 26,
+    "disclosure_contexts": 24,
+    "direct_unit_rate_total_checks": 2,
+    "unidentifiable_rate_rows": 4,
+    "posted_context_candidates": 30,
+    "supported_context_comparisons": 10,
+    "isolated_rebuilt_outputs": 47,
+    "unit_tests": 31
+  },
+  "limits": "No invoice rate validation, representative contract sample, market-wide price index or causal inference. Manual factual source review and classification; raw SEC bodies retained locally."
+}

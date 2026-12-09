@@ -1,0 +1,59 @@
+{
+  "checkpoint": 47,
+  "delivery_scope": "event-claim migration and bounded audit preparation",
+  "events_preserved": 292,
+  "original_fields_preserved_per_event": 13,
+  "stage_labels_mapped": 36,
+  "channels": {
+    "announcement": 56,
+    "api": 148,
+    "hosted_service": 19,
+    "mixed_or_uncertain": 3,
+    "unspecified": 16,
+    "weights": 50
+  },
+  "timing_semantics": {
+    "ambiguous": 1,
+    "channel_not_established": 16,
+    "claimed_event_day": 213,
+    "interval_start_not_certified": 1,
+    "no_access_start_inference": 56,
+    "upper_bound_day": 5
+  },
+  "source_date_basis_classes": {
+    "date_conflict_retained": 1,
+    "inherited_changelog_or_lifecycle_claim": 97,
+    "other_inherited_source_basis": 84,
+    "publication_or_page_label_not_access_proof": 110
+  },
+  "candidates_preserved": 890,
+  "eligible_priority_candidates": 805,
+  "selected_candidates": 12,
+  "selected_source_rows": [
+    13,
+    125,
+    244,
+    301,
+    308,
+    392,
+    394,
+    423,
+    626,
+    662,
+    721,
+    778
+  ],
+  "selected_dispositions": {
+    "HOLD_DATE_MISMATCH": 12
+  },
+  "candidate_url_assignments": 21,
+  "distinct_prelisted_urls": 18,
+  "new_official_sources_retrieved": 0,
+  "new_exact_revisions_verified": 0,
+  "new_access_dates_verified": 0,
+  "new_causal_ready_events": 0,
+  "data_migration_gate": "PASS",
+  "primary_source_audit_gate": "NOT_STARTED_BY_CP47",
+  "historical_point_in_time_gate": "UNASSESSED_BY_CP47",
+  "limits": "Inherited evidence classifications are preserved; blank fields mean unmapped here, not absent evidence. No new causal or price-effect conclusion; CP48 requires a prior committed design."
+}

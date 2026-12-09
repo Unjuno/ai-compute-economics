@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Local independent CP30 source receipt, aggregation and numeric verification",
+  "checks": {
+    "raw_receipts": 69,
+    "aggregate_count_points": 8524,
+    "stratum_count_points": 16896,
+    "stratum_price_points": 16635,
+    "period_rows": 800,
+    "huang_comparison_rows": 117,
+    "complete_adjacent_changes": 590,
+    "comovement_comparisons": 56,
+    "support_sets": 6,
+    "computed_lag_fits_qr_hac4_8": 182,
+    "withheld_fits": 18,
+    "historical_collection_blobs": 298,
+    "isolated_rebuilt_outputs": 45,
+    "unit_tests": 31
+  },
+  "limits": "No independent global market capacity, true contract rate, source regime calibration or causal inference. No CI execution claim. Raw public aggregate responses preserved locally; not redistributed."
+}

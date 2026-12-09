@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "checkpoint": 47,
+  "version": "cp47-overlay-and-priority-1",
+  "created_jst": "2026-12-08",
+  "baseline_commit": "a1d780b5b3fddd9c2e3a07736a5ee640d4117f1a",
+  "status": "migration_and_preparation_only",
+  "scope": "Preserve the 292 CP33/CP39 events; normalize existing stage claims, expose unassigned source-clock/exact-identity fields, and predeclare a bounded CP48 official-source audit queue. No external source retrieval in this checkpoint.",
+  "inputs": {
+    "events": "data/collection_33/final_event_register.csv.gz",
+    "impact_context": "data/collection_39/model_release_impact_database.csv.gz",
+    "candidates": "data/collection_39/candidate_dispositions.csv.gz"
+  },
+  "overlay": {
+    "identity": "one event_id per original event, every original field retained verbatim",
+    "classification": "explicit stage_taxonomy.json mapping, fail on unknown stage; no fuzzy model joins",
+    "dates": "date-only existing labels retained; claimed_event_day is an inherited assertion; upper_bound_day is not a first-access date; publication-label basis does not certify access",
+    "unknown_fields": "Blank actual capture, publication timestamp, exact revision, access timestamp, price-effective timestamp, region and tier mean not mapped by this checkpoint, not proof the evidence does not exist. A model-family string is not an immutable model revision.",
+    "gates": "Only ledger preservation and taxonomy coverage can PASS. Historical point-in-time, exact revision, market effective price and causal readiness remain UNASSESSED_BY_CP47."
+  },
+  "priority": {
+    "maximum_candidates": 12,
+    "eligible_dispositions_in_priority_order": [
+      "HOLD_DATE_MISMATCH",
+      "HOLD_NO_TRACKED_CONTEXT",
+      "HOLD_CONTEXT_ONLY",
+      "DUPLICATE_KEY_REVIEW"
+    ],
+    "within_disposition_order": [
+      "epoch_date_descending",
+      "integer_source_row_ascending"
+    ],
+    "excluded_dispositions": [
+      "REGISTRY_CONTEXT_LINKED",
+      "OUTSIDE_PRICE_PERIOD"
+    ],
+    "rationale": "Resolve explicit date disagreement first because announcement, weights, hosted and API access may differ. Recent cases break ties to support prospective protocol continuity. Ordering uses only existing candidate labels, never outcome magnitude or statistical significance. A missing source URL does not lower priority.",
+    "limits": "Exactly the fixed top 12 candidates; at most two prelisted public source URLs and two retrieval attempts per candidate, maximum 24 attempts. Reuse an identical captured URL across candidates. No authentication, paid access, discovery search or replacement source exploration. A failed or insufficient source remains explicit; changing the source list requires a new committed design before retrieval.",
+    "required_review_fields": [
+      "candidate_source_row",
+      "original_claimed_date",
+      "official_source_url",
+      "source_retrieved_utc",
+      "source_body_sha256_or_unavailable_reason",
+      "source_publication_time_or_precision",
+      "asserted_access_time_or_bound",
+      "access_channel",
+      "access_population",
+      "exact_revision_or_unresolved",
+      "source_quote_locator_or_paraphrase",
+      "decision",
+      "reason"
+    ],
+    "outcomes": [
+      "CONFIRMED_STAGE_AND_DAY",
+      "RESOLVED_DIFFERENT_STAGE_OR_DAY",
+      "PARTIALLY_RESOLVED",
+      "UNCERTAIN_INSUFFICIENT_EVIDENCE"
+    ],
+    "non_goals": [
+      "No automatic override of CP33/CP39 event dates",
+      "No tariff-effective day inferred from model launch",
+      "No exact immutable revision inferred from marketing name",
+      "No new causal event-effect estimate",
+      "No repeated denied or authenticated access"
+    ],
+    "source_target_rule": "Take eligible original candidate URLs in recorded order, then CP33 URLs from same_org_model_other_event_ids in recorded order; deduplicate exact URLs and keep at most two. Eligibility is the explicit organization-specific prefix list below. Source ownership/content/author identity remains to be verified during CP48. Third-party news is excluded; author-paper arXiv and official publisher model-card URLs are primary-source candidates, not proof of access.",
+    "allowed_source_prefixes": {
+      "Thinking Machines": [
+        "https://thinkingmachines.ai/"
+      ],
+      "xAI": [
+        "https://x.ai/",
+        "https://docs.grok.com/"
+      ],
+      "OpenAI": [
+        "https://openai.com/",
+        "https://developers.openai.com/"
+      ],
+      "Mistral AI": [
+        "https://mistral.ai/",
+        "https://docs.mistral.ai/"
+      ],
+      "ByteDance": [
+        "https://seed.bytedance.com/"
+      ],
+      "Google": [
+        "https://developers.googleblog.com/"
+      ],
+      "DeepSeek": [
+        "https://arxiv.org/abs/2412.19437",
+        "https://huggingface.co/deepseek-ai/",
+        "https://api-docs.deepseek.com/"
+      ],
+      "Anthropic": [
+        "https://www.anthropic.com/",
+        "https://platform.claude.com/"
+      ]
+    }
+  },
+  "execution": {
+    "new_external_retrieval_performed": false,
+    "cp48_not_started": true,
+    "before_retrieval": "Root must commit this design and priority files before CP48 official-source retrieval. Any later amendment is a new dated design version.",
+    "prices": "Existing CP43 outcomes and cutoff 2026-11-29 remain frozen; queue order does not use prices."
+  },
+  "uncertainty": {
+    "measurement": "Inherited event labels and citations, not independently recollected primary bytes.",
+    "timing": "Original source publication, revision and capture clocks may be unmapped.",
+    "identity": "Family names and shared URLs are not revision identity.",
+    "selection": "Bounded existing candidate population; top-12 queue is neither random nor complete market sample."
+  }
+}

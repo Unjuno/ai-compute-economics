@@ -1,0 +1,1907 @@
+{
+  "schema_version": 1,
+  "status": "CALENDAR_AND_MISSINGNESS_SENSITIVITY_ONLY",
+  "production_enabled": false,
+  "actual_observations_added": 0,
+  "actual_forecasts_added": 0,
+  "source_success_is_not_price_comparability": true,
+  "pilot_deadline_jst": "2027-01-06T08:59:59+09:00",
+  "annual_last_capture_deadline_jst": "2027-12-08T08:59:59+09:00",
+  "nominal_runs": 52,
+  "planned_source_week_slots": 208,
+  "planned_pilot_source_week_slots": 16,
+  "minimum_nominal_slack_seconds": 89999,
+  "minimum_one_hour_late_start_slack_seconds": 86399,
+  "scenario_definition": "Illustrative own-price lag return needs j-3,j-2, target return needs j-1,j; BTC lag changes need j-3,j-2. One price source per outcome (LiteLLM or GPU), GPU shared by H100/A100. Two price sources plus BTC is stricter all-outcome common support. AWS is not assumed mandatory for these price outcomes. No target or recipe is locked by this audit.",
+  "manual_review_after_pilot": {
+    "condition": "Pilot closes, design and evidence approved before Jan11 UTC; separate issuance after pilot review permitted.",
+    "target_count": 47,
+    "first_target_label": "2027-01-17",
+    "last_target_label": "2027-12-05",
+    "loss_budget_at_40": 7,
+    "bounds": [
+      {
+        "scenario": "price_only",
+        "misses_per_required_source": 0,
+        "targets": 47,
+        "minimum_paired_calendar_support": 47,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": []
+        },
+        "witness_excluded_target_labels": []
+      },
+      {
+        "scenario": "one_price_plus_btc",
+        "misses_per_required_source": 0,
+        "targets": 47,
+        "minimum_paired_calendar_support": 47,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [],
+          "btc": []
+        },
+        "witness_excluded_target_labels": []
+      },
+      {
+        "scenario": "both_price_sources_plus_btc",
+        "misses_per_required_source": 0,
+        "targets": 47,
+        "minimum_paired_calendar_support": 47,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [],
+          "price_b": [],
+          "btc": []
+        },
+        "witness_excluded_target_labels": []
+      },
+      {
+        "scenario": "price_only",
+        "misses_per_required_source": 1,
+        "targets": 47,
+        "minimum_paired_calendar_support": 43,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07"
+        ]
+      },
+      {
+        "scenario": "one_price_plus_btc",
+        "misses_per_required_source": 1,
+        "targets": 47,
+        "minimum_paired_calendar_support": 41,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10
+          ],
+          "btc": [
+            44
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-10-24",
+          "2027-10-31"
+        ]
+      },
+      {
+        "scenario": "both_price_sources_plus_btc",
+        "misses_per_required_source": 1,
+        "targets": 47,
+        "minimum_paired_calendar_support": 37,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10
+          ],
+          "price_b": [
+            30
+          ],
+          "btc": [
+            44
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-07-04",
+          "2027-07-11",
+          "2027-07-18",
+          "2027-07-25",
+          "2027-10-24",
+          "2027-10-31"
+        ]
+      },
+      {
+        "scenario": "price_only",
+        "misses_per_required_source": 2,
+        "targets": 47,
+        "minimum_paired_calendar_support": 39,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10,
+            20
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-04-25",
+          "2027-05-02",
+          "2027-05-09",
+          "2027-05-16"
+        ]
+      },
+      {
+        "scenario": "one_price_plus_btc",
+        "misses_per_required_source": 2,
+        "targets": 47,
+        "minimum_paired_calendar_support": 35,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10,
+            20
+          ],
+          "btc": [
+            44,
+            48
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-04-25",
+          "2027-05-02",
+          "2027-05-09",
+          "2027-05-16",
+          "2027-10-24",
+          "2027-10-31",
+          "2027-11-21",
+          "2027-11-28"
+        ]
+      },
+      {
+        "scenario": "both_price_sources_plus_btc",
+        "misses_per_required_source": 2,
+        "targets": 47,
+        "minimum_paired_calendar_support": 27,
+        "maximum_paired_calendar_support": 47,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10,
+            20
+          ],
+          "price_b": [
+            30,
+            40
+          ],
+          "btc": [
+            44,
+            48
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-04-25",
+          "2027-05-02",
+          "2027-05-09",
+          "2027-05-16",
+          "2027-07-04",
+          "2027-07-11",
+          "2027-07-18",
+          "2027-07-25",
+          "2027-09-12",
+          "2027-09-19",
+          "2027-09-26",
+          "2027-10-03",
+          "2027-10-24",
+          "2027-10-31",
+          "2027-11-21",
+          "2027-11-28"
+        ]
+      }
+    ]
+  },
+  "routine_only": {
+    "condition": "First issuance at next ordinary Tuesday after pilot deadline, Jan12 JST; all other design and support gates satisfied.",
+    "target_count": 46,
+    "first_target_label": "2027-01-24",
+    "last_target_label": "2027-12-05",
+    "loss_budget_at_40": 6,
+    "bounds": [
+      {
+        "scenario": "price_only",
+        "misses_per_required_source": 0,
+        "targets": 46,
+        "minimum_paired_calendar_support": 46,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": []
+        },
+        "witness_excluded_target_labels": []
+      },
+      {
+        "scenario": "one_price_plus_btc",
+        "misses_per_required_source": 0,
+        "targets": 46,
+        "minimum_paired_calendar_support": 46,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [],
+          "btc": []
+        },
+        "witness_excluded_target_labels": []
+      },
+      {
+        "scenario": "both_price_sources_plus_btc",
+        "misses_per_required_source": 0,
+        "targets": 46,
+        "minimum_paired_calendar_support": 46,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [],
+          "price_b": [],
+          "btc": []
+        },
+        "witness_excluded_target_labels": []
+      },
+      {
+        "scenario": "price_only",
+        "misses_per_required_source": 1,
+        "targets": 46,
+        "minimum_paired_calendar_support": 42,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07"
+        ]
+      },
+      {
+        "scenario": "one_price_plus_btc",
+        "misses_per_required_source": 1,
+        "targets": 46,
+        "minimum_paired_calendar_support": 40,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": true,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10
+          ],
+          "btc": [
+            44
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-10-24",
+          "2027-10-31"
+        ]
+      },
+      {
+        "scenario": "both_price_sources_plus_btc",
+        "misses_per_required_source": 1,
+        "targets": 46,
+        "minimum_paired_calendar_support": 36,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10
+          ],
+          "price_b": [
+            30
+          ],
+          "btc": [
+            44
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-07-04",
+          "2027-07-11",
+          "2027-07-18",
+          "2027-07-25",
+          "2027-10-24",
+          "2027-10-31"
+        ]
+      },
+      {
+        "scenario": "price_only",
+        "misses_per_required_source": 2,
+        "targets": 46,
+        "minimum_paired_calendar_support": 38,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10,
+            20
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-04-25",
+          "2027-05-02",
+          "2027-05-09",
+          "2027-05-16"
+        ]
+      },
+      {
+        "scenario": "one_price_plus_btc",
+        "misses_per_required_source": 2,
+        "targets": 46,
+        "minimum_paired_calendar_support": 34,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10,
+            20
+          ],
+          "btc": [
+            44,
+            48
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-04-25",
+          "2027-05-02",
+          "2027-05-09",
+          "2027-05-16",
+          "2027-10-24",
+          "2027-10-31",
+          "2027-11-21",
+          "2027-11-28"
+        ]
+      },
+      {
+        "scenario": "both_price_sources_plus_btc",
+        "misses_per_required_source": 2,
+        "targets": 46,
+        "minimum_paired_calendar_support": 26,
+        "maximum_paired_calendar_support": 46,
+        "operational_minimum": 40,
+        "minimum_meets_40": false,
+        "sharp_witness_missing_week_indices": {
+          "price_a": [
+            10,
+            20
+          ],
+          "price_b": [
+            30,
+            40
+          ],
+          "btc": [
+            44,
+            48
+          ]
+        },
+        "witness_excluded_target_labels": [
+          "2027-02-14",
+          "2027-02-21",
+          "2027-02-28",
+          "2027-03-07",
+          "2027-04-25",
+          "2027-05-02",
+          "2027-05-09",
+          "2027-05-16",
+          "2027-07-04",
+          "2027-07-11",
+          "2027-07-18",
+          "2027-07-25",
+          "2027-09-12",
+          "2027-09-19",
+          "2027-09-26",
+          "2027-10-03",
+          "2027-10-24",
+          "2027-10-31",
+          "2027-11-21",
+          "2027-11-28"
+        ]
+      }
+    ]
+  },
+  "warnings": [
+    "Neither scenario authorizes forecasts; actual pilot, final return definition, training, point-in-time normalization, external pre-target publication evidence, and production implementation are outstanding.",
+    "LiteLLM/AWS are capture-time catalogs; their week labels are not market closing prices. GPU week aggregates also require comparable strata, not merely successful HTTP.",
+    "The j-1 denominator for a calendar week return may be unknown at issuance; it is a future outcome component, never a feature. Whether this estimand is suitable remains a post-pilot decision.",
+    "The bounds assume only calendar availability and exactly 0/1/2 missing slots per relevant source; no schema, comparable-price, dependence, statistical power, runtime, or execution success guarantee.",
+    "Maximum support is attainable with misses in early irrelevant indices; witnesses for minima are constructed, not observed."
+  ],
+  "capture_plan": [
+    {
+      "week_index": 1,
+      "label": "2026-12-13",
+      "phase": "pilot",
+      "close": "2026-12-14T00:00:00Z",
+      "deadline": "2026-12-15T23:59:59Z",
+      "nominal_run_jst": "2026-12-15T08:00:00+09:00",
+      "deadline_jst": "2026-12-16T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 2,
+      "label": "2026-12-20",
+      "phase": "pilot",
+      "close": "2026-12-21T00:00:00Z",
+      "deadline": "2026-12-22T23:59:59Z",
+      "nominal_run_jst": "2026-12-22T08:00:00+09:00",
+      "deadline_jst": "2026-12-23T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 3,
+      "label": "2026-12-27",
+      "phase": "pilot",
+      "close": "2026-12-28T00:00:00Z",
+      "deadline": "2026-12-29T23:59:59Z",
+      "nominal_run_jst": "2026-12-29T08:00:00+09:00",
+      "deadline_jst": "2026-12-30T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 4,
+      "label": "2027-01-03",
+      "phase": "pilot",
+      "close": "2027-01-04T00:00:00Z",
+      "deadline": "2027-01-05T23:59:59Z",
+      "nominal_run_jst": "2027-01-05T08:00:00+09:00",
+      "deadline_jst": "2027-01-06T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 5,
+      "label": "2027-01-10",
+      "phase": "post_pilot",
+      "close": "2027-01-11T00:00:00Z",
+      "deadline": "2027-01-12T23:59:59Z",
+      "nominal_run_jst": "2027-01-12T08:00:00+09:00",
+      "deadline_jst": "2027-01-13T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 6,
+      "label": "2027-01-17",
+      "phase": "post_pilot",
+      "close": "2027-01-18T00:00:00Z",
+      "deadline": "2027-01-19T23:59:59Z",
+      "nominal_run_jst": "2027-01-19T08:00:00+09:00",
+      "deadline_jst": "2027-01-20T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 7,
+      "label": "2027-01-24",
+      "phase": "post_pilot",
+      "close": "2027-01-25T00:00:00Z",
+      "deadline": "2027-01-26T23:59:59Z",
+      "nominal_run_jst": "2027-01-26T08:00:00+09:00",
+      "deadline_jst": "2027-01-27T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 8,
+      "label": "2027-01-31",
+      "phase": "post_pilot",
+      "close": "2027-02-01T00:00:00Z",
+      "deadline": "2027-02-02T23:59:59Z",
+      "nominal_run_jst": "2027-02-02T08:00:00+09:00",
+      "deadline_jst": "2027-02-03T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 9,
+      "label": "2027-02-07",
+      "phase": "post_pilot",
+      "close": "2027-02-08T00:00:00Z",
+      "deadline": "2027-02-09T23:59:59Z",
+      "nominal_run_jst": "2027-02-09T08:00:00+09:00",
+      "deadline_jst": "2027-02-10T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 10,
+      "label": "2027-02-14",
+      "phase": "post_pilot",
+      "close": "2027-02-15T00:00:00Z",
+      "deadline": "2027-02-16T23:59:59Z",
+      "nominal_run_jst": "2027-02-16T08:00:00+09:00",
+      "deadline_jst": "2027-02-17T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 11,
+      "label": "2027-02-21",
+      "phase": "post_pilot",
+      "close": "2027-02-22T00:00:00Z",
+      "deadline": "2027-02-23T23:59:59Z",
+      "nominal_run_jst": "2027-02-23T08:00:00+09:00",
+      "deadline_jst": "2027-02-24T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 12,
+      "label": "2027-02-28",
+      "phase": "post_pilot",
+      "close": "2027-03-01T00:00:00Z",
+      "deadline": "2027-03-02T23:59:59Z",
+      "nominal_run_jst": "2027-03-02T08:00:00+09:00",
+      "deadline_jst": "2027-03-03T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 13,
+      "label": "2027-03-07",
+      "phase": "post_pilot",
+      "close": "2027-03-08T00:00:00Z",
+      "deadline": "2027-03-09T23:59:59Z",
+      "nominal_run_jst": "2027-03-09T08:00:00+09:00",
+      "deadline_jst": "2027-03-10T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 14,
+      "label": "2027-03-14",
+      "phase": "post_pilot",
+      "close": "2027-03-15T00:00:00Z",
+      "deadline": "2027-03-16T23:59:59Z",
+      "nominal_run_jst": "2027-03-16T08:00:00+09:00",
+      "deadline_jst": "2027-03-17T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 15,
+      "label": "2027-03-21",
+      "phase": "post_pilot",
+      "close": "2027-03-22T00:00:00Z",
+      "deadline": "2027-03-23T23:59:59Z",
+      "nominal_run_jst": "2027-03-23T08:00:00+09:00",
+      "deadline_jst": "2027-03-24T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 16,
+      "label": "2027-03-28",
+      "phase": "post_pilot",
+      "close": "2027-03-29T00:00:00Z",
+      "deadline": "2027-03-30T23:59:59Z",
+      "nominal_run_jst": "2027-03-30T08:00:00+09:00",
+      "deadline_jst": "2027-03-31T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 17,
+      "label": "2027-04-04",
+      "phase": "post_pilot",
+      "close": "2027-04-05T00:00:00Z",
+      "deadline": "2027-04-06T23:59:59Z",
+      "nominal_run_jst": "2027-04-06T08:00:00+09:00",
+      "deadline_jst": "2027-04-07T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 18,
+      "label": "2027-04-11",
+      "phase": "post_pilot",
+      "close": "2027-04-12T00:00:00Z",
+      "deadline": "2027-04-13T23:59:59Z",
+      "nominal_run_jst": "2027-04-13T08:00:00+09:00",
+      "deadline_jst": "2027-04-14T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 19,
+      "label": "2027-04-18",
+      "phase": "post_pilot",
+      "close": "2027-04-19T00:00:00Z",
+      "deadline": "2027-04-20T23:59:59Z",
+      "nominal_run_jst": "2027-04-20T08:00:00+09:00",
+      "deadline_jst": "2027-04-21T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 20,
+      "label": "2027-04-25",
+      "phase": "post_pilot",
+      "close": "2027-04-26T00:00:00Z",
+      "deadline": "2027-04-27T23:59:59Z",
+      "nominal_run_jst": "2027-04-27T08:00:00+09:00",
+      "deadline_jst": "2027-04-28T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 21,
+      "label": "2027-05-02",
+      "phase": "post_pilot",
+      "close": "2027-05-03T00:00:00Z",
+      "deadline": "2027-05-04T23:59:59Z",
+      "nominal_run_jst": "2027-05-04T08:00:00+09:00",
+      "deadline_jst": "2027-05-05T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 22,
+      "label": "2027-05-09",
+      "phase": "post_pilot",
+      "close": "2027-05-10T00:00:00Z",
+      "deadline": "2027-05-11T23:59:59Z",
+      "nominal_run_jst": "2027-05-11T08:00:00+09:00",
+      "deadline_jst": "2027-05-12T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 23,
+      "label": "2027-05-16",
+      "phase": "post_pilot",
+      "close": "2027-05-17T00:00:00Z",
+      "deadline": "2027-05-18T23:59:59Z",
+      "nominal_run_jst": "2027-05-18T08:00:00+09:00",
+      "deadline_jst": "2027-05-19T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 24,
+      "label": "2027-05-23",
+      "phase": "post_pilot",
+      "close": "2027-05-24T00:00:00Z",
+      "deadline": "2027-05-25T23:59:59Z",
+      "nominal_run_jst": "2027-05-25T08:00:00+09:00",
+      "deadline_jst": "2027-05-26T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 25,
+      "label": "2027-05-30",
+      "phase": "post_pilot",
+      "close": "2027-05-31T00:00:00Z",
+      "deadline": "2027-06-01T23:59:59Z",
+      "nominal_run_jst": "2027-06-01T08:00:00+09:00",
+      "deadline_jst": "2027-06-02T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 26,
+      "label": "2027-06-06",
+      "phase": "post_pilot",
+      "close": "2027-06-07T00:00:00Z",
+      "deadline": "2027-06-08T23:59:59Z",
+      "nominal_run_jst": "2027-06-08T08:00:00+09:00",
+      "deadline_jst": "2027-06-09T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 27,
+      "label": "2027-06-13",
+      "phase": "post_pilot",
+      "close": "2027-06-14T00:00:00Z",
+      "deadline": "2027-06-15T23:59:59Z",
+      "nominal_run_jst": "2027-06-15T08:00:00+09:00",
+      "deadline_jst": "2027-06-16T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 28,
+      "label": "2027-06-20",
+      "phase": "post_pilot",
+      "close": "2027-06-21T00:00:00Z",
+      "deadline": "2027-06-22T23:59:59Z",
+      "nominal_run_jst": "2027-06-22T08:00:00+09:00",
+      "deadline_jst": "2027-06-23T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 29,
+      "label": "2027-06-27",
+      "phase": "post_pilot",
+      "close": "2027-06-28T00:00:00Z",
+      "deadline": "2027-06-29T23:59:59Z",
+      "nominal_run_jst": "2027-06-29T08:00:00+09:00",
+      "deadline_jst": "2027-06-30T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 30,
+      "label": "2027-07-04",
+      "phase": "post_pilot",
+      "close": "2027-07-05T00:00:00Z",
+      "deadline": "2027-07-06T23:59:59Z",
+      "nominal_run_jst": "2027-07-06T08:00:00+09:00",
+      "deadline_jst": "2027-07-07T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 31,
+      "label": "2027-07-11",
+      "phase": "post_pilot",
+      "close": "2027-07-12T00:00:00Z",
+      "deadline": "2027-07-13T23:59:59Z",
+      "nominal_run_jst": "2027-07-13T08:00:00+09:00",
+      "deadline_jst": "2027-07-14T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 32,
+      "label": "2027-07-18",
+      "phase": "post_pilot",
+      "close": "2027-07-19T00:00:00Z",
+      "deadline": "2027-07-20T23:59:59Z",
+      "nominal_run_jst": "2027-07-20T08:00:00+09:00",
+      "deadline_jst": "2027-07-21T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 33,
+      "label": "2027-07-25",
+      "phase": "post_pilot",
+      "close": "2027-07-26T00:00:00Z",
+      "deadline": "2027-07-27T23:59:59Z",
+      "nominal_run_jst": "2027-07-27T08:00:00+09:00",
+      "deadline_jst": "2027-07-28T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 34,
+      "label": "2027-08-01",
+      "phase": "post_pilot",
+      "close": "2027-08-02T00:00:00Z",
+      "deadline": "2027-08-03T23:59:59Z",
+      "nominal_run_jst": "2027-08-03T08:00:00+09:00",
+      "deadline_jst": "2027-08-04T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 35,
+      "label": "2027-08-08",
+      "phase": "post_pilot",
+      "close": "2027-08-09T00:00:00Z",
+      "deadline": "2027-08-10T23:59:59Z",
+      "nominal_run_jst": "2027-08-10T08:00:00+09:00",
+      "deadline_jst": "2027-08-11T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 36,
+      "label": "2027-08-15",
+      "phase": "post_pilot",
+      "close": "2027-08-16T00:00:00Z",
+      "deadline": "2027-08-17T23:59:59Z",
+      "nominal_run_jst": "2027-08-17T08:00:00+09:00",
+      "deadline_jst": "2027-08-18T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 37,
+      "label": "2027-08-22",
+      "phase": "post_pilot",
+      "close": "2027-08-23T00:00:00Z",
+      "deadline": "2027-08-24T23:59:59Z",
+      "nominal_run_jst": "2027-08-24T08:00:00+09:00",
+      "deadline_jst": "2027-08-25T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 38,
+      "label": "2027-08-29",
+      "phase": "post_pilot",
+      "close": "2027-08-30T00:00:00Z",
+      "deadline": "2027-08-31T23:59:59Z",
+      "nominal_run_jst": "2027-08-31T08:00:00+09:00",
+      "deadline_jst": "2027-09-01T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 39,
+      "label": "2027-09-05",
+      "phase": "post_pilot",
+      "close": "2027-09-06T00:00:00Z",
+      "deadline": "2027-09-07T23:59:59Z",
+      "nominal_run_jst": "2027-09-07T08:00:00+09:00",
+      "deadline_jst": "2027-09-08T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 40,
+      "label": "2027-09-12",
+      "phase": "post_pilot",
+      "close": "2027-09-13T00:00:00Z",
+      "deadline": "2027-09-14T23:59:59Z",
+      "nominal_run_jst": "2027-09-14T08:00:00+09:00",
+      "deadline_jst": "2027-09-15T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 41,
+      "label": "2027-09-19",
+      "phase": "post_pilot",
+      "close": "2027-09-20T00:00:00Z",
+      "deadline": "2027-09-21T23:59:59Z",
+      "nominal_run_jst": "2027-09-21T08:00:00+09:00",
+      "deadline_jst": "2027-09-22T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 42,
+      "label": "2027-09-26",
+      "phase": "post_pilot",
+      "close": "2027-09-27T00:00:00Z",
+      "deadline": "2027-09-28T23:59:59Z",
+      "nominal_run_jst": "2027-09-28T08:00:00+09:00",
+      "deadline_jst": "2027-09-29T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 43,
+      "label": "2027-10-03",
+      "phase": "post_pilot",
+      "close": "2027-10-04T00:00:00Z",
+      "deadline": "2027-10-05T23:59:59Z",
+      "nominal_run_jst": "2027-10-05T08:00:00+09:00",
+      "deadline_jst": "2027-10-06T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 44,
+      "label": "2027-10-10",
+      "phase": "post_pilot",
+      "close": "2027-10-11T00:00:00Z",
+      "deadline": "2027-10-12T23:59:59Z",
+      "nominal_run_jst": "2027-10-12T08:00:00+09:00",
+      "deadline_jst": "2027-10-13T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 45,
+      "label": "2027-10-17",
+      "phase": "post_pilot",
+      "close": "2027-10-18T00:00:00Z",
+      "deadline": "2027-10-19T23:59:59Z",
+      "nominal_run_jst": "2027-10-19T08:00:00+09:00",
+      "deadline_jst": "2027-10-20T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 46,
+      "label": "2027-10-24",
+      "phase": "post_pilot",
+      "close": "2027-10-25T00:00:00Z",
+      "deadline": "2027-10-26T23:59:59Z",
+      "nominal_run_jst": "2027-10-26T08:00:00+09:00",
+      "deadline_jst": "2027-10-27T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 47,
+      "label": "2027-10-31",
+      "phase": "post_pilot",
+      "close": "2027-11-01T00:00:00Z",
+      "deadline": "2027-11-02T23:59:59Z",
+      "nominal_run_jst": "2027-11-02T08:00:00+09:00",
+      "deadline_jst": "2027-11-03T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 48,
+      "label": "2027-11-07",
+      "phase": "post_pilot",
+      "close": "2027-11-08T00:00:00Z",
+      "deadline": "2027-11-09T23:59:59Z",
+      "nominal_run_jst": "2027-11-09T08:00:00+09:00",
+      "deadline_jst": "2027-11-10T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 49,
+      "label": "2027-11-14",
+      "phase": "post_pilot",
+      "close": "2027-11-15T00:00:00Z",
+      "deadline": "2027-11-16T23:59:59Z",
+      "nominal_run_jst": "2027-11-16T08:00:00+09:00",
+      "deadline_jst": "2027-11-17T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 50,
+      "label": "2027-11-21",
+      "phase": "post_pilot",
+      "close": "2027-11-22T00:00:00Z",
+      "deadline": "2027-11-23T23:59:59Z",
+      "nominal_run_jst": "2027-11-23T08:00:00+09:00",
+      "deadline_jst": "2027-11-24T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 51,
+      "label": "2027-11-28",
+      "phase": "post_pilot",
+      "close": "2027-11-29T00:00:00Z",
+      "deadline": "2027-11-30T23:59:59Z",
+      "nominal_run_jst": "2027-11-30T08:00:00+09:00",
+      "deadline_jst": "2027-12-01T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    },
+    {
+      "week_index": 52,
+      "label": "2027-12-05",
+      "phase": "post_pilot",
+      "close": "2027-12-06T00:00:00Z",
+      "deadline": "2027-12-07T23:59:59Z",
+      "nominal_run_jst": "2027-12-07T08:00:00+09:00",
+      "deadline_jst": "2027-12-08T08:59:59+09:00",
+      "nominal_slack_seconds": 89999,
+      "one_hour_late_slack_seconds": 86399
+    }
+  ],
+  "candidate_windows": [
+    {
+      "target_index": 6,
+      "target_label": "2027-01-17",
+      "target_start_utc": "2027-01-11T00:00:00Z",
+      "target_end_exclusive_utc": "2027-01-18T00:00:00Z",
+      "latest_origin_input_week": "2027-01-03",
+      "origin_capture_deadline_utc": "2027-01-05T23:59:59Z",
+      "price_week_indices": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "btc_week_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "target_index": 7,
+      "target_label": "2027-01-24",
+      "target_start_utc": "2027-01-18T00:00:00Z",
+      "target_end_exclusive_utc": "2027-01-25T00:00:00Z",
+      "latest_origin_input_week": "2027-01-10",
+      "origin_capture_deadline_utc": "2027-01-12T23:59:59Z",
+      "price_week_indices": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "btc_week_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "target_index": 8,
+      "target_label": "2027-01-31",
+      "target_start_utc": "2027-01-25T00:00:00Z",
+      "target_end_exclusive_utc": "2027-02-01T00:00:00Z",
+      "latest_origin_input_week": "2027-01-17",
+      "origin_capture_deadline_utc": "2027-01-19T23:59:59Z",
+      "price_week_indices": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "btc_week_indices": [
+        5,
+        6
+      ]
+    },
+    {
+      "target_index": 9,
+      "target_label": "2027-02-07",
+      "target_start_utc": "2027-02-01T00:00:00Z",
+      "target_end_exclusive_utc": "2027-02-08T00:00:00Z",
+      "latest_origin_input_week": "2027-01-24",
+      "origin_capture_deadline_utc": "2027-01-26T23:59:59Z",
+      "price_week_indices": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "btc_week_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "target_index": 10,
+      "target_label": "2027-02-14",
+      "target_start_utc": "2027-02-08T00:00:00Z",
+      "target_end_exclusive_utc": "2027-02-15T00:00:00Z",
+      "latest_origin_input_week": "2027-01-31",
+      "origin_capture_deadline_utc": "2027-02-02T23:59:59Z",
+      "price_week_indices": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "btc_week_indices": [
+        7,
+        8
+      ]
+    },
+    {
+      "target_index": 11,
+      "target_label": "2027-02-21",
+      "target_start_utc": "2027-02-15T00:00:00Z",
+      "target_end_exclusive_utc": "2027-02-22T00:00:00Z",
+      "latest_origin_input_week": "2027-02-07",
+      "origin_capture_deadline_utc": "2027-02-09T23:59:59Z",
+      "price_week_indices": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "btc_week_indices": [
+        8,
+        9
+      ]
+    },
+    {
+      "target_index": 12,
+      "target_label": "2027-02-28",
+      "target_start_utc": "2027-02-22T00:00:00Z",
+      "target_end_exclusive_utc": "2027-03-01T00:00:00Z",
+      "latest_origin_input_week": "2027-02-14",
+      "origin_capture_deadline_utc": "2027-02-16T23:59:59Z",
+      "price_week_indices": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "btc_week_indices": [
+        9,
+        10
+      ]
+    },
+    {
+      "target_index": 13,
+      "target_label": "2027-03-07",
+      "target_start_utc": "2027-03-01T00:00:00Z",
+      "target_end_exclusive_utc": "2027-03-08T00:00:00Z",
+      "latest_origin_input_week": "2027-02-21",
+      "origin_capture_deadline_utc": "2027-02-23T23:59:59Z",
+      "price_week_indices": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "btc_week_indices": [
+        10,
+        11
+      ]
+    },
+    {
+      "target_index": 14,
+      "target_label": "2027-03-14",
+      "target_start_utc": "2027-03-08T00:00:00Z",
+      "target_end_exclusive_utc": "2027-03-15T00:00:00Z",
+      "latest_origin_input_week": "2027-02-28",
+      "origin_capture_deadline_utc": "2027-03-02T23:59:59Z",
+      "price_week_indices": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "btc_week_indices": [
+        11,
+        12
+      ]
+    },
+    {
+      "target_index": 15,
+      "target_label": "2027-03-21",
+      "target_start_utc": "2027-03-15T00:00:00Z",
+      "target_end_exclusive_utc": "2027-03-22T00:00:00Z",
+      "latest_origin_input_week": "2027-03-07",
+      "origin_capture_deadline_utc": "2027-03-09T23:59:59Z",
+      "price_week_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "btc_week_indices": [
+        12,
+        13
+      ]
+    },
+    {
+      "target_index": 16,
+      "target_label": "2027-03-28",
+      "target_start_utc": "2027-03-22T00:00:00Z",
+      "target_end_exclusive_utc": "2027-03-29T00:00:00Z",
+      "latest_origin_input_week": "2027-03-14",
+      "origin_capture_deadline_utc": "2027-03-16T23:59:59Z",
+      "price_week_indices": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "btc_week_indices": [
+        13,
+        14
+      ]
+    },
+    {
+      "target_index": 17,
+      "target_label": "2027-04-04",
+      "target_start_utc": "2027-03-29T00:00:00Z",
+      "target_end_exclusive_utc": "2027-04-05T00:00:00Z",
+      "latest_origin_input_week": "2027-03-21",
+      "origin_capture_deadline_utc": "2027-03-23T23:59:59Z",
+      "price_week_indices": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "btc_week_indices": [
+        14,
+        15
+      ]
+    },
+    {
+      "target_index": 18,
+      "target_label": "2027-04-11",
+      "target_start_utc": "2027-04-05T00:00:00Z",
+      "target_end_exclusive_utc": "2027-04-12T00:00:00Z",
+      "latest_origin_input_week": "2027-03-28",
+      "origin_capture_deadline_utc": "2027-03-30T23:59:59Z",
+      "price_week_indices": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "btc_week_indices": [
+        15,
+        16
+      ]
+    },
+    {
+      "target_index": 19,
+      "target_label": "2027-04-18",
+      "target_start_utc": "2027-04-12T00:00:00Z",
+      "target_end_exclusive_utc": "2027-04-19T00:00:00Z",
+      "latest_origin_input_week": "2027-04-04",
+      "origin_capture_deadline_utc": "2027-04-06T23:59:59Z",
+      "price_week_indices": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "btc_week_indices": [
+        16,
+        17
+      ]
+    },
+    {
+      "target_index": 20,
+      "target_label": "2027-04-25",
+      "target_start_utc": "2027-04-19T00:00:00Z",
+      "target_end_exclusive_utc": "2027-04-26T00:00:00Z",
+      "latest_origin_input_week": "2027-04-11",
+      "origin_capture_deadline_utc": "2027-04-13T23:59:59Z",
+      "price_week_indices": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "btc_week_indices": [
+        17,
+        18
+      ]
+    },
+    {
+      "target_index": 21,
+      "target_label": "2027-05-02",
+      "target_start_utc": "2027-04-26T00:00:00Z",
+      "target_end_exclusive_utc": "2027-05-03T00:00:00Z",
+      "latest_origin_input_week": "2027-04-18",
+      "origin_capture_deadline_utc": "2027-04-20T23:59:59Z",
+      "price_week_indices": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "btc_week_indices": [
+        18,
+        19
+      ]
+    },
+    {
+      "target_index": 22,
+      "target_label": "2027-05-09",
+      "target_start_utc": "2027-05-03T00:00:00Z",
+      "target_end_exclusive_utc": "2027-05-10T00:00:00Z",
+      "latest_origin_input_week": "2027-04-25",
+      "origin_capture_deadline_utc": "2027-04-27T23:59:59Z",
+      "price_week_indices": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "btc_week_indices": [
+        19,
+        20
+      ]
+    },
+    {
+      "target_index": 23,
+      "target_label": "2027-05-16",
+      "target_start_utc": "2027-05-10T00:00:00Z",
+      "target_end_exclusive_utc": "2027-05-17T00:00:00Z",
+      "latest_origin_input_week": "2027-05-02",
+      "origin_capture_deadline_utc": "2027-05-04T23:59:59Z",
+      "price_week_indices": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "btc_week_indices": [
+        20,
+        21
+      ]
+    },
+    {
+      "target_index": 24,
+      "target_label": "2027-05-23",
+      "target_start_utc": "2027-05-17T00:00:00Z",
+      "target_end_exclusive_utc": "2027-05-24T00:00:00Z",
+      "latest_origin_input_week": "2027-05-09",
+      "origin_capture_deadline_utc": "2027-05-11T23:59:59Z",
+      "price_week_indices": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "btc_week_indices": [
+        21,
+        22
+      ]
+    },
+    {
+      "target_index": 25,
+      "target_label": "2027-05-30",
+      "target_start_utc": "2027-05-24T00:00:00Z",
+      "target_end_exclusive_utc": "2027-05-31T00:00:00Z",
+      "latest_origin_input_week": "2027-05-16",
+      "origin_capture_deadline_utc": "2027-05-18T23:59:59Z",
+      "price_week_indices": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "btc_week_indices": [
+        22,
+        23
+      ]
+    },
+    {
+      "target_index": 26,
+      "target_label": "2027-06-06",
+      "target_start_utc": "2027-05-31T00:00:00Z",
+      "target_end_exclusive_utc": "2027-06-07T00:00:00Z",
+      "latest_origin_input_week": "2027-05-23",
+      "origin_capture_deadline_utc": "2027-05-25T23:59:59Z",
+      "price_week_indices": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "btc_week_indices": [
+        23,
+        24
+      ]
+    },
+    {
+      "target_index": 27,
+      "target_label": "2027-06-13",
+      "target_start_utc": "2027-06-07T00:00:00Z",
+      "target_end_exclusive_utc": "2027-06-14T00:00:00Z",
+      "latest_origin_input_week": "2027-05-30",
+      "origin_capture_deadline_utc": "2027-06-01T23:59:59Z",
+      "price_week_indices": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "btc_week_indices": [
+        24,
+        25
+      ]
+    },
+    {
+      "target_index": 28,
+      "target_label": "2027-06-20",
+      "target_start_utc": "2027-06-14T00:00:00Z",
+      "target_end_exclusive_utc": "2027-06-21T00:00:00Z",
+      "latest_origin_input_week": "2027-06-06",
+      "origin_capture_deadline_utc": "2027-06-08T23:59:59Z",
+      "price_week_indices": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "btc_week_indices": [
+        25,
+        26
+      ]
+    },
+    {
+      "target_index": 29,
+      "target_label": "2027-06-27",
+      "target_start_utc": "2027-06-21T00:00:00Z",
+      "target_end_exclusive_utc": "2027-06-28T00:00:00Z",
+      "latest_origin_input_week": "2027-06-13",
+      "origin_capture_deadline_utc": "2027-06-15T23:59:59Z",
+      "price_week_indices": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "btc_week_indices": [
+        26,
+        27
+      ]
+    },
+    {
+      "target_index": 30,
+      "target_label": "2027-07-04",
+      "target_start_utc": "2027-06-28T00:00:00Z",
+      "target_end_exclusive_utc": "2027-07-05T00:00:00Z",
+      "latest_origin_input_week": "2027-06-20",
+      "origin_capture_deadline_utc": "2027-06-22T23:59:59Z",
+      "price_week_indices": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "btc_week_indices": [
+        27,
+        28
+      ]
+    },
+    {
+      "target_index": 31,
+      "target_label": "2027-07-11",
+      "target_start_utc": "2027-07-05T00:00:00Z",
+      "target_end_exclusive_utc": "2027-07-12T00:00:00Z",
+      "latest_origin_input_week": "2027-06-27",
+      "origin_capture_deadline_utc": "2027-06-29T23:59:59Z",
+      "price_week_indices": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "btc_week_indices": [
+        28,
+        29
+      ]
+    },
+    {
+      "target_index": 32,
+      "target_label": "2027-07-18",
+      "target_start_utc": "2027-07-12T00:00:00Z",
+      "target_end_exclusive_utc": "2027-07-19T00:00:00Z",
+      "latest_origin_input_week": "2027-07-04",
+      "origin_capture_deadline_utc": "2027-07-06T23:59:59Z",
+      "price_week_indices": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "btc_week_indices": [
+        29,
+        30
+      ]
+    },
+    {
+      "target_index": 33,
+      "target_label": "2027-07-25",
+      "target_start_utc": "2027-07-19T00:00:00Z",
+      "target_end_exclusive_utc": "2027-07-26T00:00:00Z",
+      "latest_origin_input_week": "2027-07-11",
+      "origin_capture_deadline_utc": "2027-07-13T23:59:59Z",
+      "price_week_indices": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "btc_week_indices": [
+        30,
+        31
+      ]
+    },
+    {
+      "target_index": 34,
+      "target_label": "2027-08-01",
+      "target_start_utc": "2027-07-26T00:00:00Z",
+      "target_end_exclusive_utc": "2027-08-02T00:00:00Z",
+      "latest_origin_input_week": "2027-07-18",
+      "origin_capture_deadline_utc": "2027-07-20T23:59:59Z",
+      "price_week_indices": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "btc_week_indices": [
+        31,
+        32
+      ]
+    },
+    {
+      "target_index": 35,
+      "target_label": "2027-08-08",
+      "target_start_utc": "2027-08-02T00:00:00Z",
+      "target_end_exclusive_utc": "2027-08-09T00:00:00Z",
+      "latest_origin_input_week": "2027-07-25",
+      "origin_capture_deadline_utc": "2027-07-27T23:59:59Z",
+      "price_week_indices": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "btc_week_indices": [
+        32,
+        33
+      ]
+    },
+    {
+      "target_index": 36,
+      "target_label": "2027-08-15",
+      "target_start_utc": "2027-08-09T00:00:00Z",
+      "target_end_exclusive_utc": "2027-08-16T00:00:00Z",
+      "latest_origin_input_week": "2027-08-01",
+      "origin_capture_deadline_utc": "2027-08-03T23:59:59Z",
+      "price_week_indices": [
+        33,
+        34,
+        35,
+        36
+      ],
+      "btc_week_indices": [
+        33,
+        34
+      ]
+    },
+    {
+      "target_index": 37,
+      "target_label": "2027-08-22",
+      "target_start_utc": "2027-08-16T00:00:00Z",
+      "target_end_exclusive_utc": "2027-08-23T00:00:00Z",
+      "latest_origin_input_week": "2027-08-08",
+      "origin_capture_deadline_utc": "2027-08-10T23:59:59Z",
+      "price_week_indices": [
+        34,
+        35,
+        36,
+        37
+      ],
+      "btc_week_indices": [
+        34,
+        35
+      ]
+    },
+    {
+      "target_index": 38,
+      "target_label": "2027-08-29",
+      "target_start_utc": "2027-08-23T00:00:00Z",
+      "target_end_exclusive_utc": "2027-08-30T00:00:00Z",
+      "latest_origin_input_week": "2027-08-15",
+      "origin_capture_deadline_utc": "2027-08-17T23:59:59Z",
+      "price_week_indices": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "btc_week_indices": [
+        35,
+        36
+      ]
+    },
+    {
+      "target_index": 39,
+      "target_label": "2027-09-05",
+      "target_start_utc": "2027-08-30T00:00:00Z",
+      "target_end_exclusive_utc": "2027-09-06T00:00:00Z",
+      "latest_origin_input_week": "2027-08-22",
+      "origin_capture_deadline_utc": "2027-08-24T23:59:59Z",
+      "price_week_indices": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "btc_week_indices": [
+        36,
+        37
+      ]
+    },
+    {
+      "target_index": 40,
+      "target_label": "2027-09-12",
+      "target_start_utc": "2027-09-06T00:00:00Z",
+      "target_end_exclusive_utc": "2027-09-13T00:00:00Z",
+      "latest_origin_input_week": "2027-08-29",
+      "origin_capture_deadline_utc": "2027-08-31T23:59:59Z",
+      "price_week_indices": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "btc_week_indices": [
+        37,
+        38
+      ]
+    },
+    {
+      "target_index": 41,
+      "target_label": "2027-09-19",
+      "target_start_utc": "2027-09-13T00:00:00Z",
+      "target_end_exclusive_utc": "2027-09-20T00:00:00Z",
+      "latest_origin_input_week": "2027-09-05",
+      "origin_capture_deadline_utc": "2027-09-07T23:59:59Z",
+      "price_week_indices": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "btc_week_indices": [
+        38,
+        39
+      ]
+    },
+    {
+      "target_index": 42,
+      "target_label": "2027-09-26",
+      "target_start_utc": "2027-09-20T00:00:00Z",
+      "target_end_exclusive_utc": "2027-09-27T00:00:00Z",
+      "latest_origin_input_week": "2027-09-12",
+      "origin_capture_deadline_utc": "2027-09-14T23:59:59Z",
+      "price_week_indices": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "btc_week_indices": [
+        39,
+        40
+      ]
+    },
+    {
+      "target_index": 43,
+      "target_label": "2027-10-03",
+      "target_start_utc": "2027-09-27T00:00:00Z",
+      "target_end_exclusive_utc": "2027-10-04T00:00:00Z",
+      "latest_origin_input_week": "2027-09-19",
+      "origin_capture_deadline_utc": "2027-09-21T23:59:59Z",
+      "price_week_indices": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "btc_week_indices": [
+        40,
+        41
+      ]
+    },
+    {
+      "target_index": 44,
+      "target_label": "2027-10-10",
+      "target_start_utc": "2027-10-04T00:00:00Z",
+      "target_end_exclusive_utc": "2027-10-11T00:00:00Z",
+      "latest_origin_input_week": "2027-09-26",
+      "origin_capture_deadline_utc": "2027-09-28T23:59:59Z",
+      "price_week_indices": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "btc_week_indices": [
+        41,
+        42
+      ]
+    },
+    {
+      "target_index": 45,
+      "target_label": "2027-10-17",
+      "target_start_utc": "2027-10-11T00:00:00Z",
+      "target_end_exclusive_utc": "2027-10-18T00:00:00Z",
+      "latest_origin_input_week": "2027-10-03",
+      "origin_capture_deadline_utc": "2027-10-05T23:59:59Z",
+      "price_week_indices": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "btc_week_indices": [
+        42,
+        43
+      ]
+    },
+    {
+      "target_index": 46,
+      "target_label": "2027-10-24",
+      "target_start_utc": "2027-10-18T00:00:00Z",
+      "target_end_exclusive_utc": "2027-10-25T00:00:00Z",
+      "latest_origin_input_week": "2027-10-10",
+      "origin_capture_deadline_utc": "2027-10-12T23:59:59Z",
+      "price_week_indices": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "btc_week_indices": [
+        43,
+        44
+      ]
+    },
+    {
+      "target_index": 47,
+      "target_label": "2027-10-31",
+      "target_start_utc": "2027-10-25T00:00:00Z",
+      "target_end_exclusive_utc": "2027-11-01T00:00:00Z",
+      "latest_origin_input_week": "2027-10-17",
+      "origin_capture_deadline_utc": "2027-10-19T23:59:59Z",
+      "price_week_indices": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "btc_week_indices": [
+        44,
+        45
+      ]
+    },
+    {
+      "target_index": 48,
+      "target_label": "2027-11-07",
+      "target_start_utc": "2027-11-01T00:00:00Z",
+      "target_end_exclusive_utc": "2027-11-08T00:00:00Z",
+      "latest_origin_input_week": "2027-10-24",
+      "origin_capture_deadline_utc": "2027-10-26T23:59:59Z",
+      "price_week_indices": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "btc_week_indices": [
+        45,
+        46
+      ]
+    },
+    {
+      "target_index": 49,
+      "target_label": "2027-11-14",
+      "target_start_utc": "2027-11-08T00:00:00Z",
+      "target_end_exclusive_utc": "2027-11-15T00:00:00Z",
+      "latest_origin_input_week": "2027-10-31",
+      "origin_capture_deadline_utc": "2027-11-02T23:59:59Z",
+      "price_week_indices": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "btc_week_indices": [
+        46,
+        47
+      ]
+    },
+    {
+      "target_index": 50,
+      "target_label": "2027-11-21",
+      "target_start_utc": "2027-11-15T00:00:00Z",
+      "target_end_exclusive_utc": "2027-11-22T00:00:00Z",
+      "latest_origin_input_week": "2027-11-07",
+      "origin_capture_deadline_utc": "2027-11-09T23:59:59Z",
+      "price_week_indices": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "btc_week_indices": [
+        47,
+        48
+      ]
+    },
+    {
+      "target_index": 51,
+      "target_label": "2027-11-28",
+      "target_start_utc": "2027-11-22T00:00:00Z",
+      "target_end_exclusive_utc": "2027-11-29T00:00:00Z",
+      "latest_origin_input_week": "2027-11-14",
+      "origin_capture_deadline_utc": "2027-11-16T23:59:59Z",
+      "price_week_indices": [
+        48,
+        49,
+        50,
+        51
+      ],
+      "btc_week_indices": [
+        48,
+        49
+      ]
+    },
+    {
+      "target_index": 52,
+      "target_label": "2027-12-05",
+      "target_start_utc": "2027-11-29T00:00:00Z",
+      "target_end_exclusive_utc": "2027-12-06T00:00:00Z",
+      "latest_origin_input_week": "2027-11-21",
+      "origin_capture_deadline_utc": "2027-11-23T23:59:59Z",
+      "price_week_indices": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "btc_week_indices": [
+        49,
+        50
+      ]
+    }
+  ]
+}

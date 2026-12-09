@@ -1,0 +1,7 @@
+# CP54f export reconciliation
+
+2026-12-09 JST. Base published CP54f: `bb0e2cb86d6f67af0e7c32c962a0c0fdfd235af6`. A separate calculation from the fixed inputs during this session reproduced the published primary post / matched-net means and support counts to displayed rounding. The published implementation additionally reports the matched-sample post-only comparison, which is retained unchanged.
+
+The published contrast JSON objects use different field names for post and paired-net contrasts, while the original generic CSV writer selected the columns of its first row only. Consequently 48 contrast rows contained literal `undefined` and omitted their net metrics. This was a machine-readable export defect, not a change in the underlying estimates. Fix: dedicated union-column export for contrasts.csv, null/missing fields serialized as blanks, with explicit per-cell round-trip, width, row count, finite-value eligibility and missing-marker checks. Post and net columns remain distinct. All 86 rows retained. The already published summary.json is exactly reproduced unchanged in the current execution; no alteration of the fixed design, source data or computed numerical results. The earlier CI verified exact regeneration but did not detect this semantic CSV omission.
+
+New CI replay checks the export as part of the existing CP54f command. No new forecasts, market observations, causal estimates, frozen registry promotion or main merge.

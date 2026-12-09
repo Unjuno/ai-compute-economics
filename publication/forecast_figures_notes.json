@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "module": "publication/forecast_figures.py",
+  "study_snapshot_commit": "921323d420c3eec4e300b6a27ad139e8153295ef",
+  "sources": [
+    {
+      "id": "historical",
+      "path": "research/forecast_power_2027/result.json",
+      "git_blob": "b98733b24440cf6ef7a12b4c6cb4207860ba08f8",
+      "sha256": "d1eabe40854f11fa5bc53ce5a328ae2fb23624a09be82a79c78dabd39ff51a25",
+      "bytes": 91557,
+      "commit": "921323d420c3eec4e300b6a27ad139e8153295ef"
+    },
+    {
+      "id": "claims",
+      "path": "research/forecast_claim_2027/result.json",
+      "git_blob": "6b0d771231770bbbdf7fc8562cce741fcfedf926",
+      "sha256": "60b1a37aa3a98ff22a74220e27dcfcc43e97e81c278e7dc8f505d3a303d02557",
+      "bytes": 804135,
+      "commit": "921323d420c3eec4e300b6a27ad139e8153295ef"
+    },
+    {
+      "id": "interpretation",
+      "path": "research/forecast_claim_2027/interpretation_addendum.json",
+      "git_blob": "b0736821b18c217a92ad3321dd551a1ecd742781",
+      "sha256": "7180b6bfc054a520a7f2803fe2297b078ba6e601f634b9593802f0a0cfffc593",
+      "bytes": 1325,
+      "commit": "921323d420c3eec4e300b6a27ad139e8153295ef"
+    }
+  ],
+  "new_market_observations": 0,
+  "new_simulations": 0,
+  "data_license": "Derived from CP36 Coin Metrics data: CC BY-NC 4.0 and inherited source-specific terms. The repository software MIT license does not replace data terms.",
+  "figures": [
+    {
+      "id": "forecast_errors",
+      "title_en": "Adding hashrate did not beat zero-change forecasts",
+      "title_ja": "ハッシュレート追加モデルは変化ゼロ予測を上回らなかった",
+      "exports": [
+        "docs/figures/forecast_errors.svg",
+        "docs/figures/forecast_errors.png"
+      ],
+      "table": "publication/tables/forecast_errors.csv",
+      "plotted_rows": 9,
+      "primary_source": "research/forecast_claim_2027/result.json",
+      "crosscheck_source": "research/forecast_power_2027/result.json",
+      "grain": "Three model MAEs for each of three outcomes, all on the same 65 target weeks.",
+      "period_start": "2025-07-06",
+      "period_end": "2026-11-29",
+      "unit": "log_pp (SI dimensionless); not USD",
+      "transformations": [
+        "Read saved CP54k historical MAEs without alteration.",
+        "Independently recompute absolute-error means from 65 paired CP54h predictions per market.",
+        "Round labels to 4 decimal places only; bar heights and exported values retain source precision."
+      ],
+      "caption_en": "M0 has lower mean absolute error than the hashrate-augmented M2 in all three historical series. M2 slightly improves on M1 for A100 but does not beat M0. M1 uses the two-week lags of weekly log changes in the outcome and BTC price; M2 adds the two-week lag of weekly hashrate log change. Bars start at zero; panel vertical scales differ.",
+      "caption_ja": "同じ65評価週で、変化ゼロ予測M0の平均絶対誤差は3系列すべてでハッシュレート追加M2より小さい。A100のM2はM1には僅かに勝つがM0には負ける。M1は目的系列とBTC価格の週次対数変化の2週ラグを使い、M2はハッシュレートの週次対数変化の2週ラグを加える。棒の原点はゼロで、パネル間の縦軸尺度は異なる。",
+      "alt_en": "Three MAE bar panels: token M0 .0516, M1 .2346, M2 .2462; H100 M0 3.5793, M1 3.6916, M2 3.7277; A100 M0 3.6623, M1 3.7460, M2 3.7286. M0 is lowest in every panel.",
+      "limits": [
+        "Fixed-vintage retrospective comparison, not point-in-time data or prospective validation.",
+        "No confidence intervals or formal historical significance are asserted by these bars.",
+        "Token sensitivity series differs from the strict prospective endpoint.",
+        "No cross-market ranking from absolute MAE magnitudes; scales and historical targets differ."
+      ]
+    },
+    {
+      "id": "claim_detection",
+      "title_en": "Small injected gains can remain difficult to detect",
+      "title_ja": "小さな人工的改善は40対応週でも検出しにくい場合がある",
+      "exports": [
+        "docs/figures/claim_detection.svg",
+        "docs/figures/claim_detection.png"
+      ],
+      "table": "publication/tables/claim_detection.csv",
+      "plotted_rows": 9,
+      "primary_source": "research/forecast_claim_2027/result.json",
+      "interpretation_source": "research/forecast_claim_2027/interpretation_addendum.json",
+      "grain": "One directly counted paired-claim selection frequency per outcome and equal-required shift.",
+      "method": "marginal_envelope_iut",
+      "scenario": "pooled4",
+      "accepted_samples_per_setting": 8000,
+      "selected_supported_weeks": 40,
+      "candidate_calendar_slots": 46,
+      "unit": "plotted rate in percent; probability dimensionless; injected shift in log_pp",
+      "transformations": [
+        "Use only primary equal_required_5/10/20 shifts: B and C receive the same percent of each market's fixed historical M0 MAE.",
+        "Multiply saved probabilities and Wilson limits by 100 for display; retain counts, probabilities and source precision in CSV.",
+        "Connect only the three tested settings; no intermediate simulation, model fit or extrapolation."
+      ],
+      "caption_en": "Both M2-versus-M1 and M2-versus-M0 comparisons must pass. At the 10% injected shift, token/H100/A100 selection rates are 0.5625%, 61.6%, 21.7375%. All panels use 0–100%; error bars are pointwise 95% Wilson Monte Carlo intervals.",
+      "caption_ja": "M2対M1とM2対M0の両比較が通る割合を直接集計した人工実験。10%のシフトではtoken/H100/A100が0.5625%/61.6%/21.7375%。縦軸は全パネル0–100%で、誤差棒は点ごとの95% Wilsonモンテカルロ区間。",
+      "alt_en": "Synthetic paired-claim selection at 5%, 10%, 20% injected shifts: token 0.30%, 0.56%, 1.56%; H100 13.39%, 61.60%, 99.95%; A100 2.04%, 21.74%, 89.64%, each with Wilson error bars.",
+      "limits": [
+        "Not actual market forecasts or a real-market power guarantee.",
+        "Pool centering does not establish zero conditional expected loss after support selection; shift parameters are not certified true risk improvements.",
+        "Wilson intervals are pointwise Monte Carlo uncertainty only, not simultaneous or total uncertainty bands.",
+        "The same simulated draws are reused across shifts and markets; plotted settings are not independent experiments.",
+        "Historical M0 MAE scaling differs from CP54i M1 MAE scaling and from CP54l residual-SD structural signals; no direct power comparison across these constructions.",
+        "The inherited_joint family with C=2B is deliberately excluded."
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "MAE",
+      "meaning_ja": "平均絶対予測誤差",
+      "definition": "Mean of absolute differences between observed weekly change and forecast on 65 paired weeks",
+      "si_unit": "1",
+      "display_unit": "log_pp",
+      "domain": "nonnegative real",
+      "type": "scalar"
+    },
+    {
+      "name": "B",
+      "meaning_ja": "既存モデルに対する追加モデルの損失改善",
+      "definition": "Absolute error of M1 minus absolute error of M2",
+      "si_unit": "1",
+      "display_unit": "log_pp",
+      "domain": "real",
+      "type": "scalar"
+    },
+    {
+      "name": "C",
+      "meaning_ja": "変化ゼロ予測に対する追加モデルの損失改善",
+      "definition": "Absolute error of M0 minus absolute error of M2",
+      "si_unit": "1",
+      "display_unit": "log_pp",
+      "domain": "real",
+      "type": "scalar"
+    },
+    {
+      "name": "injected shift percent",
+      "meaning_ja": "人工的に加える改善量の尺度",
+      "definition": "5, 10 or 20 percent of fixed historical M0 MAE, added equally to B and C",
+      "si_unit": "1",
+      "display_unit": "%",
+      "domain": "5, 10, 20 only",
+      "type": "scalar"
+    },
+    {
+      "name": "both_pass_rate",
+      "meaning_ja": "二条件同時採用の割合",
+      "definition": "Saved joint-success count divided by 8,000 accepted samples",
+      "si_unit": "1",
+      "display_unit": "% after multiplication by 100",
+      "domain": "0 through 1",
+      "type": "probability estimate"
+    },
+    {
+      "name": "Wilson95 bounds",
+      "meaning_ja": "点ごとのモンテカルロ区間",
+      "definition": "Saved lower/upper 95% Wilson bounds for a single count, no recalibration",
+      "si_unit": "1",
+      "display_unit": "% after multiplication by 100",
+      "domain": "0 through 1 ordered bounds",
+      "type": "two scalar probability bounds"
+    }
+  ],
+  "unit_check": "Absolute weekly-change errors and injected shifts share log_pp, a dimensionless log-ratio scale. Counts divided by counts produce dimensionless selection probabilities; only display converts these to percent."
+}

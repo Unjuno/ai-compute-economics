@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": {
+    "series": 76,
+    "calendar_windows": 12572,
+    "calendar_contexts": 1830,
+    "cohort_summaries": 6043,
+    "event_links": 1752,
+    "event_profiles": 292,
+    "joint_price_records": 208,
+    "joint_unique_weeks": 94,
+    "joint_weeks_with_other_org_days": 94
+  },
+  "limits": "Independent arithmetic, source receipt and/or frozen row checks; no causal or effective tariff proof."
+}

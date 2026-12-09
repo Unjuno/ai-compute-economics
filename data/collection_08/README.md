@@ -1,0 +1,7 @@
+# Collection 08 — arXiv publication-date evidence
+
+Retrieved 151/151 unique modern arXiv IDs explicitly linked by the 890-row Epoch AI candidate ledger through the official Atom API (id_list, six batches, delay between requests). These link to 245 source rows through 246 distinct source URL associations. First submission timestamps and latest returned versions are recorded, with batch response hashes. 129 associations have matching calendar dates, 73 earlier paper dates, 44 later. A discrepancy is not necessarily an error.
+
+Epoch AI defines Publication date as publication, announcement or release date; unknown days may be assigned the 15th and unknown months/days July 1: https://epoch.ai/data/ai-models-documentation/records . Among candidate rows, 40 dates are on the 15th, one July 1; those are ambiguity flags only. arXiv initial submission is not proof of model/API availability, and version-specific links need separate version evidence. API documentation: https://info.arxiv.org/help/api/user-manual.html . No full papers or abstracts redistributed; raw XML retained in /workspace/ai-compute-collection/paper_evidence_cache. Cite Epoch AI and arXiv/source paper authors.
+
+Run `python3 data/collection_08/verify_papers.py`; `python3 data/collection_08/collect_paper_dates.py CACHE_DIR` regenerates data using cached API responses or public queries. The frozen source rows and pinned hashes are the reference for exact replication. No canonical release ledger promotion.

@@ -1,0 +1,59 @@
+{
+  "selected_commits": [
+    {
+      "role": "add",
+      "commit": "0575bd2d1cebb6b829b7103376924bdeb8c7ff61",
+      "parent": "691505cdae1abbad3f296ca44fcd8a644624d8d3",
+      "committer_utc": "2026-01-09T19:18:06+00:00",
+      "title": "feat: update prices json for novita provider (#18540)",
+      "source_url": "https://github.com/BerriAI/litellm/commit/0575bd2d1cebb6b829b7103376924bdeb8c7ff61"
+    },
+    {
+      "role": "fix",
+      "commit": "b7c5662273975708a497de15c375d97b0ab5c8d3",
+      "parent": "93203cda7c7f9bc0a7762aaf3c0726fff124d7f3",
+      "committer_utc": "2026-01-13T22:00:19+00:00",
+      "title": "Fix: update novita models prices (#19005)",
+      "source_url": "https://github.com/BerriAI/litellm/commit/b7c5662273975708a497de15c375d97b0ab5c8d3"
+    }
+  ],
+  "raw_receipts": [
+    {
+      "commit": "0575bd2d1cebb6b829b7103376924bdeb8c7ff61",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/0575bd2d1cebb6b829b7103376924bdeb8c7ff61/model_prices_and_context_window.json",
+      "bytes": 1190568,
+      "sha256": "1da621a0458df40c75f1525377d94753ac2e72254ed6d8010815ac35748cbd34"
+    },
+    {
+      "commit": "691505cdae1abbad3f296ca44fcd8a644624d8d3",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/691505cdae1abbad3f296ca44fcd8a644624d8d3/model_prices_and_context_window.json",
+      "bytes": 1151581,
+      "sha256": "a5426cf59f577dfc7028defdfc1963d9e9fcea903a217a706698bb60bd4aa7af"
+    },
+    {
+      "commit": "93203cda7c7f9bc0a7762aaf3c0726fff124d7f3",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/93203cda7c7f9bc0a7762aaf3c0726fff124d7f3/model_prices_and_context_window.json",
+      "bytes": 1201954,
+      "sha256": "4c03542df14124d9bba491d2a37f235b1d22a005ab17c74168fbdeef53e34d07"
+    },
+    {
+      "commit": "b7c5662273975708a497de15c375d97b0ab5c8d3",
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b7c5662273975708a497de15c375d97b0ab5c8d3/model_prices_and_context_window.json",
+      "bytes": 1202974,
+      "sha256": "f12fec3516e45adc1566fd305e063b03f3b3c2bcd97cb84be1a1c61f3df9d0ca"
+    }
+  ],
+  "weekly_comparable_fix_pairs": 77,
+  "exact_weekly_endpoint_pairs": 77,
+  "exact_and_both_factor_10000": 16,
+  "exact_pairs_added_same_prior_price": 77,
+  "outputs": [
+    {
+      "file": "novita_fix_pairs.csv",
+      "sha256": "e629c7d7edfc012b2559ece28ed4439bc60d38226be6a88d3dd7682853e5c226",
+      "bytes": 13452,
+      "rows": 77
+    }
+  ],
+  "limits": "Upstream explicitly describes a model price fix. A subset with the same factor of 10,000 on both sides, alongside other extreme changes, is strong evidence of a catalogue scale issue, not independent historical provider tariff proof. Do not infer billing error, market-effective date or backdate a price. Neutralize selected weekly movement only in sensitivity."
+}

@@ -1,0 +1,128 @@
+{
+  "event_records": 292,
+  "weekly_main_group_records": 255,
+  "calendar_weeks": 130,
+  "calendar_months": 30,
+  "series": 76,
+  "windows": 12572,
+  "contexts": 1830,
+  "cohort_summaries": 6043,
+  "event_anchor_links": 1752,
+  "full_joint_h4_main_role_records": 208,
+  "full_joint_h4_unique_weeks": 94,
+  "full_joint_h4_records_with_other_org_days": 208,
+  "full_joint_h4_unique_weeks_with_other_org_days": 94,
+  "main_role_h4_token_supported_records": 242,
+  "main_role_h4_token_unique_weeks": 105,
+  "limits": "Registered calendar co-movement only. Same-week and subsequent events overlap; source-specific time basis, selected samples, raw/sensitivity catalogue and GPU proxy differ. Equal-length pre comparison not DiD. Peak and threshold offset exploratory, not market response delay. Missing source support is blank. No causal individual ranking or inference.",
+  "input_hashes": {
+    "data/collection_33/final_event_register.csv.gz": "54aca4f2d429113d07bdb4542c91ad07767972ee2a66478490839a4191090203",
+    "data/collection_29/comparability_weekly_sensitivity.csv": "c8a2b9c3e2a922774b8757461bcce2ace5e2c20746fcac52ee36115a883eb83a",
+    "data/collection_25/history_price_indices.csv.gz": "86ffe403d035e1fcff85a67ccf6234b149b357b3424fb50d5400b6af5c53e160",
+    "data/collection_26/other_cadence_indices.csv.gz": "05e13cfb6eb96d3a1192bf1fb0846befb62d22ca80272b509b13d97192320040",
+    "data/collection_26/updated_source_period_panel.csv.gz": "d82590b8f56b89ef704bc4ea23177a45d98f17edf26bc6ab0eacabce7111ed08",
+    "data/collection_30/market_periods.csv.gz": "9a091ba9adbe5239373598d10f32fe7c8dc6975f475492f52b4fa5c9e31f1f77"
+  },
+  "outputs": [
+    {
+      "file": "series_catalog.csv",
+      "rows": 76,
+      "bytes": 20667,
+      "sha256": "a6180b6e4fea1b29a5d6031a70e224a4ecbc3e0ac1e0f4ff903c3bace2a5866d"
+    },
+    {
+      "file": "series_support.csv",
+      "rows": 76,
+      "bytes": 6916,
+      "sha256": "06dd5aac54fc3c3514cd23f4ecb9b2561252bdf140771693d7d8ff356fb57c9b"
+    },
+    {
+      "file": "calendar_windows_01.csv.gz",
+      "rows": 1500,
+      "bytes": 46404,
+      "sha256": "aacc3c192495479258c58d52ee4dfcba17305c59ab8563370c6def515c0f57ef"
+    },
+    {
+      "file": "calendar_windows_02.csv.gz",
+      "rows": 1500,
+      "bytes": 48490,
+      "sha256": "f7b20385c715691ef5e3981293ab851210cf0215aa45bef2496d99aa35fb57c3"
+    },
+    {
+      "file": "calendar_windows_03.csv.gz",
+      "rows": 1500,
+      "bytes": 45538,
+      "sha256": "1eef1f273e219b752f997ea6655aabd78d45394f623080fa828cb49d95b384da"
+    },
+    {
+      "file": "calendar_windows_04.csv.gz",
+      "rows": 1500,
+      "bytes": 45404,
+      "sha256": "6ffd5f4f799d0a1c029eb02d48288a8e14b30105937134fac95cf38106b7d502"
+    },
+    {
+      "file": "calendar_windows_05.csv.gz",
+      "rows": 1500,
+      "bytes": 45424,
+      "sha256": "972f81ab10734581c56371c54e8c9e7fc4aa26f652f480cc27996bc3f62dfd4b"
+    },
+    {
+      "file": "calendar_windows_06.csv.gz",
+      "rows": 1500,
+      "bytes": 44344,
+      "sha256": "a6dde5cb61a6dd8c91dbce718f35abe130248499737832634992efb3bc3f0131"
+    },
+    {
+      "file": "calendar_windows_07.csv.gz",
+      "rows": 1500,
+      "bytes": 28323,
+      "sha256": "42b1ba0234f8fc3851bdb91692ffb388f2f937e550e00f238ad86ccf03bd5770"
+    },
+    {
+      "file": "calendar_windows_08.csv.gz",
+      "rows": 1500,
+      "bytes": 37499,
+      "sha256": "5972a11bc4b48325010c60c69f1f1cab823f5629ea7d7c85384a84f60f06bf45"
+    },
+    {
+      "file": "calendar_windows_09.csv.gz",
+      "rows": 572,
+      "bytes": 10997,
+      "sha256": "b0c003b6281b27b133a12dd9b965de67db62d9cd33fb735f9b3729f7d1d40e9b"
+    },
+    {
+      "file": "calendar_context.csv.gz",
+      "rows": 1830,
+      "bytes": 11579,
+      "sha256": "264c68935d16930c5f18eea44ef8578f7c1a3d5abb5b3c6c2ef800ae12f3a91c"
+    },
+    {
+      "file": "cohort_summaries.csv.gz",
+      "rows": 6043,
+      "bytes": 73893,
+      "sha256": "5292151802d089d83b29c5e6b85f9506b916a923d405f3d0f65da1832865510e"
+    },
+    {
+      "file": "event_calendar_links.csv.gz",
+      "rows": 1752,
+      "bytes": 11553,
+      "sha256": "84605943e163019effed4e961ccd1912097834fdda34312bb38b357cdf6c5fd1"
+    },
+    {
+      "file": "model_event_profiles.csv.gz",
+      "rows": 292,
+      "bytes": 48962,
+      "sha256": "c85b4ce0df021cfd2a30979ea77c6862aa21c40a3b124259079c6851268292a1"
+    }
+  ],
+  "example_event_ids": [
+    "llama3.1-20240723",
+    "deepseek-r1-20250120",
+    "qwen3-20250429",
+    "oa-gpt41",
+    "openai-gpt5-api",
+    "anthropic-sonnet45",
+    "cp33-cognition-swe2-flash",
+    "cp33-zai-glm54"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "collection_date_jst": "2026-12-06",
+  "window_start": "2024-06-01",
+  "window_end": "2026-12-06",
+  "sources": [
+    {
+      "file": "data/collection_03/epoch_all_ai_models_language_202406_202612.csv.gz",
+      "file_sha256": "0b995ce49bbb21ca298dffaa349f6a309e303315548d8aa92ea8da8a1e68380d",
+      "bytes": 44756,
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/data/all_ai_models.csv",
+      "license": "CC BY (source attribution required)",
+      "source_sha256": "7a36269e10044aafa60a6a2cf84c0be5707ed07109f90ef9cdb0a3267acbcda0",
+      "source_rows": 3734,
+      "selected_rows": 890,
+      "date_field": "Publication date (not independently verified release date)",
+      "accessibility": {
+        "Open weights (restricted use)": 141,
+        "API access": 229,
+        "Open weights (unrestricted)": 306,
+        "Limited access": 4,
+        "Hosted access (no API)": 51,
+        "Unreleased": 60,
+        "": 51,
+        "Open weights (non-commercial)": 48
+      },
+      "open_weight_rows": 495,
+      "missing_link_rows": 14,
+      "duplicate_model_org_date_rows": 1
+    },
+    {
+      "file": "data/collection_03/epoch_notable_ai_models_language_202406_202612.csv.gz",
+      "file_sha256": "1f9aa9dc19fe3eb50638deb452343937f7d87199c9f5b1e5d6cf7bda671a104d",
+      "bytes": 12457,
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/data/notable_ai_models.csv",
+      "license": "CC BY (source attribution required)",
+      "source_sha256": "05b26d3b445d1f6037aeb138ae2aed34bef5d0dc7146a512c9eb50a55ec436fc",
+      "source_rows": 1103,
+      "selected_rows": 242,
+      "date_field": "Publication date (not independently verified release date)",
+      "accessibility": {
+        "API access": 104,
+        "Limited access": 3,
+        "Open weights (unrestricted)": 66,
+        "Unreleased": 13,
+        "Open weights (restricted use)": 28,
+        "Hosted access (no API)": 18,
+        "Open weights (non-commercial)": 10
+      },
+      "open_weight_rows": 104,
+      "missing_link_rows": 2,
+      "duplicate_model_org_date_rows": 0
+    },
+    {
+      "file": "data/collection_03/gpu_getdeploying_weekly.csv.gz",
+      "file_sha256": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac",
+      "bytes": 136325,
+      "source": "GetDeploying",
+      "url": "https://getdeploying.com/dataset/gpu-prices/weekly.csv",
+      "license": "CC BY 4.0",
+      "source_sha256": "f5e64a7b87b0b31df3d4a89cd5ea2908c72bfdb78d77beed7f829c47f5dd2664",
+      "rows": 17578,
+      "first": "2025-05-05",
+      "last": "2026-11-30",
+      "gpu_models": 118,
+      "duplicate_keys": 0,
+      "on_demand_rows": 4743,
+      "bad_medians": 0
+    },
+    {
+      "file": "data/collection_03/gpueconomy_hourly.csv.gz",
+      "file_sha256": "25b445a750a16271e9e64aa006fe49a4646077807b9e21c6b552a76ed71baeac",
+      "bytes": 19971,
+      "source": "GPU Economy",
+      "url": "https://gpueconomy.com/price-index-hourly.csv",
+      "license": "CC BY 4.0",
+      "source_sha256": "7874db7be6b5548762eaf99577c3f249e95f9665b733d5e7f14e7457000264fd",
+      "rows": 2179,
+      "first": "2026-09-06T18:45:30.144715+00:00",
+      "last": "2026-12-05T18:39:55.874098+00:00"
+    },
+    {
+      "file": "data/collection_03/gpueconomy_monthly.csv.gz",
+      "file_sha256": "16f2c08663da549c91395c6b75ca559bd669ff3b1bf33004d6966ee79808365b",
+      "bytes": 309,
+      "source": "GPU Economy",
+      "url": "https://gpueconomy.com/price-index-monthly.csv",
+      "license": "CC BY 4.0",
+      "source_sha256": "863e6a29b95d66e7fa37a6be5f07976e0b1f69e79ce90fa4293539f7471feaaa",
+      "rows": 4,
+      "first": "2026-09",
+      "last": "2026-12"
+    },
+    {
+      "source": "LiteLLM",
+      "url": "https://github.com/BerriAI/litellm",
+      "license": "MIT; exact notices preserved",
+      "rows": 42712,
+      "months": 30,
+      "collected_months": 30,
+      "first": "2024-06",
+      "last": "2026-11",
+      "duplicate_month_model_key": 0,
+      "manifest": "data/collection_03/litellm_monthly_manifest.json",
+      "date_basis": "latest file-affecting commit at or before UTC month-end; not tariff effective date",
+      "full_normalized_sha256": "425c8b2a2549d3dda9f6bcfe866bfa837c782ec5a50011f2694fd38e30e6e73b",
+      "source_fields_note": "Join month to litellm_monthly_manifest.json for source_commit, catalog_commit_at and pinned URL; no model/price fields removed.",
+      "distinct_catalog_keys": 5472,
+      "distinct_provider_labels": 121,
+      "parts": [
+        {
+          "file": "data/collection_03/litellm_monthly_prices_2024.csv.gz",
+          "file_sha256": "c74ec55b53d01b6fdbd83ebd969d7629ee7d7eb34fd26841b88ef5ac04e1e524",
+          "bytes": 25493,
+          "rows": 3281,
+          "first": "2024-06",
+          "last": "2024-12"
+        },
+        {
+          "file": "data/collection_03/litellm_monthly_prices_2025.csv.gz",
+          "file_sha256": "16a22e6abf4f0a3bb03dd91e1f37f550f359e7fc1eaf3a337a262f6696cc4d62",
+          "bytes": 104232,
+          "rows": 12097,
+          "first": "2025-01",
+          "last": "2025-12"
+        },
+        {
+          "file": "data/collection_03/litellm_monthly_prices_2026_H1.csv.gz",
+          "file_sha256": "ab448b3c7b40258f4947190a24ae6ae9ae5fcb388eb77da3328ffef4e4c07459",
+          "bytes": 103933,
+          "rows": 11845,
+          "first": "2026-01",
+          "last": "2026-06"
+        },
+        {
+          "file": "data/collection_03/litellm_monthly_prices_2026_H2.csv.gz",
+          "file_sha256": "fc2e58fc38ec482c5b8e6b41e0a9e4835876771884c76f71eb802d561ff12123",
+          "bytes": 138407,
+          "rows": 15489,
+          "first": "2026-07",
+          "last": "2026-11"
+        }
+      ],
+      "combined_compact_sha256": "f474a7459acc4afc86cc5ab501116a741b16a6aca67bfd987d17c81c7df6b124"
+    }
+  ],
+  "raw_storage_note": "Original full Epoch AI CSVs and pinned LiteLLM raw bytes are retained in collection workspace; repository stores selected factual fields and normalized catalog with raw SHA-256 plus immutable commit URLs."
+}

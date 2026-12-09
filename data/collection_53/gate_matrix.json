@@ -1,0 +1,647 @@
+[
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "estimand",
+    "status": "PROPOSED_NOT_LOCKED",
+    "evidence_ids": [
+      "CP43",
+      "CP48"
+    ],
+    "next_required_evidence": "Choose exact outcome revision/price definition, access stage, eligible population and horizon before estimation.",
+    "evidence": [
+      {
+        "path": "data/collection_43/manifest.json",
+        "bytes": 4476,
+        "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+      },
+      {
+        "path": "data/collection_48/summary.json",
+        "bytes": 1730,
+        "sha256": "4577850fe7533f8f627ee721f916028d61e5e1fd044efc7a2122316fd08fc32f"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "treatment_timing",
+    "status": "PARTIAL_NOT_CERTIFIED",
+    "evidence_ids": [
+      "CP45",
+      "CP47",
+      "CP48"
+    ],
+    "next_required_evidence": "Stage assertions separate some dates, but exact immutable revision, market-effective tariff day and first universal access remain unverified.",
+    "evidence": [
+      {
+        "path": "data/collection_45/summary.json",
+        "bytes": 4242,
+        "sha256": "b981fc21fecb784e1d208c986506d3a89f46dd879df3483261af5ecdc8281269"
+      },
+      {
+        "path": "data/collection_47/summary.json",
+        "bytes": 1642,
+        "sha256": "2148e827a9b04a2cb93c495b3522052840e4728d7757b819dcba29cf31e0a9e7"
+      },
+      {
+        "path": "data/collection_48/summary.json",
+        "bytes": 1730,
+        "sha256": "4577850fe7533f8f627ee721f916028d61e5e1fd044efc7a2122316fd08fc32f"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "units_measurement",
+    "status": "PARTIAL_PROXY_ONLY",
+    "evidence_ids": [
+      "CP43",
+      "CP45",
+      "CP49"
+    ],
+    "next_required_evidence": "Fix unit/region/tier/SKU and measurement regime; distinguish posted rates from paid prices and missing strata from zero.",
+    "evidence": [
+      {
+        "path": "data/collection_43/manifest.json",
+        "bytes": 4476,
+        "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+      },
+      {
+        "path": "data/collection_45/summary.json",
+        "bytes": 4242,
+        "sha256": "b981fc21fecb784e1d208c986506d3a89f46dd879df3483261af5ecdc8281269"
+      },
+      {
+        "path": "data/collection_49/summary.json",
+        "bytes": 3576,
+        "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "comparison_controls",
+    "status": "MISSING",
+    "evidence_ids": [
+      "CP42",
+      "CP43"
+    ],
+    "next_required_evidence": "Justify an unexposed comparison or valid source of treatment variation; H100-A100 difference is not automatically a counterfactual.",
+    "evidence": [
+      {
+        "path": "data/collection_42/final_gates.csv",
+        "bytes": 1406,
+        "sha256": "5edcf036f259430c11ddc4f826445c31f51317b1c5a7ec17bce1877d76b52bd8"
+      },
+      {
+        "path": "data/collection_43/manifest.json",
+        "bytes": 4476,
+        "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "pre_post_support",
+    "status": "UNKNOWN_ELIGIBLE_SUPPORT",
+    "evidence_ids": [
+      "CP43",
+      "CP46",
+      "CP49"
+    ],
+    "next_required_evidence": "Count pre/post observations on comparable products and admissible controls after exact timing is fixed; current capture windows do not establish this support.",
+    "evidence": [
+      {
+        "path": "data/collection_43/manifest.json",
+        "bytes": 4476,
+        "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+      },
+      {
+        "path": "data/collection_46/baseline_summary.json",
+        "bytes": 4540,
+        "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+      },
+      {
+        "path": "data/collection_49/summary.json",
+        "bytes": 3576,
+        "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "overlap",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP42",
+      "CP43"
+    ],
+    "next_required_evidence": "Map all concurrent releases/exposures; define interference/co-treatment rules before outcome selection.",
+    "evidence": [
+      {
+        "path": "data/collection_42/final_gates.csv",
+        "bytes": 1406,
+        "sha256": "5edcf036f259430c11ddc4f826445c31f51317b1c5a7ec17bce1877d76b52bd8"
+      },
+      {
+        "path": "data/collection_43/manifest.json",
+        "bytes": 4476,
+        "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "anticipation",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP47",
+      "CP48"
+    ],
+    "next_required_evidence": "Separate announcement, preview, rollout and general access; test the admissible no-anticipation assumption without tuning on outcomes.",
+    "evidence": [
+      {
+        "path": "data/collection_47/summary.json",
+        "bytes": 1642,
+        "sha256": "2148e827a9b04a2cb93c495b3522052840e4728d7757b819dcba29cf31e0a9e7"
+      },
+      {
+        "path": "data/collection_48/summary.json",
+        "bytes": 1730,
+        "sha256": "4577850fe7533f8f627ee721f916028d61e5e1fd044efc7a2122316fd08fc32f"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "spillovers",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP42",
+      "CP43"
+    ],
+    "next_required_evidence": "Specify cross-provider/model substitution and exposure mapping; a shared worldwide price shock is not local treatment variation.",
+    "evidence": [
+      {
+        "path": "data/collection_42/final_gates.csv",
+        "bytes": 1406,
+        "sha256": "5edcf036f259430c11ddc4f826445c31f51317b1c5a7ec17bce1877d76b52bd8"
+      },
+      {
+        "path": "data/collection_43/manifest.json",
+        "bytes": 4476,
+        "sha256": "e9df68c20b5ef3d4f1a9c8f547a4099c386ed2a98d093b4784282e59bb7e285c"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "model_release_price_effect",
+    "requirement": "power_precision",
+    "status": "UNKNOWN",
+    "evidence_ids": [
+      "CP37",
+      "CP46"
+    ],
+    "next_required_evidence": "Specify meaningful minimum effect, clustering/dependence and precision/power using pre-evaluation evidence; 40 weeks is no power proof.",
+    "evidence": [
+      {
+        "path": "data/collection_37/summary.json",
+        "bytes": 29053,
+        "sha256": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4"
+      },
+      {
+        "path": "data/collection_46/baseline_summary.json",
+        "bytes": 4540,
+        "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "estimand",
+    "status": "PROPOSED_NOT_LOCKED",
+    "evidence_ids": [
+      "CP38",
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Define physical displaced mining capacity, actual new AI capacity, local outcome, treatment episode and estimand separately.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "treatment_timing",
+    "status": "INCOMPLETE",
+    "evidence_ids": [
+      "CP38_sites",
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Obtain actual mining cessation/AI operation dates and quantities; contracts, plans and delivery snapshots are different stages.",
+    "evidence": [
+      {
+        "path": "data/collection_38/identification_gates.csv",
+        "bytes": 1696,
+        "sha256": "d6d2a9688a68c5dfd419c86524e3b4ed2413370a61c55fce4557b0f8619f98e0"
+      },
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "units_measurement",
+    "status": "PARTIAL_CONTEXT_ONLY",
+    "evidence_ids": [
+      "CP38",
+      "CP41_sources"
+    ],
+    "next_required_evidence": "Use comparable gross/critical-IT MW and site/region quantities; state electricity prices and quote counts are not site prices or GPU capacity.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_41/source_access_gates.csv",
+        "bytes": 1597,
+        "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "comparison_controls",
+    "status": "MISSING",
+    "evidence_ids": [
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Obtain a credible eligible counterfactual matched to regional market and site exposure.",
+    "evidence": [
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "pre_post_support",
+    "status": "UNKNOWN_ELIGIBLE_SUPPORT",
+    "evidence_ids": [
+      "CP41_sites",
+      "CP41_sources"
+    ],
+    "next_required_evidence": "Acquire same-market GPU prices and quantities with sufficient pre/post periods and comparability.",
+    "evidence": [
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      },
+      {
+        "path": "data/collection_41/source_access_gates.csv",
+        "bytes": 1597,
+        "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "overlap",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP38",
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Separate construction, expansion and conversion within multi-site aggregates; do not double-count nested milestones.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "anticipation",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP38",
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Define announcements and contracted future capacity separately from operational treatment; account for anticipatory investment.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "spillovers",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP41_sources"
+    ],
+    "next_required_evidence": "Specify regional power and capacity spillovers; nearby sites and other GPU markets may be affected.",
+    "evidence": [
+      {
+        "path": "data/collection_41/source_access_gates.csv",
+        "bytes": 1597,
+        "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "facility_conversion_effect",
+    "requirement": "power_precision",
+    "status": "UNKNOWN",
+    "evidence_ids": [
+      "CP38",
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Establish effective independent cluster count, variation, minimum effect and dependence-adjusted precision before claiming power.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "estimand",
+    "status": "PROPOSED_NOT_LOCKED",
+    "evidence_ids": [
+      "CP37",
+      "CP50"
+    ],
+    "next_required_evidence": "Define manipulable shock and outcome population; no causal coefficient from endogenous global hashrate alone.",
+    "evidence": [
+      {
+        "path": "data/collection_37/summary.json",
+        "bytes": 29053,
+        "sha256": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "treatment_timing",
+    "status": "MISSING_IDENTIFIED_SHOCK",
+    "evidence_ids": [
+      "CP46",
+      "CP50"
+    ],
+    "next_required_evidence": "Acquire independently justified shock timing and actual source availability; daily network labels are not announcement or treatment times.",
+    "evidence": [
+      {
+        "path": "data/collection_46/baseline_summary.json",
+        "bytes": 4540,
+        "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "units_measurement",
+    "status": "PARTIAL_MISSING_ECONOMICS",
+    "evidence_ids": [
+      "CP49",
+      "CP50"
+    ],
+    "next_required_evidence": "Measure mining revenue/cost, local power or physical conversion, AI capacity and quote definitions; DiffMean/RevUSD are unacquired here.",
+    "evidence": [
+      {
+        "path": "data/collection_49/summary.json",
+        "bytes": 3576,
+        "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "comparison_controls",
+    "status": "MISSING",
+    "evidence_ids": [
+      "CP38",
+      "CP41_sites"
+    ],
+    "next_required_evidence": "Provide exposure variation and admissible comparison independent of simultaneous BTC/AI demand shocks.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_41/facility_final_gates.csv",
+        "bytes": 2609,
+        "sha256": "29ee4f07651669ef0335d8af7300e75ee7dfabf016960988b02f99d7e80facce"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "pre_post_support",
+    "status": "INSUFFICIENT_PROSPECTIVE_SUPPORT",
+    "evidence_ids": [
+      "CP37",
+      "CP46",
+      "CP49",
+      "CP50"
+    ],
+    "next_required_evidence": "Historical pseudo-OOS and seven-day ad-hoc snapshots do not supply an unused prospective sample or matched causal panel.",
+    "evidence": [
+      {
+        "path": "data/collection_37/summary.json",
+        "bytes": 29053,
+        "sha256": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4"
+      },
+      {
+        "path": "data/collection_46/baseline_summary.json",
+        "bytes": 4540,
+        "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+      },
+      {
+        "path": "data/collection_49/summary.json",
+        "bytes": 3576,
+        "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "overlap",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP41_sources",
+      "CP50"
+    ],
+    "next_required_evidence": "Separate BTC-price, fee/subsidy, hardware-efficiency, regional relocation and AI-demand changes.",
+    "evidence": [
+      {
+        "path": "data/collection_41/source_access_gates.csv",
+        "bytes": 1597,
+        "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "anticipation",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP38",
+      "CP50"
+    ],
+    "next_required_evidence": "Specify expectations/announcements and delayed capital responses before treating mining changes as surprises.",
+    "evidence": [
+      {
+        "path": "data/collection_38/summary.json",
+        "bytes": 1110,
+        "sha256": "1a1680d904323e2807453f4f2462e7fad1e7458ffe9a7098e796a698843e6ea7"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "spillovers",
+    "status": "UNRESOLVED",
+    "evidence_ids": [
+      "CP41_sources",
+      "CP49"
+    ],
+    "next_required_evidence": "Map global mining response and local power/facility spillovers; avoid interpreting aggregate correlations as local displacement.",
+    "evidence": [
+      {
+        "path": "data/collection_41/source_access_gates.csv",
+        "bytes": 1597,
+        "sha256": "318d7880f1c3ce2f121b0c6105aa441743f2858c28cf16e5700a742b3dfc0a44"
+      },
+      {
+        "path": "data/collection_49/summary.json",
+        "bytes": 3576,
+        "sha256": "156d65ab0485b867ac5981a5f3ebdf10a5e920909befa9e21996bf49a2976fd7"
+      }
+    ],
+    "satisfied": false
+  },
+  {
+    "design_id": "mining_resource_channel",
+    "requirement": "power_precision",
+    "status": "UNKNOWN",
+    "evidence_ids": [
+      "CP37",
+      "CP46",
+      "CP50"
+    ],
+    "next_required_evidence": "Independent-shock count, first-stage support and error dependence are unknown; no numerical power claim.",
+    "evidence": [
+      {
+        "path": "data/collection_37/summary.json",
+        "bytes": 29053,
+        "sha256": "8d1a18f3ec3a3196a767966056fc043785056b1351799210b6ea3b4b75062aa4"
+      },
+      {
+        "path": "data/collection_46/baseline_summary.json",
+        "bytes": 4540,
+        "sha256": "3b1f95bf1ccce991bc694866ab04dbe5a757df2889b50d84461f5b5a3ee84617"
+      },
+      {
+        "path": "data/collection_50/summary.json",
+        "bytes": 1918,
+        "sha256": "2ab610c508d5c1b27caa34a883a5d9f2c27f9793ccd02928bf1a3b79f61cc9ff"
+      }
+    ],
+    "satisfied": false
+  }
+]

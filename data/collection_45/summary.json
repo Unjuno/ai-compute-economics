@@ -1,0 +1,154 @@
+{
+  "audit_date_jst": "2026-12-08",
+  "delivery_status": "PASS_BOUNDED_CAPABILITY_AUDIT",
+  "providers_audited": 3,
+  "anonymous_current_catalogue_provider_families": 2,
+  "fixed_revision_ready_provider_families": 0,
+  "certified_historical_vintage_provider_families": 0,
+  "formal_http_receipts": 16,
+  "http_status_counts": {
+    "200": 8,
+    "403": 8
+  },
+  "receipt_status_counts": {
+    "captured": 8,
+    "http_error_captured": 8
+  },
+  "raw_response_bytes": 2382188,
+  "capture_start_utc": "2026-12-08T05:16:55.969148+00:00",
+  "capture_end_utc": "2026-12-08T05:18:33.748033+00:00",
+  "aws": {
+    "offer_code": "AmazonBedrock",
+    "version": "20261204184017",
+    "publication_date": "2026-12-04T18:40:17Z",
+    "product_count": 1106,
+    "on_demand_rate_count": 1106,
+    "unit_counts": {
+      "1K tokens": 933,
+      "1M tokens": 12,
+      "1k tokens": 4,
+      "API Calls": 1,
+      "Custom Model Unit per Min": 11,
+      "Fields per Image Processed": 2,
+      "Fields per Minute Processed": 2,
+      "Fields per Page Processed": 1,
+      "Images Processed": 14,
+      "Images processed": 1,
+      "Minutes Processed": 4,
+      "Model/month": 22,
+      "Node transition": 1,
+      "Pages Processed": 2,
+      "Per 1000 requests": 1,
+      "Requests": 4,
+      "TextUnit": 10,
+      "Tool Calls": 1,
+      "hour": 41,
+      "hours": 1,
+      "image": 32,
+      "seconds": 4,
+      "video": 2
+    },
+    "attribute_names": [
+      "architecture",
+      "architectureName",
+      "batch",
+      "customModelUnitVersion",
+      "feature",
+      "featureType",
+      "inferenceType",
+      "location",
+      "locationType",
+      "modality",
+      "model",
+      "modelUnit",
+      "operation",
+      "policyType",
+      "provider",
+      "regionCode",
+      "service_tier",
+      "servicecode",
+      "servicename",
+      "titanModel",
+      "titanModelUnit",
+      "tokenType",
+      "usagetype"
+    ],
+    "products_with_modelId_attribute": 0
+  },
+  "azure": {
+    "azure_openai_eastus": {
+      "count_field": 433,
+      "item_count": 433,
+      "next_page_present": false,
+      "complete_for_exact_filter": true,
+      "unit_counts": {
+        "1": 2,
+        "1 Hour": 6,
+        "1/Day": 2,
+        "1/Hour": 6,
+        "1/Month": 1,
+        "100": 5,
+        "1K": 411
+      },
+      "product_names": [
+        "Azure OpenAI"
+      ],
+      "service_names": [
+        "Foundry Models"
+      ],
+      "currency_codes": [
+        "USD"
+      ],
+      "regions": [
+        "eastus"
+      ],
+      "meter_ids": 433,
+      "sku_ids": 433,
+      "zero_retail_price_rows": 0,
+      "effective_start_min": "2024-04-01T00:00:00Z",
+      "effective_start_max": "2026-12-01T00:00:00Z",
+      "missing_effective_start_rows": 0
+    },
+    "azure_openai_gpt5_eastus": {
+      "count_field": 453,
+      "item_count": 453,
+      "next_page_present": false,
+      "complete_for_exact_filter": true,
+      "unit_counts": {
+        "1K": 14,
+        "1M": 439
+      },
+      "product_names": [
+        "Azure OpenAI GPT5"
+      ],
+      "service_names": [
+        "Foundry Models"
+      ],
+      "currency_codes": [
+        "USD"
+      ],
+      "regions": [
+        "eastus"
+      ],
+      "meter_ids": 453,
+      "sku_ids": 453,
+      "zero_retail_price_rows": 0,
+      "effective_start_min": "2025-08-01T00:00:00Z",
+      "effective_start_max": "2026-11-01T00:00:00Z",
+      "missing_effective_start_rows": 0
+    }
+  },
+  "azure_total_rows_in_two_exact_filters": 886,
+  "azure_wrong_service_filter_rows": 0,
+  "google_unauthenticated_api_status": 403,
+  "google_catalogue_rows_acquired": 0,
+  "claim_classification_counts": {
+    "documented": 6,
+    "inference": 3,
+    "observed": 4,
+    "uncertain": 2
+  },
+  "raw_bodies_redistributed": false,
+  "source_read_limit": "Official pages read with search-service open/search on 2026-12-08; exact per-read timestamps and page-body hashes are not supplied by that tool. Separate direct-fetch receipts record raw-body successes or failures. A direct-fetch HTML 403 does not negate a successful official-page reading through search.",
+  "interpretation": "Availability and measurement audit only; no historical live-vintage, fixed-revision price effect, invoice rate, forecast or causal claim."
+}

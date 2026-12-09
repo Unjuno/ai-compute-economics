@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "active_checkpoint": 54,
+  "parent_commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+  "latest_report": "reports/evaluation_readiness_ja.md",
+  "inventory_sha256": "3267e563d9d88c1b4f69ba8d289de86b6308e0c7b3a86e1ad13d94b15496a773",
+  "inventory_files": 588,
+  "checkpoints": [
+    {
+      "number": 1,
+      "commit": "b3c13b84bf500beb0b5b2dd604cf09938fccb3c5",
+      "title": "Record checkpoint 01 results, input provenance and restart queue",
+      "collection": null
+    },
+    {
+      "number": 2,
+      "commit": "1139c9b2be905538756cb5d451197d6c8c3fbd50",
+      "title": "research: checkpoint 02 expand release ledger and compare external TPI",
+      "collection": null
+    },
+    {
+      "number": 3,
+      "commit": "290221884f6e47516d8a5134cbb076ef2d73d4ba",
+      "title": "research: checkpoint 03 acquire historical model and price datasets",
+      "collection": "data/collection_03"
+    },
+    {
+      "number": 4,
+      "commit": "9b4b68bc34428109de4c49b7134567ef21660417",
+      "title": "research: checkpoint 04 recover pre-2025 GPU price index history",
+      "collection": "data/collection_04"
+    },
+    {
+      "number": 5,
+      "commit": "bb81a1cfb68fce00232009aa1c1d4c4558257072",
+      "title": "research: checkpoint 05 reconstruct 131 weekly LiteLLM price snapshots",
+      "collection": "data/collection_05"
+    },
+    {
+      "number": 6,
+      "commit": "5b9694e2d851197b7f3988303c2b0228910480bc",
+      "title": "research: checkpoint 06 collect model repository evidence and candidate ledger",
+      "collection": "data/collection_06"
+    },
+    {
+      "number": 7,
+      "commit": "fe641060a94edceb5129e666b70e0cd70a190843",
+      "title": "research: checkpoint 07 collect and review primary model card release dates",
+      "collection": "data/collection_07"
+    },
+    {
+      "number": 8,
+      "commit": "15ef28d0fe1b8d55c321edd2932733fe0ee4cfe5",
+      "title": "research: checkpoint 08 reconcile primary arXiv paper timestamps",
+      "collection": "data/collection_08"
+    },
+    {
+      "number": 9,
+      "commit": "0291729e82c20e538a6276c48d8b87f2223fa8b2",
+      "title": "research: checkpoint 09 collect official developer announcement metadata",
+      "collection": "data/collection_09"
+    },
+    {
+      "number": 10,
+      "commit": "abda7f7f4bd0c04b49d762d566d2cb5042ddd394",
+      "title": "research: checkpoint 10 review model release and API availability events",
+      "collection": "data/collection_10"
+    },
+    {
+      "number": 11,
+      "commit": "a689aa7343edb40c7d502275867442ae830226fa",
+      "title": "research: checkpoint 11 collect additional primary source pages",
+      "collection": "data/collection_11"
+    },
+    {
+      "number": 12,
+      "commit": "bf644564519a75585191c2b548b8c8e91edeb653",
+      "title": "research: checkpoint 12 collect pinned model repository evidence",
+      "collection": "data/collection_12"
+    },
+    {
+      "number": 13,
+      "commit": "210c96ccc505fa5c40ca92dbd39d2a674f6182dd",
+      "title": "research: checkpoint 13 review releases and reconcile candidate evidence queue",
+      "collection": "data/collection_13"
+    },
+    {
+      "number": 14,
+      "commit": "fb8a345b9b7d77320db8fe41320ff0437c23a9ff",
+      "title": "research: checkpoint 14 align weekly GPU and token price data with model events",
+      "collection": "data/collection_14"
+    },
+    {
+      "number": 15,
+      "commit": "cfce4dca1e55ccf9b070ab85e1c404cb12b67e94",
+      "title": "research: checkpoint 15 compare multi-GPU event windows",
+      "collection": "data/collection_15"
+    },
+    {
+      "number": 16,
+      "commit": "7b7b4cbc1a7ad55e16682439032af7d75e701e8d",
+      "title": "research: checkpoint 16 review alternate primary sources and release dates",
+      "collection": "data/collection_16"
+    },
+    {
+      "number": 17,
+      "commit": "e10c189f34e6179c3bb86ac5d0040296c26664df",
+      "title": "research: checkpoint 17 analyze joint GPU and token price reactions",
+      "collection": "data/collection_17"
+    },
+    {
+      "number": 18,
+      "commit": "8cee129d6c1768da8351dcc98fc7effaf89e5930",
+      "title": "research: checkpoint 18 broaden open and closed model lifecycle coverage",
+      "collection": "data/collection_18"
+    },
+    {
+      "number": 19,
+      "commit": "0890ac6362256f1acd9575b3f8d1e7ad6578c7f7",
+      "title": "research: checkpoint 19 acquire realized GPU rental aggregates",
+      "collection": "data/collection_19"
+    },
+    {
+      "number": 20,
+      "commit": "7a875d0bd6fc5b4232676f24d186b5937a4fa9c5",
+      "title": "research: checkpoint 20 review underrepresented service model developers",
+      "collection": "data/collection_20"
+    },
+    {
+      "number": 21,
+      "commit": "f08da337bf805a4bd9043e021126a9c95044b343",
+      "title": "research: checkpoint 21 compare open and closed model event cohorts",
+      "collection": "data/collection_21"
+    },
+    {
+      "number": 22,
+      "commit": "a4a3a4a9bdd220a09ba4d96272d5297e1bb4eefc",
+      "title": "research: checkpoint 22 final source audit and unresolved questions",
+      "collection": "data/collection_22"
+    },
+    {
+      "number": 23,
+      "commit": "5a0a1dec221baeea8efcef818a001b958826e917",
+      "title": "research: checkpoint 23 integrate time-aware prices, composition, tariffs and quality",
+      "collection": "data/collection_23"
+    },
+    {
+      "number": 24,
+      "commit": "b0729d163e81abb7ef5a88bf5ee4ab96eff6f2e0",
+      "title": "CP24 lag diagnostics, catalogue correction audit and registry",
+      "collection": "data/collection_24"
+    },
+    {
+      "number": 25,
+      "commit": "5225f060507c55a5ce7fa92d53d8ca415de08f9e",
+      "title": "CP25 pinned main first-parent catalogue and source-fix sensitivity",
+      "collection": "data/collection_25"
+    },
+    {
+      "number": 26,
+      "commit": "e850175e05c3e8253c1792c31657b9dd3226f029",
+      "title": "CP26 propagate first-parent history across cadences",
+      "collection": "data/collection_26"
+    },
+    {
+      "number": 27,
+      "commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6",
+      "title": "CP27 repricing provenance and billing/provider sensitivity",
+      "collection": "data/collection_27"
+    },
+    {
+      "number": 28,
+      "commit": "00bdfa46af5735ef1aaa2b05f40a367d5d65a032",
+      "title": "CP28 archived price context and record timing sensitivity",
+      "collection": "data/collection_28"
+    },
+    {
+      "number": 29,
+      "commit": "f00173f2897086571f3aaa77a0a213998b41e953",
+      "title": "CP29 adjacent boundaries and official rate/scope comparability",
+      "collection": "data/collection_29"
+    },
+    {
+      "number": 30,
+      "commit": "101cbaf8eed1fe344203c2727b6bd02c05bbefea",
+      "title": "CP30 GPU marketplace counts, offer-price and rental-state diagnostics",
+      "collection": "data/collection_30"
+    },
+    {
+      "number": 31,
+      "commit": "4b90fec80bec0bb0b221283c3c4e243e0be4a9b3",
+      "title": "CP31 SEC disclosed GPU contract-rate evidence",
+      "collection": "data/collection_31"
+    },
+    {
+      "number": 32,
+      "commit": "1198ab37ceea96fc5222efdbfde622a13a036c69",
+      "title": "CP32 recognized reserved revenue and standardized GPU capacity",
+      "collection": "data/collection_32"
+    },
+    {
+      "number": 33,
+      "commit": "962fa7e0a56bb4d3bbd2e392d6bc8d67108c9470",
+      "title": "CP33 final bounded acquisition and lifecycle supplement",
+      "collection": "data/collection_33"
+    },
+    {
+      "number": 34,
+      "commit": "5615ff8fabb079c88cf13da5e4fee277a307328e",
+      "title": "CP34 individual model calendar profiles",
+      "collection": "data/collection_34"
+    },
+    {
+      "number": 35,
+      "commit": "48b6ca6487e5eb01c8e23dc0e67cba9df78c01d8",
+      "title": "CP35 final exploratory research v1.0",
+      "collection": "data/collection_35"
+    },
+    {
+      "number": 36,
+      "commit": "4f5519e399922a30f4af2d3cd62aadcf204319f3",
+      "title": "CP36 BTC hashrate and AI compute price context",
+      "collection": "data/collection_36"
+    },
+    {
+      "number": 37,
+      "commit": "503ca6650fe9bce810e8f0dca41a50ab9d209716",
+      "title": "CP37 locked retrospective next-week BTC forecast comparison",
+      "collection": "data/collection_37"
+    },
+    {
+      "number": 38,
+      "commit": "ef00d641787b0b99a7aab6e7ec972d2ba31c2247",
+      "title": "CP38 mining-to-AI facility evidence gates",
+      "collection": "data/collection_38"
+    },
+    {
+      "number": 39,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
+      "title": "CP39 candidate dispositions and event impact database",
+      "collection": "data/collection_39"
+    },
+    {
+      "number": 40,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
+      "title": "CP40 price reaction and nonoverlap phase diagnostics",
+      "collection": "data/collection_40"
+    },
+    {
+      "number": 41,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
+      "title": "CP41 regional electricity and GPU coverage audit",
+      "collection": "data/collection_41"
+    },
+    {
+      "number": 42,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
+      "title": "CP42 v2.0 integrated evidence gates",
+      "collection": "data/collection_42"
+    },
+    {
+      "number": 43,
+      "commit": "62437da47f149ca70d1746a86f23ebb98d299b74",
+      "title": "CP43 bounded v2.0 research package",
+      "collection": "data/collection_43"
+    },
+    {
+      "number": 44,
+      "commit": "b01ab39482b07e8004c62236138007a1d5b80706",
+      "title": "CP44 official Bedrock regional SKU price-list history",
+      "collection": "data/collection_44"
+    },
+    {
+      "number": 45,
+      "commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+      "title": "CP45 Official AWS/Azure/Google tariff capability audit",
+      "collection": "data/collection_45"
+    },
+    {
+      "number": 46,
+      "commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+      "title": "CP46 Prospective source-vintage infrastructure and ad-hoc baseline",
+      "collection": "data/collection_46"
+    },
+    {
+      "number": 47,
+      "commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+      "title": "CP47 Event claim-stage overlay and locked source audit priorities",
+      "collection": "data/collection_47"
+    },
+    {
+      "number": 48,
+      "commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+      "title": "CP48 Bounded official-source stage and date audit",
+      "collection": "data/collection_48"
+    },
+    {
+      "number": 49,
+      "commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+      "title": "CP49 Prospective same-market GPU count and offer-price baseline",
+      "collection": "data/collection_49"
+    },
+    {
+      "number": 50,
+      "commit": "f73b857355f8433919800ded71d9fcb248dd5915",
+      "title": "CP50 BTC mining metric access audit and capture-vintage comparison",
+      "collection": "data/collection_50"
+    },
+    {
+      "number": 51,
+      "commit": null,
+      "title": "CP51 Fixed-task cost evidence protocol and synthetic evaluator checks",
+      "collection": "data/collection_51"
+    },
+    {
+      "number": 52,
+      "commit": null,
+      "title": "CP52 Hypothetical two-use power allocation and independent optimality checks",
+      "collection": "data/collection_52"
+    },
+    {
+      "number": 53,
+      "commit": null,
+      "title": "CP53 Causal design feasibility and preserved facility gates",
+      "collection": "data/collection_53"
+    },
+    {
+      "number": 54,
+      "commit": null,
+      "title": "CP54 Synthetic prospective prediction contract and evaluation readiness",
+      "collection": "data/collection_54"
+    }
+  ],
+  "documented_collection_doc_updates": [
+    "data/collection_19/README.md",
+    "data/collection_20/README.md",
+    "data/collection_21/README.md"
+  ],
+  "limits": "CP35 exploratory v1.0 preserved. CP36 adds BTC hashrate/price context, fixed common-calendar conditional associations and event joins. No stable causal effect, forecast validation, mining-to-AI conversion, electricity estimate, verified paid GPU index, complete releases or constant-quality task-cost index. Primary-family adjustment and era/lag uncertainty explicit. CP37 tests fixed one-week-ahead pseudo-out-of-sample forecasts; no historical point-in-time data or deployable forecasting certification. Facility conversion mechanism remains unresolved. CP38 selected facility-level primary-document evidence separates actual, plans and capacity bases; zero causal-ready units; original source bodies not archived. CP39-43 deliver a bounded candidate audit, event price-context DB, nonoverlap phase diagnostics, EIA state electricity context, regional quote coverage, reproducible report and offline dashboard. All causal identification and real-time forecast gates remain unresolved; 0/3 CP37 passes and 0/14 causal-ready facilities. No whole-market certification. CP44 adds AWS us-east-1 30 historical price-list versions and one captured baseline; 14 amount-only description diagnostics, 0 literal strict changes, no exact effective-day or fixed model revision proof. No CP29 mask update or live forecasting certification. CP45-50 add official tariff capability audit, actual source-vintage and GPU baselines, event-stage overlay and 12-case bounded primary-source audit. Scheduled pilot/forecast weeks remain zero. Difficulty access denied; miner revenue individually untested. GPU missing strata unknown; source samples not actual transactions. No new causal identification. Runtime and source licenses retained. CP51–54 add a synthetic fixed-task cost protocol, nine hypothetical power allocation scenarios, 27 causal feasibility gates and a synthetic forecast contract. No real task runs, calibrated scenarios, production predictions or new causal estimates. CP54 unstarted seven-day target contract is not yet aligned to CP37 one-week-ahead horizon. The four-week pilot, final forecast design, dependence-adjusted inference and 2027 observations remain pending.",
+  "dataset_register_sha256": "ea68f3f402fedd9d72d1fd3ac1049c423d6e388baca14ac177a0fa4af24b0c13",
+  "staged_inputs": [
+    {
+      "frozen_path": "research/pinned_inputs/gpu_h100_series_cp23.csv",
+      "historical_path": "analysis/full_results/gpu_h100_series.csv",
+      "source_commit": "5a0a1dec221baeea8efcef818a001b958826e917"
+    },
+    {
+      "frozen_path": "research/pinned_inputs/broadrouter_observations_cp28.csv",
+      "historical_path": "data/broadrouter/observations.csv",
+      "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
+    },
+    {
+      "frozen_path": "research/pinned_inputs/broadrouter_manifest_cp28.json",
+      "historical_path": "data/broadrouter/manifest.json",
+      "source_commit": "a23fd69e64b29b7469b59facc33b0358a3a22bd6"
+    }
+  ],
+  "research_version": "2.3-evaluation-readiness",
+  "phase_status": "cp45_54_current_preparation_complete_future_observation_and_scientific_gates_pending"
+}

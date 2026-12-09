@@ -1,0 +1,5 @@
+complete_observed_support,first_day_utc,gpu_name,last_day_utc,mean_daily_offer_proxy_usd_per_gpu_hour,mean_observed_count,missing_possible_stratum_day_count,observed_count_days,rented,source_instance_jobs,stable_source_identity,valid_price_days
+True,2026-12-01,A100 SXM4,2026-12-07,1.013886091354501231989084186488875855395,321.7352430555555540571428571428571428571,0,7,yes,"[[""vastai-exporter:8622"",""vastai""]]",True,7
+True,2026-12-01,A100 SXM4,2026-12-07,0.9302802593252883132893028329991068624213,87.06555059523809499428571428571428571429,0,7,no,"[[""vastai-exporter:8622"",""vastai""]]",True,7
+True,2026-12-01,H100 SXM,2026-12-07,2.832836237295713090057987491891331356144,110.0321924603174598571428571428571428571,7,7,yes,"[[""vastai-exporter:8622"",""vastai""]]",True,7
+True,2026-12-01,H100 SXM,2026-12-07,2.812049201681356939757768848037941556593,12.65756448412698395428571428571428571429,7,7,no,"[[""vastai-exporter:8622"",""vastai""]]",True,7

@@ -1,0 +1,452 @@
+{
+  "artifact_class": "SYNTHETIC_TEST_ONLY",
+  "comparison_checks": [
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "left": "invoice_retry",
+      "research_comparison_gate": "SYNTHETIC_TEST_ONLY",
+      "right": "invoice_retry",
+      "structure_compatible": true,
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "left": "invoice_retry",
+      "research_comparison_gate": "REJECT_INCOMPATIBLE_COST_BASIS",
+      "right": "quoted_cost_separate",
+      "structure_compatible": false,
+      "test_assertions": "PASS"
+    }
+  ],
+  "fixtures": [
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "invoice_retry",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "invoice_allocated",
+          "cost_per_success": "0.06",
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": "0.18",
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "PASS",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "PASS",
+      "fixture_id": "invoice_retry",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "all_failed_positive_cost",
+        "metrics": {
+          "attempts": 8,
+          "cost_evidence_kind": "invoice_allocated",
+          "cost_per_success": null,
+          "currency": "USD",
+          "failed_trials": 4,
+          "input_tokens": 80,
+          "output_tokens": 16,
+          "planned_trials": 4,
+          "retry_attempts": 4,
+          "seconds_per_success": null,
+          "success_fraction": "0",
+          "successes": 0,
+          "total_cost": "0.08",
+          "total_elapsed_seconds": "44",
+          "zero_success_rule": "UNDEFINED_NOT_ZERO"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "PASS",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "PASS",
+      "fixture_id": "all_failed_positive_cost",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "unknown_revision",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "invoice_allocated",
+          "cost_per_success": "0.06",
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": "0.18",
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "UNCERTAIN",
+        "uncertainties": [
+          "unknown:fixed_revision"
+        ]
+      },
+      "expected_structure_gate": "UNCERTAIN",
+      "fixture_id": "unknown_revision",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "mixed_task_groups"
+        ],
+        "experiment_id": "mixed_task_groups",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "mixed_task_groups",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "task_revision_or_input_hash_mismatch"
+        ],
+        "experiment_id": "wrong_input_hash",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "wrong_input_hash",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "unknown_usage",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "invoice_allocated",
+          "cost_per_success": "0.06",
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": null,
+          "output_tokens": null,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": "0.18",
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "UNCERTAIN",
+        "uncertainties": [
+          "unknown_actual_usage:base-t1-a1",
+          "unsupported_or_unknown_usage_scope:base-t1-a1"
+        ]
+      },
+      "expected_structure_gate": "UNCERTAIN",
+      "fixture_id": "unknown_usage",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "opaque_api_runtime",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "invoice_allocated",
+          "cost_per_success": "0.06",
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": "0.18",
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "UNCERTAIN",
+        "uncertainties": [
+          "unknown:backend",
+          "unknown:hardware",
+          "unknown:hardware_clock"
+        ]
+      },
+      "expected_structure_gate": "UNCERTAIN",
+      "fixture_id": "opaque_api_runtime",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "inapplicable_required_field:hardware_clock"
+        ],
+        "experiment_id": "inapplicable_execution_clock",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "inapplicable_execution_clock",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "missing_failed_attempt_cost",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "mixed_unpooled",
+          "cost_per_success": null,
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": null,
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "UNCERTAIN",
+        "uncertainties": [
+          "mixed_cost_evidence_kinds",
+          "unknown_attempt_cost:base-t1-a1"
+        ]
+      },
+      "expected_structure_gate": "UNCERTAIN",
+      "fixture_id": "missing_failed_attempt_cost",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "quoted_cost_separate",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "posted_rate_estimate",
+          "cost_per_success": "0.000030",
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": "0.000090",
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "PASS",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "PASS",
+      "fixture_id": "quoted_cost_separate",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "mixed_cost_basis",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "mixed_unpooled",
+          "cost_per_success": null,
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": null,
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "UNCERTAIN",
+        "uncertainties": [
+          "mixed_cost_evidence_kinds"
+        ]
+      },
+      "expected_structure_gate": "UNCERTAIN",
+      "fixture_id": "mixed_cost_basis",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "attempt_after_success"
+        ],
+        "experiment_id": "retry_after_success",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "retry_after_success",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "missing_planned_trial"
+        ],
+        "experiment_id": "missing_planned_trial",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "missing_planned_trial",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "mixed_currency_or_cost_scope"
+        ],
+        "experiment_id": "mixed_currency",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "mixed_currency",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "NOT_CONFIRMED",
+        "errors": [
+          "evidence_hash_mismatch"
+        ],
+        "experiment_id": "tampered_receipt_hash",
+        "metrics": null,
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "REJECT",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "REJECT",
+      "fixture_id": "tampered_receipt_hash",
+      "test_assertions": "PASS"
+    },
+    {
+      "artifact_class": "SYNTHETIC_TEST_ONLY",
+      "evaluation": {
+        "artifact_class": "SYNTHETIC_TEST_ONLY",
+        "confirmed_research_cost_gate": "SYNTHETIC_TEST_ONLY",
+        "errors": [],
+        "experiment_id": "timeout_then_success",
+        "metrics": {
+          "attempts": 6,
+          "cost_evidence_kind": "invoice_allocated",
+          "cost_per_success": "0.06",
+          "currency": "USD",
+          "failed_trials": 1,
+          "input_tokens": 60,
+          "output_tokens": 12,
+          "planned_trials": 4,
+          "retry_attempts": 2,
+          "seconds_per_success": "10.666666666666666666666666666666666666666666666667",
+          "success_fraction": "0.75",
+          "successes": 3,
+          "total_cost": "0.18",
+          "total_elapsed_seconds": "32",
+          "zero_success_rule": "not_triggered"
+        },
+        "research_evidence_gate": "SYNTHETIC_TEST_ONLY",
+        "structure_gate": "PASS",
+        "uncertainties": []
+      },
+      "expected_structure_gate": "PASS",
+      "fixture_id": "timeout_then_success",
+      "test_assertions": "PASS"
+    }
+  ],
+  "protocol_id": "cp51-fixed-task-cost-v1"
+}

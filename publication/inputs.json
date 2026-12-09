@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "source_snapshot": "921323d420c3eec4e300b6a27ad139e8153295ef",
+  "scope": "Four frozen numerical inputs and two interpretation/rights documents; display only, no new estimates",
+  "inputs": [
+    {
+      "path": "data/collection_36/aligned_weekly_levels.csv",
+      "role": "numeric",
+      "bytes": 24658,
+      "git_blob": "c108c6e2eecb2d47a1b1c8699cd3c8cc8741d638",
+      "sha256": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f"
+    },
+    {
+      "path": "research/event_mix_2027/summary.json",
+      "role": "numeric",
+      "bytes": 71123,
+      "git_blob": "4fb6665e004f5d1538997378b0127ad80789ec76",
+      "sha256": "1f7751e89935f5524fc486af870c93501f5929a6b7d5ae6f8bc01f0f2673066a"
+    },
+    {
+      "path": "research/forecast_power_2027/result.json",
+      "role": "numeric",
+      "bytes": 91557,
+      "git_blob": "b98733b24440cf6ef7a12b4c6cb4207860ba08f8",
+      "sha256": "d1eabe40854f11fa5bc53ce5a328ae2fb23624a09be82a79c78dabd39ff51a25"
+    },
+    {
+      "path": "research/forecast_claim_2027/result.json",
+      "role": "numeric",
+      "bytes": 804135,
+      "git_blob": "6b0d771231770bbbdf7fc8562cce741fcfedf926",
+      "sha256": "60b1a37aa3a98ff22a74220e27dcfcc43e97e81c278e7dc8f505d3a303d02557"
+    },
+    {
+      "path": "research/forecast_claim_2027/interpretation_addendum.json",
+      "role": "interpretation_or_rights",
+      "bytes": 1325,
+      "git_blob": "b0736821b18c217a92ad3321dd551a1ecd742781",
+      "sha256": "7180b6bfc054a520a7f2803fe2297b078ba6e601f634b9593802f0a0cfffc593"
+    },
+    {
+      "path": "data/collection_36/NOTICE.md",
+      "role": "interpretation_or_rights",
+      "bytes": 1701,
+      "git_blob": "9648b3e6bceff9b1c7bf92353514ef82cd21b2de",
+      "sha256": "9bd80b9d8451d276c976387b281be9e634fc84c3c991fc0ce1bd52f6d1c48d8b"
+    }
+  ]
+}

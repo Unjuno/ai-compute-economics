@@ -1,0 +1,44 @@
+{
+  "gpu_sources": 16,
+  "source_regimes": 21,
+  "source_period_rows": 595,
+  "getdeploying_excluded_transition_rows": 5,
+  "baseline_windows": 1391,
+  "all_scenario_windows": 5564,
+  "summary_rows": 1080,
+  "input_hashes": {
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+    "data/collection_23/catalog_decomposition.csv.gz": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69",
+    "analysis/full_results/gpu_h100_series.csv": "3733b3dda00b84b35b3e7a3e387e4e2513533acd76b00b155440eb64baccd6b3",
+    "data/collection_03/gpu_getdeploying_weekly.csv.gz": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac",
+    "data/collection_04/mittal_gpu_index_202406_202609.csv.gz": "33f1d36d3a4e9ab7cd9e16fc6e2037871fbcae002e51f708d12ff8a3c5e274a1",
+    "data/collection_19/realized_gpu_monthly.csv": "de4bc7ab9fb0838747806846d60a29da613f20feaf43311fd8df309b5b5f2c7a"
+  },
+  "outputs": [
+    {
+      "file": "source_period_panel.csv.gz",
+      "rows": 595,
+      "bytes": 22263,
+      "sha256": "f8e8119a42e21ab7c806325b4e35f6d2bf8f1310dc4d8dbbe77f18ca1369d971"
+    },
+    {
+      "file": "excluded_gpu_transition.csv",
+      "rows": 5,
+      "bytes": 481,
+      "sha256": "47905a64f773213c5af6cb0ddda43c6598a70fe57756271ce674d833969aa415"
+    },
+    {
+      "file": "outside_event_period_windows.csv.gz",
+      "rows": 1391,
+      "bytes": 88902,
+      "sha256": "4b2f39e4d43e1636246bdf78d46ae62fa5d2ad8e84798f3c6f15cd66f06e9703"
+    },
+    {
+      "file": "timing_comparison_summary.csv.gz",
+      "rows": 1080,
+      "bytes": 19141,
+      "sha256": "109966031433b05818b19478d1e7fe8c86c458a8120aa40410b794b1f5a01538"
+    }
+  ],
+  "limits": "Outside-event-bin endpoint comparison, not exact response lag; time-of-day/effective tariff dates unknown. GPU support intervals known only where source semantics support labels; direct and Mittal support not invented. Month-start GPU paired with same-month-end catalogue by calendar bin, not simultaneous. CP21 prior-month-end alignment retained as legacy; no concatenation. Source regime crossings excluded. Later registered events include all days in intervening bins (conservative); no-event not verified untreated. Summaries of component medians need not add; each individual window exact log accounting."
+}

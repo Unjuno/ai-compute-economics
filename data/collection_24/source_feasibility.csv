@@ -1,0 +1,22 @@
+gpu_source,gpu_regime,frequency,levels,adjacent_change_intervals,complete_4_prior_return_2_future_return_support,used_in_weekly_long_lag_model,reason
+getdeploying_amd-mi300x,monday_single_capture,weekly,34,33,27,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_amd-mi300x,within_week_daily_aggregate,weekly,17,16,10,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-a100,monday_single_capture,weekly,34,33,27,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-a100,within_week_daily_aggregate,weekly,17,16,10,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-b200,monday_single_capture,weekly,34,33,27,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-b200,within_week_daily_aggregate,weekly,17,16,10,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-h100,monday_single_capture,weekly,34,33,27,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-h100,within_week_daily_aggregate,weekly,17,16,10,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-h200,monday_single_capture,weekly,34,33,27,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+getdeploying_nvidia-h200,within_week_daily_aggregate,weekly,17,16,10,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+gpu_economy_h100_observed,within_week_source_reads,weekly,12,11,5,False,sampling regime not week-end catalogue and/or fewer than 60 complete periods; separate CP23 comparison
+gpu_economy_h100_reconstructed,week_end_catalogue,weekly,99,98,92,True,"supported week-end catalogue, 92 rows on common support"
+huang_rented_offer_a100_sxm4,calendar_month_offer_proxy,monthly,25,24,18,False,monthly data are not weekly; separate descriptive CP23 comparison
+huang_rented_offer_h100_sxm,calendar_month_offer_proxy,monthly,25,24,18,False,monthly data are not weekly; separate descriptive CP23 comparison
+huang_rented_offer_rtx_3090,calendar_month_offer_proxy,monthly,25,24,18,False,monthly data are not weekly; separate descriptive CP23 comparison
+huang_rented_offer_rtx_4090,calendar_month_offer_proxy,monthly,25,24,18,False,monthly data are not weekly; separate descriptive CP23 comparison
+huang_rented_offer_rtx_5090,calendar_month_offer_proxy,monthly,17,16,10,False,monthly data are not weekly; separate descriptive CP23 comparison
+mittal_h100_sxm_hyperscaler_on_demand,month_start_catalogue,monthly,28,27,21,False,monthly data are not weekly; separate descriptive CP23 comparison
+mittal_h100_sxm_hyperscaler_spot,month_start_catalogue,monthly,28,27,21,False,monthly data are not weekly; separate descriptive CP23 comparison
+mittal_h100_sxm_neocloud_on_demand,month_start_catalogue,monthly,28,27,21,False,monthly data are not weekly; separate descriptive CP23 comparison
+mittal_h100_sxm_neocloud_spot,month_start_catalogue,monthly,28,27,21,False,monthly data are not weekly; separate descriptive CP23 comparison

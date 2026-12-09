@@ -1,0 +1,11 @@
+{
+  "checkpoint": "54k",
+  "added_jst": "2026-12-09",
+  "stage": "post-calculation independent interpretation review, before completed checkpoint publication",
+  "design_commit": "93140055b0ea8d4df6372c16722fdbd813948268",
+  "issue": "Source-pool centering need not imply zero conditional expected sample loss after accepting support>=40 within46positions and taking first40 supported slots. Missingness, block dependence and support conditioning can change selection weights.",
+  "consequence": "Saved global/boundary rejection frequencies are for constructed zero/nonpositive location-shift null labels. They do not certify TypeI error under literal equal conditional expected predictive risk. The eight-orientation event containment remains valid for the fixed-law location-shift parameterization; interpreting shifts as actual expected improvements requires an additional unestablished centering premise.",
+  "affected_prior_constructions": ["54i", "54j", "54k"],
+  "preserved": "No threshold, RNG seed, sample count, output count, gate criterion, or prior frozen artifact altered. No post-validation calibration.",
+  "reporting": "Conditional stress PASS is computational design performance, not a finite-sample or real-market statistical guarantee. Full prospective inference remains UNCERTAIN; production disabled."
+}

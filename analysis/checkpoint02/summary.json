@@ -1,0 +1,293 @@
+{
+  "base_commit": "85f50c785de8e951d59de0cfc6de4dc36f819be9",
+  "base_input_blob_shas": {
+    "data/events/model_releases.csv": "40425e2e60a28566cfa71e4cbfcabbbff7e49b6f",
+    "analysis/full_results/token_monthly_links.csv": "9a689a7a7d3b488252ad84d9664bf90f6ecb7f31",
+    "analysis/full_results/gpu_h100_series.csv": "61e02fc13a143a2d47b7034c9f474b7493252e8f"
+  },
+  "original_event_count": 23,
+  "added_event_count": 32,
+  "event_count": 55,
+  "event_months": 25,
+  "event_weeks": 49,
+  "organizations": 9,
+  "monthly_summary": [
+    {
+      "source": "reconstructed",
+      "share": 0,
+      "windows": 25,
+      "paired": 17,
+      "events_in_paired": 41,
+      "both_up": 2,
+      "both_down": 7,
+      "opposite": 5,
+      "at_least_one_flat": 3
+    },
+    {
+      "source": "reconstructed",
+      "share": 0.5,
+      "windows": 25,
+      "paired": 17,
+      "events_in_paired": 41,
+      "both_up": 2,
+      "both_down": 7,
+      "opposite": 5,
+      "at_least_one_flat": 3
+    },
+    {
+      "source": "reconstructed",
+      "share": 0.75,
+      "windows": 25,
+      "paired": 17,
+      "events_in_paired": 41,
+      "both_up": 3,
+      "both_down": 7,
+      "opposite": 4,
+      "at_least_one_flat": 3
+    },
+    {
+      "source": "reconstructed",
+      "share": 1,
+      "windows": 25,
+      "paired": 17,
+      "events_in_paired": 41,
+      "both_up": 3,
+      "both_down": 6,
+      "opposite": 5,
+      "at_least_one_flat": 3
+    },
+    {
+      "source": "observed",
+      "share": 0,
+      "windows": 25,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    },
+    {
+      "source": "observed",
+      "share": 0.5,
+      "windows": 25,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    },
+    {
+      "source": "observed",
+      "share": 0.75,
+      "windows": 25,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    },
+    {
+      "source": "observed",
+      "share": 1,
+      "windows": 25,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    }
+  ],
+  "prior_monthly_summary": [
+    {
+      "source": "reconstructed",
+      "share": 0,
+      "windows": 15,
+      "paired": 8,
+      "events_in_paired": 13,
+      "both_up": 1,
+      "both_down": 4,
+      "opposite": 2,
+      "at_least_one_flat": 1
+    },
+    {
+      "source": "reconstructed",
+      "share": 0.5,
+      "windows": 15,
+      "paired": 8,
+      "events_in_paired": 13,
+      "both_up": 1,
+      "both_down": 4,
+      "opposite": 2,
+      "at_least_one_flat": 1
+    },
+    {
+      "source": "reconstructed",
+      "share": 0.75,
+      "windows": 15,
+      "paired": 8,
+      "events_in_paired": 13,
+      "both_up": 1,
+      "both_down": 4,
+      "opposite": 2,
+      "at_least_one_flat": 1
+    },
+    {
+      "source": "reconstructed",
+      "share": 1,
+      "windows": 15,
+      "paired": 8,
+      "events_in_paired": 13,
+      "both_up": 1,
+      "both_down": 4,
+      "opposite": 2,
+      "at_least_one_flat": 1
+    },
+    {
+      "source": "observed",
+      "share": 0,
+      "windows": 15,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    },
+    {
+      "source": "observed",
+      "share": 0.5,
+      "windows": 15,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    },
+    {
+      "source": "observed",
+      "share": 0.75,
+      "windows": 15,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    },
+    {
+      "source": "observed",
+      "share": 1,
+      "windows": 15,
+      "paired": 0,
+      "events_in_paired": 0,
+      "both_up": 0,
+      "both_down": 0,
+      "opposite": 0,
+      "at_least_one_flat": 0
+    }
+  ],
+  "external_tpi": {
+    "source": "https://tokenpriceindex.com/data",
+    "methodology": "https://tokenpriceindex.com/methodology",
+    "retrieved_on": "2026-12-06",
+    "rows_read": 30,
+    "first_week_ending": "2026-05-15",
+    "last_week_ending": "2026-12-04",
+    "license": "CC BY-NC 4.0; no raw rows committed; source page two-decimal displayed values; API JSON retrieval failed",
+    "summary": [
+      {
+        "source": "reconstructed",
+        "horizon_weeks": 0,
+        "windows": 49,
+        "paired": 4,
+        "events_in_paired": 5,
+        "both_up": 1,
+        "both_down": 0,
+        "opposite": 0,
+        "at_least_one_flat": 3
+      },
+      {
+        "source": "reconstructed",
+        "horizon_weeks": 1,
+        "windows": 49,
+        "paired": 4,
+        "events_in_paired": 5,
+        "both_up": 1,
+        "both_down": 0,
+        "opposite": 0,
+        "at_least_one_flat": 3
+      },
+      {
+        "source": "reconstructed",
+        "horizon_weeks": 2,
+        "windows": 49,
+        "paired": 4,
+        "events_in_paired": 5,
+        "both_up": 1,
+        "both_down": 0,
+        "opposite": 0,
+        "at_least_one_flat": 3
+      },
+      {
+        "source": "reconstructed",
+        "horizon_weeks": 4,
+        "windows": 49,
+        "paired": 4,
+        "events_in_paired": 5,
+        "both_up": 2,
+        "both_down": 0,
+        "opposite": 1,
+        "at_least_one_flat": 1
+      },
+      {
+        "source": "observed",
+        "horizon_weeks": 0,
+        "windows": 49,
+        "paired": 1,
+        "events_in_paired": 1,
+        "both_up": 1,
+        "both_down": 0,
+        "opposite": 0,
+        "at_least_one_flat": 0
+      },
+      {
+        "source": "observed",
+        "horizon_weeks": 1,
+        "windows": 49,
+        "paired": 1,
+        "events_in_paired": 1,
+        "both_up": 1,
+        "both_down": 0,
+        "opposite": 0,
+        "at_least_one_flat": 0
+      },
+      {
+        "source": "observed",
+        "horizon_weeks": 2,
+        "windows": 49,
+        "paired": 1,
+        "events_in_paired": 1,
+        "both_up": 0,
+        "both_down": 0,
+        "opposite": 1,
+        "at_least_one_flat": 0
+      },
+      {
+        "source": "observed",
+        "horizon_weeks": 4,
+        "windows": 49,
+        "paired": 1,
+        "events_in_paired": 1,
+        "both_up": 0,
+        "both_down": 0,
+        "opposite": 1,
+        "at_least_one_flat": 0
+      }
+    ]
+  }
+}

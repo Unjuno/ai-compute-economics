@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Independent source receipts and Decimal arithmetic, offline isolated rebuild",
+  "checks": {
+    "new_filing_bodies": 9,
+    "inherited_filing_bodies": 2,
+    "source_spans": 25,
+    "recognized_revenue_periods": 4,
+    "capacity_revenue_yields": 3,
+    "accounting_comparisons": 2,
+    "contract_contexts_enriched": 1,
+    "new_contract_contexts": 3,
+    "revenue_rows_missing_hours": 8,
+    "verified_invoice_rows": 0,
+    "isolated_rebuilt_outputs": 51,
+    "unit_tests": 31
+  },
+  "limits": "No actual invoice, GPU-specific cash receipts, metered GPU consumption or constant-quality market price. Same-issuer repetition not independent evidence; HIVE aggregate versus unit-rate gap unresolved. No causal inference or CI execution claim."
+}

@@ -1,0 +1,139 @@
+{
+  "scope": "Observed marketplace state counts and offer-price association diagnostics",
+  "input_hashes": {
+    "data/collection_30/market_periods.csv.gz": "9a091ba9adbe5239373598d10f32fe7c8dc6975f475492f52b4fa5c9e31f1f77",
+    "data/collection_03/gpu_getdeploying_weekly.csv.gz": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac",
+    "data/collection_26/updated_source_period_panel.csv.gz": "d82590b8f56b89ef704bc4ea23177a45d98f17edf26bc6ab0eacabce7111ed08",
+    "data/collection_29/comparability_weekly_sensitivity.csv": "c8a2b9c3e2a922774b8757461bcce2ace5e2c20746fcac52ee36115a883eb83a",
+    "data/collection_19/realized_gpu_monthly.csv": "de4bc7ab9fb0838747806846d60a29da613f20feaf43311fd8df309b5b5f2c7a",
+    "data/collection_24/weekly_exposure_panel.csv.gz": "ec23bfa1da474a82f079cf99002b504148565d49f32711bd7e0a36551a5f2732",
+    "data/collection_24/manifest.json": "bb34ed900688b7eb68e70bdeaba137328bd61aad66c44d53b46644f89087915c"
+  },
+  "outputs": [
+    {
+      "file": "complete_weekly_changes.csv.gz",
+      "rows": 590,
+      "bytes": 28283,
+      "sha256": "b4ed95dff89bd482f8d06665fc63c1126aa24cc665187603af043655dd1fe4d7"
+    },
+    {
+      "file": "market_endpoints.csv",
+      "rows": 5,
+      "bytes": 1910,
+      "sha256": "f79d16d88ff87fbe00429b09a3cf242f671df18378a3b3fd4d268b65c99147a8"
+    },
+    {
+      "file": "market_comovement.csv",
+      "rows": 56,
+      "bytes": 11598,
+      "sha256": "0fb7918f8209f5af2a6bdbd6258220a5b99961184ec2aa8f4cda0da163930b33"
+    },
+    {
+      "file": "market_sample_support.csv",
+      "rows": 6,
+      "bytes": 7789,
+      "sha256": "e4e4a61278b60b0d0e55897cc64b18117e145fce34173ada8dda02613b582338"
+    },
+    {
+      "file": "market_lag_associations.csv",
+      "rows": 200,
+      "bytes": 38562,
+      "sha256": "514914f937aa7bac770a592ef4031110804b1e3c37a4334bafb10733b2426f98"
+    },
+    {
+      "file": "market_baseline_design.csv.gz",
+      "rows": 461,
+      "bytes": 4008,
+      "sha256": "42d0ba7d152d8bc20f6a734d071740c124d90f35554f434f0ff3931eeee36ef1"
+    }
+  ],
+  "complete_weekly_changes": 590,
+  "cross_source_and_within_source_comparisons": 56,
+  "fit_status_counts": {
+    "estimated_descriptive": 182,
+    "insufficient_support_guard": 18
+  },
+  "fit_rows": 200,
+  "baseline_design_unique_rows": 461,
+  "samples": [
+    {
+      "sample": "long_vast_complete",
+      "base_cp24_sample": "all_token",
+      "coverage_policy": "complete7",
+      "minimum_daily_total_count": 0,
+      "source_instance_filter": "",
+      "candidate_weeks": 124,
+      "included_weeks": 117,
+      "excluded_weeks": 7,
+      "first": "2024-07-07",
+      "last": "2026-11-15"
+    },
+    {
+      "sample": "h100_common_complete",
+      "base_cp24_sample": "common_h100",
+      "coverage_policy": "complete7",
+      "minimum_daily_total_count": 0,
+      "source_instance_filter": "",
+      "candidate_weeks": 92,
+      "included_weeks": 85,
+      "excluded_weeks": 7,
+      "first": "2025-02-16",
+      "last": "2026-11-15"
+    },
+    {
+      "sample": "h100_common_partial5",
+      "base_cp24_sample": "common_h100",
+      "coverage_policy": "partial5",
+      "minimum_daily_total_count": 0,
+      "source_instance_filter": "",
+      "candidate_weeks": 92,
+      "included_weeks": 86,
+      "excluded_weeks": 6,
+      "first": "2025-02-16",
+      "last": "2026-11-15"
+    },
+    {
+      "sample": "h100_common_min50",
+      "base_cp24_sample": "common_h100",
+      "coverage_policy": "complete7",
+      "minimum_daily_total_count": 50,
+      "source_instance_filter": "",
+      "candidate_weeks": 92,
+      "included_weeks": 85,
+      "excluded_weeks": 7,
+      "first": "2025-02-16",
+      "last": "2026-11-15"
+    },
+    {
+      "sample": "long_backfill_only",
+      "base_cp24_sample": "all_token",
+      "coverage_policy": "complete7",
+      "minimum_daily_total_count": 0,
+      "source_instance_filter": "backfill",
+      "candidate_weeks": 124,
+      "included_weeks": 88,
+      "excluded_weeks": 36,
+      "first": "2024-07-07",
+      "last": "2026-03-08"
+    },
+    {
+      "sample": "long_live_only",
+      "base_cp24_sample": "all_token",
+      "coverage_policy": "complete7",
+      "minimum_daily_total_count": 0,
+      "source_instance_filter": "vastai-exporter:8622",
+      "candidate_weeks": 124,
+      "included_weeks": 29,
+      "excluded_weeks": 95,
+      "first": "2026-04-05",
+      "last": "2026-11-15"
+    }
+  ],
+  "decomposition_regression_max_abs_residual": 2.3000024107489025e-09,
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "dtype": "float64"
+  },
+  "limits": "Quantity is observed verified labelled GPU stock/rental state, not market supply curve or compute demand; price daily count-weighted stratum p50, not contract rate. Complete adjacent weeks only, partial5/min50 and source-instance sensitivity; missing days not zero. Backfill-only and live-only samples separate; live-only guard can withhold estimates. CP24 calendar exposures fixed. No independent observations across outcomes/specs. Lagged stock/share controls descriptive, may themselves be affected by prior events. H100-A100 not a causal control group. GetDeploying counts listing composition, not capacity; source comparisons same calendar labels not synchrony. HAC4/8 calendar-distance conditional SE, not causal CI. No market causal effect or exact lag."
+}

@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "audit_date_jst": "2026-12-08",
+  "scope": "Three preselected provider families; capability and measurement audit, not a complete market or historical price census.",
+  "providers": [
+    {
+      "provider_id": "aws_bedrock",
+      "scope": "AmazonBedrock / us-east-1 / USD / OnDemand",
+      "audit_status": "complete_with_limitations",
+      "anonymous_snapshot": "observed_available",
+      "historical_api": "documented_version_index_and_CP44_observed_history",
+      "historical_vintage": "not_certified",
+      "fixed_revision_gate": "unmet",
+      "invoice_price_gate": "unmet",
+      "prospective_decision": "eligible_for_bounded_metadata_and_fact_capture",
+      "evidence_request_ids": [
+        "aws_version_index",
+        "aws_current_us_east_1",
+        "aws_manual_download_docs",
+        "aws_version_index_docs",
+        "aws_price_list_scope_docs"
+      ],
+      "claims": [
+        {
+          "claim_id": "AWS01",
+          "classification": "observed",
+          "statement": "Public version index and its current us-east-1 version file were retrieved without credentials. The version identifier and publicationDate are separate from local capture time.",
+          "support_request_ids": [
+            "aws_version_index",
+            "aws_current_us_east_1"
+          ]
+        },
+        {
+          "claim_id": "AWS02",
+          "classification": "documented",
+          "statement": "AWS documents version-effective beginning/end and version-specific files. Price List data are informational; service pricing pages govern discrepancies. Public file download differs from signed Query/Bulk API calls.",
+          "support_request_ids": [
+            "aws_manual_download_docs",
+            "aws_version_index_docs",
+            "aws_price_list_scope_docs"
+          ]
+        },
+        {
+          "claim_id": "AWS03",
+          "classification": "inference",
+          "statement": "A tariff SKU and model display label do not by themselves establish a fixed deployed model revision. No universal modelId attribute was present in the captured current product attributes.",
+          "support_request_ids": [
+            "aws_current_us_east_1"
+          ]
+        },
+        {
+          "claim_id": "AWS04",
+          "classification": "uncertain",
+          "statement": "CP44 historical term dates and publication lag remain as previously reported. This current capture does not certify original historical availability, invoice prices or a true day-level market price change.",
+          "support_request_ids": [
+            "aws_version_index",
+            "aws_current_us_east_1"
+          ]
+        }
+      ],
+      "identity_fields": [
+        "offerCode",
+        "version",
+        "product.sku",
+        "product.attributes",
+        "term.offerTermCode",
+        "priceDimension.rateCode",
+        "unit",
+        "beginRange",
+        "endRange",
+        "currency"
+      ],
+      "time_fields": [
+        "publicationDate",
+        "versionEffectiveBeginDate",
+        "versionEffectiveEndDate",
+        "term.effectiveDate",
+        "local started_utc",
+        "local finished_utc"
+      ],
+      "license_and_cost": {
+        "request_auth": "none for observed public file URLs",
+        "api_usage_charge": "No billable inference or contract was invoked; future infrastructure costs are not estimated.",
+        "redistribution": "Source pricing-page terms apply. Full raw bodies are not redistributed in this collection. Factual summaries and hashes do not relicense source material.",
+        "source_terms_request_ids": [
+          "aws_price_list_scope_docs",
+          "aws_version_index"
+        ]
+      }
+    },
+    {
+      "provider_id": "azure_openai",
+      "scope": "productName in {'Azure OpenAI','Azure OpenAI GPT5'} / eastus / USD / Consumption / API 2023-01-01-preview",
+      "audit_status": "complete_with_limitations",
+      "anonymous_snapshot": "observed_available",
+      "historical_api": "not_established_by_reviewed_public_retail_documentation",
+      "historical_vintage": "not_certified",
+      "fixed_revision_gate": "unmet",
+      "invoice_price_gate": "unmet",
+      "prospective_decision": "eligible_for_bounded_metadata_and_fact_capture",
+      "evidence_request_ids": [
+        "azure_wrong_service_filter",
+        "azure_openai_eastus",
+        "azure_openai_gpt5_eastus",
+        "azure_retail_api_docs",
+        "azure_openai_faq"
+      ],
+      "claims": [
+        {
+          "claim_id": "AZ01",
+          "classification": "observed",
+          "statement": "Both productName filters returned nonempty current catalogues and no next-page link. Their serviceName is Foundry Models. The serviceName=Azure OpenAI control returned HTTP 200 with zero rows; this is a filter mismatch, not evidence that no tariffs exist.",
+          "support_request_ids": [
+            "azure_wrong_service_filter",
+            "azure_openai_eastus",
+            "azure_openai_gpt5_eastus"
+          ]
+        },
+        {
+          "claim_id": "AZ02",
+          "classification": "documented",
+          "statement": "The public Retail API is unauthenticated, USD gives retail prices without discounts, filters are case-sensitive in this preview, and responses are paginated. effectiveStartDate is an optional source-reported price-effective field.",
+          "support_request_ids": [
+            "azure_retail_api_docs"
+          ]
+        },
+        {
+          "claim_id": "AZ03",
+          "classification": "documented",
+          "statement": "The official OpenAI FAQ identifies Azure OpenAI and Azure OpenAI GPT5 as productName filters and describes SKU labels encoding direction and deployment type.",
+          "support_request_ids": [
+            "azure_openai_faq"
+          ]
+        },
+        {
+          "claim_id": "AZ04",
+          "classification": "inference",
+          "statement": "The two captured products use different and mixed billing units. Neither 1K nor 1M establishes a text-token scope by itself; meter meaning, modality, tier, cache, batch and deployment must be retained before conversion or comparison.",
+          "support_request_ids": [
+            "azure_openai_eastus",
+            "azure_openai_gpt5_eastus"
+          ]
+        },
+        {
+          "claim_id": "AZ05",
+          "classification": "uncertain",
+          "statement": "The reviewed Retail documentation does not establish a complete historical version archive or a publication timestamp. Current rows bearing old effectiveStartDate values do not establish contemporaneous availability or a full revision history. SKU labels alone do not prove exact model deployment revisions.",
+          "support_request_ids": [
+            "azure_retail_api_docs",
+            "azure_openai_eastus",
+            "azure_openai_gpt5_eastus"
+          ]
+        }
+      ],
+      "identity_fields": [
+        "productId",
+        "skuId",
+        "meterId",
+        "productName",
+        "skuName",
+        "meterName",
+        "armRegionName",
+        "armSkuName",
+        "currencyCode",
+        "tierMinimumUnits",
+        "unitOfMeasure",
+        "type",
+        "isPrimaryMeterRegion"
+      ],
+      "time_fields": [
+        "effectiveStartDate (optional source report)",
+        "local started_utc",
+        "local finished_utc"
+      ],
+      "license_and_cost": {
+        "request_auth": "none for the observed Retail API",
+        "api_usage_charge": "No account, paid contract or inference call used. No future hosting cost claim.",
+        "redistribution": "Official documentation permits programmatic internal analysis/comparison; no blanket public redistribution license for the complete rate catalogue was established. Raw bodies are not published.",
+        "source_terms_request_ids": [
+          "azure_retail_api_docs"
+        ]
+      }
+    },
+    {
+      "provider_id": "google_cloud_and_gemini",
+      "scope": "Cloud Billing Catalog v1 capability; Vertex/Model Garden and Gemini Developer pricing pages kept separate",
+      "audit_status": "complete_with_access_block",
+      "anonymous_snapshot": "catalog_api_denied_public_pricing_page_context_readable",
+      "historical_api": "documented_month_bounded_pricing_range_not_acquired",
+      "historical_vintage": "not_certified",
+      "fixed_revision_gate": "unmet",
+      "invoice_price_gate": "unmet",
+      "prospective_decision": "catalog_deferred_credentials_page_capture_context_only",
+      "evidence_request_ids": [
+        "google_catalog_unauthenticated_probe",
+        "google_catalog_setup_docs",
+        "google_catalog_skus_docs",
+        "google_pricing_api_docs",
+        "google_vertex_pricing_page",
+        "google_gemini_developer_pricing_page"
+      ],
+      "claims": [
+        {
+          "claim_id": "G01",
+          "classification": "observed",
+          "statement": "Unauthenticated v1/services?pageSize=1 returned a JSON 403 PERMISSION_DENIED response. No SKU catalogue or historical tariffs were acquired through that endpoint. No credential discovery or authentication bypass was attempted.",
+          "support_request_ids": [
+            "google_catalog_unauthenticated_probe"
+          ]
+        },
+        {
+          "claim_id": "G02",
+          "classification": "documented",
+          "statement": "Catalog setup requires enabling Cloud Billing API and an API key. Public list-price catalogue and account-specific contract pricing are distinct.",
+          "support_request_ids": [
+            "google_catalog_setup_docs"
+          ]
+        },
+        {
+          "claim_id": "G03",
+          "classification": "documented",
+          "statement": "Catalog services.skus.list supports inclusive startTime/exclusive endTime within one America/Los_Angeles calendar month. No range returns latest pricing up to 12 hours old. effectiveTime is constrained to the requested range, or a time within the last 12 hours without a range.",
+          "support_request_ids": [
+            "google_catalog_skus_docs"
+          ]
+        },
+        {
+          "claim_id": "G04",
+          "classification": "inference",
+          "statement": "Because effectiveTime is range-constrained, the first returned timestamp need not be the original price-change time. Exact change attribution needs adjacent-window or original announcement evidence and capture provenance.",
+          "support_request_ids": [
+            "google_catalog_skus_docs"
+          ]
+        },
+        {
+          "claim_id": "G05",
+          "classification": "documented",
+          "statement": "The separate Pricing API reference describes latest consumption-model prices; it is not treated as evidence that an unrestricted public historical archive was acquired.",
+          "support_request_ids": [
+            "google_pricing_api_docs"
+          ]
+        },
+        {
+          "claim_id": "G06",
+          "classification": "observed",
+          "statement": "Official cloud and Developer pricing pages were read as separate service contexts. The old Vertex pricing URL redirected to Model Garden in the web retrieval, and the Developer URL redirected to AI Studio documentation. These current pages do not supply a verified historical revision ledger.",
+          "support_request_ids": [
+            "google_vertex_pricing_page",
+            "google_gemini_developer_pricing_page"
+          ]
+        }
+      ],
+      "identity_fields": [
+        "service resource",
+        "skuId",
+        "category.usageType",
+        "serviceRegions",
+        "geoTaxonomy",
+        "pricingExpression.usageUnit",
+        "baseUnit",
+        "baseUnitConversionFactor",
+        "tieredRates",
+        "aggregationInfo",
+        "currencyCode",
+        "consumption model (separate Pricing API)"
+      ],
+      "time_fields": [
+        "effectiveTime within requested range (documented, not captured)",
+        "local capture times",
+        "publication timestamp not established"
+      ],
+      "license_and_cost": {
+        "request_auth": "Catalog API key/API enablement required by setup documentation; unavailable in this audit.",
+        "api_usage_charge": "No authenticated or paid service used; credentialed access and any operating cost remain unassessed.",
+        "redistribution": "No blanket redistribution grant for complete pricing catalogues inferred from public visibility. Full raw pages are not published.",
+        "source_terms_request_ids": [
+          "google_catalog_setup_docs",
+          "google_gemini_developer_pricing_page"
+        ]
+      }
+    }
+  ],
+  "documentation_reads": {
+    "request_ids": [
+      "aws_manual_download_docs",
+      "aws_version_index_docs",
+      "aws_price_list_scope_docs",
+      "azure_retail_api_docs",
+      "azure_openai_faq",
+      "google_catalog_setup_docs",
+      "google_catalog_skus_docs",
+      "google_pricing_api_docs",
+      "google_vertex_pricing_page",
+      "google_gemini_developer_pricing_page"
+    ],
+    "method": "Official pages read with search-service open/search on 2026-12-08; exact per-read timestamps and page-body hashes are not supplied by that tool. Separate direct-fetch receipts record raw-body successes or failures. A direct-fetch HTML 403 does not negate a successful official-page reading through search.",
+    "raw_documentation_publication": "No full documentation body published."
+  },
+  "decision_rules": {
+    "audit_delivery": "PASS when all three scopes have source-linked availability, identity, time, access, rights and limitations recorded.",
+    "research_price_history": "No causal or exact effective-price claim accepted merely because the delivery audit passes.",
+    "zero_results": "Distinguish HTTP errors, valid empty filters, missing pages, and available nonempty data.",
+    "future_data": "No future weekly observation or forecast result is claimed."
+  },
+  "prior_frozen_dependencies": [
+    "data/collection_44/summary.json",
+    "data/collection_44/source_receipts.json"
+  ],
+  "no_previous_collection_modified": true
+}

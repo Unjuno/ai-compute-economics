@@ -1,4 +1,6 @@
-# Reproducible descriptive analysis
+# Legacy v0.3 reproducible descriptive analysis
+
+For CP23–24 and future frozen research, use the [research control plane](../research/README.md). This directory retains the original generation pipeline; the final sentence below refers only to that legacy analysis.
 
 [full.py](full.py) processes the full retrieved archives and writes exclusions,
 coverage, event comparisons, and sensitivities to [full_results](full_results).

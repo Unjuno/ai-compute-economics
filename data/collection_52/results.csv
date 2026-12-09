@@ -1,0 +1,10 @@
+id,evidence_class,ai_IT_power_W,btc_IT_power_W,facility_power_used_W,facility_power_unused_W,gross_contribution_USD,electricity_cost_USD,contribution_USD,ai_net_USD_per_facility_kWh,btc_net_USD_per_facility_kWh,binding_constraints,multiple_optimal_vertices
+ai_priority,HYPOTHETICAL_SCENARIO_ONLY,10000.000000,0.000000,12000.000000,0.000000,2.000000,1.200000,0.800000,0.066667,0.036364,facility_power;ai_hardware;btc_zero,False
+btc_priority,HYPOTHETICAL_SCENARIO_ONLY,833.333333,10000.000000,12000.000000,0.000000,3.166667,1.200000,1.966667,0.066667,0.172727,facility_power;btc_hardware_availability,False
+ai_demand_cap,HYPOTHETICAL_SCENARIO_ONLY,3000.000000,7636.363636,12000.000000,0.000000,1.745455,1.200000,0.545455,0.066667,0.036364,facility_power;ai_demand,False
+excess_facility_power,HYPOTHETICAL_SCENARIO_ONLY,10000.000000,10000.000000,23000.000000,7000.000000,3.500000,2.300000,1.200000,0.066667,0.036364,ai_hardware;btc_hardware_availability,False
+zero_facility_power,HYPOTHETICAL_SCENARIO_ONLY,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.066667,0.036364,facility_power;ai_zero;btc_zero,False
+both_negative_margin,HYPOTHETICAL_SCENARIO_ONLY,0.000000,0.000000,0.000000,12000.000000,0.000000,0.000000,0.000000,-0.133333,-0.163636,ai_zero;btc_zero,False
+ai_break_even,HYPOTHETICAL_SCENARIO_ONLY,0.000000,10000.000000,11000.000000,1000.000000,1.500000,1.100000,0.400000,0.000000,0.036364,btc_hardware_availability;ai_zero,True
+equal_facility_margins,HYPOTHETICAL_SCENARIO_ONLY,833.333333,10000.000000,12000.000000,0.000000,2.000000,1.200000,0.800000,0.066667,0.066667,facility_power;btc_hardware_availability,True
+asic_availability_half,HYPOTHETICAL_SCENARIO_ONLY,5416.666667,5000.000000,12000.000000,0.000000,2.583333,1.200000,1.383333,0.066667,0.172727,facility_power;btc_hardware_availability,False

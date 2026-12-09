@@ -1,0 +1,37 @@
+{
+  "candidate_rows": 890,
+  "primary_source_retrieval_rows": 726,
+  "remaining_without_retrieval": 164,
+  "queue_states": {
+    "source_links_unretrieved": 147,
+    "retrieved_source_requires_model_specific_release_review": 642,
+    "linked_to_reviewed_event_context_not_exact_model_date_confirmation": 84,
+    "missing_parseable_source_link": 17
+  },
+  "new_reviewed_records": 20,
+  "new_event_kind_counts": {
+    "api_available": 2,
+    "open_weights_available": 17,
+    "open_weights_available_by_date": 1
+  },
+  "prior_open_records": 77,
+  "combined_open_event_records_excluding_by_date_only": 94,
+  "combined_open_org_date_groups": 92,
+  "prior_api_hosted_records": 20,
+  "combined_api_hosted_records": 22,
+  "outputs": [
+    {
+      "file": "reviewed_event_evidence.csv",
+      "rows": 20,
+      "sha256": "bed76d056000bc0bc5afb5639d5aeced8235020208435e4d0cc29dbb444e6e2a",
+      "bytes": 8633
+    },
+    {
+      "file": "candidate_coverage_queue.csv.gz",
+      "rows": 890,
+      "sha256": "0522495c0fc3dfee39e7ed02705cfd5d3cc467f2f290891fcfb1b60b806a3530",
+      "bytes": 30593
+    }
+  ],
+  "limits": "Reviewed source statements, not independent historic first-access proof. Some family/day records overlap. Linkage to a reviewed event context does not verify exact candidate-level date, availability or variant. The 55 legacy records and earlier supplements are unmodified."
+}

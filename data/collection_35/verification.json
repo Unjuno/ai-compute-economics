@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "Independent common-support calculation and local cumulative frozen-file/rebuild/unit-test checks; exploratory v1.0",
+  "checks": {
+    "joint_calendar_windows": 475,
+    "joint_summary_rows": 120,
+    "five_link_windows": 112,
+    "main_role_five_link_anchors": 94,
+    "main_role_anchors_with_other_org_days": 94,
+    "five_link_no_registered_whole_window": 0,
+    "frozen_files": 393,
+    "registered_datasets": 81,
+    "isolated_rebuilt_output_files": 72,
+    "unit_tests": 31
+  },
+  "limits": "No causal identification or actual paid-price verification. Prior checkpoint original source checks are separate."
+}

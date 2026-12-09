@@ -1,0 +1,9 @@
+gate,status,evidence,remaining
+candidate_dispositions,PASS_BOUNDED,890 original candidate row IDs with explicit dispositions; not exact revision completeness,new primary availability evidence for held rows
+price_reaction,PASS_DESCRIPTIVE,"292 event profiles; 475 joint calendar windows; fixed common support, period and phase sensitivity",precise reaction timing and individual causal attribution not identified
+regional_electricity_and_facilities,PASS_CONTEXT_ONLY,392 state-sector-month observations; pinned regional quote coverage; 14 facility gates,"actual facility meter, treatment quantity, same market GPU quantity and valid comparison"
+btc_forecast,FAIL_LOCKED_INCREMENTAL_GATE,CP37 69 pseudo-OOS weeks; 0/3 primary outcomes pass,real-time vintages or unused evaluation sample
+causal_model_effect,UNCERTAIN,registered overlap; no verified fixed-revision counterfactual,credible exposure variation and effective price timestamps
+facility_causal_effect,UNCERTAIN,0/14 facility gates ready,matched regional outcome and controls
+actual_payment_quality_task_cost,UNCERTAIN,CP33 unresolved actual paid prices and fixed task costs,"itemized settlements, usage, task success, effective prices"
+reproducible_delivery,PASS_GENERATED_ARTIFACTS,frozen-input builder and separate verifier; CI status external to static artifacts,"external raw workbook/panel bytes held in acquisition cache, optional raw check"

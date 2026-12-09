@@ -1,0 +1,65 @@
+{
+  "version": "v2.0-bounded-design-1",
+  "date": "2026-12-08",
+  "parent": "641b54bae31508b7c488a72f746076beb5f508d7",
+  "price_cutoff": "2026-11-29",
+  "cp39": {
+    "candidate_population": "CP06 890 row ids; join CP33 and CP16 by source_row; CP20 context separately; CP33 explicit mappings retained",
+    "candidate_rules": [
+      "out-of-price-period if date outside 2024-06-02..2026-11-29",
+      "exact duplicate candidate key (organization, model, date, accessibility, open weights, base model, foundation model) flagged not silently removed",
+      "registry context link only on CP33 explicit mapping or exact NFKC/casefold/whitespace normalized org/model/date; exact URL shared recorded separately; no fuzzy-match as adoption",
+      "same normalized org/model on other date is timing mismatch; contextual rows without exact link held; remaining rows unresolved, not silently excluded",
+      "all 890 receive disposition and rationale; all 292 registry records separate from candidate coverage; no exact availability verification implied"
+    ],
+    "primary_outcomes": [
+      "token_sensitivity",
+      "h100_sxm_rented_offer",
+      "a100_sxm4_rented_offer"
+    ],
+    "primary_anchor": "broad role date shift 0 h4 (five links), CP35 joint full post support",
+    "secondary_horizons": [
+      0,
+      1,
+      2
+    ],
+    "date_shifts": [
+      -1,
+      0,
+      1
+    ],
+    "roles": [
+      "broad",
+      "core"
+    ],
+    "events": "all 292 CP34 event rows plus CP36 BTC context, explicit unsupported reason and overlap. No individual causal rank."
+  },
+  "cp40": {
+    "metrics": [
+      "n",
+      "median ordinary percent",
+      "Q1/Q3",
+      "positive/negative/zero counts",
+      "median absolute change",
+      "median equal-length pre change and post-minus-pre additive contrast on common complete pre/post support"
+    ],
+    "comparison": "open-only minus closed-candidate-only median changes. Mixed and no-registered-anchor descriptive references; not counterfactual.",
+    "sensitivity": [
+      "all CP35 h0/1/2/4 by shift and broad/core; retain source-regime label",
+      "H4 broad shift0 split by source regime",
+      "H4 broad shift0 five disjoint calendar phase subsets, phase=(anchor Monday-2024-06-03)/7 mod5, windows within a phase do not share return links; report n and contrast only if >=5 in each main group; no p-value, phase sets not independent",
+      "H4 broad shift0 median equal-length pre/post net contrasts on common pre support"
+    ],
+    "attribution": "screen every event for source/date/support and overlap; org/day counts not independent exposure; no causal coefficient without fixed product/revision, credible exposure and counterfactual, effective price dates."
+  },
+  "cp41": {
+    "bounded_acquisition": "One public-source discovery round for regional GPU histories and EIA-861M state retail price. Acquire EIA public monthly industrial/commercial prices for CP38 US states and study months through latest available <=2026-11; exact bytes hashes and URL; examine frozen Mittal region data and new public history docs (max 3 new GPU sources) for time/region/matched treatment and quantities. No credential or repeated denied access.",
+    "gate": "regional GPU offers are not transaction prices; state retail average not metered facility price; state/month data and facility/site date do not identify market-specific treatment. No causal regression unless treatment, matched outcome, admissible controls, pre/post support and source definitions align."
+  },
+  "cp42": {
+    "robustness": "integrate CP35-41; check source/vintage/price masks, overlap, source regimes, nonoverlap phases, and missingness. CP37 retained without new lag search; no live prediction without contemporaneous snapshots or unused future period. Independent numeric verification; document unavailable new data."
+  },
+  "cp43": {
+    "delivery": "bounded v2.0 report, index and event database, mechanism model, static self-contained dashboard with provenance, reproducible scripts, gate ledger. Do not certify causal ranking, market-wide actual payments, live forecast, or quality-adjusted task cost where gate unmet. Stop at bounded audit, no indefinite new acquisition; keep research PR draft, do not merge."
+  }
+}

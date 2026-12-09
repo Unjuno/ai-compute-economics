@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "checkpoint": "54e",
+  "status": "DESIGN_LOCK_BEFORE_DECOMPOSITION",
+  "parent_commit": "b43db225e91ce7ad7aa7098a49398af5fad49219",
+  "inputs": [
+    {
+      "path": "data/collection_30/market_periods.csv.gz",
+      "git_blob": "01ccaca135f21f581c2ab6161d47f5225fa27d3c",
+      "role": "frozen 800 derived period rows; weekly H100/A100 only, no new raw collection"
+    },
+    {
+      "path": "data/collection_36/weekly_changes.csv",
+      "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856",
+      "role": "frozen token/BTC exact weekly returns, CP36 common support"
+    },
+    {
+      "path": "data/collection_49/baseline_receipt.json",
+      "git_blob": "85ebbbaeabee557da0c97a986566473806687f1f",
+      "role": "one ad-hoc 7-day GPU baseline, daily state aggregates; not a scheduled week"
+    }
+  ],
+  "definition": {
+    "primary": "Per GPU separately. Two rental-state groups yes/no. At each complete weekly endpoint form arithmetic proxy P=sum_s w_s p_s, w_s=mean observed count_s/sum mean observed counts, p_s=mean daily within-state offer proxy. This is a constructed period-level proxy, not the time-average of daily combined price or actual transaction price. Daily CP49 analogous. State prices still variable-weight across datacenter/bundle strata; this is fixed composition only at rental-state level.",
+    "decomposition": "Exact symmetric midpoint identity ΔP=sum_s[(w0+w1)/2*(p1-p0)]+sum_s[(p0+p1)/2*(w1-w0)]. Report price-within-state and rental-state composition components in USD/GPU-hour and percentage points of P0; fixed-base basket price relative using w0, current basket relative using w1, Fisher sensitivity using geometric mean of those two price relatives. No causal attribution or fine-grained constant-quality index.",
+    "support": "Require all seven days of both counts and state prices, positive finite counts and prices, one nonempty same source instance at both endpoints, exact contiguous calendar weeks, no fill or bridge. Preserve excluded reasons. 130 weekly labels per model, expect 124 valid adjacent links each. Report per era and full descriptive pooled within-era link sample, do not splice levels. CP49 same positive reported strata and one instance/job across seven days, use separately; no cross-source or CP30/49 link.",
+    "stats": "Primary mean absolute within and mix contributions, median abs, mix dominance count abs(mix)>abs(within), sign reversal where aggregate and within differ excluding exact zero, max arithmetic identity residual; distribution by model/source era, fixed-base vs Fisher sensitivity, first/last endpoint only within era. Report all 12 daily links separately. BTC/token signed Pearson correlations on identical common weekly dates for aggregate, within, mix contribution percentages, BTC hash and BTC USD and token sensitivity log returns; no p-value, lag search, causal estimate or forecasts.",
+    "validation": "Recompute exact identity, sum weights, independent path-order average (base-price/current-price decomposition), Fisher identity, frozen CP36 rented return reconciliation, synthetic pure-price/pure-mix/opposing effects, missing/source boundary exclusions, no user data mutation. Node 22 CPU binary64, standard library only. Gzip read from frozen Git blobs. Source attribution and Coin Metrics CC BY-NC 4.0 retained; no raw responses redistributed.",
+    "stop": "One bounded run. Full detailed datacenter/bundle price-count strata require archived raw bytes; not inferred from aggregate; no new request or future observation. Existing CP54d, CP54 and long-term plan remain intact."
+  }
+}

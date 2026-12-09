@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "predeclared_not_retrieved",
+  "design": "design.json",
+  "selection_uses_price_outcomes": false,
+  "candidate_count": 12,
+  "candidate_url_assignments": 21,
+  "distinct_url_count": 18,
+  "targets": [
+    {
+      "rank": 1,
+      "source_row": 13,
+      "organization": "Thinking Machines",
+      "model": "Inkling 2 Small",
+      "candidate_date": "2026-11-05",
+      "urls": [
+        "https://thinkingmachines.ai/news/inkling-2-small/"
+      ]
+    },
+    {
+      "rank": 2,
+      "source_row": 125,
+      "organization": "xAI",
+      "model": "Grok Build 0.1",
+      "candidate_date": "2026-05-29",
+      "urls": [
+        "https://x.ai/news/grok-build-0-1",
+        "https://docs.grok.com/developers/release-notes"
+      ]
+    },
+    {
+      "rank": 3,
+      "source_row": 244,
+      "organization": "OpenAI",
+      "model": "GPT-5.1-Codex-Max",
+      "candidate_date": "2025-11-19",
+      "urls": [
+        "https://openai.com/index/gpt-5-1-codex-max/",
+        "https://developers.openai.com/api/docs/changelog"
+      ]
+    },
+    {
+      "rank": 4,
+      "source_row": 301,
+      "organization": "Mistral AI",
+      "model": "Magistral Medium 1.2",
+      "candidate_date": "2025-09-18",
+      "urls": [
+        "https://docs.mistral.ai/resources/release-notes"
+      ]
+    },
+    {
+      "rank": 5,
+      "source_row": 308,
+      "organization": "OpenAI",
+      "model": "GPT-5-Codex",
+      "candidate_date": "2025-09-15",
+      "urls": [
+        "https://openai.com/index/introducing-upgrades-to-codex/",
+        "https://developers.openai.com/api/docs/changelog"
+      ]
+    },
+    {
+      "rank": 6,
+      "source_row": 392,
+      "organization": "ByteDance",
+      "model": "Seed 1.6",
+      "candidate_date": "2025-06-11",
+      "urls": [
+        "https://seed.bytedance.com/en/seed1_6/"
+      ]
+    },
+    {
+      "rank": 7,
+      "source_row": 394,
+      "organization": "Mistral AI",
+      "model": "Magistral Medium 1.1",
+      "candidate_date": "2025-06-10",
+      "urls": [
+        "https://mistral.ai/news/magistral",
+        "https://docs.mistral.ai/resources/release-notes"
+      ]
+    },
+    {
+      "rank": 8,
+      "source_row": 423,
+      "organization": "Google",
+      "model": "Gemma 3n",
+      "candidate_date": "2025-05-20",
+      "urls": [
+        "https://developers.googleblog.com/en/introducing-gemma-3n/",
+        "https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/"
+      ]
+    },
+    {
+      "rank": 9,
+      "source_row": 626,
+      "organization": "DeepSeek",
+      "model": "DeepSeek-V3",
+      "candidate_date": "2024-12-24",
+      "urls": [
+        "https://arxiv.org/abs/2412.19437",
+        "https://api-docs.deepseek.com/news/news1226/"
+      ]
+    },
+    {
+      "rank": 10,
+      "source_row": 662,
+      "organization": "OpenAI",
+      "model": "o1",
+      "candidate_date": "2024-12-05",
+      "urls": [
+        "https://openai.com/index/introducing-chatgpt-pro/",
+        "https://developers.openai.com/api/docs/changelog"
+      ]
+    },
+    {
+      "rank": 11,
+      "source_row": 721,
+      "organization": "Anthropic",
+      "model": "Claude 3.5 Haiku",
+      "candidate_date": "2024-10-22",
+      "urls": [
+        "https://www.anthropic.com/news/3-5-models-and-computer-use",
+        "https://platform.claude.com/docs/en/release-notes/overview"
+      ]
+    },
+    {
+      "rank": 12,
+      "source_row": 778,
+      "organization": "DeepSeek",
+      "model": "DeepSeek-V2.5",
+      "candidate_date": "2024-09-06",
+      "urls": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V2.5",
+        "https://api-docs.deepseek.com/updates/"
+      ]
+    }
+  ]
+}

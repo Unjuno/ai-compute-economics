@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "PASS: quality archive, exact strict selection and independent 19-month OLS recomputation",
+    "PASS: manifests, 29 Friday normalized hashes, 863 decompositions, 7804 key transitions, 595 source periods, 1391 complete baseline windows, summaries, tariff and quality joins"
+  ],
+  "deterministic_rebuild_outputs": 24,
+  "unit_tests": 28,
+  "pipeline_validation": "PASS",
+  "limitations": "Independent baseline numerical checks and full sensitivity deterministic rebuild; no independent source accuracy or causal identification claim. TPI raw data locally verified against CP22, no redistribution."
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "month": "2024-06",
+    "cutoff_utc": "2024-06-30T23:59:59Z",
+    "commit": "05dfc63b8848376f7adee7411ba08f9e220cf292",
+    "committer_at": "2024-06-29T20:25:27Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-06-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 340,
+    "raw_sha256": "a2d4ac2a55ae331266fc7664526afb506ac7c54bc971fc7e15371ca3fa9a0aa9",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/05dfc63b8848376f7adee7411ba08f9e220cf292/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 67,
+      "missing_price_or_provider": 39
+    }
+  },
+  {
+    "month": "2024-07",
+    "cutoff_utc": "2024-07-31T23:59:59Z",
+    "commit": "8e24c3c945502b42216e366762ef522a92d637b7",
+    "committer_at": "2024-07-29T22:43:16Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-07-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 376,
+    "raw_sha256": "b48f31d891825799d86a7b8204447b19970cef50770508e5dbf7f0d503143cf4",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/8e24c3c945502b42216e366762ef522a92d637b7/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 71,
+      "missing_price_or_provider": 41
+    }
+  },
+  {
+    "month": "2024-08",
+    "cutoff_utc": "2024-08-31T23:59:59Z",
+    "commit": "4bd85b9d83b75bd669328b2b743f8f1e5e5c66a9",
+    "committer_at": "2024-08-31T23:29:26Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-08-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 440,
+    "raw_sha256": "af0c747e36deaceabcecacf61655180b0714d179cbb2ca68ac2697787a121ff5",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/4bd85b9d83b75bd669328b2b743f8f1e5e5c66a9/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 80,
+      "missing_price_or_provider": 41
+    }
+  },
+  {
+    "month": "2024-09",
+    "cutoff_utc": "2024-09-30T23:59:59Z",
+    "commit": "0b30e212da36d5010f97ee6a965fda89691566c0",
+    "committer_at": "2024-09-28T05:52:57Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-09-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 483,
+    "raw_sha256": "279c7aab1c618f6a9d1cd760e542a8222db45c9f6b5bec2daf9e383358c4508a",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/0b30e212da36d5010f97ee6a965fda89691566c0/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 94,
+      "missing_price_or_provider": 43
+    }
+  },
+  {
+    "month": "2024-10",
+    "cutoff_utc": "2024-10-31T23:59:59Z",
+    "commit": "e16f780b7c5340f4c3270ef770ad031f9f8e9739",
+    "committer_at": "2024-10-29T16:02:42Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-10-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 507,
+    "raw_sha256": "8f9b73e479234236d94b6c881a865bea574505b7290d62eac6d493f385a14470",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/e16f780b7c5340f4c3270ef770ad031f9f8e9739/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 96,
+      "missing_price_or_provider": 43
+    }
+  },
+  {
+    "month": "2024-11",
+    "cutoff_utc": "2024-11-30T23:59:59Z",
+    "commit": "2d2931a2153a919f9321d595a774a08e1b371979",
+    "committer_at": "2024-11-27T18:31:38Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-11-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 550,
+    "raw_sha256": "ae4d6d078e0f1e4d8737e2304eecd1d2c5f0c9ce1a52dabd374d980a128b7151",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2d2931a2153a919f9321d595a774a08e1b371979/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 98,
+      "missing_price_or_provider": 43
+    }
+  },
+  {
+    "month": "2024-12",
+    "cutoff_utc": "2024-12-31T23:59:59Z",
+    "commit": "406b7f43a8ba9312b2831fca4aeddcced54f3009",
+    "committer_at": "2024-12-29T01:08:43Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2024-12-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 585,
+    "raw_sha256": "cc399fbbf92db35509811ab13381df3076ef5152d496dd567b5e85468cd1282b",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/406b7f43a8ba9312b2831fca4aeddcced54f3009/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 100,
+      "missing_price_or_provider": 43
+    }
+  },
+  {
+    "month": "2025-01",
+    "cutoff_utc": "2025-01-31T23:59:59Z",
+    "commit": "9f0f2b3f016a334a9e192e056f0c7f51da473f50",
+    "committer_at": "2025-01-31T21:30:06Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-01-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 613,
+    "raw_sha256": "7132b50e128b7022ef90ae6588b7803eff93856e502b59c974c16f91c6128236",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/9f0f2b3f016a334a9e192e056f0c7f51da473f50/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 114,
+      "missing_price_or_provider": 43
+    }
+  },
+  {
+    "month": "2025-02",
+    "cutoff_utc": "2025-02-28T23:59:59Z",
+    "commit": "1affd0f17842014f7b735f27ecf35ab34a7fecc5",
+    "committer_at": "2025-02-28T04:24:03Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-02-28T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 643,
+    "raw_sha256": "10265b1b5f77b79b09dfce48bf734409be86a84692064907075764786e45e20b",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/1affd0f17842014f7b735f27ecf35ab34a7fecc5/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 119,
+      "missing_price_or_provider": 43
+    }
+  },
+  {
+    "month": "2025-03",
+    "cutoff_utc": "2025-03-31T23:59:59Z",
+    "commit": "dfb838eaff82301d4101d09982fbbb251bbc1ce1",
+    "committer_at": "2025-03-31T22:22:12Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-03-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 691,
+    "raw_sha256": "231bb15e5294ba5b63b51857313de110e384fa1fff0000ace568268749a3ce0e",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/dfb838eaff82301d4101d09982fbbb251bbc1ce1/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 128,
+      "missing_price_or_provider": 67
+    }
+  },
+  {
+    "month": "2025-04",
+    "cutoff_utc": "2025-04-30T23:59:59Z",
+    "commit": "d783190e04756092739dcaacf2df30b4929fe03d",
+    "committer_at": "2025-04-30T03:58:05Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-04-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 743,
+    "raw_sha256": "a958cf333c5a6272c34c21f6d896dea78aa8c4d86791a255ff878b09444fa37d",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/d783190e04756092739dcaacf2df30b4929fe03d/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 152,
+      "missing_price_or_provider": 74
+    }
+  },
+  {
+    "month": "2025-05",
+    "cutoff_utc": "2025-05-31T23:59:59Z",
+    "commit": "06484f6e5a7a2f4e45c490266782ed28b51b7db6",
+    "committer_at": "2025-05-31T21:26:16Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-05-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 810,
+    "raw_sha256": "5dd6cd3a102dfce55689d40453f0d584ab34776d5d097e3eff56916d34860662",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/06484f6e5a7a2f4e45c490266782ed28b51b7db6/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 158,
+      "missing_price_or_provider": 80
+    }
+  },
+  {
+    "month": "2025-06",
+    "cutoff_utc": "2025-06-30T23:59:59Z",
+    "commit": "06c86d6130a6f0c1b2449c485dbbf55d607d15a4",
+    "committer_at": "2025-06-28T04:36:59Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-06-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 848,
+    "raw_sha256": "d0cdaeefa9a02884661bf636bac6c2dcf89dfe2d746bacd10ee27a0dafb77157",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/06c86d6130a6f0c1b2449c485dbbf55d607d15a4/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 212,
+      "missing_price_or_provider": 80
+    }
+  },
+  {
+    "month": "2025-07",
+    "cutoff_utc": "2025-07-31T23:59:59Z",
+    "commit": "a973202cb1b55d12f1f06400563488230df455da",
+    "committer_at": "2025-07-31T21:47:48Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-07-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 951,
+    "raw_sha256": "46ec2df2208badb9eac1f794f9ccb8e8167a08623200af38d42b4f930a6068bd",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/a973202cb1b55d12f1f06400563488230df455da/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 225,
+      "missing_price_or_provider": 85
+    }
+  },
+  {
+    "month": "2025-08",
+    "cutoff_utc": "2025-08-31T23:59:59Z",
+    "commit": "fa4c833e58f8ab9a64a26f2232e01aa9f6499920",
+    "committer_at": "2025-08-30T17:29:08Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-08-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1205,
+    "raw_sha256": "6921795a7067a144f08e6a05b1fafeb0a5915c5bb6fd04914db62f164cf50ccb",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/fa4c833e58f8ab9a64a26f2232e01aa9f6499920/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 244,
+      "missing_price_or_provider": 84
+    }
+  },
+  {
+    "month": "2025-09",
+    "cutoff_utc": "2025-09-30T23:59:59Z",
+    "commit": "862736e74b4b697030994078b42c98856ed9911f",
+    "committer_at": "2025-09-30T19:51:21Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-09-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1230,
+    "raw_sha256": "71ffd1842b6ef250863da167ff911858b42cccfc32201888c530cbabb551e1af",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/862736e74b4b697030994078b42c98856ed9911f/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 262,
+      "missing_price_or_provider": 90
+    }
+  },
+  {
+    "month": "2025-10",
+    "cutoff_utc": "2025-10-31T23:59:59Z",
+    "commit": "0d84c11bbead2f39247f727f3ddea5855d7d5e6b",
+    "committer_at": "2025-10-31T02:40:35Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-10-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1308,
+    "raw_sha256": "d08dbc2cc3a9a734027f5c0c2aca28b427a8af9cf2ad317d29f1ac5a907aa02e",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/0d84c11bbead2f39247f727f3ddea5855d7d5e6b/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 306,
+      "missing_price_or_provider": 91
+    }
+  },
+  {
+    "month": "2025-11",
+    "cutoff_utc": "2025-11-30T23:59:59Z",
+    "commit": "71f41352fa4e1f3e0109634afe74a82232193076",
+    "committer_at": "2025-11-28T02:44:14Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-11-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1381,
+    "raw_sha256": "7de38d6a7b957c0734ccdc3666e581fe8f4a46e70981a77c9a4b800875099e76",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/71f41352fa4e1f3e0109634afe74a82232193076/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 366,
+      "missing_price_or_provider": 93
+    }
+  },
+  {
+    "month": "2025-12",
+    "cutoff_utc": "2025-12-31T23:59:59Z",
+    "commit": "f5024624d7b9fdc5fd888edffbb7b388f192b09f",
+    "committer_at": "2025-12-28T18:44:03Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2025-12-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1674,
+    "raw_sha256": "1d33e2cbf509f14c0a35c4a0069c379562c8f6db11dc688fafb48a41fa204783",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/f5024624d7b9fdc5fd888edffbb7b388f192b09f/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 460,
+      "missing_price_or_provider": 117
+    }
+  },
+  {
+    "month": "2026-01",
+    "cutoff_utc": "2026-01-31T23:59:59Z",
+    "commit": "1f83aafe3befe4438f73ebeaea22409cabc8bdbb",
+    "committer_at": "2026-01-31T03:31:49Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-01-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1830,
+    "raw_sha256": "c9bfda80437d3bea8857d47ffade0e85096b7baa2c7fd801024ac012bd1b55ad",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/1f83aafe3befe4438f73ebeaea22409cabc8bdbb/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 509,
+      "missing_price_or_provider": 117
+    }
+  },
+  {
+    "month": "2026-02",
+    "cutoff_utc": "2026-02-28T23:59:59Z",
+    "commit": "29d1d0479f3ef7d897fbd7cb707b0744f727101b",
+    "committer_at": "2026-02-28T10:09:38Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-02-28T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1938,
+    "raw_sha256": "d56b0ed1c500b8db44feab711bf2dad2524d2a0c419b3ac67a46bfe20dbeac8d",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/29d1d0479f3ef7d897fbd7cb707b0744f727101b/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 554,
+      "missing_price_or_provider": 119
+    }
+  },
+  {
+    "month": "2026-03",
+    "cutoff_utc": "2026-03-31T23:59:59Z",
+    "commit": "92db2df2f676417fc616b9edd727b3dffaaf15c1",
+    "committer_at": "2026-03-29T03:04:47Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-03-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1902,
+    "raw_sha256": "ffe40f10de682c8f95889037fa6c4d516153a19a393775a0277944461f423b0d",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/92db2df2f676417fc616b9edd727b3dffaaf15c1/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 573,
+      "missing_price_or_provider": 123
+    }
+  },
+  {
+    "month": "2026-04",
+    "cutoff_utc": "2026-04-30T23:59:59Z",
+    "commit": "3f5c58925571381af50996b54ca87bf53ebd3180",
+    "committer_at": "2026-04-29T19:21:57Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-04-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 1972,
+    "raw_sha256": "4cc9e1a33ef6f2c1f8310b58c24beb97a29fc7f60bac05f2dce7890dd7a0067b",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/3f5c58925571381af50996b54ca87bf53ebd3180/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 597,
+      "missing_price_or_provider": 123
+    }
+  },
+  {
+    "month": "2026-05",
+    "cutoff_utc": "2026-05-31T23:59:59Z",
+    "commit": "bae04591b2861eedb26c55ea007d11f9f49deaa7",
+    "committer_at": "2026-05-29T01:50:33Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-05-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 2022,
+    "raw_sha256": "cc96ba1f61303fdb3e84c56cefc63e870a38517d5d1d1b6f5f927731d1a1e5a2",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/bae04591b2861eedb26c55ea007d11f9f49deaa7/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 603,
+      "missing_price_or_provider": 123
+    }
+  },
+  {
+    "month": "2026-06",
+    "cutoff_utc": "2026-06-30T23:59:59Z",
+    "commit": "6d43c21ec641baee73e486ec3f9b72c1c36a850d",
+    "committer_at": "2026-06-30T19:19:48Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-06-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 2181,
+    "raw_sha256": "b6cc3b93a2e0ca1b0650835658392ba51416bb42907fcca8d00203c6caaf2e80",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6d43c21ec641baee73e486ec3f9b72c1c36a850d/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 633,
+      "missing_price_or_provider": 115
+    }
+  },
+  {
+    "month": "2026-07",
+    "cutoff_utc": "2026-07-31T23:59:59Z",
+    "commit": "bf1a8fe40329eb018ef420057766ce95a43baaa3",
+    "committer_at": "2026-07-31T04:46:46Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-07-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 2207,
+    "raw_sha256": "ba37bb46dc4662f4bfed71db90168644ef917713fa073bd397775376d55a6b1c",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/bf1a8fe40329eb018ef420057766ce95a43baaa3/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 663,
+      "missing_price_or_provider": 116
+    }
+  },
+  {
+    "month": "2026-08",
+    "cutoff_utc": "2026-08-31T23:59:59Z",
+    "commit": "7a02e4163faedcb5736495e4a17e8021c0c0ee4a",
+    "committer_at": "2026-08-31T22:47:27Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-08-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 2501,
+    "raw_sha256": "01d9ba0176a0044707325b465f0f02c562c73f44c528d6b7123f0c1d1666fb00",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/7a02e4163faedcb5736495e4a17e8021c0c0ee4a/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 795,
+      "missing_price_or_provider": 117
+    }
+  },
+  {
+    "month": "2026-09",
+    "cutoff_utc": "2026-09-30T23:59:59Z",
+    "commit": "025292e75bda0381174a751da320645c971e06c7",
+    "committer_at": "2026-09-30T17:20:57Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-09-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 3245,
+    "raw_sha256": "a1af9a18fcc830f9bae4aeaa3811ba54bbdd703c0baf00cb92e516f439fdfa00",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/025292e75bda0381174a751da320645c971e06c7/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 1047,
+      "missing_price_or_provider": 147
+    }
+  },
+  {
+    "month": "2026-10",
+    "cutoff_utc": "2026-10-31T23:59:59Z",
+    "commit": "b2647116ca1a880115c068cd7007c03f32e826f1",
+    "committer_at": "2026-10-31T15:56:44Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-10-31T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 3156,
+    "raw_sha256": "a00d6bdf774672924f61344a8c0a5e19ed4cd19061a02cef7b3734719c42fb49",
+    "license_sha256": "b170d6bf8e8835dd357e011681db028f4d51e2fb0ea892058f56e01fb39b8273",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b2647116ca1a880115c068cd7007c03f32e826f1/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 1256,
+      "missing_price_or_provider": 141
+    }
+  },
+  {
+    "month": "2026-11",
+    "cutoff_utc": "2026-11-30T23:59:59Z",
+    "commit": "6795443430bcf33ea0eb2a0a5e5b292a677f8b67",
+    "committer_at": "2026-11-30T23:30:23Z",
+    "commit_query_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&until=2026-11-30T23%3A59%3A59Z&per_page=1",
+    "status": "collected",
+    "rows": 4380,
+    "raw_sha256": "c627a242b6774e1bce8feedd84c0580940ff7784bde02d93b3cf1c8e0a0bf32a",
+    "license_sha256": "4a5f5d029fb0fa6410cc3d416093d1f41571f0911f04b518088a54ea335bab30",
+    "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6795443430bcf33ea0eb2a0a5e5b292a677f8b67/model_prices_and_context_window.json",
+    "excluded": {
+      "non_chat_or_completion": 2642,
+      "missing_price_or_provider": 191
+    }
+  }
+]

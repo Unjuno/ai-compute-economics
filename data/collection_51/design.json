@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "protocol_id": "cp51-fixed-task-cost-v1",
+  "created_jst": "2026-12-08",
+  "status": "READY_FOR_PROTOCOL_REVIEW_NO_REAL_MEASUREMENTS",
+  "scope": "Deterministic exact-text task evaluation and attempt-level usage/cost accounting. No model inference or paid API call.",
+  "research_measurements": 0,
+  "synthetic_artifact_class": "SYNTHETIC_TEST_ONLY",
+  "evaluation_rule": {
+    "validator": "exact_text_after_strip",
+    "success_unit": "one planned task trial; success if an allowed attempt returns the fixed expected text",
+    "retry": "Exactly one retry after any unsuccessful first attempt (wrong output, timeout or API error); maximum 2 attempts; stop immediately after success. Retain and charge all attempts. A missing required retry is REJECT.",
+    "trial_support": "same predeclared task IDs and equal repetitions; missing trials rejected, no arbitrary cross-task-group aggregate",
+    "latency": "sum recorded client elapsed seconds and explicit inter-attempt waits; no service-only/GPU-kernel interpretation"
+  },
+  "cost_policy": {
+    "currency": "USD",
+    "scope": "net_of_tax_including_provider_fees_and_discounts",
+    "kinds": [
+      "invoice_allocated",
+      "provider_reported_charge",
+      "posted_rate_estimate",
+      "unknown"
+    ],
+    "invoice": "Requires an exact-attempt charge receipt. Structural receipt validation is not issuer authentication or external accounting attestation.",
+    "estimate": "Actual reported input/output token counts multiplied by explicit rates plus explicit fee. Cached/modality/tool components outside this small adapter block comparison instead of disappearing.",
+    "missing": "Unknown is never zero. Mixed cost evidence kinds are not pooled as a confirmed total. All-failure cost is retained; cost per success undefined.",
+    "invoice_comparison": "Invoice-backed and estimated costs remain separate classes; no FX conversion.",
+    "rate_scope": "Quoted rates require provider/model/revision, region, service tier, processing mode, currency/unit/block size, a tariff version and source locator, separate capture time, and an explicit validity interval. Missing or open-ended applicability is UNCERTAIN; future or expired rates are REJECT. This strict adapter does not infer unknown historical validity."
+  },
+  "real_study_gate": {
+    "before_calls": "Choose and commit a scientifically relevant fixed task group, exact revisions, prompt/decoding, retry policy, environment, timing, cost scope, sampling/precision design and source adapters before outcomes are observed.",
+    "minimum_test_fixture_repeats": 2,
+    "fixture_repetitions_not_power_guarantee": true,
+    "admission": "Record task/input and prompt hashes, response/usage/timing receipts, revision evidence and charge/rate provenance. Unknown server hardware is unknown, not not_applicable.",
+    "independent_review": "Code can check arithmetic and evidence consistency, not truth of provider reports, benchmark representativeness or causal isolation.",
+    "causality": "No causal claim, cross-domain quality index or model ranking from these fixtures."
+  },
+  "runtime": "Python 3.11+ standard library; Decimal precision 50 throughout evaluation; no GPU, network, numerical library or external model call.",
+  "gates": {
+    "delivery": "Protocol/schema/evaluator and independent synthetic checks PASS.",
+    "measurement": "NOT_MEASURED until separately reviewed real observations exist.",
+    "comparison": "Reject incompatible groups/definitions; unknown required fields produce UNCERTAIN; synthetic records never become research evidence."
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "checkpoint": "54g",
+  "baseline": {
+    "scope": "ACTUAL_AD_HOC_BASELINE_EVIDENCE_NOT_SCHEDULED_OR_PREDICTIVE",
+    "as_of_baseline_utc": "2026-12-08T05:31:16.328751Z",
+    "source_receipts": [
+      {
+        "source": "aws_bedrock_us_east_1",
+        "receipt_sha256": "3b71988f7e1c31b3e77cb0efa1c2ee14447dd10f922bcd31154a2b9693f2d4c3",
+        "available_utc": "2026-12-08T05:21:03.880212Z",
+        "coverage": "complete",
+        "kind": "ad_hoc",
+        "requests": 2
+      },
+      {
+        "source": "coinmetrics_btc",
+        "receipt_sha256": "2d683f2cf766a83d0547ce7dda72fc7401873b5667975bb4847fcfa3c520a8f6",
+        "available_utc": "2026-12-08T05:21:10.066813Z",
+        "coverage": "complete",
+        "kind": "ad_hoc",
+        "requests": 1
+      },
+      {
+        "source": "gpu_market_h100_a100",
+        "receipt_sha256": "8c7fa5e50bb7a1e7a91fcfdb58b559574b8ebef9b7f78f986f9d5fcd07b75cce",
+        "available_utc": "2026-12-08T05:31:16.328751Z",
+        "coverage": "complete_for_reported_strata",
+        "kind": "ad_hoc",
+        "requests": 2
+      },
+      {
+        "source": "litellm_catalog",
+        "receipt_sha256": "3289aee1dd68aac9afe98824b9bdd1fa1f8a09f2d1807d58d05d5711052a183d",
+        "available_utc": "2026-12-08T05:21:22.122496Z",
+        "coverage": "complete",
+        "kind": "ad_hoc",
+        "requests": 2
+      }
+    ],
+    "aws": {
+      "rate_rows": 1106,
+      "region": "us-east-1",
+      "version": "20261204184017",
+      "verified_fixed_revision": false
+    },
+    "btc": {
+      "first_day_utc": "2026-12-01",
+      "last_day_utc": "2026-12-07",
+      "observation_end_exclusive_utc": "2026-12-08T00:00:00Z",
+      "hashrate_eh_s": 988.10020685,
+      "btc_usd": 50502.14782185,
+      "daily_rows": 7
+    },
+    "token": {
+      "catalog_keys": 7345,
+      "positive_base_keys": 4301,
+      "screened_keys": 4221,
+      "strict_endpoint_candidates": 351,
+      "prior_mixed_vintage_pair": {
+        "basic_keys": 4258,
+        "screened_keys": 4179,
+        "strict_keys": 273,
+        "strict_share_percent": 6.41146078,
+        "kind": "reconstructed_to_ad_hoc_not_weekly",
+        "scheduled_pair": false
+      }
+    },
+    "gpu": {
+      "observed_stratum_days": 154,
+      "possible_stratum_days": 168,
+      "groups": [
+        {
+          "model": "A100 SXM4",
+          "rented": "yes",
+          "observed_stratum_days": 42,
+          "price_proxy": 1.0138860914
+        },
+        {
+          "model": "A100 SXM4",
+          "rented": "no",
+          "observed_stratum_days": 42,
+          "price_proxy": 0.9302802593
+        },
+        {
+          "model": "H100 SXM",
+          "rented": "yes",
+          "observed_stratum_days": 35,
+          "price_proxy": 2.8328362373
+        },
+        {
+          "model": "H100 SXM",
+          "rented": "no",
+          "observed_stratum_days": 35,
+          "price_proxy": 2.8120492017
+        }
+      ],
+      "scheduled_pair": false
+    },
+    "scheduled_slots": 208,
+    "scheduled_successes": 0,
+    "pilot_slots_complete": 0,
+    "scheduled_price_links": 0,
+    "production_predictions": 0
+  },
+  "historical_replay": {
+    "status": "RETROSPECTIVE_OPTIMISTIC_CALENDAR_REPLAY_ONLY",
+    "level_weeks": 131,
+    "change_rows": 130,
+    "rolling_52_week_windows": 80,
+    "rolling_rows": 160,
+    "stats": [
+      {
+        "calendar": "manual_candidate",
+        "windows": 80,
+        "candidate_targets": 47,
+        "metrics": {
+          "token": {
+            "min": 47,
+            "median": 47,
+            "max": 47,
+            "mean": 47,
+            "windows_meeting_40": 80
+          },
+          "h100": {
+            "min": 38,
+            "median": 47,
+            "max": 47,
+            "mean": 44.4875,
+            "windows_meeting_40": 70
+          },
+          "a100": {
+            "min": 38,
+            "median": 47,
+            "max": 47,
+            "mean": 44.4875,
+            "windows_meeting_40": 70
+          },
+          "common": {
+            "min": 38,
+            "median": 47,
+            "max": 47,
+            "mean": 44.4875,
+            "windows_meeting_40": 70
+          }
+        },
+        "common_loss_raw_links": {
+          "min": 0,
+          "max": 9
+        },
+        "common_loss_cross_regime_only": {
+          "min": 0,
+          "max": 0
+        },
+        "minimum_support_examples": [
+          {
+            "window_start": "2025-10-12",
+            "window_end": "2026-10-04",
+            "common": 38
+          },
+          {
+            "window_start": "2025-10-19",
+            "window_end": "2026-10-11",
+            "common": 38
+          },
+          {
+            "window_start": "2025-10-26",
+            "window_end": "2026-10-18",
+            "common": 38
+          },
+          {
+            "window_start": "2025-11-02",
+            "window_end": "2026-10-25",
+            "common": 38
+          },
+          {
+            "window_start": "2025-11-09",
+            "window_end": "2026-11-01",
+            "common": 38
+          },
+          {
+            "window_start": "2025-11-16",
+            "window_end": "2026-11-08",
+            "common": 38
+          },
+          {
+            "window_start": "2025-11-23",
+            "window_end": "2026-11-15",
+            "common": 38
+          },
+          {
+            "window_start": "2025-11-30",
+            "window_end": "2026-11-22",
+            "common": 38
+          },
+          {
+            "window_start": "2025-12-07",
+            "window_end": "2026-11-29",
+            "common": 38
+          }
+        ]
+      },
+      {
+        "calendar": "routine_candidate",
+        "windows": 80,
+        "candidate_targets": 46,
+        "metrics": {
+          "token": {
+            "min": 46,
+            "median": 46,
+            "max": 46,
+            "mean": 46,
+            "windows_meeting_40": 80
+          },
+          "h100": {
+            "min": 37,
+            "median": 46,
+            "max": 46,
+            "mean": 43.4875,
+            "windows_meeting_40": 69
+          },
+          "a100": {
+            "min": 37,
+            "median": 46,
+            "max": 46,
+            "mean": 43.4875,
+            "windows_meeting_40": 69
+          },
+          "common": {
+            "min": 37,
+            "median": 46,
+            "max": 46,
+            "mean": 43.4875,
+            "windows_meeting_40": 69
+          }
+        },
+        "common_loss_raw_links": {
+          "min": 0,
+          "max": 9
+        },
+        "common_loss_cross_regime_only": {
+          "min": 0,
+          "max": 0
+        },
+        "minimum_support_examples": [
+          {
+            "window_start": "2025-10-12",
+            "window_end": "2026-10-04",
+            "common": 37
+          },
+          {
+            "window_start": "2025-10-19",
+            "window_end": "2026-10-11",
+            "common": 37
+          },
+          {
+            "window_start": "2025-10-26",
+            "window_end": "2026-10-18",
+            "common": 37
+          },
+          {
+            "window_start": "2025-11-02",
+            "window_end": "2026-10-25",
+            "common": 37
+          },
+          {
+            "window_start": "2025-11-09",
+            "window_end": "2026-11-01",
+            "common": 37
+          },
+          {
+            "window_start": "2025-11-16",
+            "window_end": "2026-11-08",
+            "common": 37
+          },
+          {
+            "window_start": "2025-11-23",
+            "window_end": "2026-11-15",
+            "common": 37
+          },
+          {
+            "window_start": "2025-11-30",
+            "window_end": "2026-11-22",
+            "common": 37
+          },
+          {
+            "window_start": "2025-12-07",
+            "window_end": "2026-11-29",
+            "common": 37
+          }
+        ]
+      }
+    ],
+    "independence_or_success_probability_established": false,
+    "point_in_time_available": false,
+    "production_forecasts": 0
+  },
+  "synthetic_tests": {
+    "checks": [
+      "before first week no success or forecast",
+      "complete synthetic calendar",
+      "one missing price slot removes four targets",
+      "successful acquisition not comparable link",
+      "GPU shared missingness and BTC lag",
+      "cross-link signature transition",
+      "invalid provenance or shape rejected",
+      "invalid provenance or shape rejected",
+      "invalid provenance or shape rejected",
+      "invalid provenance or shape rejected",
+      "invalid provenance or shape rejected"
+    ],
+    "preflight": [
+      {
+        "calendar": "manual_candidate",
+        "targets": 47,
+        "counts": {
+          "token": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "h100": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "a100": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "common": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          }
+        }
+      },
+      {
+        "calendar": "routine_candidate",
+        "targets": 46,
+        "counts": {
+          "token": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "h100": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "a100": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "common": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          }
+        }
+      }
+    ],
+    "synthetic_comparison_failure": {
+      "source_slots_complete": 52,
+      "common_supported": 45
+    },
+    "synthetic_complete": [
+      {
+        "calendar": "manual_candidate",
+        "targets": 47,
+        "counts": {
+          "token": {
+            "supported": 47,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "h100": {
+            "supported": 47,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "a100": {
+            "supported": 47,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "common": {
+            "supported": 47,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          }
+        }
+      },
+      {
+        "calendar": "routine_candidate",
+        "targets": 46,
+        "counts": {
+          "token": {
+            "supported": 46,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "h100": {
+            "supported": 46,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "a100": {
+            "supported": 46,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "common": {
+            "supported": 46,
+            "pending": 0,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          }
+        }
+      }
+    ]
+  },
+  "actual_forecasts": 0,
+  "production_enabled": false
+}

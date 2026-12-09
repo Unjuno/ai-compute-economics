@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "checkpoint": "54g",
+  "date_jst": "2026-12-09",
+  "status": "LOCKED_SUPPORT_DIAGNOSTIC_NOT_PRODUCTION_DESIGN",
+  "parent_commit": "b453b9cd39568fb904b364547ed4ae5e321ba93d",
+  "inputs": [
+    {
+      "path": "data/collection_36/aligned_weekly_levels.csv",
+      "git_blob": "c108c6e2eecb2d47a1b1c8699cd3c8cc8741d638"
+    },
+    {
+      "path": "data/collection_36/weekly_changes.csv",
+      "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856"
+    },
+    {
+      "path": "research/preflight_2027/result.json",
+      "git_blob": "b2a3585fee0a380f1c19e026e9dbf676c2d6b72e"
+    },
+    {
+      "path": "data/collection_46/source_receipts.json",
+      "git_blob": "8f63c3506b4dcfa382cf121b600e02cde04ef042"
+    },
+    {
+      "path": "data/collection_46/coinmetrics_btc_baseline.json",
+      "git_blob": "591d3c72fbaf186885a867937f4f7fd69b026c39"
+    },
+    {
+      "path": "data/collection_49/baseline_receipt.json",
+      "git_blob": "85ebbbaeabee557da0c97a986566473806687f1f"
+    },
+    {
+      "path": "research/gpu_support_2027/result.json",
+      "git_blob": "b0cc19ae3d0559c78abc70aa552d28275a84c10e"
+    },
+    {
+      "path": "research/token_support_2027/summary.json",
+      "git_blob": "0fee2e7bea8dc8fdcae16ed1401bd6c3661fc883"
+    },
+    {
+      "path": "research/token_support_2027/source_manifest.json",
+      "git_blob": "6233877f23406cb7bf75a37e118ff440bde631d1"
+    },
+    {
+      "path": "data/collection_54/design.json",
+      "git_blob": "1e910a2494ac51f4a3ed69837298926951ea43c8"
+    }
+  ],
+  "question": "How much of planned paired support is lost under observed historical missingness, and can the weekly source-vintage collection be translated to explicit outcome-link and calendar support without claiming an issued forecast?",
+  "historical_replay": {
+    "sample": "All 131 contiguous UTC Sunday labels, 130 frozen CP36 adjacent return rows. Take all 80 overlapping 52-level-week windows, no choice by outcome. For local target j=6..52 (manual post-pilot candidate) or 7..52 (ordinary Tuesday candidate), require valid outcome returns at j-2 and j, and both BTC returns at j-2. Per outcome and intersection across token sensitivity, H100/A100 rented-offer proxy. Require nonmissing exact returns; compare frozen GPU regimes at j-2 and j and require all four required GPU level endpoints in same regime; no return across a missing or changed regime. CP36 token sensitivity is not CP54d strict token catalogue definition; retrospective complete-case calendar support is an optimistic diagnostic, no contemporaneous timestamps/training/genuine forecasts. 40 paired weeks is operational target not power. Report full rows, min/median/max and count windows >=40. Overlapping windows are not independent trials or probability estimates."
+  },
+  "baseline": {
+    "scope": "Use actual CP46/49 ad-hoc source receipts and CP54b/d summaries only; bind exact raw BTC hash from receipt and normalized catalogue source hash/counts, audit four source receipts and count observed strata. Compute BTC seven closed daily means, units EH/s and USD/BTC; no new collection. These are not scheduled weekly successes and no scheduled week can be eligible before first cutoff."
+  },
+  "candidate_support": {
+    "calendar": "Reuse all 52 CP54a capture labels and 47/46 candidate targets, four sources. Distinguish source operational selection vs price link vs eventual paired candidate support. Selected earliest complete on-time source receipt per existing collector status after private-store verify. No substitution by later or partial receipts. Keep operational state and diagnostic exclusions separate.",
+    "token": "Normalize only exact private-cache selected LiteLLM bytes with CP54d normalize, verify raw hash and count; both receipts same collector/config; compare exact key/provider/mode; report basic/screened/strict counts, equal-provider log return at input 75%. Require nonempty strict support for candidate link; strict stable context not actual tariff or model identity; report broad sensitivity, no final minimum support lock until pilot.",
+    "gpu": "Reuse CP54b --pair on two selected verified complete on-time GPU receipts. Rented yes per H100/A100; no fixed-quality claim. If one group fails, do not borrow other. Also require same version and all relevant observed strata across feature/outcome links for this diagnostic.",
+    "btc": "Private-cache verified seven closed exact UTC days per selected receipt. Same collector/config across adjacent endpoints; arithmetic mean TH/s -> EH/s; average daily USD close. Both positive and exact dates. Log changes of weekly means.",
+    "support": "Link end j uses selected receipts j-1 and j. Return feature end j-2; target link end j. Check feature receipt availability strictly before candidate Monday start, but this is not an issuance timestamp. Missing/failure and pending are distinct. Cross-link regime for GPU and source versions enforced. Strict token key sets may differ between links; explicit not fixed basket across four weeks. No carry-forward, no retrospective forecasts, no actual score. AWS context only for these outcomes; operational pilot all four source slots in first four weeks still required. `production_enabled=false` always."
+  },
+  "validation": "CLI --check exact offline regeneration of real baseline and historical mask diagnostics, synthetic support scenarios and independent CP54d comparator calibration against existing summaries. --stores CORE GPU invokes existing Python collectors' verify/status at same actual as_of and reads selected exact hashes; no network, no output writes or raw public bytes. Test core logic with synthetic states, no claim real cache exercised until actual pilot. Node22+ CPU standard libraries, Python3.11+ standard library. Keep prior checkpoints, source-specific rights, schedule and frozen registry unchanged.",
+  "stop": "One fixed diagnostic pass. No new hypotheses fit to historical returns, no production forecasts or changes to real task schedule."
+}

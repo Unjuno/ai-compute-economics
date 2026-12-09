@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "local independent verification on frozen sources and selected upstream correction raw bytes",
+  "checks": {
+    "upstream_key_commit_matches": 53,
+    "weekly_sensitivity_links": 130,
+    "event_panel_weeks": 131,
+    "lag_fits_qr_and_hac_recomputed": 108,
+    "quarter_deletions": 170,
+    "cp23_numeric_verification": "PASS",
+    "historical_collection_blobs": 187,
+    "historical_manifest_entries": 61,
+    "documented_doc_updates": 3,
+    "historical_staged_inputs": 1,
+    "isolated_rebuilt_outputs": 13,
+    "unit_tests": 31,
+    "legacy_pipeline_validate": "PASS",
+    "legacy_receipt_audit": "PASS"
+  },
+  "limitations": "CI workflow itself not executed here; no full first-parent history or independent provider invoice verification. No causal inference."
+}

@@ -1,0 +1,249 @@
+{
+  "scope": "exploratory distributed-lag associations; NO causal effect or independent event sample",
+  "parent": "5a0a1dec221baeea8efcef818a001b958826e917",
+  "event_records": 289,
+  "weekly_price_levels": 131,
+  "h100_levels": 99,
+  "h100_adjacent_returns": 98,
+  "common_sample_weeks": 92,
+  "all_token_sample_weeks": 124,
+  "sample_ranges": {
+    "common_h100": [
+      "2025-02-16",
+      "2026-11-15"
+    ],
+    "all_token": [
+      "2024-07-07",
+      "2026-11-15"
+    ]
+  },
+  "specifications": [
+    {
+      "name": "broad_count",
+      "exposure": "broad",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "core_count",
+      "exposure": "core",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "date_minus1",
+      "exposure": "minus1",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "date_plus1",
+      "exposure": "plus1",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "presence",
+      "exposure": "broad",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": true,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "quarter_fe",
+      "exposure": "broad",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "quarter",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "lead_placebo",
+      "exposure": "broad",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [
+        1,
+        2
+      ],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "prior_lags_only",
+      "exposure": "broad",
+      "lags": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": false
+    },
+    {
+      "name": "ar1",
+      "exposure": "broad",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": true,
+      "exclude_tariff": false
+    },
+    {
+      "name": "exclude_known_tariff_windows",
+      "exposure": "broad",
+      "lags": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leads": [],
+      "time": "linear",
+      "binary": false,
+      "ar1": false,
+      "exclude_tariff": true
+    }
+  ],
+  "fit_attempts": 108,
+  "fit_status_counts": {
+    "estimated_descriptive": 108
+  },
+  "quarter_deletion_status_counts": {
+    "estimated_descriptive": 170
+  },
+  "ols_component_identity_max_abs_residual": {
+    "common_h100": 1.2526368831089485e-12,
+    "all_token": 1.3730683257051624e-12
+  },
+  "guard": "n >= max(60, 4*k), full column rank, condition number <= 1e8. Reporting guard only; not proof of adequate power.",
+  "hac": "Bartlett lag 4 and 8 actual calendar-week differences, score products, n/(n-k) scale. Conditional model-based descriptive SE; no p-values or causal CIs.",
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "dtype": "float64",
+    "threads": "OPENBLAS_NUM_THREADS=1 recommended"
+  },
+  "input_hashes": {
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+    "data/collection_23/catalog_decomposition.csv.gz": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69",
+    "data/collection_23/source_period_panel.csv.gz": "f8e8119a42e21ab7c806325b4e35f6d2bf8f1310dc4d8dbbe77f18ca1369d971",
+    "data/collection_23/official_tariff_event_register.csv": "c10f907432b26227c89ebb21b266873007589db232970b0d22f6f52e2c7c8b76",
+    "data/collection_24/correction_sensitivity_weekly.csv": "53edcaf77ec9ad3ec9d32c5a89cb91917846f06a693768e07690de817b6741fc"
+  },
+  "outputs": [
+    {
+      "file": "weekly_exposure_panel.csv.gz",
+      "rows": 131,
+      "bytes": 12271,
+      "sha256": "ec23bfa1da474a82f079cf99002b504148565d49f32711bd7e0a36551a5f2732"
+    },
+    {
+      "file": "lag_fit_summary.csv",
+      "rows": 108,
+      "bytes": 35505,
+      "sha256": "6eba4857fe3c888cda1de9c4498f97017ca775f5cfd37ed5a8135a159e7acf4e"
+    },
+    {
+      "file": "lag_coefficients.csv.gz",
+      "rows": 1601,
+      "bytes": 34870,
+      "sha256": "90b4a0c7680d5d352cf1025fb6747f525180b559616a0765949c8d7fb29be6f0"
+    },
+    {
+      "file": "quarter_deletion_sensitivity.csv",
+      "rows": 170,
+      "bytes": 17728,
+      "sha256": "0fe4a1c89ddaa896b09bf405f9ac8a425d3e41f3e327b34fa2f338eca6339ce8"
+    },
+    {
+      "file": "baseline_design.csv.gz",
+      "rows": 2036,
+      "bytes": 22230,
+      "sha256": "e45bb612968fec339a1c44cf7266d9d50c15848a1769d5cef9e128c24b52fe9d"
+    },
+    {
+      "file": "source_feasibility.csv",
+      "rows": 21,
+      "bytes": 3503,
+      "sha256": "f4833a98f5a432f8dffb9894f4886a6987c6b3af314d724eb1c4be1a6d77498d"
+    }
+  ],
+  "limitations": "Counts by unique org/day within each role; mixed-role clusters count in both and not independent. Calendar data incomplete; no untreated counterfactual. Endogeneity, common shocks, selection, aliases, catalog correction, stage uncertainty and measurement error remain. Sum of distributed-lag coefficients is model-implied cumulative association of one count impulse holding regressors fixed, not an identified effect; AR1 sum is direct partial sum, not total propagated response. Prior-only and presence change estimand. Future-lead diagnostic can capture common trends and anticipation; it does not validate causality. Same-week observations not necessarily effective prices. Quarter deletion is deterministic sensitivity not a CI. Different token samples and outcomes not independent. All 16 GPU sources preserved separately; long-lag model only reconstructed H100. Known tariff exclusion is incomplete and may remove mediator, not causal adjustment. Neutralized correction outcomes are sensitivity-only; they hold matched weights fixed and remove selected maintainer-labelled changes, not true market price corrections."
+}

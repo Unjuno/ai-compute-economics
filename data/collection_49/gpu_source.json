@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source": "gpu_market_h100_a100",
+  "entry_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range",
+  "dashboard_url": "https://500.farm/vastai/charts.v2/",
+  "allowed_hosts": ["500.farm"],
+  "max_response_bytes": 6000000,
+  "max_requests_per_attempt": 2,
+  "minimum_request_spacing_seconds": 1.5,
+  "metrics": {"count": "vastai_v2_gpu_count", "p50": "vastai_v2_ondemand_price_median_dollars"},
+  "gpu_models": ["A100 SXM4", "H100 SXM"],
+  "filters": {"verified": ["yes"], "rented": ["yes", "no"], "datacenter": ["yes", "no"], "gpu_count_range": ["1-3", "4-7", "8+"]},
+  "daily_window": "avg_over_time(metric[1d]) evaluated at following midnight UTC; label preceding UTC date",
+  "count_unit": "GPU count gauge, time mean; not unique GPU-days, transactions, installed capacity, or usage",
+  "price_unit": "USD/GPU-hour offer-price proxy; daily mean stratum p50 field, not paid price or pooled transaction median",
+  "invalid_positive_count_prices": "missing, nonfinite, <=0, or legacy sentinel 128 USD/GPU-hour",
+  "absent_stratum": "unknown/absent, never assumed to be zero; observed-support counts and weighted proxies only",
+  "raw_redistribution": "not_enabled",
+  "license": "500.farm public aggregate dashboard fair-use access; no explicit raw redistribution license established; source attribution required for derived facts",
+  "authentication": "none; public aggregate endpoint only, no host/account API",
+  "source_history_dependency": "CP30 definition retained; current vintage does not establish original historical point-in-time availability"
+}

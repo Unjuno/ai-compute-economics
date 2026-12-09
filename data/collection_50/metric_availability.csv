@@ -1,0 +1,5 @@
+metric,community_daily_catalog_listed,catalog_min_time,catalog_max_time,observed_daily_rows,explicitly_named_in_403,status,reason
+HashRate,True,2009-01-09T00:00:00.000000000Z,2026-12-07T00:00:00.000000000Z,7,False,ACQUIRED,Listed as Community 1d and observed in all seven reduced-request rows
+PriceUSD,True,2010-07-18T00:00:00.000000000Z,2026-12-07T00:00:00.000000000Z,7,False,ACQUIRED,Listed as Community 1d and observed in all seven reduced-request rows
+DiffMean,False,,,0,True,DENIED_IN_COMBINED_REQUEST,Not in returned catalog; first combined request explicitly names DiffMean in HTTP 403
+RevUSD,False,,,0,False,UNCONFIRMED_NOT_LISTED,Not in returned catalog; combined request stopped on DiffMean; RevUSD alone not tested within request budget

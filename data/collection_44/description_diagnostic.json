@@ -1,0 +1,8 @@
+{
+  "checkpoint": 44,
+  "stage": "secondary diagnostic locked after inspecting only sample source schema and before comparison computation",
+  "primary_preserved": true,
+  "reason": "AWS source descriptions embed a leading USD amount, so unchanged literal description is conservative and may exclude genuine amount changes.",
+  "secondary": "If all non-description metadata and exact key match, both descriptions have a leading $<decimal> amount exactly equal to the respective USD pricePerUnit, and remaining description text is byte-identical, classify as amount-text-only change. No other description edits permitted. Do not combine with primary without explicit labeling. Exact term-date categories use indexed current interval [begin,end), and flag reset to month start, publication lag and missing date; no first-publication or effective intramonth proof.",
+  "additional_notes": "Preserve zero amounts as non-positive rates for entry/exit/zero transition accounting, but exclude ratios. Complete monthly index archive does not guarantee historical availability. No model-name-only matches to CP29; name aliases are not immutable revisions. All original version files remain in cache."
+}

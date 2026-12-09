@@ -1,4 +1,16 @@
-# Corrections and improvements since v0.2
+# Research corrections through CP22
+
+## CP22 — final source audit (2026-12-06 JST)
+
+1. CP20 spans 14 developers, not 15. The 40 underlying event records are unchanged.
+2. Withdraw the CP19 verified-transaction wording: pinned exporter code uses machine-level offer prices, and pooling is a weighted mean of stratum medians, followed by time averaging. Treat as a rented-machine offer-price proxy; rental occupancy is not processor utilization.
+3. GetDeploying pre-transition weekly rows are Monday observations; later rows are within-week aggregates. CP21 Sunday labels cannot establish Sunday observation or a precise post-release lag. Retain numeric files with this explicit restriction.
+4. External TPI history is now acquired. Current arithmetic passes, but early irregular backfills, historical composition and correction booking must be audited before event analysis.
+5. Quality-adjustment research and latest data bundle exist and were acquired. Internal checksums pass; the retrieved ZIP lacks the full estimation code/build environment claimed for standalone reproduction. Separate public capability-estimation code is partial.
+
+See [the final report](../reports/final_research_ja.md) and [audits](../data/collection_22/README.md). None of these checks identifies a causal effect.
+
+## Earlier corrections since v0.2
 
 1. Acquired the complete GPU and API archives. Original 112 GPU rows and 16 token
    examples all matched, including before/after archive URLs. A selected subset

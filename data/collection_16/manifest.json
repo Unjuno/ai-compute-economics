@@ -1,0 +1,46 @@
+{
+  "candidate_rows": 890,
+  "prior_retrieved_primary_rows": 726,
+  "targeted_alternate_source_review_rows": 48,
+  "newly_reviewed_previously_unretrieved": 39,
+  "combined_retrieval_or_online_review_rows": 765,
+  "remaining_without_retrieval_or_online_review": 125,
+  "review_records": 30,
+  "disposition_counts": {
+    "add_open": 12,
+    "defer_identity": 1,
+    "defer_scope": 1,
+    "add_api": 8,
+    "defer_availability": 2,
+    "corroborate_existing": 6
+  },
+  "baseline_event_counts": {
+    "open_weight": 94,
+    "api_hosted": 22,
+    "by_date_only": 1
+  },
+  "added_open_records": 12,
+  "added_api_hosted_records": 8,
+  "tpi_status": {
+    "source_page": "https://tokenpriceindex.com/data",
+    "official_weekly_start": "2026-05-15",
+    "last_reported_week": "2026-12-04",
+    "json_endpoint": "https://tokenpriceindex.com/data/tpi-history.json",
+    "endpoint_result": "HTTP 200 text/html; JSON parse failed",
+    "response_sha256": "fc322d4718354c9c1083e5ec804457bdb3da33ad42616a65ec26b8cbda4558e9",
+    "raw_json_acquired": false
+  },
+  "limits": "Web source reviewed, not raw-byte archival. Dates and family identity uncertain where flagged; no full source text redistributed; legacy register unchanged.",
+  "outputs": [
+    {
+      "file": "alternate_source_evidence.csv",
+      "rows": 30,
+      "sha256": "45450acfe8d0f50ea7e7c2af9010984e4983e19bc2a207e023554fd8f6b4bced"
+    },
+    {
+      "file": "candidate_review_queue.csv.gz",
+      "rows": 890,
+      "sha256": "4bf60ee5bfbbb38874375b1e60f80412ac272b5220f8128a91d85eec773dd402"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "checkpoint": 54,
+  "delivery_status": "PASS_SYNTHETIC_CONTRACT_PREPARATION_ONLY",
+  "current_design_status": "PREPARATION_ONLY_AWAITING_FOUR_WEEK_PILOT",
+  "production_enabled": false,
+  "production_predictions": 0,
+  "pilot_complete": false,
+  "actual_prospective_scores": 0,
+  "synthetic_prediction_records": 16,
+  "synthetic_planned_targets": 4,
+  "synthetic_baseline_comparisons": 3,
+  "synthetic_paired_targets_per_comparison": [
+    3,
+    3,
+    3
+  ],
+  "primary_outcome_families": [
+    "token_sensitivity",
+    "h100_sxm_rented_offer",
+    "a100_sxm4_rented_offer"
+  ],
+  "operational_minimum_paired_targets": 40,
+  "operational_minimum_is_power_guarantee": false,
+  "scientific_Holm_CI_gate": "NOT_EVALUATED",
+  "new_causal_estimates": 0,
+  "limits": "Synthetic timestamp assertions and hashes test a contract, not real publication or source attestation. Production issuance, final post-pilot design, dependence-adjusted inference and power remain unimplemented/unassessed. CP37 is unchanged."
+}

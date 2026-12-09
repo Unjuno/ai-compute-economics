@@ -6,6 +6,27 @@ on:
 permissions:
   contents: read
 jobs:
+  publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-analysis.txt
+      - name: Install pinned publication dependencies
+        run: python -m pip install -r requirements-analysis.txt
+      - name: Rebuild public figures in an isolated directory
+        run: python -m publication.build --check
+      - name: Independently verify plotted data, source pins and publication links
+        run: python -m publication.verify
   reproduce:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -42,3 +63,70 @@ jobs:
             echo 'Generated artifacts are missing from the commit.'
             exit 1
           fi
+  frozen-research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+      TZ: UTC
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-analysis.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned analysis dependencies
+        run: python -m pip install -r requirements-analysis.txt
+      - name: Verify frozen inputs against historical checkpoint commits
+        run: python -m src.research verify --historical
+      - name: Recompute prospective calendar and missing-week support
+        run: node research/preflight_2027/calendar_audit.mjs --check
+      - name: Check prospective GPU reported-strata support
+        run: node research/gpu_support_2027/support_audit.mjs --check
+      - name: Recompute CP54c joint market movement analysis
+        run: node research/joint_market_2027/analyze.mjs --check
+      - name: Recompute CP54d token catalogue support and price links
+        run: node research/token_support_2027/audit.mjs --check
+      - name: Recompute CP54e GPU rental-state price and mix decomposition
+        run: node research/gpu_mix_2027/analyze.mjs --check
+      - name: Recompute CP54f event-linked GPU component windows
+        run: node research/event_mix_2027/analyze.mjs --check
+      - name: Recompute CP54g historical and prospective support diagnostics
+        run: node research/prospective_support_2027/audit.mjs --check
+      - name: Smoke test read-only private-cache support bridge
+        run: |
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          mkdir "$tmp/core" "$tmp/gpu"
+          node research/prospective_support_2027/audit.mjs --stores "$tmp/core" "$tmp/gpu" > "$tmp/report.json"
+          python -c 'import json,sys; r=json.load(open(sys.argv[1])); assert r["production_enabled"] is False and len(r["slots"]) == 208 and len(r["link_details"]) == 204 and all(v["complete"] == 0 for v in r["source_counts"].values()) and all(v["candidate"] == 0 for v in r["links"])' "$tmp/report.json"
+      - name: Recompute CP54h historical paired errors and power sensitivities
+        run: node research/forecast_power_2027/analyze.mjs --check
+      - name: Recompute CP54i conditional calibration and refit simulations
+        run: |
+          node research/forecast_calibration_2027/analyze.mjs --check
+          node research/forecast_calibration_2027/verify.mjs
+      - name: Recompute CP54j nine-contrast stress and hurdle diagnostics
+        run: |
+          node research/forecast_robust_2027/analyze.mjs --check
+          node research/forecast_robust_2027/verify.mjs
+      - name: Recompute CP54k market claims and composite-null boundaries
+        run: |
+          node research/forecast_claim_2027/analyze.mjs --check
+          node research/forecast_claim_2027/verify.mjs
+      - name: Recompute CP54l structural signal and reversal refits
+        run: |
+          node research/forecast_refit_2027/analyze.mjs --check
+          node research/forecast_refit_2027/verify.mjs
+      - name: Independently verify frozen numerical results
+        run: python -m src.research verify --numerical
+      - name: Rebuild frozen research outputs in an isolated tree
+        run: python -m src.research reproduce

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "Independent local verification of CP27 price-change inventory, source receipts, billing and label influence",
+  "checks": {
+    "positive_stable_pair_changes": 712,
+    "selected_commits": 36,
+    "raw_receipts": 66,
+    "invalid_json_receipts": 4,
+    "exact_candidate_matches": 99,
+    "reachable_unique_matches": 74,
+    "fix_masks": 141,
+    "character_field_rows": 950,
+    "weekly_links": 130,
+    "provider_exclusion_fits": 460,
+    "billing_lag_fits": 12,
+    "historical_collection_blobs": 244,
+    "isolated_rebuilt_outputs": 29,
+    "unit_tests": 31
+  },
+  "limits": "No complete source attribution or actual tariff-effective date verification; no causal inference or CI workflow execution claim."
+}

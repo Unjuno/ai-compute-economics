@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "scope": "PUBLICATION_DISPLAY_OF_EXISTING_FROZEN_RESULTS",
+  "base_commit": "921323d420c3eec4e300b6a27ad139e8153295ef",
+  "sources": [
+    {
+      "path": "data/collection_36/aligned_weekly_levels.csv",
+      "git_blob": "c108c6e2eecb2d47a1b1c8699cd3c8cc8741d638",
+      "sha256": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f"
+    },
+    {
+      "path": "research/event_mix_2027/summary.json",
+      "git_blob": "4fb6665e004f5d1538997378b0127ad80789ec76",
+      "sha256": "1f7751e89935f5524fc486af870c93501f5929a6b7d5ae6f8bc01f0f2673066a"
+    }
+  ],
+  "figures": [
+    {
+      "id": "market_history",
+      "title_en": "AI compute prices and Bitcoin network context",
+      "title_ja": "AI計算資源価格とBitcoinネットワークの履歴",
+      "artifacts": [
+        "docs/figures/market_history.svg",
+        "docs/figures/market_history.png"
+      ],
+      "table": "publication/tables/market_history.csv",
+      "table_rows": 655,
+      "source": "data/collection_36/aligned_weekly_levels.csv",
+      "calendar_rows": 131,
+      "first_week": "2024-06-02",
+      "last_week": "2026-11-29",
+      "nonmissing": {
+        "token_sensitivity": 131,
+        "h100_offer": 127,
+        "a100_offer": 127,
+        "btc_usd": 131,
+        "hashrate_eh_s": 131
+      },
+      "missing_weeks": {
+        "token_sensitivity": [],
+        "h100_offer": [
+          "2024-06-02",
+          "2026-03-15",
+          "2026-09-06",
+          "2026-09-13"
+        ],
+        "a100_offer": [
+          "2024-06-02",
+          "2026-03-15",
+          "2026-09-06",
+          "2026-09-13"
+        ],
+        "btc_usd": [],
+        "hashrate_eh_s": []
+      },
+      "transformation_en": "Select five frozen aligned level columns, parse numeric values for plotting, retain all 131 calendar slots and blank observations. Plot contiguous GPU source segments separately. No rebase, interpolation, smoothing, source splice or new estimation.",
+      "caption_en": "Native measurement units on four panels. Token index is historical catalogue sensitivity; GPU rented-offer proxies are not a constant-composition price index. BTC price is the mean of seven daily closes and hashrate is the mean of daily network estimates. Solid GPU paths are backfill, dashed paths exporter; missing weeks and source changes are unconnected.",
+      "caption_ja": "4面を固有の単位で表示。tokenは過去カタログの感度指数、GPUは貸出中オファーの提示価格代理値であり固定構成指数ではない。BTC価格は7日間の日次終値平均、ハッシュレートは日次推計値平均。GPU実線はbackfill、破線はexporterで、欠測と取得方式境界を接続しない。",
+      "decisive_values": {
+        "token_start": "100.0",
+        "token_end": "84.126749493",
+        "h100_last": "2.9311423836",
+        "a100_last": "1.0677464051",
+        "hashrate_first_eh_s": "566.873637847",
+        "hashrate_last_eh_s": "987.5829681558",
+        "exporter_start": "2026-03-22"
+      },
+      "limits": [
+        "No causal relationship follows from aligned levels.",
+        "Historical fixed vintage does not establish contemporaneous public availability.",
+        "Weekly BTC/GPU means and token Sunday catalogues are not synchronous effective prices.",
+        "The token axis is explicitly displayed from 80 to 103; other panel levels start at 0."
+      ]
+    },
+    {
+      "id": "release_windows",
+      "title_en": "The pre-period comparison reverses the mean total-price contrast",
+      "title_ja": "同じ対応標本でも、事前期間を考慮すると総価格の平均差の符号が逆転する",
+      "artifacts": [
+        "docs/figures/release_windows.svg",
+        "docs/figures/release_windows.png"
+      ],
+      "table": "publication/tables/release_windows.csv",
+      "table_rows": 12,
+      "source": "research/event_mix_2027/summary.json",
+      "source_subset": "primary.primary_summaries: all, shift0, H4, paired_net",
+      "support": {
+        "open_only": 20,
+        "closed_only": 23,
+        "all_paired_groups": 97,
+        "all_post_anchors": 112,
+        "post_anchors_with_other_event_overlap": 112
+      },
+      "values_pp": {
+        "A100 SXM4": {
+          "paired_post": {
+            "total": -0.55658325,
+            "within": 0.3657503,
+            "mix": -0.92233356
+          },
+          "paired_post_minus_pre": {
+            "total": 3.66376199,
+            "within": 4.54049314,
+            "mix": -0.87673114
+          }
+        },
+        "H100 SXM": {
+          "paired_post": {
+            "total": -2.16919119,
+            "within": -1.37749092,
+            "mix": -0.79170027
+          },
+          "paired_post_minus_pre": {
+            "total": 1.95533177,
+            "within": 2.47085265,
+            "mix": -0.51552089
+          }
+        }
+      },
+      "transformation_en": "For each GPU and component, subtract closed_only mean from open_only mean within the same paired_net summary rows. Read total/within/mix as matched-anchor post values and net_total/net_within/net_mix as matched post-minus-pre values. Decimal subtraction retains stored decimal precision; no inference or fitting.",
+      "caption_en": "Mean open-only minus closed-only difference on identical 20/23 matched anchor weeks. Post contains the anchor-week link plus 4 following links; pre contains the immediately preceding 5. Total and two additive components are shown. All 112 post windows contain other registered clusters. No causal interpretation, independent-event count or uncertainty interval is implied.",
+      "caption_ja": "open_only群とclosed_only群の平均差を、同一の前後対応標本20/23週で比較。事後はアンカー週リンクと続く4リンク、事前は直前5リンク。総変化と状態内価格・貸出状態構成の加法的寄与を示す。全112事後窓に他の登録クラスタが重なるため、因果効果や独立イベント数と解釈しない。区間推定は行わない。",
+      "limits": [
+        "Group labels are the pre-existing broad registry classification, not proof of exact access start dates.",
+        "This composite proxy differs from the rented-offer level displayed in market_history.",
+        "Within-state prices can still change fine datacenter or bundle composition.",
+        "Matched windows overlap and are not independent shocks; this is not difference-in-differences.",
+        "The public figure uses the fixed primary H4/shift0 contrast, not a selected significant sensitivity.",
+        "Differences derived from 8-decimal stored means may differ from unrounded contrast outputs by <=2e-8 pp."
+      ]
+    }
+  ],
+  "license": {
+    "software": "MIT; repository LICENSE",
+    "btc_data_and_adaptations": "Coin Metrics Community Data, CC BY-NC4.0; data/collection_36/NOTICE.md",
+    "ai_inputs": "Original source-specific terms remain; no relicense under software MIT."
+  },
+  "checks": {
+    "input_blob_pins": 2,
+    "consecutive_calendar_slots": 131,
+    "plotted_level_rows_including_missing": 655,
+    "paired_contrast_rows": 12,
+    "gpu_source_segments_separated": true,
+    "matched_anchor_counts_verified": true,
+    "rounded_additive_components_reconciled": true,
+    "new_estimates": false
+  }
+}

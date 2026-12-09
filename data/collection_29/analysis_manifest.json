@@ -1,0 +1,80 @@
+{
+  "scope": "Scope screening and official tariff case sample readiness",
+  "index_scenarios": [
+    "raw",
+    "fix28",
+    "fix29",
+    "fix29_delay",
+    "exclude_legacy_character",
+    "exclude_nontext_realtime",
+    "exclude_all_flagged",
+    "fix29_exclude_all",
+    "fix29_delay_exclude_all"
+  ],
+  "end_indices": {
+    "raw": 59.16059837659105,
+    "fix28": 82.69769679356735,
+    "fix29": 82.91504101978295,
+    "fix29_delay": 84.62563858247711,
+    "exclude_legacy_character": 58.79355520209093,
+    "exclude_nontext_realtime": 59.16745157451812,
+    "exclude_all_flagged": 58.80879513082699,
+    "fix29_exclude_all": 82.41434495388785,
+    "fix29_delay_exclude_all": 84.12674949296678
+  },
+  "fix_sensitivity_keys": 149,
+  "timing_sensitivity_keys": 42,
+  "weekly_links": 130,
+  "fit_rows": 18,
+  "dated_rate_case_rows": 5,
+  "unique_provider_reported_days": 4,
+  "strict_fixed_revision_count": 1,
+  "named_standard_rate_count": 3,
+  "named_standard_rate_provider_days": 2,
+  "dated_context_windows": 16,
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "dtype": "float64"
+  },
+  "input_hashes": {
+    "data/collection_29/repricing_evidence_29.csv.gz": "57ec3c4c550bd1f0bb95ef1a82f2c1ee8c3778f714632cdb41f1592aebfb5cd3",
+    "data/collection_29/comparability_flags.csv.gz": "d8b88be55b000015752689b17706a57b9cbc8c02b4e4f17f31365ac663ff2fa6",
+    "data/collection_25/first_parent_price_runs_2024.csv.gz": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+    "data/collection_25/first_parent_price_runs_2025.csv.gz": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+    "data/collection_25/first_parent_price_runs_2026.csv.gz": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+    "data/collection_28/record_timing_weekly_sensitivity.csv": "5136101cc1f6359accc430d19693c4be1f0ad95105222e523dcee0cad4cc348c",
+    "data/collection_24/baseline_design.csv.gz": "e45bb612968fec339a1c44cf7266d9d50c15848a1769d5cef9e128c24b52fe9d",
+    "data/collection_29/official_tariff_cases.csv": "1a2e1d84c957bd2502448df131679aec0df5cd58ead57f4f88c00dbb484d4aef",
+    "data/collection_29/official_case_key_links.csv": "1eed2f26bf78950921c005eb1a4bfb48f98e8af3cd62a9c451d9442e521964d4",
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e",
+    "data/collection_23/source_period_panel.csv.gz": "f8e8119a42e21ab7c806325b4e35f6d2bf8f1310dc4d8dbbe77f18ca1369d971"
+  },
+  "outputs": [
+    {
+      "file": "comparability_weekly_sensitivity.csv",
+      "rows": 130,
+      "bytes": 39352,
+      "sha256": "c8a2b9c3e2a922774b8757461bcce2ace5e2c20746fcac52ee36115a883eb83a"
+    },
+    {
+      "file": "comparability_lag_sensitivity.csv",
+      "rows": 18,
+      "bytes": 2161,
+      "sha256": "3c8e5ca80af51113c4d6c6fa2c934fd6288d5f5f30fdd070fae5c18bf93c8ea5"
+    },
+    {
+      "file": "dated_rate_sample.csv",
+      "rows": 5,
+      "bytes": 998,
+      "sha256": "f061de354291fa2f1b8549139171e74f68954246a1d85e7ad5d85da174bea968"
+    },
+    {
+      "file": "dated_rate_context_windows.csv",
+      "rows": 16,
+      "bytes": 4520,
+      "sha256": "4c1472d8fe1bb90d8f046e9cc0fcecd42abb18292cda3365b72de7f9d36f2276"
+    }
+  ],
+  "limits": "Scope exclusion uses raw metadata and legacy character family; unknown output lists retained, not certified text. Neutralization is fixed-weight within link after eligibility exclusion; not actual corrected price. Named product tiers not immutable versions. A one case and B two tiers one provider/day cannot support market-wide or open-vs-closed comparison. C old price or actual date weaker. Context windows overlap, omit GPU when unavailable, no inference; exclude serving label only, not all corporate products. No causal or precise lag interpretation; monthly/Friday and GPU inputs unchanged."
+}

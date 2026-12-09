@@ -1,0 +1,33 @@
+{
+  "snapshot_rows": 50,
+  "unique_snapshot_dates": 50,
+  "first_date": "2024-11-30",
+  "last_date": "2026-12-04",
+  "pre_formal_rows": 20,
+  "formal_weekly_rows": 30,
+  "formal_interval_days": {
+    "7": 29
+  },
+  "price_event_rows": 172,
+  "missing_source_url": 27,
+  "event_types": {
+    "superseded": 34,
+    "launch": 103,
+    "price_cut": 13,
+    "deprecation": 9,
+    "restored": 2,
+    "price_increase": 3,
+    "other": 2,
+    "suspended": 1,
+    "price_decrease": 1,
+    "price_correction": 4
+  },
+  "extra_rows_on_model_date_type_keys": 10,
+  "active_members": 30,
+  "current_recomputed_geometric_mean": 1.7021379881274734,
+  "current_snapshot_value": 1.7021,
+  "absolute_difference": 3.798812747346503e-05,
+  "four_decimal_rounding_tolerance": 5e-05,
+  "current_arithmetic_pass": true,
+  "limitation": "Counts and latest arithmetic only. Historical composition, provenance and market-effective dates are not validated by these checks."
+}

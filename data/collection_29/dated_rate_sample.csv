@@ -1,0 +1,6 @@
+case_id,provider,model_identity,evidence_grade,date_basis,reported_date,reported_week_ending,catalogue_observed_week_ending,catalogue_day_interval_min,catalogue_day_interval_max,pair_blend75_change_pct,catalogue_keys,strict_fixed_revision_eligible,named_standard_rate_eligible
+o3,openai,o3-2025-04-16,A_fixed_revision,official_now_effective,2025-06-10,2025-06-15,2025-06-15,-1,5,-80.0,2,True,True
+luna,openai,gpt-5.6-luna,B_named_product_revision_not_certified,official_starting_date,2026-07-30,2026-08-02,2026-08-02,-3,3,-80.0,1,False,True
+terra,openai,gpt-5.6-terra,B_named_product_revision_not_certified,official_starting_date,2026-07-30,2026-08-02,2026-08-02,-3,3,-20.0,1,False,True
+haiku35,anthropic,claude-3-5-haiku-20241022,C_prior_secondary_date_by,official_new_price_by_date,2024-12-03,2024-12-08,2025-03-02,83,89,-20.0,1,False,False
+gemini15,gemini,Gemini 1.5 Flash family <128K,C_family_prior_compilation,official_starting_date,2024-08-12,2024-08-18,2024-09-15,28,34,-75.0,2,False,False

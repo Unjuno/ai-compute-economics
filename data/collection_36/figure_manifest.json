@@ -1,0 +1,34 @@
+{
+  "checkpoint": 36,
+  "renderer": "render_btc.py",
+  "input_hashes": {
+    "aligned_weekly_levels.csv": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f",
+    "regressions.csv": "c94866fad728069775db56dae458b35272fc376316d57bb2a2f732ee84c050fb"
+  },
+  "outputs": [
+    {
+      "file": "btc_context.png",
+      "bytes": 403381,
+      "sha256": "759f78e36986d5111c62fb545105ff633f7475a50a5113b85980a9bdba6cf83b"
+    },
+    {
+      "file": "btc_coefficients.png",
+      "bytes": 190910,
+      "sha256": "af09298a0fd3fb1526f75ed259524986246e9a412af0712430eebef1ccbde68e"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "backend": "Agg",
+    "font": "DejaVu Sans",
+    "dpi": 180
+  },
+  "figure_notes": [
+    "Context figure uses 131 Sunday labels; GPU source-regime and calendar gaps remain disconnected.",
+    "Coefficient figure uses three prespecified primary contemporaneous models on 121 common weeks.",
+    "Nominal 95% HAC intervals are transformed into percentage price changes; not causal effects or forecasts.",
+    "Coin Metrics source data are licensed CC BY-NC 4.0; see source_receipt.json and CP36 README."
+  ]
+}

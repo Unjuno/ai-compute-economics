@@ -1,0 +1,3 @@
+# CP54f — event-linked GPU price/mix diagnostics
+
+Design locked at 002050e624f49850b34b597486b97897d252f203. Fixed 124 common link dates and 292 event rows. H4: 112 post-supported anchors and 97 same-regime equal pre/post anchors; all 112 have later registered clusters. 1560 anchor settings, 2850 supported model windows, 430 group summaries, 86 contrasts, 292 profiles, 22 explicit checks. Open-minus-closed post mean total differences negative for both GPUs; equal pre/post net mean differences positive; medians and non-overlap phases do not establish stable direction. No causal attribution, fixed quality or prospective forecasts. [Report](../../research/event_mix_2027/README.md). Previous frozen registry preserved.

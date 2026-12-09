@@ -1,0 +1,44 @@
+{
+  "evidence_class": "HYPOTHETICAL_SCENARIO_ONLY",
+  "inputs": [
+    {
+      "bytes": 3084,
+      "file": "design.json",
+      "sha256": "1cb0ceb4bf490ce121122ccdde1fcb2f59718d92e9a9188a5a9639260dc1c60b"
+    },
+    {
+      "bytes": 8841,
+      "file": "scenarios.json",
+      "sha256": "cdbf6a62a95ac1f79b6ec94c71d368e8f49e4a23c4b5636949576fcad00dfc85"
+    },
+    {
+      "bytes": 1413,
+      "file": "hand_checked.json",
+      "sha256": "16d1033e7a3d01b5bcdf140838077f053f433ba576c1271529370b4093b60432"
+    },
+    {
+      "bytes": 8155,
+      "file": "build_scenarios.py",
+      "sha256": "adb6a0fb6d2c6ec9e14621292c981f4d8b8889f57e3a37db45802018855e1e88"
+    },
+    {
+      "bytes": 8367,
+      "file": "verify_scenarios.py",
+      "sha256": "588021b5c1bfbed6bac1ac08cd10784fd0110ffc7e9a8f000b06ee74a13adadd"
+    }
+  ],
+  "limits": "All scenario inputs hypothetical; reproducibility and exact arithmetic are not empirical calibration or investment feasibility.",
+  "outputs": [
+    {
+      "bytes": 16537,
+      "file": "results.json",
+      "sha256": "fae3b5116018b395ca3e5a6ab64448e0ec7e0e13c383afc2ad78229043b47f5c"
+    },
+    {
+      "bytes": 1828,
+      "file": "results.csv",
+      "sha256": "a0ce50d63fdcf3e7a5193735158b35592147691a1153e50fef5cd2231f970c40"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,3 @@
+# CP54h — historical forecast error and power sensitivity
+
+Design pinned at `32cc3d715bf95b7bf68d0404106deaf422b99a0a`. CP36 frozen inputs, 118 eligible weeks and 65 retrospective common forecast weeks with two-week feature and training cutoff. Zero-change benchmark best MAE across all three. Conditional 40-week, Bonferroni, 4-week calendar HAC MDEs 13.75% / 3.97% / 9.96%; not calibrated finite-sample power or prospective evidence. 390 independent OLS fits, 9 HAC checks, 160 CP54g calendar replays, 195 training cutoffs and 12 metrics checked. See [report](../../research/forecast_power_2027/README.md). Frozen registry and production stop maintained. No new observations or forecasts.

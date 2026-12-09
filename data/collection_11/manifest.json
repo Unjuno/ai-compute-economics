@@ -1,0 +1,44 @@
+{
+  "source": "Previously uncollected Epoch AI candidates; additional developer and scholarly publisher domains; HTML only",
+  "candidate_rows": 276,
+  "eligible_urls": 112,
+  "eligible_model_rows": 125,
+  "attempted_urls": 112,
+  "status_counts": {
+    "200": 75,
+    "robots_disallowed_or_unavailable": 23,
+    "http_404": 6,
+    "http_403": 1,
+    "oversize_deferred": 1,
+    "http_301": 3,
+    "http_303": 3
+  },
+  "successful_model_rows": 85,
+  "model_rows_with_one_explicit_published_metadata_date": 28,
+  "association_date_status_counts": {
+    "no_explicit_published_date": 101,
+    "one_published_date": 28
+  },
+  "associations_metadata_matches_epoch": 22,
+  "outputs": [
+    {
+      "file": "announcement_page_receipts.csv.gz",
+      "rows": 112,
+      "sha256": "aed9318604c819c1461ebbb3435b79309a944c20699fdfd324a4174c48db1809",
+      "bytes": 12947
+    },
+    {
+      "file": "announcement_date_metadata.csv.gz",
+      "rows": 140,
+      "sha256": "90859223b5d3f76377beb2987d828f858285eb236f5c89a021055b377377d158",
+      "bytes": 2580
+    },
+    {
+      "file": "announcement_model_associations.csv.gz",
+      "rows": 129,
+      "sha256": "80ef62bd3601a664c7c38f2cc0f95bf1aeb001aa639d31005a104ce992c63678",
+      "bytes": 5909
+    }
+  ],
+  "limits": "Selected developer/publisher-domain link and page publication metadata do not establish model release or API/weights availability. Metadata may refer to another model or page revision. Robots, HTTP errors, missing metadata and deferred URLs explicitly retained."
+}

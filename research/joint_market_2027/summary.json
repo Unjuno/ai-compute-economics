@@ -1,0 +1,1348 @@
+{
+  "schema_version": 1,
+  "scope": "RETROSPECTIVE_DESCRIPTIVE_JOINT_MARKET_MOVEMENT",
+  "sample": {
+    "input_weekly_changes": 130,
+    "common_weeks": 124,
+    "first": "2024-06-16",
+    "last": "2026-11-29",
+    "excluded_weeks": [
+      "2024-06-09",
+      "2026-03-15",
+      "2026-03-22",
+      "2026-09-06",
+      "2026-09-13",
+      "2026-09-20"
+    ],
+    "source_eras": [
+      {
+        "era": "backfill",
+        "n": 91
+      },
+      {
+        "era": "vastai-exporter:8622",
+        "n": 33
+      }
+    ],
+    "registry_records": 292,
+    "in_period_in_scope_records": 285,
+    "out_of_scope_or_period_records": 7,
+    "common_sample_event_records": 269,
+    "common_sample_unique_org_day_clusters": 249
+  },
+  "groups": [
+    {
+      "group": "open_only",
+      "n": 24,
+      "median_score": 46.21212121,
+      "q1_score": 37.08791209,
+      "q3_score": 60.23351648,
+      "mean_score": 49.7270091,
+      "high_n": 3,
+      "high_fraction": 0.125,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": -0.201162,
+        "a100_offer_log_pp": 0.00637812
+      },
+      "median_abs_btc_hash_rank": 55.22810523,
+      "median_abs_btc_price_rank": 48.35164835,
+      "direction_counts": {
+        "all_positive": 1,
+        "all_negative": 3,
+        "mixed_positive_negative": 12,
+        "one_sided_with_zero": 8,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "closed_only",
+      "n": 31,
+      "median_score": 50.75757576,
+      "q1_score": 39.28571429,
+      "q3_score": 63.92773893,
+      "mean_score": 50.59188124,
+      "high_n": 2,
+      "high_fraction": 0.06451613,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": -0.35161248,
+        "a100_offer_log_pp": 0.96637309
+      },
+      "median_abs_btc_hash_rank": 63.18681319,
+      "median_abs_btc_price_rank": 54.3956044,
+      "direction_counts": {
+        "all_positive": 2,
+        "all_negative": 5,
+        "mixed_positive_negative": 19,
+        "one_sided_with_zero": 5,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "mixed",
+      "n": 49,
+      "median_score": 45.45454545,
+      "q1_score": 38.18681319,
+      "q3_score": 59.61538462,
+      "mean_score": 48.24427273,
+      "high_n": 1,
+      "high_fraction": 0.02040816,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": -0.33586809,
+        "a100_offer_log_pp": -0.65000515
+      },
+      "median_abs_btc_hash_rank": 43.40659341,
+      "median_abs_btc_price_rank": 44.50549451,
+      "direction_counts": {
+        "all_positive": 3,
+        "all_negative": 5,
+        "mixed_positive_negative": 28,
+        "one_sided_with_zero": 13,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "other_registered",
+      "n": 4,
+      "median_score": 44.36813187,
+      "q1_score": 39.9975025,
+      "q3_score": 55.53196803,
+      "mean_score": 51.16133866,
+      "high_n": 1,
+      "high_fraction": 0.25,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": 4.96102639,
+        "a100_offer_log_pp": -0.84153882
+      },
+      "median_abs_btc_hash_rank": 39.27738928,
+      "median_abs_btc_price_rank": 46.15384615,
+      "direction_counts": {
+        "all_positive": 0,
+        "all_negative": 0,
+        "mixed_positive_negative": 3,
+        "one_sided_with_zero": 1,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "none_registered",
+      "n": 16,
+      "median_score": 56.45604396,
+      "q1_score": 43.88736264,
+      "q3_score": 70.12987013,
+      "mean_score": 54.34929654,
+      "high_n": 3,
+      "high_fraction": 0.1875,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": -0.1566791,
+        "a100_offer_log_pp": 0.03099736
+      },
+      "median_abs_btc_hash_rank": 45.73759574,
+      "median_abs_btc_price_rank": 35.54778555,
+      "direction_counts": {
+        "all_positive": 0,
+        "all_negative": 2,
+        "mixed_positive_negative": 9,
+        "one_sided_with_zero": 5,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "main_registered",
+      "n": 104,
+      "median_score": 48.07692308,
+      "q1_score": 38.18681319,
+      "q3_score": 61.33241758,
+      "mean_score": 49.28621058,
+      "high_n": 6,
+      "high_fraction": 0.05769231,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": -0.34374028,
+        "a100_offer_log_pp": -0.16851276
+      },
+      "median_abs_btc_hash_rank": 52.06460206,
+      "median_abs_btc_price_rank": 50.54945055,
+      "direction_counts": {
+        "all_positive": 6,
+        "all_negative": 13,
+        "mixed_positive_negative": 59,
+        "one_sided_with_zero": 26,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "no_main_registered",
+      "n": 20,
+      "median_score": 54.09174159,
+      "q1_score": 39.9975025,
+      "q3_score": 70.12987013,
+      "mean_score": 53.71170496,
+      "high_n": 4,
+      "high_fraction": 0.2,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": 0.62621736,
+        "a100_offer_log_pp": 0.03099736
+      },
+      "median_abs_btc_hash_rank": 44.22244422,
+      "median_abs_btc_price_rank": 35.54778555,
+      "direction_counts": {
+        "all_positive": 0,
+        "all_negative": 2,
+        "mixed_positive_negative": 12,
+        "one_sided_with_zero": 6,
+        "all_zero": 0
+      }
+    },
+    {
+      "group": "all",
+      "n": 124,
+      "median_score": 49.07176157,
+      "q1_score": 38.18681319,
+      "q3_score": 63.04945055,
+      "mean_score": 50,
+      "high_n": 10,
+      "high_fraction": 0.08064516,
+      "median_signed_log_pp": {
+        "token_sensitivity_log_pp": 0,
+        "h100_offer_log_pp": -0.20812645,
+        "a100_offer_log_pp": -0.16851276
+      },
+      "median_abs_btc_hash_rank": 50,
+      "median_abs_btc_price_rank": 50,
+      "direction_counts": {
+        "all_positive": 6,
+        "all_negative": 15,
+        "mixed_positive_negative": 71,
+        "one_sided_with_zero": 32,
+        "all_zero": 0
+      }
+    }
+  ],
+  "mean_score_difference_main_minus_no_main": -4.42549438,
+  "signed_correlations": [
+    {
+      "series": "token_sensitivity_log_pp",
+      "token_sensitivity_log_pp": 1,
+      "h100_offer_log_pp": -0.07045126,
+      "a100_offer_log_pp": 0.00558552,
+      "hashrate_eh_s_log_pp": 0.18000857,
+      "btc_usd_log_pp": -0.09041585
+    },
+    {
+      "series": "h100_offer_log_pp",
+      "token_sensitivity_log_pp": -0.07045126,
+      "h100_offer_log_pp": 1,
+      "a100_offer_log_pp": 0.38349201,
+      "hashrate_eh_s_log_pp": -0.18726857,
+      "btc_usd_log_pp": 0.00850184
+    },
+    {
+      "series": "a100_offer_log_pp",
+      "token_sensitivity_log_pp": 0.00558552,
+      "h100_offer_log_pp": 0.38349201,
+      "a100_offer_log_pp": 1,
+      "hashrate_eh_s_log_pp": -0.12567612,
+      "btc_usd_log_pp": 0.03866974
+    },
+    {
+      "series": "hashrate_eh_s_log_pp",
+      "token_sensitivity_log_pp": 0.18000857,
+      "h100_offer_log_pp": -0.18726857,
+      "a100_offer_log_pp": -0.12567612,
+      "hashrate_eh_s_log_pp": 1,
+      "btc_usd_log_pp": -0.00806589
+    },
+    {
+      "series": "btc_usd_log_pp",
+      "token_sensitivity_log_pp": -0.09041585,
+      "h100_offer_log_pp": 0.00850184,
+      "a100_offer_log_pp": 0.03866974,
+      "hashrate_eh_s_log_pp": -0.00806589,
+      "btc_usd_log_pp": 1
+    }
+  ],
+  "absolute_rank_correlations": [
+    {
+      "series": "token_sensitivity_log_pp",
+      "token_sensitivity_log_pp": 1,
+      "h100_offer_log_pp": 0.00431843,
+      "a100_offer_log_pp": -0.01152638,
+      "hashrate_eh_s_log_pp": 0.05236332,
+      "btc_usd_log_pp": 0.11384853
+    },
+    {
+      "series": "h100_offer_log_pp",
+      "token_sensitivity_log_pp": 0.00431843,
+      "h100_offer_log_pp": 1,
+      "a100_offer_log_pp": 0.04340198,
+      "hashrate_eh_s_log_pp": 0.03889296,
+      "btc_usd_log_pp": -0.06654681
+    },
+    {
+      "series": "a100_offer_log_pp",
+      "token_sensitivity_log_pp": -0.01152638,
+      "h100_offer_log_pp": 0.04340198,
+      "a100_offer_log_pp": 1,
+      "hashrate_eh_s_log_pp": -0.10883099,
+      "btc_usd_log_pp": 0.02132981
+    },
+    {
+      "series": "hashrate_eh_s_log_pp",
+      "token_sensitivity_log_pp": 0.05236332,
+      "h100_offer_log_pp": 0.03889296,
+      "a100_offer_log_pp": -0.10883099,
+      "hashrate_eh_s_log_pp": 1,
+      "btc_usd_log_pp": 0.10196277
+    },
+    {
+      "series": "btc_usd_log_pp",
+      "token_sensitivity_log_pp": 0.11384853,
+      "h100_offer_log_pp": -0.06654681,
+      "a100_offer_log_pp": 0.02132981,
+      "hashrate_eh_s_log_pp": 0.10196277,
+      "btc_usd_log_pp": 1
+    }
+  ],
+  "fits": [
+    {
+      "label": "primary",
+      "n": 124,
+      "status": "DESCRIPTIVE_ONLY",
+      "r_squared": 0.01601536,
+      "hash_partial_r_squared": 0.00005925,
+      "coefficients": [
+        {
+          "term": "intercept",
+          "coefficient": 51.63075192,
+          "hac4_se": 5.02425593,
+          "nominal95_low": 41.78339124,
+          "nominal95_high": 61.4781126
+        },
+        {
+          "term": "main_event",
+          "coefficient": -4.82765358,
+          "hac4_se": 4.08896069,
+          "nominal95_low": -12.84186928,
+          "nominal95_high": 3.18656211
+        },
+        {
+          "term": "abs_hash_rank_per10",
+          "coefficient": 0.04431501,
+          "hac4_se": 0.56060326,
+          "nominal95_low": -1.05444718,
+          "nominal95_high": 1.1430772
+        },
+        {
+          "term": "abs_btc_price_rank_per10",
+          "coefficient": 0.45713236,
+          "hac4_se": 0.49587243,
+          "nominal95_low": -0.51475975,
+          "nominal95_high": 1.42902447
+        },
+        {
+          "term": "live_era",
+          "coefficient": -0.33438293,
+          "hac4_se": 4.62099267,
+          "nominal95_low": -9.39136215,
+          "nominal95_high": 8.72259628
+        }
+      ]
+    },
+    {
+      "label": "token_raw",
+      "n": 124,
+      "status": "DESCRIPTIVE_ONLY",
+      "r_squared": 0.012602,
+      "hash_partial_r_squared": 0.00231231,
+      "coefficients": [
+        {
+          "term": "intercept",
+          "coefficient": 50.46638988,
+          "hac4_se": 5.093045,
+          "nominal95_low": 40.48420511,
+          "nominal95_high": 60.44857466
+        },
+        {
+          "term": "main_event",
+          "coefficient": -2.19611256,
+          "hac4_se": 4.25763055,
+          "nominal95_low": -10.5409151,
+          "nominal95_high": 6.14868998
+        },
+        {
+          "term": "abs_hash_rank_per10",
+          "coefficient": -0.27420881,
+          "hac4_se": 0.53821279,
+          "nominal95_low": -1.3290865,
+          "nominal95_high": 0.78066888
+        },
+        {
+          "term": "abs_btc_price_rank_per10",
+          "coefficient": 0.55740727,
+          "hac4_se": 0.55510578,
+          "nominal95_low": -0.53058006,
+          "nominal95_high": 1.6453946
+        },
+        {
+          "term": "live_era",
+          "coefficient": -0.15211169,
+          "hac4_se": 4.55608185,
+          "nominal95_low": -9.08186803,
+          "nominal95_high": 8.77764465
+        }
+      ]
+    },
+    {
+      "label": "token_dynamic",
+      "n": 124,
+      "status": "DESCRIPTIVE_ONLY",
+      "r_squared": 0.00939558,
+      "hash_partial_r_squared": 0.0012815,
+      "coefficients": [
+        {
+          "term": "intercept",
+          "coefficient": 51.79517526,
+          "hac4_se": 5.66421917,
+          "nominal95_low": 40.69350969,
+          "nominal95_high": 62.89684084
+        },
+        {
+          "term": "main_event",
+          "coefficient": -4.39961897,
+          "hac4_se": 4.84641389,
+          "nominal95_low": -13.89841565,
+          "nominal95_high": 5.09917771
+        },
+        {
+          "term": "abs_hash_rank_per10",
+          "coefficient": 0.22469316,
+          "hac4_se": 0.59515499,
+          "nominal95_low": -0.94178919,
+          "nominal95_high": 1.39117551
+        },
+        {
+          "term": "abs_btc_price_rank_per10",
+          "coefficient": 0.17049218,
+          "hac4_se": 0.54269653,
+          "nominal95_low": -0.89317347,
+          "nominal95_high": 1.23415784
+        },
+        {
+          "term": "live_era",
+          "coefficient": -0.30473551,
+          "hac4_se": 3.77197664,
+          "nominal95_low": -7.69767387,
+          "nominal95_high": 7.08820285
+        }
+      ]
+    },
+    {
+      "label": "equal_three_series",
+      "n": 124,
+      "status": "DESCRIPTIVE_ONLY",
+      "r_squared": 0.01805502,
+      "hash_partial_r_squared": 0.00014525,
+      "coefficients": [
+        {
+          "term": "intercept",
+          "coefficient": 53.94199298,
+          "hac4_se": 5.37062818,
+          "nominal95_low": 43.41575516,
+          "nominal95_high": 64.4682308
+        },
+        {
+          "term": "main_event",
+          "coefficient": -5.78535944,
+          "hac4_se": 3.8838268,
+          "nominal95_low": -13.39752009,
+          "nominal95_high": 1.82680121
+        },
+        {
+          "term": "abs_hash_rank_per10",
+          "coefficient": -0.06808524,
+          "hac4_se": 0.53792413,
+          "nominal95_low": -1.12239717,
+          "nominal95_high": 0.98622669
+        },
+        {
+          "term": "abs_btc_price_rank_per10",
+          "coefficient": 0.27146255,
+          "hac4_se": 0.51297073,
+          "nominal95_low": -0.7339416,
+          "nominal95_high": 1.2768667
+        },
+        {
+          "term": "live_era",
+          "coefficient": -0.40071754,
+          "hac4_se": 4.23590561,
+          "nominal95_low": -8.70293997,
+          "nominal95_high": 7.9015049
+        }
+      ]
+    },
+    {
+      "label": "era_backfill",
+      "n": 91,
+      "status": "DESCRIPTIVE_ONLY",
+      "r_squared": 0.00507878,
+      "hash_partial_r_squared": 0.00432897,
+      "coefficients": [
+        {
+          "term": "intercept",
+          "coefficient": 47.82589825,
+          "hac4_se": 5.85603704,
+          "nominal95_low": 36.34827657,
+          "nominal95_high": 59.30351994
+        },
+        {
+          "term": "main_event",
+          "coefficient": -0.35910692,
+          "hac4_se": 4.01610332,
+          "nominal95_low": -8.23052478,
+          "nominal95_high": 7.51231093
+        },
+        {
+          "term": "abs_hash_rank_per10",
+          "coefficient": 0.37875874,
+          "hac4_se": 0.6571194,
+          "nominal95_low": -0.90917161,
+          "nominal95_high": 1.66668909
+        },
+        {
+          "term": "abs_btc_price_rank_per10",
+          "coefficient": 0.1176228,
+          "hac4_se": 0.49214641,
+          "nominal95_low": -0.84696644,
+          "nominal95_high": 1.08221203
+        }
+      ]
+    },
+    {
+      "label": "era_vastai-exporter:8622",
+      "n": 33,
+      "status": "DESCRIPTIVE_ONLY",
+      "r_squared": 0.15994675,
+      "hash_partial_r_squared": 0.01611198,
+      "coefficients": [
+        {
+          "term": "intercept",
+          "coefficient": 56.97958368,
+          "hac4_se": 7.92129806,
+          "nominal95_low": 41.45412477,
+          "nominal95_high": 72.50504259
+        },
+        {
+          "term": "main_event",
+          "coefficient": -13.16403787,
+          "hac4_se": 7.87385529,
+          "nominal95_low": -28.59651066,
+          "nominal95_high": 2.26843492
+        },
+        {
+          "term": "abs_hash_rank_per10",
+          "coefficient": -0.70176311,
+          "hac4_se": 1.00416777,
+          "nominal95_low": -2.66989578,
+          "nominal95_high": 1.26636956
+        },
+        {
+          "term": "abs_btc_price_rank_per10",
+          "coefficient": 1.38017961,
+          "hac4_se": 1.12894416,
+          "nominal95_low": -0.83251028,
+          "nominal95_high": 3.59286951
+        }
+      ]
+    }
+  ],
+  "quarter_deletion": {
+    "fits": [
+      {
+        "label": "omit_2024Q2",
+        "n": 121,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.01859013,
+        "hash_partial_r_squared": 0.00050837,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 51.05659489,
+            "hac4_se": 4.99738051,
+            "nominal95_low": 41.26190907,
+            "nominal95_high": 60.85128071
+          },
+          {
+            "term": "main_event",
+            "coefficient": -4.9215863,
+            "hac4_se": 4.07254497,
+            "nominal95_low": -12.90362777,
+            "nominal95_high": 3.06045517
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.12784251,
+            "hac4_se": 0.55630254,
+            "nominal95_low": -0.96249042,
+            "nominal95_high": 1.21817545
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.49628764,
+            "hac4_se": 0.49918812,
+            "nominal95_low": -0.4821031,
+            "nominal95_high": 1.47467839
+          },
+          {
+            "term": "live_era",
+            "coefficient": -0.29963221,
+            "hac4_se": 4.67240527,
+            "nominal95_low": -9.45737827,
+            "nominal95_high": 8.85811384
+          }
+        ]
+      },
+      {
+        "label": "omit_2024Q3",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.01143331,
+        "hash_partial_r_squared": 0.00004432,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 49.62619458,
+            "hac4_se": 5.33286732,
+            "nominal95_low": 39.1739667,
+            "nominal95_high": 60.07842245
+          },
+          {
+            "term": "main_event",
+            "coefficient": -3.50990066,
+            "hac4_se": 4.73923379,
+            "nominal95_low": -12.79862821,
+            "nominal95_high": 5.77882689
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.03856462,
+            "hac4_se": 0.62047977,
+            "nominal95_low": -1.17755339,
+            "nominal95_high": 1.25468263
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.42833932,
+            "hac4_se": 0.54988566,
+            "nominal95_low": -0.64941677,
+            "nominal95_high": 1.50609542
+          },
+          {
+            "term": "live_era",
+            "coefficient": 0.80466198,
+            "hac4_se": 4.75116774,
+            "nominal95_low": -8.50745568,
+            "nominal95_high": 10.11677964
+          }
+        ]
+      },
+      {
+        "label": "omit_2024Q4",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.03567841,
+        "hash_partial_r_squared": 0.00250492,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 56.23752916,
+            "hac4_se": 4.80772893,
+            "nominal95_low": 46.81455361,
+            "nominal95_high": 65.66050471
+          },
+          {
+            "term": "main_event",
+            "coefficient": -6.36573536,
+            "hac4_se": 4.10795687,
+            "nominal95_low": -14.41718287,
+            "nominal95_high": 1.68571215
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": -0.28248801,
+            "hac4_se": 0.57785699,
+            "nominal95_low": -1.41506689,
+            "nominal95_high": 0.85009087
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.62610294,
+            "hac4_se": 0.54053489,
+            "nominal95_low": -0.43332597,
+            "nominal95_high": 1.68553185
+          },
+          {
+            "term": "live_era",
+            "coefficient": -2.94017595,
+            "hac4_se": 4.40452826,
+            "nominal95_low": -11.5728927,
+            "nominal95_high": 5.6925408
+          }
+        ]
+      },
+      {
+        "label": "omit_2025Q1",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.02900786,
+        "hash_partial_r_squared": 0.00014523,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 53.60089841,
+            "hac4_se": 5.43217365,
+            "nominal95_low": 42.9540337,
+            "nominal95_high": 64.24776312
+          },
+          {
+            "term": "main_event",
+            "coefficient": -6.93497445,
+            "hac4_se": 4.24171821,
+            "nominal95_low": -15.24858936,
+            "nominal95_high": 1.37864047
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": -0.06768715,
+            "hac4_se": 0.57586966,
+            "nominal95_low": -1.19637095,
+            "nominal95_high": 1.06099665
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.39414029,
+            "hac4_se": 0.519373,
+            "nominal95_low": -0.62381209,
+            "nominal95_high": 1.41209266
+          },
+          {
+            "term": "live_era",
+            "coefficient": 0.23075518,
+            "hac4_se": 4.7039844,
+            "nominal95_low": -8.98888483,
+            "nominal95_high": 9.45039518
+          }
+        ]
+      },
+      {
+        "label": "omit_2025Q2",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.02453579,
+        "hash_partial_r_squared": 0.00177064,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 51.910599,
+            "hac4_se": 5.19257113,
+            "nominal95_low": 41.73334661,
+            "nominal95_high": 62.0878514
+          },
+          {
+            "term": "main_event",
+            "coefficient": -5.58932896,
+            "hac4_se": 4.35407961,
+            "nominal95_low": -14.12316818,
+            "nominal95_high": 2.94451025
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": -0.24482463,
+            "hac4_se": 0.6048308,
+            "nominal95_low": -1.43027121,
+            "nominal95_high": 0.94062196
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.57534032,
+            "hac4_se": 0.51100804,
+            "nominal95_low": -0.42621703,
+            "nominal95_high": 1.57689767
+          },
+          {
+            "term": "live_era",
+            "coefficient": 0.84053627,
+            "hac4_se": 4.61487024,
+            "nominal95_low": -8.2044432,
+            "nominal95_high": 9.88551573
+          }
+        ]
+      },
+      {
+        "label": "omit_2025Q3",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.01108025,
+        "hash_partial_r_squared": 0.00130196,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 52.00966145,
+            "hac4_se": 5.57033565,
+            "nominal95_low": 41.0920042,
+            "nominal95_high": 62.9273187
+          },
+          {
+            "term": "main_event",
+            "coefficient": -4.27055449,
+            "hac4_se": 4.45226133,
+            "nominal95_low": -12.99682634,
+            "nominal95_high": 4.45571737
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.21068574,
+            "hac4_se": 0.58153442,
+            "nominal95_low": -0.92910079,
+            "nominal95_high": 1.35047226
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.22369404,
+            "hac4_se": 0.51469965,
+            "nominal95_low": -0.78509873,
+            "nominal95_high": 1.23248681
+          },
+          {
+            "term": "live_era",
+            "coefficient": -0.81688106,
+            "hac4_se": 4.8104604,
+            "nominal95_low": -10.24521018,
+            "nominal95_high": 8.61144807
+          }
+        ]
+      },
+      {
+        "label": "omit_2025Q4",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.01834546,
+        "hash_partial_r_squared": 0.00045856,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 50.80500304,
+            "hac4_se": 5.26588857,
+            "nominal95_low": 40.48405109,
+            "nominal95_high": 61.12595499
+          },
+          {
+            "term": "main_event",
+            "coefficient": -4.8514064,
+            "hac4_se": 4.19084946,
+            "nominal95_low": -13.0653204,
+            "nominal95_high": 3.3625076
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.12646013,
+            "hac4_se": 0.61083708,
+            "nominal95_low": -1.07075855,
+            "nominal95_high": 1.3236788
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.56808537,
+            "hac4_se": 0.57449927,
+            "nominal95_low": -0.55791251,
+            "nominal95_high": 1.69408325
+          },
+          {
+            "term": "live_era",
+            "coefficient": -0.45541032,
+            "hac4_se": 4.78506905,
+            "nominal95_low": -9.83397332,
+            "nominal95_high": 8.92315268
+          }
+        ]
+      },
+      {
+        "label": "omit_2026Q1",
+        "n": 113,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.03294357,
+        "hash_partial_r_squared": 0.00110396,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 51.50166553,
+            "hac4_se": 5.29382673,
+            "nominal95_low": 41.1259558,
+            "nominal95_high": 61.87737526
+          },
+          {
+            "term": "main_event",
+            "coefficient": -6.92272273,
+            "hac4_se": 4.3923116,
+            "nominal95_low": -15.53149527,
+            "nominal95_high": 1.68604982
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.18880729,
+            "hac4_se": 0.56548604,
+            "nominal95_low": -0.91952499,
+            "nominal95_high": 1.29713956
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.69471525,
+            "hac4_se": 0.49548736,
+            "nominal95_low": -0.27642214,
+            "nominal95_high": 1.66585263
+          },
+          {
+            "term": "live_era",
+            "coefficient": 0.39483871,
+            "hac4_se": 4.60629587,
+            "nominal95_low": -8.6333353,
+            "nominal95_high": 9.42301271
+          }
+        ]
+      },
+      {
+        "label": "omit_2026Q2",
+        "n": 111,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.01719495,
+        "hash_partial_r_squared": 0.0010543,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 49.35834515,
+            "hac4_se": 5.58653418,
+            "nominal95_low": 38.40893936,
+            "nominal95_high": 60.30775093
+          },
+          {
+            "term": "main_event",
+            "coefficient": -3.50186114,
+            "hac4_se": 4.41079287,
+            "nominal95_low": -12.1468563,
+            "nominal95_high": 5.14313402
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.19165537,
+            "hac4_se": 0.63118337,
+            "nominal95_low": -1.0454413,
+            "nominal95_high": 1.42875204
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.53699465,
+            "hac4_se": 0.50452956,
+            "nominal95_low": -0.45186511,
+            "nominal95_high": 1.52585442
+          },
+          {
+            "term": "live_era",
+            "coefficient": 1.87360907,
+            "hac4_se": 6.21701138,
+            "nominal95_low": -10.31150933,
+            "nominal95_high": 14.05872747
+          }
+        ]
+      },
+      {
+        "label": "omit_2026Q3",
+        "n": 114,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.00498689,
+        "hash_partial_r_squared": 0.00296925,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 49.48533242,
+            "hac4_se": 5.0769918,
+            "nominal95_low": 39.53461134,
+            "nominal95_high": 59.4360535
+          },
+          {
+            "term": "main_event",
+            "coefficient": -0.75838197,
+            "hac4_se": 3.63442975,
+            "nominal95_low": -7.88173338,
+            "nominal95_high": 6.36496945
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": 0.30709722,
+            "hac4_se": 0.55321169,
+            "nominal95_low": -0.77717777,
+            "nominal95_high": 1.39137221
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": -0.07415536,
+            "hac4_se": 0.46938473,
+            "nominal95_low": -0.99413254,
+            "nominal95_high": 0.84582181
+          },
+          {
+            "term": "live_era",
+            "coefficient": 1.57560261,
+            "hac4_se": 5.20625437,
+            "nominal95_low": -8.62846846,
+            "nominal95_high": 11.77967367
+          }
+        ]
+      },
+      {
+        "label": "omit_2026Q4",
+        "n": 115,
+        "status": "DESCRIPTIVE_ONLY",
+        "r_squared": 0.03189526,
+        "hash_partial_r_squared": 0.00059941,
+        "coefficients": [
+          {
+            "term": "intercept",
+            "coefficient": 52.49869253,
+            "hac4_se": 5.02620657,
+            "nominal95_low": 42.64750868,
+            "nominal95_high": 62.34987637
+          },
+          {
+            "term": "main_event",
+            "coefficient": -5.33820412,
+            "hac4_se": 4.20042734,
+            "nominal95_low": -13.57089043,
+            "nominal95_high": 2.89448218
+          },
+          {
+            "term": "abs_hash_rank_per10",
+            "coefficient": -0.1400762,
+            "hac4_se": 0.57656329,
+            "nominal95_low": -1.27011948,
+            "nominal95_high": 0.98996708
+          },
+          {
+            "term": "abs_btc_price_rank_per10",
+            "coefficient": 0.5554584,
+            "hac4_se": 0.49540367,
+            "nominal95_low": -0.41551496,
+            "nominal95_high": 1.52643176
+          },
+          {
+            "term": "live_era",
+            "coefficient": -4.76318344,
+            "hac4_se": 4.29221608,
+            "nominal95_low": -13.17577237,
+            "nominal95_high": 3.64940549
+          }
+        ]
+      }
+    ],
+    "main_event": {
+      "n_fits": 11,
+      "min": -6.93497445,
+      "max": -0.75838197,
+      "positive": 0,
+      "negative": 11,
+      "zero": 0
+    },
+    "hash": {
+      "n_fits": 11,
+      "min": -0.28248801,
+      "max": 0.30709722,
+      "positive": 7,
+      "negative": 4,
+      "zero": 0
+    }
+  },
+  "top10_calendar_weeks": [
+    {
+      "week_ending": "2025-06-01",
+      "era": "backfill",
+      "group": "open_only",
+      "score": 91.75824176,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.1639899325,
+        "h100_offer_log_pp": -6.7689374311,
+        "a100_offer_log_pp": -11.1463961328,
+        "hashrate_eh_s_log_pp": 4.6554091163,
+        "btc_usd_log_pp": -1.5034303401
+      },
+      "event_records": 2,
+      "org_day_clusters": 1,
+      "events": [
+        {
+          "date": "2025-05-28",
+          "organization": "DeepSeek",
+          "model": "DeepSeek-R1-0528",
+          "role": "open_weight_release"
+        },
+        {
+          "date": "2025-05-28",
+          "organization": "DeepSeek",
+          "model": "DeepSeek-R1-0528",
+          "role": "open_family_service"
+        }
+      ]
+    },
+    {
+      "week_ending": "2025-02-02",
+      "era": "backfill",
+      "group": "mixed",
+      "score": 86.81318681,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.1180237344,
+        "h100_offer_log_pp": -4.4998832089,
+        "a100_offer_log_pp": -9.1111044745,
+        "hashrate_eh_s_log_pp": 8.3937820208,
+        "btc_usd_log_pp": -2.3201227517
+      },
+      "event_records": 4,
+      "org_day_clusters": 4,
+      "events": [
+        {
+          "date": "2025-01-27",
+          "organization": "DeepSeek",
+          "model": "Janus-Pro 1B/7B",
+          "role": "open_weight_release"
+        },
+        {
+          "date": "2025-01-28",
+          "organization": "Qwen",
+          "model": "Qwen2.5-Max",
+          "role": "closed_service_candidate"
+        },
+        {
+          "date": "2025-01-30",
+          "organization": "Mistral AI",
+          "model": "Mistral Small 3",
+          "role": "open_weight_release"
+        },
+        {
+          "date": "2025-01-31",
+          "organization": "OpenAI",
+          "model": "o3-mini",
+          "role": "closed_service_candidate"
+        }
+      ]
+    },
+    {
+      "week_ending": "2025-03-09",
+      "era": "backfill",
+      "group": "open_only",
+      "score": 81.04395604,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.1194726222,
+        "h100_offer_log_pp": 1.5489527074,
+        "a100_offer_log_pp": -14.4067290412,
+        "hashrate_eh_s_log_pp": 2.8130381884,
+        "btc_usd_log_pp": -0.9521129278
+      },
+      "event_records": 3,
+      "org_day_clusters": 3,
+      "events": [
+        {
+          "date": "2025-03-04",
+          "organization": "Cohere",
+          "model": "Aya Vision 8B/32B",
+          "role": "open_weight_release"
+        },
+        {
+          "date": "2025-03-06",
+          "organization": "AI21 Labs",
+          "model": "Jamba 1.6 Mini/Large",
+          "role": "open_weight_release"
+        },
+        {
+          "date": "2025-03-06",
+          "organization": "Qwen",
+          "model": "QwQ-32B",
+          "role": "open_weight_release"
+        }
+      ]
+    },
+    {
+      "week_ending": "2024-07-28",
+      "era": "backfill",
+      "group": "open_only",
+      "score": 80.76923077,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.0545886285,
+        "h100_offer_log_pp": -2.7577259481,
+        "a100_offer_log_pp": 12.2681585514,
+        "hashrate_eh_s_log_pp": 5.6205036815,
+        "btc_usd_log_pp": 1.8628616662
+      },
+      "event_records": 2,
+      "org_day_clusters": 2,
+      "events": [
+        {
+          "date": "2024-07-23",
+          "organization": "Meta",
+          "model": "Llama 3.1",
+          "role": "open_weight_release"
+        },
+        {
+          "date": "2024-07-24",
+          "organization": "Mistral AI",
+          "model": "Mistral Large 2",
+          "role": "open_weight_release"
+        }
+      ]
+    },
+    {
+      "week_ending": "2024-06-23",
+      "era": "backfill",
+      "group": "closed_only",
+      "score": 80.21978022,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.4021352531,
+        "h100_offer_log_pp": -4.459313443,
+        "a100_offer_log_pp": 2.8208638995,
+        "hashrate_eh_s_log_pp": -1.2596667876,
+        "btc_usd_log_pp": -3.8067903502
+      },
+      "event_records": 1,
+      "org_day_clusters": 1,
+      "events": [
+        {
+          "date": "2024-06-20",
+          "organization": "Anthropic",
+          "model": "Claude 3.5 Sonnet (June release)",
+          "role": "closed_service_candidate"
+        }
+      ]
+    },
+    {
+      "week_ending": "2026-08-23",
+      "era": "vastai-exporter:8622",
+      "group": "other_registered",
+      "score": 79.54545455,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.6213082593,
+        "h100_offer_log_pp": 6.0463231009,
+        "a100_offer_log_pp": 3.9545315634,
+        "hashrate_eh_s_log_pp": -3.4076099296,
+        "btc_usd_log_pp": 12.9910966518
+      },
+      "event_records": 1,
+      "org_day_clusters": 1,
+      "events": [
+        {
+          "date": "2026-08-21",
+          "organization": "DeepSeek",
+          "model": "DeepSeek-V4 Flash Vision Exp",
+          "role": "other_market"
+        }
+      ]
+    },
+    {
+      "week_ending": "2024-09-01",
+      "era": "backfill",
+      "group": "none_registered",
+      "score": 79.3956044,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.1120461577,
+        "h100_offer_log_pp": -1.6455830026,
+        "a100_offer_log_pp": -9.3028341656,
+        "hashrate_eh_s_log_pp": -1.753318878,
+        "btc_usd_log_pp": -3.8318500323
+      },
+      "event_records": 0,
+      "org_day_clusters": 0,
+      "events": []
+    },
+    {
+      "week_ending": "2025-02-09",
+      "era": "backfill",
+      "group": "closed_only",
+      "score": 77.47252747,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": 0.8364818216,
+        "h100_offer_log_pp": -2.5839649576,
+        "a100_offer_log_pp": 2.5391568102,
+        "hashrate_eh_s_log_pp": -2.8268901229,
+        "btc_usd_log_pp": -4.3650923749
+      },
+      "event_records": 3,
+      "org_day_clusters": 1,
+      "events": [
+        {
+          "date": "2025-02-05",
+          "organization": "Google",
+          "model": "Gemini 2.0 Flash",
+          "role": "closed_service_candidate"
+        },
+        {
+          "date": "2025-02-05",
+          "organization": "Google",
+          "model": "Gemini 2.0 Flash-Lite",
+          "role": "closed_service_candidate"
+        },
+        {
+          "date": "2025-02-05",
+          "organization": "Google",
+          "model": "Gemini 2.0 Pro experimental",
+          "role": "closed_service_candidate"
+        }
+      ]
+    },
+    {
+      "week_ending": "2026-06-21",
+      "era": "vastai-exporter:8622",
+      "group": "none_registered",
+      "score": 77.27272727,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": -0.1652088891,
+        "h100_offer_log_pp": -12.177660319,
+        "a100_offer_log_pp": -2.6574196256,
+        "hashrate_eh_s_log_pp": 3.1425384596,
+        "btc_usd_log_pp": 1.5260520446
+      },
+      "event_records": 0,
+      "org_day_clusters": 0,
+      "events": []
+    },
+    {
+      "week_ending": "2026-08-30",
+      "era": "vastai-exporter:8622",
+      "group": "none_registered",
+      "score": 75,
+      "signed_log_pp": {
+        "token_sensitivity_log_pp": 0.21234813,
+        "h100_offer_log_pp": 0.960356704,
+        "a100_offer_log_pp": -6.4561097943,
+        "hashrate_eh_s_log_pp": 3.3656493214,
+        "btc_usd_log_pp": 8.7190054986
+      },
+      "event_records": 0,
+      "org_day_clusters": 0,
+      "events": []
+    }
+  ],
+  "checks": {
+    "within_era_rank_mean_checks": 14,
+    "successful_regressions": 17,
+    "max_abs_qr_coefficient_error": 0,
+    "max_abs_residual_orthogonality": 0,
+    "max_abs_hac_variance_error": 0,
+    "cohort_partition": true,
+    "return_level_reconciliation": true,
+    "independent_calendar_assignment": true,
+    "synthetic_tie_and_correlation": true
+  },
+  "new_market_observations": 0,
+  "new_production_forecasts": 0,
+  "new_causal_estimates": 0,
+  "scientific_scope": "No predictive or causal claim; CP37 fixed historical forecast unchanged. Coin Metrics Community Data CC BY-NC 4.0; inherited source terms retained."
+}

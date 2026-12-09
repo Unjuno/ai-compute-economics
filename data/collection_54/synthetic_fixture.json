@@ -1,0 +1,729 @@
+{
+  "mode": "SYNTHETIC_TEST_ONLY",
+  "warning": "Fictional validation fixtures only; no market observations or real predictions.",
+  "records": [
+    {
+      "prediction_id": "b7dac400b35d255ed2a33b7c5b66e080cf3493b9c5ad0352d27be86b097ff9f7",
+      "body_sha256": "1088574edd6616d50cf2440a2906ce26c095d7595c2ee0c55c769d641b0d7b60",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "target_start_utc": "2027-01-11T00:00:00Z",
+        "target_end_utc": "2027-01-18T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "zero_return",
+        "model_recipe_sha256": "77b74a98bc5a0795ba9a6b207e049b2377203df4c94f508b9a272086bb9cadaa",
+        "issued_utc": "2027-01-09T00:00:00Z",
+        "saved_utc": "2027-01-09T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_0",
+            "artifact_sha256": "aef425feff21e896cf82a54cf99b265383ab746575b8b43f46fe2717277f77f3",
+            "role": "lagged_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_0",
+            "artifact_sha256": "2eb4f9b16d57a8a96933469f624f4b2aabc7ead6c27eb3bcd70d89c9c9851adb",
+            "role": "btc_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_0",
+            "artifact_sha256": "e2d7c9f688db598c3a7082d8220385fa76cfebe49499490ef39693f38206d4a8",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "ce71721929ad73d19cfe7ee5f27f0c6ba7b9902af7335c7b0b101647b096f560",
+      "body_sha256": "90ed75f3be859a2a33aec22f33d17f90798baca5d9f6715acf4a08889c33a5cb",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "target_start_utc": "2027-01-11T00:00:00Z",
+        "target_end_utc": "2027-01-18T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history",
+        "model_recipe_sha256": "3683f6addd1b6728fac59f8f8e020eb3e2b61e43f75890e5314604dd69f80d0f",
+        "issued_utc": "2027-01-09T00:00:00Z",
+        "saved_utc": "2027-01-09T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_0",
+            "artifact_sha256": "aef425feff21e896cf82a54cf99b265383ab746575b8b43f46fe2717277f77f3",
+            "role": "lagged_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_0",
+            "artifact_sha256": "2eb4f9b16d57a8a96933469f624f4b2aabc7ead6c27eb3bcd70d89c9c9851adb",
+            "role": "btc_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_0",
+            "artifact_sha256": "e2d7c9f688db598c3a7082d8220385fa76cfebe49499490ef39693f38206d4a8",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          }
+        ],
+        "value": "1"
+      }
+    },
+    {
+      "prediction_id": "704198468f294c521cfa5b9e6c1ddf2b7150e2e13ae207cd3b70845c0ac770f1",
+      "body_sha256": "a7280db499d9925cb4282346c2ab150a443661dc1306f3a006e4442271632486",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "target_start_utc": "2027-01-11T00:00:00Z",
+        "target_end_utc": "2027-01-18T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history_btc_price",
+        "model_recipe_sha256": "90afc7e98c39f58e5821b5fb4c3decffd46f014a1ae62c8f366a3e8ca135791f",
+        "issued_utc": "2027-01-09T00:00:00Z",
+        "saved_utc": "2027-01-09T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_0",
+            "artifact_sha256": "aef425feff21e896cf82a54cf99b265383ab746575b8b43f46fe2717277f77f3",
+            "role": "lagged_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_0",
+            "artifact_sha256": "2eb4f9b16d57a8a96933469f624f4b2aabc7ead6c27eb3bcd70d89c9c9851adb",
+            "role": "btc_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_0",
+            "artifact_sha256": "e2d7c9f688db598c3a7082d8220385fa76cfebe49499490ef39693f38206d4a8",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          }
+        ],
+        "value": "1.5"
+      }
+    },
+    {
+      "prediction_id": "6f6c75465e590a601dc6b218f5eb4e4ac0169769262b21062c4ee8988acb5158",
+      "body_sha256": "54b3ffdda0b6ce24a764518cfe5b2655f6369eb7c4af725ca1103bb4890d2d8a",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+        "target_start_utc": "2027-01-11T00:00:00Z",
+        "target_end_utc": "2027-01-18T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "hashrate_augmented",
+        "model_recipe_sha256": "aa0477f54d3d20941f127516f91fb7af06f1e8f9af4255e4cc9e36f96afa6382",
+        "issued_utc": "2027-01-09T00:00:00Z",
+        "saved_utc": "2027-01-09T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_0",
+            "artifact_sha256": "aef425feff21e896cf82a54cf99b265383ab746575b8b43f46fe2717277f77f3",
+            "role": "lagged_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_0",
+            "artifact_sha256": "2eb4f9b16d57a8a96933469f624f4b2aabc7ead6c27eb3bcd70d89c9c9851adb",
+            "role": "btc_price",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_0",
+            "artifact_sha256": "e2d7c9f688db598c3a7082d8220385fa76cfebe49499490ef39693f38206d4a8",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-08T00:00:00Z",
+            "observation_end_utc": "2027-01-07T00:00:00Z"
+          }
+        ],
+        "value": "2"
+      }
+    },
+    {
+      "prediction_id": "7ace373053cf99dbe752b50b8a34127fc3050abc2097d08bf3b465ae766e1232",
+      "body_sha256": "5ef3437f9f950b75e106fc6036041c908c46986418daef1ed71f8b67c2a62b5a",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "target_start_utc": "2027-01-18T00:00:00Z",
+        "target_end_utc": "2027-01-25T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "zero_return",
+        "model_recipe_sha256": "77b74a98bc5a0795ba9a6b207e049b2377203df4c94f508b9a272086bb9cadaa",
+        "issued_utc": "2027-01-16T00:00:00Z",
+        "saved_utc": "2027-01-16T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_1",
+            "artifact_sha256": "abcd07dc29c231bb0dbe06c5ac7c6b10188b3c5528946cc2aca39d088f531015",
+            "role": "lagged_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_1",
+            "artifact_sha256": "e18792b24ee7eae3bb05077dfea0d595c17c12ae67fe2657e7744fc34c07dd86",
+            "role": "btc_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_1",
+            "artifact_sha256": "c1b57e5fb348db06b7159f8b7d92daeb5dd672dcc55acd61f6eda91d7e64bc5e",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "a38ba5538e74f70c338bc6ff07a9b7c597b5ead3c0e28a464d60a7e539a858e8",
+      "body_sha256": "bafb4758d2670504844935f91d6048d55c66d92411b6669f9094fb4b7204a853",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "target_start_utc": "2027-01-18T00:00:00Z",
+        "target_end_utc": "2027-01-25T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history",
+        "model_recipe_sha256": "3683f6addd1b6728fac59f8f8e020eb3e2b61e43f75890e5314604dd69f80d0f",
+        "issued_utc": "2027-01-16T00:00:00Z",
+        "saved_utc": "2027-01-16T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_1",
+            "artifact_sha256": "abcd07dc29c231bb0dbe06c5ac7c6b10188b3c5528946cc2aca39d088f531015",
+            "role": "lagged_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_1",
+            "artifact_sha256": "e18792b24ee7eae3bb05077dfea0d595c17c12ae67fe2657e7744fc34c07dd86",
+            "role": "btc_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_1",
+            "artifact_sha256": "c1b57e5fb348db06b7159f8b7d92daeb5dd672dcc55acd61f6eda91d7e64bc5e",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "3bd51aede6f7edbcac97415b9feb656791de1174297caefcb4b150e1bdc72165",
+      "body_sha256": "8c8368f08e23a1abcc9a3cc8c3175c636578d8b881ece2c1a2069ffa76052a41",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "target_start_utc": "2027-01-18T00:00:00Z",
+        "target_end_utc": "2027-01-25T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history_btc_price",
+        "model_recipe_sha256": "90afc7e98c39f58e5821b5fb4c3decffd46f014a1ae62c8f366a3e8ca135791f",
+        "issued_utc": "2027-01-16T00:00:00Z",
+        "saved_utc": "2027-01-16T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_1",
+            "artifact_sha256": "abcd07dc29c231bb0dbe06c5ac7c6b10188b3c5528946cc2aca39d088f531015",
+            "role": "lagged_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_1",
+            "artifact_sha256": "e18792b24ee7eae3bb05077dfea0d595c17c12ae67fe2657e7744fc34c07dd86",
+            "role": "btc_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_1",
+            "artifact_sha256": "c1b57e5fb348db06b7159f8b7d92daeb5dd672dcc55acd61f6eda91d7e64bc5e",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "b84ee724d3ae89bfc477597b71f663adf226203f5eef96c557c2cd5f39712bac",
+      "body_sha256": "2e20a4f98429e5eb731814d76d66cbead5e41b27d9e5f467b3c776d3c8de6736",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+        "target_start_utc": "2027-01-18T00:00:00Z",
+        "target_end_utc": "2027-01-25T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "hashrate_augmented",
+        "model_recipe_sha256": "aa0477f54d3d20941f127516f91fb7af06f1e8f9af4255e4cc9e36f96afa6382",
+        "issued_utc": "2027-01-16T00:00:00Z",
+        "saved_utc": "2027-01-16T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_1",
+            "artifact_sha256": "abcd07dc29c231bb0dbe06c5ac7c6b10188b3c5528946cc2aca39d088f531015",
+            "role": "lagged_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_1",
+            "artifact_sha256": "e18792b24ee7eae3bb05077dfea0d595c17c12ae67fe2657e7744fc34c07dd86",
+            "role": "btc_price",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_1",
+            "artifact_sha256": "c1b57e5fb348db06b7159f8b7d92daeb5dd672dcc55acd61f6eda91d7e64bc5e",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-15T00:00:00Z",
+            "observation_end_utc": "2027-01-14T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "d5ed1db9bc3580afbc415a91f9bfd5ade9851f1cae8d8551dc64ecc5813506fc",
+      "body_sha256": "240149273ce96c4bf60d31d190088467bf73e01b538999be12ca48485f9f6bd9",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+        "target_start_utc": "2027-01-25T00:00:00Z",
+        "target_end_utc": "2027-02-01T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "zero_return",
+        "model_recipe_sha256": "77b74a98bc5a0795ba9a6b207e049b2377203df4c94f508b9a272086bb9cadaa",
+        "issued_utc": "2027-01-23T00:00:00Z",
+        "saved_utc": "2027-01-23T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_2",
+            "artifact_sha256": "d30ec059c835cc7b9d3f12824c619c2d035c4964e59d71fc595524bc9b534162",
+            "role": "lagged_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_2",
+            "artifact_sha256": "cb17ff2f23ed0c433893b8957e447dab5e266ca1b85402bc6486ebb12a0e5c04",
+            "role": "btc_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_2",
+            "artifact_sha256": "8b69375294db524d488350997cb07e361e894ec61b25b71e2d98ac22dbc2aba6",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "b629a082bf978a40f2152e50f9a023cd1a78c6da3baaa7e3f0b97cb026f11308",
+      "body_sha256": "0c96818f7f4af829fad52bceac5a19d7ba6dea3818bcde00345482290e5e8026",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+        "target_start_utc": "2027-01-25T00:00:00Z",
+        "target_end_utc": "2027-02-01T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history",
+        "model_recipe_sha256": "3683f6addd1b6728fac59f8f8e020eb3e2b61e43f75890e5314604dd69f80d0f",
+        "issued_utc": "2027-01-23T00:00:00Z",
+        "saved_utc": "2027-01-23T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_2",
+            "artifact_sha256": "d30ec059c835cc7b9d3f12824c619c2d035c4964e59d71fc595524bc9b534162",
+            "role": "lagged_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_2",
+            "artifact_sha256": "cb17ff2f23ed0c433893b8957e447dab5e266ca1b85402bc6486ebb12a0e5c04",
+            "role": "btc_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_2",
+            "artifact_sha256": "8b69375294db524d488350997cb07e361e894ec61b25b71e2d98ac22dbc2aba6",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          }
+        ],
+        "value": "2"
+      }
+    },
+    {
+      "prediction_id": "17a7020c6197d0c17889e139ba22fbb36c594515187e72603c59992de752bf5c",
+      "body_sha256": "dcb1a777c80175364dbdd67cb6638f0a9ce9fef63eb218e110c96ac6fe15914a",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+        "target_start_utc": "2027-01-25T00:00:00Z",
+        "target_end_utc": "2027-02-01T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history_btc_price",
+        "model_recipe_sha256": "90afc7e98c39f58e5821b5fb4c3decffd46f014a1ae62c8f366a3e8ca135791f",
+        "issued_utc": "2027-01-23T00:00:00Z",
+        "saved_utc": "2027-01-23T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_2",
+            "artifact_sha256": "d30ec059c835cc7b9d3f12824c619c2d035c4964e59d71fc595524bc9b534162",
+            "role": "lagged_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_2",
+            "artifact_sha256": "cb17ff2f23ed0c433893b8957e447dab5e266ca1b85402bc6486ebb12a0e5c04",
+            "role": "btc_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_2",
+            "artifact_sha256": "8b69375294db524d488350997cb07e361e894ec61b25b71e2d98ac22dbc2aba6",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          }
+        ],
+        "value": "2"
+      }
+    },
+    {
+      "prediction_id": "32bbb2a449dca7375bd52d6c3b39e1920a82b6e5ab1a79d0017cb9b1457cac93",
+      "body_sha256": "22b7df63f26cdd375275bfdb2e73fd747b8f80c8bad68a0fbc4bd17963f12de5",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+        "target_start_utc": "2027-01-25T00:00:00Z",
+        "target_end_utc": "2027-02-01T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "hashrate_augmented",
+        "model_recipe_sha256": "aa0477f54d3d20941f127516f91fb7af06f1e8f9af4255e4cc9e36f96afa6382",
+        "issued_utc": "2027-01-23T00:00:00Z",
+        "saved_utc": "2027-01-23T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_2",
+            "artifact_sha256": "d30ec059c835cc7b9d3f12824c619c2d035c4964e59d71fc595524bc9b534162",
+            "role": "lagged_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_2",
+            "artifact_sha256": "cb17ff2f23ed0c433893b8957e447dab5e266ca1b85402bc6486ebb12a0e5c04",
+            "role": "btc_price",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_2",
+            "artifact_sha256": "8b69375294db524d488350997cb07e361e894ec61b25b71e2d98ac22dbc2aba6",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-22T00:00:00Z",
+            "observation_end_utc": "2027-01-21T00:00:00Z"
+          }
+        ],
+        "value": "2"
+      }
+    },
+    {
+      "prediction_id": "66869cc89fc77b4252680d8c0297fe19c17953fec694c6e60c9cc9db13ce06d2",
+      "body_sha256": "a3710a2e0ffc5a7424f0ae2eb8fb21552ecbebc17e20f20b5b14b0abb4345ec1",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c",
+        "target_start_utc": "2027-02-01T00:00:00Z",
+        "target_end_utc": "2027-02-08T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "zero_return",
+        "model_recipe_sha256": "77b74a98bc5a0795ba9a6b207e049b2377203df4c94f508b9a272086bb9cadaa",
+        "issued_utc": "2027-01-30T00:00:00Z",
+        "saved_utc": "2027-01-30T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_3",
+            "artifact_sha256": "8e157e3ba7fc6a8ff9d3d651e7b25bb82ca3dff75674fdafa4f7f2aff1e993d8",
+            "role": "lagged_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_3",
+            "artifact_sha256": "0a4402f90aa5e8706716453c3f16918c2200cd6abffbfac8b3851a15ff1f949d",
+            "role": "btc_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_3",
+            "artifact_sha256": "0d59053ed456577bae3780f727635eff5ffedff7b077c82e05075eb4190666a4",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          }
+        ],
+        "value": "0"
+      }
+    },
+    {
+      "prediction_id": "9f549bd0aa8fe9bbf04ae8d29e572e1a263218c66199c7c7f6018a14aab47f4a",
+      "body_sha256": "02758a9a8bb4e2f5d6504cf04ce6b82954951dfe08a8a99584ca11120652de8f",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c",
+        "target_start_utc": "2027-02-01T00:00:00Z",
+        "target_end_utc": "2027-02-08T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history",
+        "model_recipe_sha256": "3683f6addd1b6728fac59f8f8e020eb3e2b61e43f75890e5314604dd69f80d0f",
+        "issued_utc": "2027-01-30T00:00:00Z",
+        "saved_utc": "2027-01-30T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_3",
+            "artifact_sha256": "8e157e3ba7fc6a8ff9d3d651e7b25bb82ca3dff75674fdafa4f7f2aff1e993d8",
+            "role": "lagged_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_3",
+            "artifact_sha256": "0a4402f90aa5e8706716453c3f16918c2200cd6abffbfac8b3851a15ff1f949d",
+            "role": "btc_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_3",
+            "artifact_sha256": "0d59053ed456577bae3780f727635eff5ffedff7b077c82e05075eb4190666a4",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          }
+        ],
+        "value": "3"
+      }
+    },
+    {
+      "prediction_id": "4a9cf5e9b2d415ef7ef9784bd181f25b3b5b126064059e545b4e7d4555479fe4",
+      "body_sha256": "4abceb4771fb938e24b8669f7b917270362b76937f68fbd8ebc6cb5a233a2319",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c",
+        "target_start_utc": "2027-02-01T00:00:00Z",
+        "target_end_utc": "2027-02-08T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "own_history_btc_price",
+        "model_recipe_sha256": "90afc7e98c39f58e5821b5fb4c3decffd46f014a1ae62c8f366a3e8ca135791f",
+        "issued_utc": "2027-01-30T00:00:00Z",
+        "saved_utc": "2027-01-30T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_3",
+            "artifact_sha256": "8e157e3ba7fc6a8ff9d3d651e7b25bb82ca3dff75674fdafa4f7f2aff1e993d8",
+            "role": "lagged_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_3",
+            "artifact_sha256": "0a4402f90aa5e8706716453c3f16918c2200cd6abffbfac8b3851a15ff1f949d",
+            "role": "btc_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_3",
+            "artifact_sha256": "0d59053ed456577bae3780f727635eff5ffedff7b077c82e05075eb4190666a4",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          }
+        ],
+        "value": "3.5"
+      }
+    },
+    {
+      "prediction_id": "93c7b438836e894f8f4c91dcc9346e4d77a51590eab835428b7c71975bec2ce1",
+      "body_sha256": "33caff4c224f8667c825375304d5514f83b1d8a3d869c9fdec40feb10102fd01",
+      "body": {
+        "mode": "SYNTHETIC_TEST_ONLY",
+        "design_sha256": "3e83d70e67273b936ef48a1be090c793309a3f856bf6aa9471c807043d32be97",
+        "outcome_id": "h100_sxm_rented_offer",
+        "target_id": "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c",
+        "target_start_utc": "2027-02-01T00:00:00Z",
+        "target_end_utc": "2027-02-08T00:00:00Z",
+        "unit": "log_percentage_points",
+        "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+        "model_id": "hashrate_augmented",
+        "model_recipe_sha256": "aa0477f54d3d20941f127516f91fb7af06f1e8f9af4255e4cc9e36f96afa6382",
+        "issued_utc": "2027-01-30T00:00:00Z",
+        "saved_utc": "2027-01-30T00:00:01Z",
+        "input_evidence": [
+          {
+            "artifact_id": "SYNTHETIC_lagged_price_3",
+            "artifact_sha256": "8e157e3ba7fc6a8ff9d3d651e7b25bb82ca3dff75674fdafa4f7f2aff1e993d8",
+            "role": "lagged_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_price_3",
+            "artifact_sha256": "0a4402f90aa5e8706716453c3f16918c2200cd6abffbfac8b3851a15ff1f949d",
+            "role": "btc_price",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          },
+          {
+            "artifact_id": "SYNTHETIC_btc_hashrate_3",
+            "artifact_sha256": "0d59053ed456577bae3780f727635eff5ffedff7b077c82e05075eb4190666a4",
+            "role": "btc_hashrate",
+            "available_utc": "2027-01-29T00:00:00Z",
+            "observation_end_utc": "2027-01-28T00:00:00Z"
+          }
+        ],
+        "value": "4"
+      }
+    }
+  ],
+  "targets": [
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "target_id": "b1a6b0908a0de3ab0380f7f76312311fbc113fc76d3dbcb3e443370ff57ad724",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+      "target_start_utc": "2027-01-11T00:00:00Z",
+      "target_end_utc": "2027-01-18T00:00:00Z",
+      "value": "3",
+      "missing_reason": null,
+      "available_utc": "2027-01-18T02:00:00Z"
+    },
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "target_id": "5f39d8db812306d58cd89f3563723b296991e8f0eb9afb5e7eca2133667c8de9",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+      "target_start_utc": "2027-01-18T00:00:00Z",
+      "target_end_utc": "2027-01-25T00:00:00Z",
+      "value": "0",
+      "missing_reason": null,
+      "available_utc": "2027-01-25T02:00:00Z"
+    },
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "target_id": "0d34db5fc3602f8819a91b942ed53b492fda04b1bdceafcf8276bd98dc286582",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+      "target_start_utc": "2027-01-25T00:00:00Z",
+      "target_end_utc": "2027-02-01T00:00:00Z",
+      "value": null,
+      "missing_reason": "SYNTHETIC_MISSING",
+      "available_utc": "2027-02-01T02:00:00Z"
+    },
+    {
+      "mode": "SYNTHETIC_TEST_ONLY",
+      "target_id": "59321636365f9472c58e0ba182ca19cfe441bb49b86c8182a676434a9fdbf92c",
+      "outcome_id": "h100_sxm_rented_offer",
+      "unit": "log_percentage_points",
+      "price_definition_sha256": "0622104a43eb04533109e9a0fcd86c891a0f11a8a6ebcea4797e96cdb16a9153",
+      "target_start_utc": "2027-02-01T00:00:00Z",
+      "target_end_utc": "2027-02-08T00:00:00Z",
+      "value": "5",
+      "missing_reason": null,
+      "available_utc": "2027-02-08T02:00:00Z"
+    }
+  ],
+  "as_of_utc": "2027-02-11T00:00:00Z"
+}

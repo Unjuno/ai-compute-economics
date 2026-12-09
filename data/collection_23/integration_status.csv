@@ -1,0 +1,13 @@
+issue_id,status,integrated_result,remaining_blocker
+U01,OPEN_MEASUREMENT,595 source periods keep GPU price units and Huang rented-machine offer proxy distinct,Contract and invoice-linked GPU-hour prices unavailable; do not relabel proxies
+U02,PARTIAL_REPAIRED,GetDeploying split into Monday capture and weekly aggregate; five transition observations excluded; event-period endpoints outside event bin,Actual tariff-effective timestamps and some GPU capture support unknown; precise response lag still unidentified
+U03,ACCOUNTING_COMPLETE_MARKET_IDENTITY_OPEN,863 exact log decompositions and 7804 key transitions including 670 positive stable-key tariff changes,First/last catalogue appearance is not verified market entry/exit; aliases and price-record corrections persist
+U04,PARTIAL_COMPARISON,29 same-Friday TPI/LiteLLM dates and 28 return intervals; 144 in-period TPI event records categorized and checked,Historical membership and correction booking unresolved; TPI stays separate and excluded from causal estimates
+U05,OPEN_IDENTIFICATION,Model and official price-event overlaps retained by source calendar,Endogeneity common shocks and no identified counterfactual
+U06,PARTIAL_COMPARISON,Open/closed/mixed groups recalculated across 21 source regimes and four event-definition/date specifications,Closed status and comparable stage remain uncertain; no robust identified cohort effect
+U07,OPEN_IDENTIFICATION,289 lifecycle events and subsequent event overlap retained; known tariff events linked to 224 comparison windows,Repeated events and shared prices prevent individual causal attribution
+U08,PARTIAL_DIAGNOSTIC,Verified quality ZIP read; independent simple hedonic on 461 observations and 19 months; 10 sensitivity specifications; monthly GPU integration 165 rows,Author theta not re-estimated; original revised full estimation not replicated; quality and coverage selection materially affect estimates
+U09,OPEN_MEASUREMENT,Token and quality-adjusted posted-price diagnostics separated,Task success token use retries cache billed rates and latency not observed consistently
+U10,PARTIAL_CROSSWALK,32 event records linked to exact name/developer benchmark contexts; 14 have strict quality price months,No event-month strict quality price support; 289 lifecycle records not complete population; no forced model identity joins
+U11,OPEN_MEASUREMENT,Huang rental-state share retained in separate field,Capacity demand GPU telemetry and workload quantity unavailable
+U12,OPEN_INFERENCE,Exact accounting and deterministic sensitivity; independent numerical verification,No justified independent sampling model minimum effect power or confidence intervals

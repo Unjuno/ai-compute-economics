@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "observed_date_jst": "2026-12-08",
+  "scope": "Sanitized live task settings checked before the first scheduled run; no private task identifier or instruction transcript.",
+  "enabled": true,
+  "timing_mode": "flexible_schedule",
+  "timezone": "Asia/Tokyo",
+  "dtstart": "2026-12-15T08:00:00+09:00",
+  "rrule": "FREQ=WEEKLY;BYDAY=TU;COUNT=52",
+  "run_count": 52,
+  "last_run": null,
+  "next_run": "2026-12-15T08:00:00+09:00",
+  "planned_sources": 4,
+  "source": "Live scheduled-task settings and CP54 execution state",
+  "input_commit": "30cf6d7c0b80bd949ff96a658026514a2b41c5a9",
+  "input_blob_shas": {
+    "data/collection_46/planned_weeks.csv": "f79c885e1430a630cf208a4d199c5ebe37966409",
+    "data/collection_54/design.json": "1e910a2494ac51f4a3ed69837298926951ea43c8"
+  }
+}

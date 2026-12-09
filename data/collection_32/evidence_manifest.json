@@ -1,0 +1,36 @@
+{
+  "new_filing_pages": 9,
+  "reused_cp31_filing_pages": 2,
+  "source_spans": 25,
+  "input_hashes": {
+    "data/collection_32/source_receipts.json": "19fa16c17eae27d86ae61e17d123985ffa151e02b8e895f99684381e8172d1dd",
+    "data/collection_31/source_receipts.json": "95147f6b3b98a17e07119e0e5f7fc55ed3b2965723e7836b5533a10dc487b4bf"
+  },
+  "outputs": [
+    {
+      "file": "source_spans.csv",
+      "rows": 25,
+      "bytes": 5217,
+      "sha256": "c33e95a9552948227d701afab577bdc9a4925fb394035accb581c033f457c1fc"
+    },
+    {
+      "file": "recognized_revenue_periods.csv",
+      "rows": 4,
+      "bytes": 1102,
+      "sha256": "a9cff4b8c6b163a152246ac4f77388c3068c3a856102d4f69c0fb82b02be9a9b"
+    },
+    {
+      "file": "contract_updates.csv",
+      "rows": 4,
+      "bytes": 1290,
+      "sha256": "491a96a49ed276f25a6869429dc5df221cd6e56075ae75aa806c26f8f955560a"
+    },
+    {
+      "file": "revenue_without_hours.csv",
+      "rows": 7,
+      "bytes": 794,
+      "sha256": "c5adcc8f98f6da1c14d53baf4a98ff6e5379dd4aea5dd2ca96a00b2638fa5f73"
+    }
+  ],
+  "limits": "Manual source selection and case mapping; duplicate issuer documents are not independent confirmations. Exascale metrics are standardized contracted capacity, not measured execution time. No individual invoices or paid GPU prices."
+}

@@ -1,0 +1,49 @@
+{
+  "upstream_repo": "https://github.com/BerriAI/litellm",
+  "upstream_ref_at_fetch": "refs/heads/main",
+  "pinned_head": "1b47d9144bc67f860599ef06f625506da8039ed3",
+  "first_parent_graph_sha256": "6cc565bf8e17dd6263780696a14d99c493619777fa55a79f95b7014144234b9b",
+  "graph_rows": 20546,
+  "graph_oldest_committer_utc": "2024-05-04T19:47:15+00:00",
+  "shallow_boundary_before_first_cutoff": true,
+  "weekly_dates": 131,
+  "expanded_rows": 177457,
+  "runs": 6276,
+  "legacy_selected_on_first_parent": 85,
+  "same_selected_commit": 6,
+  "same_normalized_payload": 117,
+  "legacy_snapshot_manifest_sha256": "641952111f3faa2615146368514377348f97a376affe0594faa0ee58ddb386dc",
+  "outputs": [
+    {
+      "file": "first_parent_price_runs_2024.csv.gz",
+      "bytes": 7375,
+      "sha256": "9900b7a1f82fd4bd934c96954b2d1e7f179cae9ca1f19acb68aebc1d4375717d",
+      "rows": 684
+    },
+    {
+      "file": "first_parent_price_runs_2025.csv.gz",
+      "bytes": 14441,
+      "sha256": "67d4f25679bebd1367e282b8d5982512b1a6a8fd5e9c97fbe9cce26532aa8156",
+      "rows": 1340
+    },
+    {
+      "file": "first_parent_price_runs_2026.csv.gz",
+      "bytes": 43264,
+      "sha256": "19583b9ee1ddbc577e70826aa3fa7ecdfb72b442c636e210c530bc02ef29d86d",
+      "rows": 4252
+    },
+    {
+      "file": "first_parent_snapshot_manifest.json.gz",
+      "bytes": 24550,
+      "sha256": "37aa95b97770aea87b490ea85763b3395b660a3e049f5a4065cc2d5fdc617276",
+      "rows": 131
+    },
+    {
+      "file": "first_parent_cutoff_boundaries.csv",
+      "bytes": 18685,
+      "sha256": "817503fb08b032ca7fd48ad2da061f26621b9ede2fbf877de48644764220ded9",
+      "rows": 131
+    }
+  ],
+  "limits": "Current pinned main ancestry reconstructed by committer time, not proof of historical ref state, push/deployment/price-effective time. Shallow graph starts before window. Main history can be rewritten, so pin exact head and raw graph. Raw source data cached locally, MIT licenses as CP05. CP05/23 outputs unchanged."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": {
+    "lifecycle_records": 292,
+    "old_records_preserved": 289,
+    "candidate_rows": 890,
+    "context_rows": 789,
+    "public_raw_receipts": 7,
+    "gpu_only_paid_rates_verified": 0
+  },
+  "limits": "Independent arithmetic, source receipt and/or frozen row checks; no causal or effective tariff proof."
+}

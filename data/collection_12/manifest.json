@@ -1,0 +1,35 @@
+{
+  "source": "Public GitHub repos explicitly linked from still-uncovered Epoch AI candidates; metadata and pinned README only",
+  "requested_repos": 17,
+  "repo_status_counts": {
+    "200": 17
+  },
+  "readme_status_counts": {
+    "200": 17
+  },
+  "associations": 27,
+  "new_candidate_rows": 27,
+  "readme_date_mentions": 34,
+  "repos_with_date_mentions": 5,
+  "outputs": [
+    {
+      "file": "github_repo_metadata.csv.gz",
+      "rows": 17,
+      "sha256": "57d32291827f447b26634e57250557fcbf661974d61947d684a41c4051cc04a1",
+      "bytes": 3948
+    },
+    {
+      "file": "github_candidate_associations.csv.gz",
+      "rows": 27,
+      "sha256": "86e9cb9ad287d6d3f06b512e3a12d58fb38ff282430a416a18c400f7913c5a4a",
+      "bytes": 1953
+    },
+    {
+      "file": "github_readme_date_candidates.csv.gz",
+      "rows": 34,
+      "sha256": "14058be64f27faa409227d61c9b211de5f0f5b4d89839deb74b679806258bd4e",
+      "bytes": 2109
+    }
+  ],
+  "limits": "Repo creation, HEAD timestamp and README date mentions do not verify release, public weights, model equivalence or API availability. Some source links are to PDFs within a repository; those were not analyzed. Dates require contextual review."
+}

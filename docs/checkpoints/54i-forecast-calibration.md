@@ -1,0 +1,3 @@
+# CP54i — conditional finite-sample forecast calibration
+
+Design pinned at `54fab909c83603302891108ebf085f1eb860b4b8`. CP54h historical 74 calendar slots, 65 common weeks. 10k calibration, 40k validation, 1k conditional coefficient-null refits. Nominal Bonferroni FWER 8.41–12.25%, fixed pooled max-stat 3.91–6.03%; both fail predeclared all-scenario Wilson upper <=6% criterion. 5% simultaneous positive power 2.79% in pooled4 calibrated scenario. Refit null distinct from equal losses. 390 historical prediction checks, 362 independent arithmetic/support checks. See [report](../../research/forecast_calibration_2027/README.md). No production issuance, market observations or change to frozen registry.

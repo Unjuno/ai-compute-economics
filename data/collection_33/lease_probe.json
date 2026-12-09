@@ -1,0 +1,188 @@
+{
+  "source": "https://api.akashnet.net",
+  "public_api_docs": "https://akash.network/docs/node-operators/architecture/api-layer/",
+  "preliminary_probes": [
+    {
+      "route": "/akash/market/v1/leases/list",
+      "result": "HTTP 501"
+    },
+    {
+      "route": "/akash/market/v1beta5/leases/list?pagination.limit=3",
+      "result": "HTTP 200, three rows on primary and Polkachu"
+    },
+    {
+      "route": "/akash/market/v1beta5/leases/list?pagination.limit=12&pagination.reverse=true&filters.state=closed",
+      "result": "HTTP 403; no retry"
+    },
+    {
+      "route": "https://console-api.akash.network/v1/providers",
+      "result": "response exceeded preliminary 2MB cap; not parsed"
+    }
+  ],
+  "receipts": [
+    {
+      "probe_id": "lease_list",
+      "endpoint_path": "/akash/market/v1beta5/leases/list",
+      "retrieved_utc": "2026-12-07T06:13:24.872688+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "6919828a46f0e6bbae611e910e84ebcf342a6431e9e64fe1af93f17effb91dce",
+      "bytes": 2773,
+      "error_kind": ""
+    },
+    {
+      "probe_id": "order_1",
+      "endpoint_path": "/akash/market/v1beta5/orders/info",
+      "retrieved_utc": "2026-12-07T06:13:26.249989+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "76e7d400f18b2561dc6f7c24cc6587f0f51fe44d08a65a197d80e089dfee2b4b",
+      "bytes": 701,
+      "error_kind": ""
+    },
+    {
+      "probe_id": "deployment_1",
+      "endpoint_path": "/akash/deployment/v1beta4/deployments/info",
+      "retrieved_utc": "2026-12-07T06:13:27.559483+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "7b385550ba18260792fcc846bfa77ba1e76b30f56584e150d58e44ce65a43eef",
+      "bytes": 1683,
+      "error_kind": ""
+    },
+    {
+      "probe_id": "order_2",
+      "endpoint_path": "/akash/market/v1beta5/orders/info",
+      "retrieved_utc": "2026-12-07T06:13:29.060326+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "f9555c24be7e56190e118b022ab024e65adfa5506e18e2b4633eed45314940d8",
+      "bytes": 654,
+      "error_kind": ""
+    },
+    {
+      "probe_id": "deployment_2",
+      "endpoint_path": "/akash/deployment/v1beta4/deployments/info",
+      "retrieved_utc": "2026-12-07T06:13:30.348313+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "30b65b8049e3fdbbdbf0bf27e49066c91f88ddf0ca89a8dccd1b5aaae1af4aed",
+      "bytes": 1360,
+      "error_kind": ""
+    },
+    {
+      "probe_id": "order_3",
+      "endpoint_path": "/akash/market/v1beta5/orders/info",
+      "retrieved_utc": "2026-12-07T06:13:31.697715+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "ec78d6991122d6e4def3cb36f79c65b08999f8094c563ae99b65690e67a17b00",
+      "bytes": 889,
+      "error_kind": ""
+    },
+    {
+      "probe_id": "deployment_3",
+      "endpoint_path": "/akash/deployment/v1beta4/deployments/info",
+      "retrieved_utc": "2026-12-07T06:13:32.979674+00:00",
+      "status": "json",
+      "http_status": 200,
+      "raw_sha256": "e114a18d452e8f60d540925e6cef1cdb05f97665159c07b38b85743f8fea8070",
+      "bytes": 1766,
+      "error_kind": ""
+    }
+  ],
+  "sample": [
+    {
+      "sample_position": 1,
+      "state": "active",
+      "price_denom": "uact",
+      "price_amount_field_present": true,
+      "created_at_field_present": true,
+      "closed_on_field_present": true,
+      "payment_state_fields": [
+        "balance",
+        "owner",
+        "rate",
+        "state",
+        "unsettled",
+        "withdrawn"
+      ],
+      "deployment_response_fields": [
+        "deployment",
+        "escrow_account",
+        "groups"
+      ],
+      "gpu_resource_fields_present": true,
+      "gpu_unit_values": [
+        "0"
+      ],
+      "order_response_fields": [
+        "order"
+      ],
+      "matched_gpu_paid_hour_verified": false,
+      "scope": "bounded nonrandom current API sample; no history/price index inference"
+    },
+    {
+      "sample_position": 2,
+      "state": "active",
+      "price_denom": "uact",
+      "price_amount_field_present": true,
+      "created_at_field_present": true,
+      "closed_on_field_present": true,
+      "payment_state_fields": [
+        "balance",
+        "owner",
+        "rate",
+        "state",
+        "unsettled",
+        "withdrawn"
+      ],
+      "deployment_response_fields": [
+        "deployment",
+        "escrow_account",
+        "groups"
+      ],
+      "gpu_resource_fields_present": true,
+      "gpu_unit_values": [
+        "0"
+      ],
+      "order_response_fields": [
+        "order"
+      ],
+      "matched_gpu_paid_hour_verified": false,
+      "scope": "bounded nonrandom current API sample; no history/price index inference"
+    },
+    {
+      "sample_position": 3,
+      "state": "active",
+      "price_denom": "uact",
+      "price_amount_field_present": true,
+      "created_at_field_present": true,
+      "closed_on_field_present": true,
+      "payment_state_fields": [
+        "balance",
+        "owner",
+        "rate",
+        "state",
+        "unsettled",
+        "withdrawn"
+      ],
+      "deployment_response_fields": [
+        "deployment",
+        "escrow_account",
+        "groups"
+      ],
+      "gpu_resource_fields_present": true,
+      "gpu_unit_values": [
+        "0"
+      ],
+      "order_response_fields": [
+        "order"
+      ],
+      "matched_gpu_paid_hour_verified": false,
+      "scope": "bounded nonrandom current API sample; no history/price index inference"
+    }
+  ],
+  "verified_gpu_only_paid_hour_count": 0,
+  "limits": "No historical completeness or representative sample. Lease rate/escrow covers deployment bundle including other resources, not allocated GPU-only cash price or measured work. No actual payment/duration/identity match certified here. No private org API, denied route retry, or public address publication. Current retrieval outside frozen market study cutoff is feasibility only."
+}

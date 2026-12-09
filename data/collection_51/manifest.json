@@ -1,0 +1,27 @@
+{
+  "artifact_class": "SYNTHETIC_TEST_ONLY",
+  "collection": 51,
+  "excluded": [
+    "manifest.json (self-reference)",
+    "__pycache__"
+  ],
+  "external_raw_payloads": 0,
+  "hash_algorithm": "sha256",
+  "hash_scope": "Exact repository file bytes. Evidence references separately hash each material's exact UTF-8 body string.",
+  "input_files": {
+    "README.md": "4498f3a229dcceaa71dcc033e25a9ef204edb140d3e205c5755510210285bc91",
+    "build_protocol.py": "6e0b9eb39c2a1f13e7faea4ff08f7cd9c2eb5931f01aaea90f1ea10eacbfdc14",
+    "design.json": "3b15cd48719b69b10b71cf34046eed96eb335e0ce55bd71f08d2495534dcd0ef",
+    "evaluate.py": "7def7593bbbdb9cbe59682811eb2f9ef015521ccd7a98bad9c8c00302ea42c22",
+    "fixtures.json": "a464b0703f8118f99fcca6d30a21f0312645a84171c954464d1612df334a882a",
+    "materials_synthetic.json": "bb9bb57636c963b170cd7c2b072ca3714fdc1fcf5dcf231d6da69c137471c079",
+    "schema.json": "e53f4a6e57c4260e6ab216bf982cfebf3270c954eb34b9dadf21b292afbfaa2b",
+    "verify_protocol.py": "f9785d7c4d3744d0625a408363756ea519285c8621142ede5fa13be209872834"
+  },
+  "output_files": {
+    "fixture_results.json": "a7473a93fd5a2af9d54622731400e8bde41a8cc9454c1877465f2a294d5c37f4",
+    "summary.json": "ffb0263716e2f85c26cbc2e9137e3347875cb645965c16fae6027ba13800a749"
+  },
+  "protocol_id": "cp51-fixed-task-cost-v1",
+  "research_measurements": 0
+}

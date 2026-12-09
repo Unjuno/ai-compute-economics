@@ -1,0 +1,57 @@
+{
+  "scope": "Purposive SEC primary disclosure sample; contract rates vs capacity-hour implied fees, not realized payments",
+  "records": 24,
+  "evidence_classes": {
+    "A_disclosed_single_contract_rate": 2,
+    "B_implied_capacity_fee": 9,
+    "C_annualized_capacity_fee": 2,
+    "D_portfolio_rate_range": 1,
+    "E_reported_ondemand": 1,
+    "F_rate_missing_count_date": 1,
+    "G_utilization_contingent": 1,
+    "X_missing_gpu_denominator": 3,
+    "X_missing_price": 1,
+    "H_government_projection_context": 2,
+    "I_private_projection_context": 1
+  },
+  "direct_single_contract_rates": 2,
+  "comparison_status_counts": {
+    "context_only": 10,
+    "no_prior_observation": 17,
+    "thin_fewer_than_3_providers": 3
+  },
+  "hive_same_provider_context": {
+    "asof": "2026-04-30",
+    "provider": "HIVE",
+    "gpu": "H200",
+    "reported_fixed_contract_count": 6,
+    "approx_contracted_gpu_count": 360,
+    "fixed_term_min_months": 6,
+    "fixed_term_max_months": 12,
+    "fixed_low": 1.45,
+    "fixed_high": 1.85,
+    "ondemand": 3.99,
+    "discount_min_pct": 53.63408521303259,
+    "discount_max_pct": 63.65914786967419,
+    "limits": "Same provider/date/device, not matched utilization/service tier; not invoice records or observed individual contract rates."
+  },
+  "input_hashes": {
+    "data/collection_31/contract_evidence.csv": "59d0dee138466ccc6e57def59c56c98aaa5069531aecda94e8813b306ed5720d",
+    "data/collection_03/gpu_getdeploying_weekly.csv.gz": "38c4efef3531ec796ada299a0458b79aadb16608f2c379cbc8a6ff731a82f5ac"
+  },
+  "outputs": [
+    {
+      "file": "normalized_contract_rates.csv",
+      "rows": 24,
+      "bytes": 4364,
+      "sha256": "770388548c22f32d1b131923e2ab7ca5c57f53d501ad83b4cb2bbc92ce5faa30"
+    },
+    {
+      "file": "posted_context_comparisons.csv",
+      "rows": 30,
+      "bytes": 3964,
+      "sha256": "b3a44e0c55170c6386657d89dff2f2dc39ec9f09200b3cb59ec4061639450660"
+    }
+  ],
+  "limits": "No probability sample, provider-adjusted trend, GPU-only allocation, invoice price or delivery-weighted volume. 730h/month convention; contract value includes service bundles, commitments, termination, prepayment and future service. Annualized revenue is not term cash. Exact calendar normalization only where day-level start. Posted quotes are different markets and scopes; compare prior support only, <=14 calendar days, >=3 provider labels, no matching on region/guarantee/prepayment. Month date anchored to earliest day, no inferred signing date. Not market discount estimates or causal effect."
+}

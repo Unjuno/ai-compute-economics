@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "checkpoint": 50,
+  "scope": "One Community catalog, one four-metric timeseries probe and one reduced-metric retry; exact 2026-12-01 through 2026-12-07 only.",
+  "requests": [
+    {
+      "request_id": "catalog",
+      "url": "https://community-api.coinmetrics.io/v4/catalog-v2/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD%2CDiffMean%2CRevUSD&format=json&page_size=100",
+      "metrics": [
+        "HashRate",
+        "PriceUSD",
+        "DiffMean",
+        "RevUSD"
+      ],
+      "started_utc": "2026-12-08T05:29:36.628639Z",
+      "finished_utc": "2026-12-08T05:29:43.940577Z",
+      "http_status": 200,
+      "status": "captured",
+      "body_sha256": "c432cdb75ccf72333dd3b5329953a5b34691067b06d4b9141f7d4ebbf3c6b3ff",
+      "body_bytes": 362,
+      "body_file": "catalog.json",
+      "error_code": null,
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:29:43 GMT",
+        "Content-Type": "application/json"
+      },
+      "maximum_bytes": 2000000,
+      "timeout_seconds": 25,
+      "source_period": null,
+      "license": "Coin Metrics Community CC BY-NC 4.0",
+      "authentication": "none",
+      "response_url": "https://community-api.coinmetrics.io/v4/catalog-v2/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD%2CDiffMean%2CRevUSD&format=json&page_size=100",
+      "top_level_keys": [
+        "data"
+      ],
+      "returned_rows": 1,
+      "pagination_present": false
+    },
+    {
+      "request_id": "timeseries",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD%2CDiffMean%2CRevUSD&frequency=1d&start_time=2026-12-01&end_time=2026-12-07&page_size=100",
+      "metrics": [
+        "HashRate",
+        "PriceUSD",
+        "DiffMean",
+        "RevUSD"
+      ],
+      "started_utc": "2026-12-08T05:30:54.001879Z",
+      "finished_utc": "2026-12-08T05:30:59.594265Z",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "body_sha256": "6edd1270d735affe6dd91ce87d495c3aecbfedac983dacfa3b3d410477dadc5b",
+      "body_bytes": 150,
+      "body_file": "timeseries.json",
+      "error_code": null,
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:30:59 GMT",
+        "Content-Type": "application/json"
+      },
+      "maximum_bytes": 2000000,
+      "timeout_seconds": 25,
+      "source_period": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "license": "Coin Metrics Community CC BY-NC 4.0",
+      "authentication": "none",
+      "response_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD%2CDiffMean%2CRevUSD&frequency=1d&start_time=2026-12-01&end_time=2026-12-07&page_size=100",
+      "top_level_keys": [
+        "error"
+      ],
+      "returned_rows": 0,
+      "pagination_present": false
+    },
+    {
+      "request_id": "timeseries_retry",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD&frequency=1d&start_time=2026-12-01&end_time=2026-12-07&page_size=100",
+      "metrics": [
+        "HashRate",
+        "PriceUSD"
+      ],
+      "started_utc": "2026-12-08T05:31:58.361245Z",
+      "finished_utc": "2026-12-08T05:32:04.601327Z",
+      "http_status": 200,
+      "status": "captured",
+      "body_sha256": "b7a0bfff05e165e0ab559f9ba8d12016971116650a16eefc4189bbae65bad585",
+      "body_bytes": 988,
+      "body_file": "timeseries_retry.json",
+      "error_code": null,
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:32:04 GMT",
+        "Content-Type": "application/json"
+      },
+      "maximum_bytes": 2000000,
+      "timeout_seconds": 25,
+      "source_period": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "license": "Coin Metrics Community CC BY-NC 4.0",
+      "authentication": "none",
+      "response_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD&frequency=1d&start_time=2026-12-01&end_time=2026-12-07&page_size=100",
+      "top_level_keys": [
+        "data"
+      ],
+      "returned_rows": 7,
+      "pagination_present": false
+    }
+  ],
+  "maximum_catalog_requests": 1,
+  "maximum_timeseries_requests_including_retry": 2,
+  "additional_requests_performed": false,
+  "raw_data_license": "Coin Metrics Community CC BY-NC 4.0",
+  "not_covered": "No paid API, authentication, alternate source acquisition or future forecast."
+}

@@ -1,0 +1,176 @@
+{
+  "checkpoint": "54k",
+  "parent": "969443ded491af835f13955e8b6353a98be901d6",
+  "designed_jst": "2026-12-09",
+  "scope": "Complete claim-specific retrospective method diagnostics; supplemental, no production, not final prospective protocol",
+  "inputs": [
+    {
+      "path": "research/forecast_power_2027/result.json",
+      "git_blob": "b98733b24440cf6ef7a12b4c6cb4207860ba08f8"
+    },
+    {
+      "path": "research/forecast_robust_2027/result.json",
+      "git_blob": "abba91274c7c52c83b20606a3c3bdbe1a031162f"
+    }
+  ],
+  "outcomes": [
+    "token_sensitivity_log_pp",
+    "h100_offer_log_pp",
+    "a100_offer_log_pp"
+  ],
+  "components": [
+    "hash_vs_btc",
+    "hash_vs_zero"
+  ],
+  "claim": "For each outcome j require BOTH B_j=E(abs(Y-M1)-abs(Y-M2))>0 and C_j=E(abs(Y)-abs(Y-M2))>0. Null is their UNION. Three claims, no btc_vs_zero claim. Units log percentage points, SI dimensionless. Claim not causal or prospective.",
+  "method_ids": [
+    "normal_iut",
+    "marginal_envelope_iut",
+    "six_max_envelope",
+    "frozen_j_nine_envelope"
+  ],
+  "family_alpha": 0.05,
+  "normal": "One-sided standard normal critical inverseCDF(1-alpha/3); same threshold for six components. This is an approximation, not assumed finite-sample valid.",
+  "calibration": {
+    "accepted_each": 6000,
+    "seeds": [
+      542001,
+      542002,
+      542003,
+      542004
+    ],
+    "scenarios": [
+      {
+        "id": "pooled4",
+        "pool": "all",
+        "block": 4
+      },
+      {
+        "id": "pooled8",
+        "pool": "all",
+        "block": 8
+      },
+      {
+        "id": "backfill4",
+        "pool": "backfill",
+        "block": 4
+      },
+      {
+        "id": "exporter4",
+        "pool": "exporter",
+        "block": 4
+      }
+    ],
+    "quantile": "strict exceedance; sorted sample element ceil((R+1)*q)-1, zero based; q=1-alpha/3 per component; q=1-alpha for max of six",
+    "marginal_envelope": "For each of six components separately, maximum of four scenario marginal criticals. Reject a market claim iff both component statistics exceed their own criticals.",
+    "six_max_envelope": "Maximum over four scenario 95% max-six criticals, same threshold for all components; require both per market.",
+    "frozen_j": "Use CP54j saved envelope_max critical exactly as frozen, not recalibrated."
+  },
+  "validation": {
+    "accepted_each": 8000,
+    "seeds": [
+      542101,
+      542102,
+      542103,
+      542104,
+      542105,
+      542106,
+      542107,
+      542108
+    ],
+    "scenarios": [
+      {
+        "id": "pooled4",
+        "pool": "all",
+        "block": 4
+      },
+      {
+        "id": "pooled8",
+        "pool": "all",
+        "block": 8
+      },
+      {
+        "id": "backfill4",
+        "pool": "backfill",
+        "block": 4
+      },
+      {
+        "id": "exporter4",
+        "pool": "exporter",
+        "block": 4
+      },
+      {
+        "id": "pooled2_new",
+        "pool": "all",
+        "block": 2
+      },
+      {
+        "id": "pooled12_new",
+        "pool": "all",
+        "block": 12
+      },
+      {
+        "id": "regime_splice_new",
+        "pool": "splice",
+        "block": 6
+      },
+      {
+        "id": "volatility_shift_new",
+        "pool": "all",
+        "block": 6,
+        "scale_last_half": 2
+      }
+    ],
+    "null_cases": "Global all-zero claim false rejection, plus all 2^3=8 least-favourable orientations: choose B or C null at zero in each market, force partner test TRUE. In each orientation count any of the THREE selected null scores exceeding fixed thresholds. Do NOT union eight orientations within a draw. Fixed-shape location-shift bound only.",
+    "power": [
+      {
+        "id": "equal_required_5",
+        "b_percent": 5,
+        "c_percent": 5
+      },
+      {
+        "id": "equal_required_10",
+        "b_percent": 10,
+        "c_percent": 10
+      },
+      {
+        "id": "equal_required_20",
+        "b_percent": 20,
+        "c_percent": 20
+      },
+      {
+        "id": "inherited_joint_5",
+        "b_percent": 5,
+        "c_percent": 10
+      },
+      {
+        "id": "inherited_joint_10",
+        "b_percent": 10,
+        "c_percent": 20
+      },
+      {
+        "id": "inherited_joint_20",
+        "b_percent": 20,
+        "c_percent": 40
+      }
+    ],
+    "power_scale": "Fixed historical zero-change MAE per outcome (not M1 MAE); add coherent constants to B,C, implied A=C-B. Fixed residual distribution and variance. A location-shift diagnostic need not correspond to feasible predicted prices.",
+    "counts": "Direct component counts, per-market BOTH counts, any and all three market claim counts; joint probabilities are counted, never products of marginal frequencies.",
+    "gate": "For each method all 8 scenarios x (global plus8orientations)=72 Wilson95 MonteCarlo upper bounds <=.06. No post-validation retuning. Individual Wilson intervals are not simultaneous confidence bounds. Validation uses new RNG streams, not new real market data.",
+    "mc": "Fixed counts; no sequential stopping, choose any failing design as FAIL and preserve result."
+  },
+  "sampling": {
+    "calendar_slots": 46,
+    "eligible": 40,
+    "max_attempts": 200000,
+    "procedure": "Reconstruct74 historic calendar slots/65 support from CP54h. Center six paired losses separately within each source pool. Joint circular blocks preserve within-block gaps/cross-market dependence, artificial seams/wrap. Accept46-slot samples with>=40, use first40 retaining calendar positions. Splice23backfill+23exporter. Double all losses in second23 positions in volatility condition. Positive finite HAC required for all6, else withheld and count degeneracy. Acceptance is conditional selection, not future data availability."
+  },
+  "statistic": "Mean paired loss divided by calendar Bartlett HAC4 SE sqrt(meat/(n*(n-1))); no compression of missing target positions.",
+  "historical": "Recompute B,C on65 CP54h frozen-vintage predictions and show paired point estimates. Diagnostic scores on65 compared with40-calibrated thresholds ONLY descriptive; no historical confirmation from new thresholds.",
+  "analytic_negative_control": "Demonstrate independent-normal global-null conjunction calibration can fail partial null: three markets x two independent N(0,1), c selected to make Pr(any market both>c)=.05. As partner mean ->infinity, false claim probability increases to1-(1-q)^3, q=sqrt(1-(1-alpha)^(1/3)); include exact algebra and units, not a new stochastic experiment.",
+  "theory_limit": "IUT + union bound gives strong family control only if each selected component has uniform size<=alpha/3 under its composite null including all other components' alternatives. Empirical marginal envelope and Wilson gate do not prove that premise. Finite boundary orientations dominate conditional fixed-shape location shifts only.",
+  "runtime": "Node.js22+ CPU IEEE754binary64 standard library, xorshift32, no network. LocalNode24 allowed; CI Node22 verifies. Raw inputs pinned before simulation.",
+  "production_enabled": false,
+  "production_forecasts": 0,
+  "license": "CP36-derived CoinMetrics CC BY-NC4.0 and inherited data terms retained."
+}

@@ -1,0 +1,20 @@
+{
+  "eia": {
+    "url": "https://www.eia.gov/electricity/data/eia861m/xls/sales_revenue.xlsx",
+    "source_page": "https://www.eia.gov/electricity/data/eia861m/",
+    "sha256": "ac60d38ab6d0ab28093b123e11a696f3f62ecb8d68d3adcba000f797ef6a3ed6",
+    "bytes": 2290692,
+    "capture_date_jst": "2026-12-08",
+    "full_workbook_archived_in_repo": false,
+    "scope": "EIA-861M Monthly-States; selected source cells preserved; as-of download, not vintage"
+  },
+  "mittal": {
+    "url": "https://raw.githubusercontent.com/rahilmittal1/gpu-price-history/ee8820dd90d7715d8bb57cee03fb0882706d76c5/data/rent/rent_panel_monthly.csv",
+    "sha256": "cc59682dded881e28d2b748f527f8fe89ddeb2fdaa4e0d0955cb919527740dd9",
+    "bytes": 16966645,
+    "source_rows": 76351,
+    "capture_date_jst": "2026-12-08",
+    "license": "CC BY 4.0 derived compilation; upstream quote terms uncertain; coverage aggregates only",
+    "full_raw_archived_in_repo": false
+  }
+}

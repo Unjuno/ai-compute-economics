@@ -1,0 +1,5 @@
+# CP37 — fixed retrospective next-week forecast comparison
+
+[Japanese report](../../reports/btc_forecast_ja.md). Design committed before analysis at 7131cfb3ae33582100b914e0195ec1c4be830392. 121 eligible common weeks; 69 out-of-training forecast weeks, 414 strategy/outcome/week rows. All outcomes, models and strategies share the same test weeks. Coin Metrics Community Data (CC BY-NC 4.0), CP36 frozen weekly changes; inherited AI sources keep their licenses. See [CP36 NOTICE](../collection_36/NOTICE.md).
+
+Run `node data/collection_37/forecast.mjs --check` from repo root (Node 22+, no external packages). The script verifies the exact input SHA-256 and independently computes predictions via QR and pivoted normal equations; checks calendar-distance HAC against dense calculation; validates all predictions/summary against saved files. `--check` does not alter inputs or outputs. No parameter search. The original CP36 inputs and outputs remain unchanged. The design and report distinguish pseudo-out-of-sample from genuinely available real-time data. This is not a deployable forecast or causal estimate. See design.json for thresholds and licenses.

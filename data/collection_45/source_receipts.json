@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "scope": "CP45 bounded provider availability audit",
+  "request_count": 16,
+  "maximum_request_count": 16,
+  "maximum_bytes_per_response": 8388608,
+  "timeout_seconds_per_request": 25,
+  "retries": 0,
+  "pagination_policy": "one page per Azure filter; incompleteness retained if a next link is present",
+  "authorization": "No authentication, credentials, paid contracts or inference calls used.",
+  "raw_bodies_in_repository": false,
+  "raw_policy": "Raw bodies held in local acquisition cache only; public receipts do not grant redistribution rights.",
+  "requests": [
+    {
+      "request_id": "aws_version_index",
+      "kind": "data",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json",
+      "started_utc": "2026-12-08T05:16:55.969148+00:00",
+      "finished_utc": "2026-12-08T05:17:02.719197+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 9583,
+      "sha256": "3766b8054053187862fc695d3071a5fcd5b10c1d359e7f07f9c1a6c73dce1eb8",
+      "cache_filename": "aws_version_index.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:03 GMT",
+        "Last-Modified": "Fri, 04 Dec 2026 18:40:39 GMT",
+        "ETag": "\"e79948f7f99b65dde90c0aed485e94a7\"",
+        "Content-Type": "application/octet-stream"
+      },
+      "error": null,
+      "resolved_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json",
+      "json_keys": [
+        "currentVersion",
+        "disclaimer",
+        "formatVersion",
+        "offerCode",
+        "publicationDate",
+        "versions"
+      ],
+      "observed": {
+        "offer_code": "AmazonBedrock",
+        "current_version": "20261204184017",
+        "publication_date": "2026-12-04T18:40:17Z",
+        "version_count": 39
+      }
+    },
+    {
+      "request_id": "aws_current_us_east_1",
+      "kind": "data",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261204184017/us-east-1/index.json",
+      "started_utc": "2026-12-08T05:17:02.719491+00:00",
+      "finished_utc": "2026-12-08T05:17:08.641060+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 1524250,
+      "sha256": "96c6718608137b94ec5eb9cd7b457ad766e39f4ba697d41511e79098cc512761",
+      "cache_filename": "aws_current_us_east_1.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:08 GMT",
+        "Last-Modified": "Fri, 04 Dec 2026 18:40:31 GMT",
+        "ETag": "\"598e8605b65731003bd41f7b5192e6be\"",
+        "Content-Type": "application/octet-stream"
+      },
+      "error": null,
+      "resolved_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261204184017/us-east-1/index.json",
+      "json_keys": [
+        "attributesList",
+        "disclaimer",
+        "formatVersion",
+        "offerCode",
+        "products",
+        "publicationDate",
+        "terms",
+        "version"
+      ],
+      "observed": {
+        "offer_code": "AmazonBedrock",
+        "version": "20261204184017",
+        "publication_date": "2026-12-04T18:40:17Z",
+        "product_count": 1106,
+        "on_demand_rate_count": 1106,
+        "unit_counts": {
+          "1K tokens": 933,
+          "1M tokens": 12,
+          "1k tokens": 4,
+          "API Calls": 1,
+          "Custom Model Unit per Min": 11,
+          "Fields per Image Processed": 2,
+          "Fields per Minute Processed": 2,
+          "Fields per Page Processed": 1,
+          "Images Processed": 14,
+          "Images processed": 1,
+          "Minutes Processed": 4,
+          "Model/month": 22,
+          "Node transition": 1,
+          "Pages Processed": 2,
+          "Per 1000 requests": 1,
+          "Requests": 4,
+          "TextUnit": 10,
+          "Tool Calls": 1,
+          "hour": 41,
+          "hours": 1,
+          "image": 32,
+          "seconds": 4,
+          "video": 2
+        },
+        "attribute_names": [
+          "architecture",
+          "architectureName",
+          "batch",
+          "customModelUnitVersion",
+          "feature",
+          "featureType",
+          "inferenceType",
+          "location",
+          "locationType",
+          "modality",
+          "model",
+          "modelUnit",
+          "operation",
+          "policyType",
+          "provider",
+          "regionCode",
+          "service_tier",
+          "servicecode",
+          "servicename",
+          "titanModel",
+          "titanModelUnit",
+          "tokenType",
+          "usagetype"
+        ],
+        "products_with_modelId_attribute": 0
+      }
+    },
+    {
+      "request_id": "azure_openai_eastus",
+      "kind": "data",
+      "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=USD&%24filter=productName+eq+%27Azure+OpenAI%27+and+armRegionName+eq+%27eastus%27+and+priceType+eq+%27Consumption%27",
+      "started_utc": "2026-12-08T05:17:08.648871+00:00",
+      "finished_utc": "2026-12-08T05:17:13.226855+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 264443,
+      "sha256": "08539ee993e50bcb77bb493615c4460bb6b320c129aaca85e94c34a72620099a",
+      "cache_filename": "azure_openai_eastus.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:13 GMT",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=USD&%24filter=productName+eq+%27Azure+OpenAI%27+and+armRegionName+eq+%27eastus%27+and+priceType+eq+%27Consumption%27",
+      "json_keys": [
+        "BillingCurrency",
+        "Count",
+        "CustomerEntityId",
+        "CustomerEntityType",
+        "Items",
+        "NextPageLink"
+      ],
+      "observed": {
+        "count_field": 433,
+        "item_count": 433,
+        "next_page_present": false,
+        "complete_for_exact_filter": true,
+        "unit_counts": {
+          "1": 2,
+          "1 Hour": 6,
+          "1/Day": 2,
+          "1/Hour": 6,
+          "1/Month": 1,
+          "100": 5,
+          "1K": 411
+        },
+        "product_names": [
+          "Azure OpenAI"
+        ],
+        "service_names": [
+          "Foundry Models"
+        ],
+        "currency_codes": [
+          "USD"
+        ],
+        "regions": [
+          "eastus"
+        ],
+        "meter_ids": 433,
+        "sku_ids": 433,
+        "zero_retail_price_rows": 0,
+        "effective_start_min": "2024-04-01T00:00:00Z",
+        "effective_start_max": "2026-12-01T00:00:00Z",
+        "missing_effective_start_rows": 0
+      }
+    },
+    {
+      "request_id": "azure_openai_gpt5_eastus",
+      "kind": "data",
+      "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=USD&%24filter=productName+eq+%27Azure+OpenAI+GPT5%27+and+armRegionName+eq+%27eastus%27+and+priceType+eq+%27Consumption%27",
+      "started_utc": "2026-12-08T05:17:13.227005+00:00",
+      "finished_utc": "2026-12-08T05:17:18.145938+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 271002,
+      "sha256": "e2f8f22a1b939cd6460cbb9a0a77d1a7692db879aa0fc54680a48f6fb2e5736f",
+      "cache_filename": "azure_openai_gpt5_eastus.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:18 GMT",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=USD&%24filter=productName+eq+%27Azure+OpenAI+GPT5%27+and+armRegionName+eq+%27eastus%27+and+priceType+eq+%27Consumption%27",
+      "json_keys": [
+        "BillingCurrency",
+        "Count",
+        "CustomerEntityId",
+        "CustomerEntityType",
+        "Items",
+        "NextPageLink"
+      ],
+      "observed": {
+        "count_field": 453,
+        "item_count": 453,
+        "next_page_present": false,
+        "complete_for_exact_filter": true,
+        "unit_counts": {
+          "1K": 14,
+          "1M": 439
+        },
+        "product_names": [
+          "Azure OpenAI GPT5"
+        ],
+        "service_names": [
+          "Foundry Models"
+        ],
+        "currency_codes": [
+          "USD"
+        ],
+        "regions": [
+          "eastus"
+        ],
+        "meter_ids": 453,
+        "sku_ids": 453,
+        "zero_retail_price_rows": 0,
+        "effective_start_min": "2025-08-01T00:00:00Z",
+        "effective_start_max": "2026-11-01T00:00:00Z",
+        "missing_effective_start_rows": 0
+      }
+    },
+    {
+      "request_id": "google_catalog_unauthenticated_probe",
+      "kind": "access_probe",
+      "url": "https://cloudbilling.googleapis.com/v1/services?pageSize=1",
+      "started_utc": "2026-12-08T05:17:18.146071+00:00",
+      "finished_utc": "2026-12-08T05:17:23.193076+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 546,
+      "sha256": "b8da10991729f9c429a017037a2417b6aee4333fd0726b958b36f5f5169eb09d",
+      "cache_filename": "google_catalog_unauthenticated_probe.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:23 GMT",
+        "Content-Type": "application/json; charset=UTF-8"
+      },
+      "error": null,
+      "resolved_url": "https://cloudbilling.googleapis.com/v1/services?pageSize=1",
+      "json_keys": [
+        "error"
+      ],
+      "observed": {
+        "api_error_code": 403,
+        "api_error_status": "PERMISSION_DENIED",
+        "api_error_message": "Permission denied on the service."
+      }
+    },
+    {
+      "request_id": "aws_manual_download_docs",
+      "kind": "documentation",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/using-the-aws-price-list-bulk-api-fetching-price-list-files-manually.html",
+      "started_utc": "2026-12-08T05:17:23.193152+00:00",
+      "finished_utc": "2026-12-08T05:17:27.761848+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "aws_manual_download_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:27 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/using-the-aws-price-list-bulk-api-fetching-price-list-files-manually.html"
+    },
+    {
+      "request_id": "aws_version_index_docs",
+      "kind": "documentation",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/service-version-index-file-for-aws-service.html",
+      "started_utc": "2026-12-08T05:17:27.761943+00:00",
+      "finished_utc": "2026-12-08T05:17:32.276746+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "aws_version_index_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:31 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/service-version-index-file-for-aws-service.html"
+    },
+    {
+      "request_id": "aws_price_list_scope_docs",
+      "kind": "documentation",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/price-changes.html",
+      "started_utc": "2026-12-08T05:17:32.276917+00:00",
+      "finished_utc": "2026-12-08T05:17:36.681133+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "aws_price_list_scope_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:36 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/price-changes.html"
+    },
+    {
+      "request_id": "azure_retail_api_docs",
+      "kind": "documentation",
+      "url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices",
+      "started_utc": "2026-12-08T05:17:36.681251+00:00",
+      "finished_utc": "2026-12-08T05:17:41.605079+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 52626,
+      "sha256": "e62e477bb03ea1bfc475f8a2a7d01d81d6237474ed0ff659a13386d1052833e7",
+      "cache_filename": "azure_retail_api_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:41 GMT",
+        "Last-Modified": "Tue, 27 Oct 2026 22:22:27 GMT",
+        "ETag": "\"C5+GpsZOBG2Yw4WXU5BnOGQPOu0=\"",
+        "Content-Type": "text/html"
+      },
+      "error": null,
+      "resolved_url": "https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices"
+    },
+    {
+      "request_id": "azure_openai_faq",
+      "kind": "documentation",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/openai/faq",
+      "started_utc": "2026-12-08T05:17:41.605217+00:00",
+      "finished_utc": "2026-12-08T05:17:46.596981+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 105078,
+      "sha256": "fbadc014a460dd8d6bd08bf65933042f46f86600dc7f9f81cf2d2ead21eab79e",
+      "cache_filename": "azure_openai_faq.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:46 GMT",
+        "Last-Modified": "Tue, 17 Nov 2026 19:56:05 GMT",
+        "ETag": "\"sl85pAb/RfpyGHYwpOicEplTGIM=\"",
+        "Content-Type": "text/html"
+      },
+      "error": null,
+      "resolved_url": "https://learn.microsoft.com/en-us/azure/foundry-classic/openai/faq"
+    },
+    {
+      "request_id": "google_catalog_setup_docs",
+      "kind": "documentation",
+      "url": "https://docs.cloud.google.com/billing/v1/how-tos/catalog-api",
+      "started_utc": "2026-12-08T05:17:46.597141+00:00",
+      "finished_utc": "2026-12-08T05:17:51.576888+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "google_catalog_setup_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:51 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://docs.cloud.google.com/billing/v1/how-tos/catalog-api"
+    },
+    {
+      "request_id": "google_catalog_skus_docs",
+      "kind": "documentation",
+      "url": "https://docs.cloud.google.com/billing/docs/reference/rest/v1/services.skus/list",
+      "started_utc": "2026-12-08T05:17:51.576968+00:00",
+      "finished_utc": "2026-12-08T05:17:55.927566+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "google_catalog_skus_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:55 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://docs.cloud.google.com/billing/docs/reference/rest/v1/services.skus/list"
+    },
+    {
+      "request_id": "google_pricing_api_docs",
+      "kind": "documentation",
+      "url": "https://docs.cloud.google.com/billing/docs/reference/pricing-api/rest",
+      "started_utc": "2026-12-08T05:17:55.927640+00:00",
+      "finished_utc": "2026-12-08T05:18:00.147755+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "google_pricing_api_docs.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:17:59 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://docs.cloud.google.com/billing/docs/reference/pricing-api/rest"
+    },
+    {
+      "request_id": "google_vertex_pricing_page",
+      "kind": "pricing_context",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "started_utc": "2026-12-08T05:18:00.147907+00:00",
+      "finished_utc": "2026-12-08T05:18:06.666551+00:00",
+      "http_status": 403,
+      "status": "http_error_captured",
+      "bytes": 195,
+      "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
+      "cache_filename": "google_vertex_pricing_page.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:18:06 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+    },
+    {
+      "request_id": "google_gemini_developer_pricing_page",
+      "kind": "pricing_context",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "started_utc": "2026-12-08T05:18:06.666760+00:00",
+      "finished_utc": "2026-12-08T05:18:16.991706+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 153170,
+      "sha256": "160aed74c0a5b14592d33febbe7d895ca35d060275c162e092d2c9c2d96f8774",
+      "cache_filename": "google_gemini_developer_pricing_page.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:18:16 GMT",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "request_id": "azure_wrong_service_filter",
+      "kind": "data",
+      "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=USD&%24filter=serviceName%20eq%20%27Azure%20OpenAI%27%20and%20armRegionName%20eq%20%27eastus%27",
+      "started_utc": "2026-12-08T05:18:28.745352+00:00",
+      "finished_utc": "2026-12-08T05:18:33.748033+00:00",
+      "http_status": 200,
+      "status": "captured",
+      "bytes": 125,
+      "sha256": "d05e6f94eecce83d548e0b39f3f76ef094c8653c0b9747f93828be4ad6134691",
+      "cache_filename": "azure_wrong_service_filter.body",
+      "response_headers": {
+        "Date": "Tue, 08 Dec 2026 05:18:33 GMT",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "error": null,
+      "resolved_url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=USD&%24filter=serviceName%20eq%20%27Azure%20OpenAI%27%20and%20armRegionName%20eq%20%27eastus%27",
+      "json_keys": [
+        "BillingCurrency",
+        "Count",
+        "CustomerEntityId",
+        "CustomerEntityType",
+        "Items",
+        "NextPageLink"
+      ],
+      "observed": {
+        "count_field": 0,
+        "item_count": 0,
+        "next_page_present": false,
+        "complete_for_exact_filter": true,
+        "unit_counts": {},
+        "product_names": [],
+        "service_names": [],
+        "currency_codes": [],
+        "regions": [],
+        "meter_ids": 0,
+        "sku_ids": 0,
+        "zero_retail_price_rows": 0,
+        "effective_start_min": null,
+        "effective_start_max": null,
+        "missing_effective_start_rows": 0
+      }
+    }
+  ],
+  "acquisition_note": "Initial 15-request formal run followed by one recorded wrong-service-filter control probe; same bounded acquisition code. Earlier exploratory availability probes are not included in these formal receipts."
+}

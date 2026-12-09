@@ -1,0 +1,5 @@
+gpu_name,source_instance,observed_days,first_day,last_day
+A100 SXM4,backfill,647,2024-06-01,2026-03-09
+A100 SXM4,vastai-exporter:8622,252,2026-03-16,2026-11-29
+H100 SXM,backfill,647,2024-06-01,2026-03-09
+H100 SXM,vastai-exporter:8622,252,2026-03-16,2026-11-29

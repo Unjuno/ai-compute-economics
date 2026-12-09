@@ -1,0 +1,283 @@
+{
+  "scope": "Selected maintainer commits and exact parent/child tariff pairs matched to adjacent weekly catalogue transitions. No independent historical rate correction or first-parent reconstruction. Raw bytes retained locally.",
+  "selected_commits": [
+    {
+      "commit": "8b179f0a89d0c4363d80b955797a2c7823f97e0b",
+      "parent": "3df0fb0b45ccfc859ecb00621545e74aea340f29",
+      "commit_at": "2025-10-17T18:40:34Z",
+      "review_class": "maintainer_pricing_fix",
+      "provider_scope": [
+        "watsonx"
+      ],
+      "title": "pricing: fix watsonx/openai/gpt-oss-120b",
+      "selected_stable_positive_price_changes": 1,
+      "exact_weekly_matches": 1,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/8b179f0a89d0c4363d80b955797a2c7823f97e0b"
+    },
+    {
+      "commit": "3bc8f76d12440f2c8c69e714021be5f044c57e80",
+      "parent": "8b179f0a89d0c4363d80b955797a2c7823f97e0b",
+      "commit_at": "2025-10-17T18:51:22Z",
+      "review_class": "explicit_incorrect_pricing_fix",
+      "provider_scope": [
+        "watsonx"
+      ],
+      "title": "fixes for various models with incorrect pricing",
+      "selected_stable_positive_price_changes": 23,
+      "exact_weekly_matches": 23,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/3bc8f76d12440f2c8c69e714021be5f044c57e80"
+    },
+    {
+      "commit": "fb15851f535dbb2bf68b85a0b73e3b4bf1065319",
+      "parent": "2b0c4c6c8899418a237ca646b37712f6fcf9df83",
+      "commit_at": "2026-08-25T19:16:14Z",
+      "review_class": "registry_audit_fix",
+      "provider_scope": [
+        "wandb"
+      ],
+      "title": "fix(model_prices): verified Novita, DeepInfra, W&B, Gemini cache-read and Fireworks registry fixes",
+      "selected_stable_positive_price_changes": 6,
+      "exact_weekly_matches": 6,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/fb15851f535dbb2bf68b85a0b73e3b4bf1065319"
+    },
+    {
+      "commit": "7a8226e75275ea87b82e501d6a89f6a8981d4d78",
+      "parent": "a677242d6f07af683b9c146133287f07b4e1459c",
+      "commit_at": "2026-09-02T19:40:53Z",
+      "review_class": "registry_audit_fix",
+      "provider_scope": [
+        "wandb"
+      ],
+      "title": "fix(model_prices): registry audit 2026-09-02, add claude-mythos-5-1 and gpt-daybreak aliases, fix gpt-5.5 Fast and W&B pricing",
+      "selected_stable_positive_price_changes": 5,
+      "exact_weekly_matches": 5,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/7a8226e75275ea87b82e501d6a89f6a8981d4d78"
+    },
+    {
+      "commit": "9c5b20abdd7978c3b6d52b9dff1f8703049ff4dc",
+      "parent": "7a8226e75275ea87b82e501d6a89f6a8981d4d78",
+      "commit_at": "2026-09-02T20:07:21Z",
+      "review_class": "maintainer_list_price_correction",
+      "provider_scope": [
+        "watsonx"
+      ],
+      "title": "fix(model_prices): add Nebius, watsonx and Volcengine models and correct watsonx list prices",
+      "selected_stable_positive_price_changes": 6,
+      "exact_weekly_matches": 6,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/9c5b20abdd7978c3b6d52b9dff1f8703049ff4dc"
+    },
+    {
+      "commit": "664b384dce19d0189c26ace5189326d27308f1a6",
+      "parent": "b05f6d3cfdb6c77be37e4a39eaa7dc2fb41a1f0a",
+      "commit_at": "2025-12-04T05:31:49Z",
+      "review_class": "explicit_incorrect_pricing_fix",
+      "provider_scope": [
+        "wandb"
+      ],
+      "title": "fix(pricing): add missing Moonshot turbo models and fix incorrect pricing (#17432)",
+      "selected_stable_positive_price_changes": 1,
+      "exact_weekly_matches": 1,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/664b384dce19d0189c26ace5189326d27308f1a6"
+    },
+    {
+      "commit": "6e8e3b30f997109931ff8249d5370d74d62cd2ef",
+      "parent": "e09e309371e5a0881bea5b7d1b5d753b42a1dd48",
+      "commit_at": "2025-12-02T04:06:47Z",
+      "review_class": "pricing_update_with_unit_test",
+      "provider_scope": [
+        "databricks"
+      ],
+      "title": "Update Databricks model pricing and add new models (including databricks pricing test). (#17277)",
+      "selected_stable_positive_price_changes": 7,
+      "exact_weekly_matches": 7,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/6e8e3b30f997109931ff8249d5370d74d62cd2ef"
+    },
+    {
+      "commit": "b68fee48a670708f02f22628e87f04844f326312",
+      "parent": "92a192411222457966d20fc5e9536da9afcc3b2b",
+      "commit_at": "2024-10-08T14:50:58Z",
+      "review_class": "maintainer_pricing_fix",
+      "provider_scope": [
+        "groq"
+      ],
+      "title": "(fix) Fix Groq pricing for llama3.1 (#6114)",
+      "selected_stable_positive_price_changes": 1,
+      "exact_weekly_matches": 1,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/b68fee48a670708f02f22628e87f04844f326312"
+    },
+    {
+      "commit": "cab057da4ade0c6cfce265bd0d29b3f7fa961329",
+      "parent": "933c3c845e8b923092306237d57a7ae686c5e8d5",
+      "commit_at": "2024-06-19T21:14:44Z",
+      "review_class": "maintainer_pricing_fix",
+      "provider_scope": [
+        "vertex_ai-language-models"
+      ],
+      "title": "build(model_prices_and_context_window.json): fix gemini pricing",
+      "selected_stable_positive_price_changes": 12,
+      "exact_weekly_matches": 0,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/cab057da4ade0c6cfce265bd0d29b3f7fa961329"
+    },
+    {
+      "commit": "795b29dfc4613cd0930834ecd71fb9bb840c7cec",
+      "parent": "21c6b2993e5652e2a47de2e13cc2cb9e6e049d1c",
+      "commit_at": "2024-09-10T17:47:05Z",
+      "review_class": "pricing_update_not_proven_correction",
+      "provider_scope": [
+        "cohere",
+        "cohere_chat"
+      ],
+      "title": "Updating Cohere models, prices, and documentation",
+      "selected_stable_positive_price_changes": 3,
+      "exact_weekly_matches": 3,
+      "commit_url": "https://github.com/BerriAI/litellm/commit/795b29dfc4613cd0930834ecd71fb9bb840c7cec"
+    }
+  ],
+  "raw_receipts": [
+    {
+      "commit": "21c6b2993e5652e2a47de2e13cc2cb9e6e049d1c",
+      "raw_sha256": "557ae5d42440e866c61d2db46445313248bb84b130cbc3d455a17728b5505541",
+      "bytes": 198740,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/21c6b2993e5652e2a47de2e13cc2cb9e6e049d1c/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "2b0c4c6c8899418a237ca646b37712f6fcf9df83",
+      "raw_sha256": "078b240806e362cb17783dd79bd5bf512c90d7728eb5c57141440ad95bae6972",
+      "bytes": 1858681,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/2b0c4c6c8899418a237ca646b37712f6fcf9df83/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "3bc8f76d12440f2c8c69e714021be5f044c57e80",
+      "raw_sha256": "1e9020ec5a83097ba56aff28bc5aa5448139ed3e2b33f99c3cf86867ffd7fe6b",
+      "bytes": 844692,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/3bc8f76d12440f2c8c69e714021be5f044c57e80/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "3df0fb0b45ccfc859ecb00621545e74aea340f29",
+      "raw_sha256": "3a1798c28ce999e954e59e1d2249a70fafc2647f7ee4fa0329224b4003d164ab",
+      "bytes": 844198,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/3df0fb0b45ccfc859ecb00621545e74aea340f29/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "664b384dce19d0189c26ace5189326d27308f1a6",
+      "raw_sha256": "91ce18b5ab3482ee9dee59d169cc5f039e4cd60a0630e7d8a559a86e355cec2a",
+      "bytes": 989563,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/664b384dce19d0189c26ace5189326d27308f1a6/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "6e8e3b30f997109931ff8249d5370d74d62cd2ef",
+      "raw_sha256": "e7cecdeb0a3db4ac547d9c357900e06bb50ebed80d7d12bed7691c94ea978593",
+      "bytes": 979867,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/6e8e3b30f997109931ff8249d5370d74d62cd2ef/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "795b29dfc4613cd0930834ecd71fb9bb840c7cec",
+      "raw_sha256": "ac2ff2a122cd792f0f3c97439d9442dee2238475579bf352775606c575fd8268",
+      "bytes": 198168,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/795b29dfc4613cd0930834ecd71fb9bb840c7cec/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "7a8226e75275ea87b82e501d6a89f6a8981d4d78",
+      "raw_sha256": "13e57f6d83879c2ad80a15f8224188b69374a71fbe05848aab321bbf1117fbb7",
+      "bytes": 2130554,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/7a8226e75275ea87b82e501d6a89f6a8981d4d78/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "8b179f0a89d0c4363d80b955797a2c7823f97e0b",
+      "raw_sha256": "7bfc228ba376015f121e3f8f3ea459a842883b2f7b84216a2090d025a00cc8de",
+      "bytes": 844203,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/8b179f0a89d0c4363d80b955797a2c7823f97e0b/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "92a192411222457966d20fc5e9536da9afcc3b2b",
+      "raw_sha256": "bc878848eefd549bc3b079df4c4976fa5e26e8c1d2fe7bf125ef18b0c9d2ba16",
+      "bytes": 230567,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/92a192411222457966d20fc5e9536da9afcc3b2b/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "933c3c845e8b923092306237d57a7ae686c5e8d5",
+      "raw_sha256": "e06bbf70f5f57dd0e76857f3c24be3cdc85482b8a560bc03d8c77a8d3ea6ba39",
+      "bytes": 137744,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/933c3c845e8b923092306237d57a7ae686c5e8d5/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "9c5b20abdd7978c3b6d52b9dff1f8703049ff4dc",
+      "raw_sha256": "ed5710b92745fd2f57b5287f061c8480f69af9b919da85c159aaaaaf7f179b7d",
+      "bytes": 2146441,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/9c5b20abdd7978c3b6d52b9dff1f8703049ff4dc/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "a677242d6f07af683b9c146133287f07b4e1459c",
+      "raw_sha256": "a2c9dbd7b64a4494b3a04691e256ac560f982fa1ec983f21829341a34c926b87",
+      "bytes": 2126002,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/a677242d6f07af683b9c146133287f07b4e1459c/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b05f6d3cfdb6c77be37e4a39eaa7dc2fb41a1f0a",
+      "raw_sha256": "f6494a07ae56012ad20cbfd35809a4c25c02cfc9a43f120c3e73f900b5f1a524",
+      "bytes": 987821,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b05f6d3cfdb6c77be37e4a39eaa7dc2fb41a1f0a/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "b68fee48a670708f02f22628e87f04844f326312",
+      "raw_sha256": "6f019bc28b0c35b92f022ffa125d0ac9e34961d2836611ad327c69f58d8b011a",
+      "bytes": 230543,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/b68fee48a670708f02f22628e87f04844f326312/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "cab057da4ade0c6cfce265bd0d29b3f7fa961329",
+      "raw_sha256": "2d1446eff397667a6f896da670b8a2ffcc43711fc23896f80e793ce2677c988c",
+      "bytes": 140224,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/cab057da4ade0c6cfce265bd0d29b3f7fa961329/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "e09e309371e5a0881bea5b7d1b5d753b42a1dd48",
+      "raw_sha256": "5756c84a467a224c336b565e3b912ab32150d5fd604d4c534a9d82730f9dd2b1",
+      "bytes": 966370,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/e09e309371e5a0881bea5b7d1b5d753b42a1dd48/model_prices_and_context_window.json"
+    },
+    {
+      "commit": "fb15851f535dbb2bf68b85a0b73e3b4bf1065319",
+      "raw_sha256": "025248a0f4f7fc4255bbeb9b29359901094b6c92c5ae8fca2e0fda2b8d9c0d4e",
+      "bytes": 1934590,
+      "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/fb15851f535dbb2bf68b85a0b73e3b4bf1065319/model_prices_and_context_window.json"
+    }
+  ],
+  "weekly_cache_manifest_sha256": "f206f5539fd1f43a7d84ce3cf18ab691bbaccd5c52fc0db51b8dcb4ef12e1cd0",
+  "input_hashes": {
+    "data/collection_23/weekly_key_transitions.csv.gz": "e55c9847ea4c2867f27ea79be872e9cde28c058dd8fe8f017439e796b6a005c2",
+    "data/collection_05/weekly_price_runs_2024.csv.gz": "618b0858c48143ff3069a17251a3355c2468983c4da60dd1f0fbca61c4ae2976",
+    "data/collection_05/weekly_price_runs_2025.csv.gz": "1975f78dd466e496e94e2f67ce3a39419aa0911950e0f99e2790cde93666226c",
+    "data/collection_05/weekly_price_runs_2026.csv.gz": "d4a7531d004068b37ad6ea97f2eeb1c93f5c0c6f91174609f7059d3ef5e6201f",
+    "data/collection_23/catalog_decomposition.csv.gz": "d2217ea0e5ee254b8de05c5a236dbf5724ae7dece56a66c49deaa8fa096e5c69"
+  },
+  "unique_matched_transitions": 53,
+  "explicit_incorrect_matches": 24,
+  "broader_fix_matches": 43,
+  "end_indices": {
+    "baseline": 67.78364485369768,
+    "explicit_incorrect_only": 76.69444596097246,
+    "broader_fix_labels": 84.10917457615871
+  },
+  "outputs": [
+    {
+      "file": "upstream_fix_matches.csv",
+      "rows": 53,
+      "bytes": 16656,
+      "sha256": "f8191e4c8f9b6712e0a5e319fdc571b5ce19c823aff10ccd80b0eac7952cebab"
+    },
+    {
+      "file": "correction_sensitivity_weekly.csv",
+      "rows": 130,
+      "bytes": 16118,
+      "sha256": "53edcaf77ec9ad3ec9d32c5a89cb91917846f06a693768e07690de817b6741fc"
+    },
+    {
+      "file": "top_provider_weekly_contributions.csv",
+      "rows": 117,
+      "bytes": 5149,
+      "sha256": "be069e6cadad91959c3d86ffc00bd1c6ddb7ef06109caef29f2850fed66b38e9"
+    }
+  ],
+  "limits": "Purposive 10 commits, incomplete correction review. Narrow explicit incorrect labels may include stale tariff updates; broad labels even less definitive. Exact weekly pair and commit timestamps do not prove deployment or historical effective date. Neutralization fixes original weights and zeroes selected log changes, not backdates corrected values. Use only sensitivity; raw observations unchanged. The selected cohere pricing update is not automatically classified as correction."
+}

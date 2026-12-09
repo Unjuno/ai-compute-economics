@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "checkpoint": 50,
+  "date_jst": "2026-12-08",
+  "status": "bounded_descriptive_access_audit",
+  "registration_status": "Protocol was authorized before acquisition; this file records that protocol and the realized scope after capture. No precommitted forecasting or causal hypothesis is claimed.",
+  "asset": "btc",
+  "frequency": "1d",
+  "period_inclusive": [
+    "2026-12-01",
+    "2026-12-07"
+  ],
+  "requested_metrics": [
+    "HashRate",
+    "PriceUSD",
+    "DiffMean",
+    "RevUSD"
+  ],
+  "request_cap": {
+    "catalog": 1,
+    "timeseries": 1,
+    "reduced_metric_retry_after_failure": 1
+  },
+  "metric_rules": "Confirm definitions in official documentation; audit Community coverage and preserve denial. Never replace missing difficulty/revenue by zero or infer them from hashrate alone.",
+  "vintage_comparison": "Compare only HashRate and PriceUSD on the same seven day labels against CP46 exact captured payload. Store both captures and exact Decimal equality; no splice or overwrite.",
+  "optional_quantity": "Network gross revenue per unit hashrate-day only when same-day HashRate and RevUSD are both observed and finite with positive hashrate; not miner profit, forward contract hashprice or individual payout.",
+  "stopping_rule": "No more API requests after the one reduced-metric retry. No credentials, paid access or alternate source expansion. New evidence requires a new bounded task.",
+  "prospective_status": "Ad-hoc historical-day capture only; zero scheduled study weeks or forecasts.",
+  "unavailable_interpretation": "DiffMean is specifically named in the observed 403. RevUSD is absent from the catalog and was not individually tested after the combined request failed; do not claim an independently confirmed RevUSD denial."
+}

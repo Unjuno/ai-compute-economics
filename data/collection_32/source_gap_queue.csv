@@ -1,0 +1,8 @@
+source_url,review_status,available_evidence,missing_or_incompatible,disposition
+https://stats.akash.network/,web_review_only,Network-wide on-chain settled spend and active resources,Payment for GPU leases alone and matched GPU capacity-hours not established,Investigate public lease-level aggregates separately
+https://akash.network/docs/api-documentation/rest-api/,web_review_only,Public indexed read-only provider and network data,No matched historical GPU-specific settlement series established,Do not substitute point-in-time availability
+https://akash.network/docs/api-documentation/console-api/api-reference/,web_review_only,Authenticated organization deployment-spend data with hours and GPU models,Authorized organization API key required and charge allocation unclear,No private access attempted
+https://github.com/akash-network/console/issues/3165,web_review_only,Third-party research export request describes historical archive limitation,Not a dataset or verified complete history,Do not infer archive coverage from issue alone
+https://huggingface.co/datasets/gpurentalprices/gpu-rental-prices,web_review_only,Public provider rate snapshots,No individual payment and duration evidence,Quote series only
+https://huggingface.co/datasets/ComputeTicks/gpu-cloud-prices,web_review_only,Public list-price snapshots with region and SKU,No individual payment or final bill,Quote series only
+https://data.mendeley.com/datasets/2pmw5nzx4x/1,web_review_only,Public provider rate change history,No actual payment or usage denominator,Quote series only

@@ -1,0 +1,5 @@
+population,rows,same_scope_revenue_and_standardized_capacity_hours,actual_usage_hours_and_gpu_specific_payment,rate_status
+Exascale reported periods,4,3,0,three nonoverlap capacity yields; Sep25 quarter revenue only
+HIVE and Axe revenue contexts,7,0,0,missing denominator; do not divide by current fleet or one contract
+CP31 contract evidence,24,0,0,"contract and fee context, not recognized revenue/actual consumption"
+CP32 new contract contexts (excluding one enriched CP31 row),3,0,0,bundled contracted fee context; no invoices

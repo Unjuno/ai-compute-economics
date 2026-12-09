@@ -1,0 +1,3 @@
+# Checkpoint 31 — public GPU contract-rate evidence
+
+Parent 101cbaf. 11 primary SEC filing captures, 26 hashed spans, 24 distinct evidence contexts. Two explicit individual contract rates reconcile to reported totals; nine implied term fees and two annualized fees separately qualified. Four rates unidentifiable. HIVE H200 1.45–1.85 versus 3.99 on-demand as of 2026-04-30; direct same-provider context not matched services. 30 prior posted comparison candidates/10 supported. No invoice price, market index or causal claim. [Japanese report](../../reports/gpu_contract_price_ja.md) · [Methods](../../data/collection_31/README.md).

@@ -1,0 +1,76 @@
+{
+  "checkpoint": "54i",
+  "parent": "e175f3bf09d0725f840d5ef6b922144fc3ba00b7",
+  "scope": "supplemental conditional simulations, not prospective inference, no production",
+  "inputs": [
+    {
+      "path": "research/forecast_power_2027/result.json",
+      "git_blob": "b98733b24440cf6ef7a12b4c6cb4207860ba08f8"
+    },
+    {
+      "path": "data/collection_36/weekly_changes.csv",
+      "git_blob": "6f079bfcd3e4dbb8e93f58b72ebab18b62be7856",
+      "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0"
+    }
+  ],
+  "rng": "xorshift32 uniform, integer seed streams; deterministic fixed counts; no optional stopping",
+  "loss_experiment": {
+    "method": "joint circular moving-block resampling of three aligned centered paired absolute loss differences and explicit missing calendar slots; blocks preserve within-block gaps and cross-series dependence but seams/circular wrap artificial; regime segments delimited at first exporter prediction date, gap allocated by target calendar before it; center separately within each source pool; no independent per-outcome resampling",
+    "scenarios": [
+      {
+        "id": "pooled4",
+        "pool": "all",
+        "block": 4
+      },
+      {
+        "id": "pooled8",
+        "pool": "all",
+        "block": 8
+      },
+      {
+        "id": "backfill4",
+        "pool": "backfill",
+        "block": 4
+      },
+      {
+        "id": "exporter4",
+        "pool": "exporter",
+        "block": 4
+      }
+    ],
+    "horizon_calendar_slots": 46,
+    "eligible_n": 40,
+    "selection": "only simulated horizons with at least 40 supported targets, use first 40; report acceptance separately, not future probability; no compression of internal gaps; cap attempts 200000 per run",
+    "calibration": {
+      "scenario": "pooled4",
+      "accepted": 10000,
+      "seed": 540101,
+      "quantile": "ceil((R+1)*0.95) order statistic of joint max absolute studentized null scores, strict exceedance"
+    },
+    "validation": {
+      "accepted_per_scenario": 10000,
+      "seeds": [
+        540201,
+        540202,
+        540203,
+        540204
+      ],
+      "shifts": [
+        0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "shift": "add r*historical baseline MAE to each supported paired loss difference; abstract location shift, not actual feasible forecasts"
+    },
+    "statistic": "mean paired loss / sqrt(calendar Bartlett HAC meat/(n*(n-1))), bandwidth 4; compare nominal normal Bonferroni critical 2.3939798 and fixed simulated max-stat critical; report per-series two-sided rejection, positive-direction rejection, FWER under joint null, Wilson 95% Monte Carlo intervals; report positive-power, not economic threshold confidence bound",
+    "criterion": "candidate conditional family error acceptable only if Wilson upper <=0.06 in every validation scenario; descriptive criterion not statistical guarantee; validation cannot tune critical value"
+  },
+  "refit_experiment": {
+    "method": "fit baseline OLS coefficients and empirical innovation vectors on CP36 common lag2 eligible rows; generate synthetic full weekly outcome recursively on fixed actual BTC price/hash lag2 paths, no direct hash term; sample centered residual vectors iid jointly, then apply fixed historical eligibility mask (latent y across missing slots); fit expanding baseline and nested model from scratch with lag2 cutoff and min 52 eligible training rows. Fixed two 46-calendar-slot horizons from beginning/end of CP54h forecast span, use all supported targets in each. Conditional coefficient-null model, not equal expected loss null.",
+    "replicates": 1000,
+    "seed": 540301,
+    "statistic": "same calendar HAC4 paired MAE statistic; report positive rejection of each series, any positive rejection, and mean relative MAE change, compare zero forecast; normal and fixed simulated critical value used only as diagnostic. Report realized counts. No structural alternative power claim."
+  },
+  "limits": "synthetic experiments conditional on frozen revised history; strict token endpoint definition not available. No change to 2027 protocol, frozen inputs or main. No source collection. No empirical finite-sample guarantee; null simulation not model of actual prices."
+}

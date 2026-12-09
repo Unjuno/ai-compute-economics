@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Local source and numerical checks on CP25 pinned graph and raw files",
+  "checks": {
+    "first_parent_graph_rows": 20546,
+    "snapshot_hashes": 131,
+    "key_week_differences": 535,
+    "transferred_fix_pairs": 53,
+    "novita_fix_pairs": 77,
+    "index_rows": 1048,
+    "paired_history_regressions": 80,
+    "additional_sensitivity_fits": 40,
+    "historical_collection_blobs": 203,
+    "historical_manifest_entries": 61,
+    "historical_staged_inputs": 1,
+    "isolated_rebuilt_output_files": 20,
+    "unit_tests": 31
+  },
+  "limitations": "Not provider effective price or actual historical ref observation; no CI execution claim; no causal identification."
+}

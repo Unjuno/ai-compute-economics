@@ -1,0 +1,74 @@
+{
+  "official_tariff_event_records": 6,
+  "flat_pair_effective_date_matches": 3,
+  "known_tariff_overlap_baseline_windows": 224,
+  "tpi_published_event_rows_all": 172,
+  "tpi_rows_inside_adjacent_weekly_periods": 144,
+  "tpi_diagnostic_by_class": {
+    "correction_mentioned": {
+      "rows": 12,
+      "missing_source_url": 0,
+      "same_reported_name_org_day_event_context": 3,
+      "no_unique_namespace_candidate": 10,
+      "unique_namespace_candidate": 2,
+      "current_two_sided_tariff_equal": 2
+    },
+    "other_lifecycle": {
+      "rows": 45,
+      "missing_source_url": 5,
+      "same_reported_name_org_day_event_context": 0,
+      "no_unique_namespace_candidate": 29,
+      "unique_namespace_candidate": 16,
+      "current_two_sided_tariff_equal": 16
+    },
+    "reported_launch": {
+      "rows": 74,
+      "missing_source_url": 8,
+      "same_reported_name_org_day_event_context": 26,
+      "no_unique_namespace_candidate": 50,
+      "unique_namespace_candidate": 24,
+      "current_two_sided_tariff_equal": 23
+    },
+    "reported_price_change_candidate": {
+      "rows": 13,
+      "missing_source_url": 2,
+      "same_reported_name_org_day_event_context": 0,
+      "unique_namespace_candidate": 5,
+      "current_two_sided_tariff_equal": 0,
+      "same_key_two_sided_change_observed": 1,
+      "change_observed_and_new_tariff_equal": 0,
+      "no_unique_namespace_candidate": 8
+    }
+  },
+  "source_cache_sha256": "1e8b1e88887f4021bc81401e753885b67ead9398b75da748d50483a1aea4215d",
+  "input_hashes": {
+    "data/events/price_changes_verified.csv": "b38b1ff11043540debd0ce36703b2933ee3c8cd3ae05d6fafeb50c12b2f77f5e",
+    "data/collection_23/weekly_key_transitions.csv.gz": "e55c9847ea4c2867f27ea79be872e9cde28c058dd8fe8f017439e796b6a005c2",
+    "data/collection_23/outside_event_period_windows.csv.gz": "4b2f39e4d43e1636246bdf78d46ae62fa5d2ad8e84798f3c6f15cd66f06e9703",
+    "data/collection_05/weekly_price_runs_2024.csv.gz": "618b0858c48143ff3069a17251a3355c2468983c4da60dd1f0fbca61c4ae2976",
+    "data/collection_05/weekly_price_runs_2025.csv.gz": "1975f78dd466e496e94e2f67ce3a39419aa0911950e0f99e2790cde93666226c",
+    "data/collection_05/weekly_price_runs_2026.csv.gz": "d4a7531d004068b37ad6ea97f2eeb1c93f5c0c6f91174609f7059d3ef5e6201f",
+    "data/collection_21/harmonized_event_register.csv.gz": "29d504570cfa328d8c6e1e26c8b112399bc0c0ef652bceb3b58fc9016332186e"
+  },
+  "outputs": [
+    {
+      "file": "official_tariff_event_register.csv",
+      "rows": 6,
+      "sha256": "c10f907432b26227c89ebb21b266873007589db232970b0d22f6f52e2c7c8b76",
+      "bytes": 1976
+    },
+    {
+      "file": "verified_tariff_catalog_matches.csv",
+      "rows": 3,
+      "sha256": "d9291c2cade4ce3569465bd36da61bc4afb80d0e4c579907bbf65fa734cc98ef",
+      "bytes": 1022
+    },
+    {
+      "file": "known_tariff_overlap_windows.csv.gz",
+      "rows": 224,
+      "sha256": "26c60026e55e0999cc1748ba7130964e6d20fe6fa8adc033e17879ff2cb77e0b",
+      "bytes": 1846
+    }
+  ],
+  "limits": "Six deliberately selected source-confirmed pricing-related event records, three exact stable flat tariff pairs. Other records are regime/promo/joint revision changes; no invented standard before/after prices. TPI notes regex is a review flag, not exhaustive correction identification. TPI same name/provider/day is contextual only. Namespace candidates remove only matching provider slash; no model version equivalence or independently established effective timing. No raw TPI event rows redistributed; no all-market repricing count or causal effect."
+}

@@ -1,0 +1,189 @@
+{
+  "checkpoint": 36,
+  "daily_rows": 952,
+  "complete_btc_weeks_with_lookback": 136,
+  "study_weekly_levels": 131,
+  "common_return_weeks": 124,
+  "common_regression_weeks": 121,
+  "regression_first_week": "2024-06-23",
+  "regression_last_week": "2026-11-29",
+  "regression_era_counts": {
+    "backfill": 90,
+    "vastai-exporter:8622": 31
+  },
+  "cp35_original_windows": 475,
+  "btc_supported_cp35_windows": 475,
+  "event_profiles": 292,
+  "primary_regressions": [
+    {
+      "outcome": "token_sensitivity",
+      "primary": true,
+      "hashrate_lead_weeks": 0,
+      "hac_calendar_weeks": 4,
+      "sample": "pooled",
+      "n": 121,
+      "first_week": "2024-06-23",
+      "last_week": "2026-11-29",
+      "parameters": 4,
+      "status": "PASS",
+      "hash_beta": 0.0406041812,
+      "hash_hac_se": 0.0441287889,
+      "ci95_lower": -0.0458866557,
+      "ci95_upper": 0.1270950182,
+      "normal_p": 0.3575053179,
+      "holm_primary_p": 0.3575053179,
+      "pearson_same_rows": 0.1813811042,
+      "bivariate_beta_same_rows": 0.0407794255,
+      "r_squared": 0.0413713266,
+      "adjusted_r_squared": 0.0167911042,
+      "base_without_hash_r_squared": 0.0087626004,
+      "incremental_r_squared_in_sample": 0.0326087262,
+      "hash_plus10pct_fitted_pct": 0.3877489902,
+      "hash_plus10pct_ci95_lower_pct": -0.4363915733,
+      "hash_plus10pct_ci95_upper_pct": 1.2187114005,
+      "regressor_columns": "intercept;hashrate_log_change;btc_price_log_change;own_lag"
+    },
+    {
+      "outcome": "h100_offer",
+      "primary": true,
+      "hashrate_lead_weeks": 0,
+      "hac_calendar_weeks": 4,
+      "sample": "pooled",
+      "n": 121,
+      "first_week": "2024-06-23",
+      "last_week": "2026-11-29",
+      "parameters": 5,
+      "status": "PASS",
+      "hash_beta": -0.2094414356,
+      "hash_hac_se": 0.1108537459,
+      "ci95_lower": -0.4267107851,
+      "ci95_upper": 0.0078279139,
+      "normal_p": 0.0588450537,
+      "holm_primary_p": 0.1176901074,
+      "pearson_same_rows": -0.1907838289,
+      "bivariate_beta_same_rows": -0.2236764205,
+      "r_squared": 0.0944317647,
+      "adjusted_r_squared": 0.0632052738,
+      "base_without_hash_r_squared": 0.0626808583,
+      "incremental_r_squared_in_sample": 0.0317509064,
+      "hash_plus10pct_fitted_pct": -1.9763981281,
+      "hash_plus10pct_ci95_lower_pct": -3.9853960544,
+      "hash_plus10pct_ci95_upper_pct": 0.0746358271,
+      "regressor_columns": "intercept;hashrate_log_change;btc_price_log_change;own_lag;regime:vastai-exporter:8622"
+    },
+    {
+      "outcome": "a100_offer",
+      "primary": true,
+      "hashrate_lead_weeks": 0,
+      "hac_calendar_weeks": 4,
+      "sample": "pooled",
+      "n": 121,
+      "first_week": "2024-06-23",
+      "last_week": "2026-11-29",
+      "parameters": 5,
+      "status": "PASS",
+      "hash_beta": -0.1990327597,
+      "hash_hac_se": 0.0830716703,
+      "ci95_lower": -0.3618502417,
+      "ci95_upper": -0.0362152778,
+      "normal_p": 0.0165788807,
+      "holm_primary_p": 0.0497366422,
+      "pearson_same_rows": -0.1287433921,
+      "bivariate_beta_same_rows": -0.1942782555,
+      "r_squared": 0.0369766647,
+      "adjusted_r_squared": 0.0037689635,
+      "base_without_hash_r_squared": 0.0197592839,
+      "incremental_r_squared_in_sample": 0.0172173808,
+      "hash_plus10pct_fitted_pct": -1.8791052905,
+      "hash_plus10pct_ci95_lower_pct": -3.3900078388,
+      "hash_plus10pct_ci95_upper_pct": -0.3445734419,
+      "regressor_columns": "intercept;hashrate_log_change;btc_price_log_change;own_lag;regime:vastai-exporter:8622"
+    }
+  ],
+  "input_hashes": {
+    "data/collection_36/design.json": "dc8277e121a58b0b871f34cd7f89b3c8717b9e61f07da310e58d5fa2eed7daca",
+    "data/collection_36/source_receipt.json": "3c60eedf9f37de0923b28e57ddc7f9270d7ebb2bfd1a1b1936e045991bac20a7",
+    "data/collection_36/coinmetrics_btc_daily.json": "2fc4e469e860ca8bc2ff6d449420d2bd290ba6a60a44aa1bd422c9765de5284f",
+    "data/collection_29/comparability_weekly_sensitivity.csv": "c8a2b9c3e2a922774b8757461bcce2ace5e2c20746fcac52ee36115a883eb83a",
+    "data/collection_25/history_price_indices.csv.gz": "86ffe403d035e1fcff85a67ccf6234b149b357b3424fb50d5400b6af5c53e160",
+    "data/collection_30/market_periods.csv.gz": "9a091ba9adbe5239373598d10f32fe7c8dc6975f475492f52b4fa5c9e31f1f77",
+    "data/collection_35/joint_weekly_windows.csv.gz": "9ecf020bcd63bdec472b47f98fea3eff7a550e43370a99533bb70580f37c142d",
+    "data/collection_34/calendar_context.csv.gz": "264c68935d16930c5f18eea44ef8578f7c1a3d5abb5b3c6c2ef800ae12f3a91c",
+    "data/collection_34/model_event_profiles.csv.gz": "c85b4ce0df021cfd2a30979ea77c6862aa21c40a3b124259079c6851268292a1"
+  },
+  "outputs": [
+    {
+      "file": "btc_daily.csv",
+      "rows": 952,
+      "bytes": 85670,
+      "sha256": "74d1feb9889badfe30716d84c0735739587b4daabb24fb432d71ddf60bcbb97f"
+    },
+    {
+      "file": "btc_weekly.csv",
+      "rows": 136,
+      "bytes": 7705,
+      "sha256": "465608ac51c9ae6c9594f90af5bb4ad31e4453b6bedac443557ea916d49c2b82"
+    },
+    {
+      "file": "aligned_weekly_levels.csv",
+      "rows": 131,
+      "bytes": 24658,
+      "sha256": "b74bb1994d0f1227c20969ebd06fbfc0487c0730c3121fe2e62608a40e6b7e3f"
+    },
+    {
+      "file": "weekly_changes.csv",
+      "rows": 130,
+      "bytes": 21867,
+      "sha256": "0e1037be09291de1d4f3976183417530fcb2b15b4ae39c36cd0d7c196061d2d0"
+    },
+    {
+      "file": "support_audit.csv",
+      "rows": 1170,
+      "bytes": 62720,
+      "sha256": "5a456ef80157655efe06e4e0a451898081a80d59f6c0bb8a5c8cd30a179d85ac"
+    },
+    {
+      "file": "regression_sample.csv",
+      "rows": 121,
+      "bytes": 39098,
+      "sha256": "dbb7d222b78a8abe188d4b3833c702d11472c36a8e71e73bb192269b4671185a"
+    },
+    {
+      "file": "associations.csv",
+      "rows": 54,
+      "bytes": 4676,
+      "sha256": "ce92ab39eb470e5aff94ef68b8c68c4255ac940f05a1cf40139606101bb97757"
+    },
+    {
+      "file": "regressions.csv",
+      "rows": 19,
+      "bytes": 6106,
+      "sha256": "c94866fad728069775db56dae458b35272fc376316d57bb2a2f732ee84c050fb"
+    },
+    {
+      "file": "btc_cp35_windows.csv.gz",
+      "rows": 475,
+      "bytes": 74015,
+      "sha256": "f08ad3845d15b60d366197168533b2b3d9dd57a935b9dae8ca9dbd31579b3fa4"
+    },
+    {
+      "file": "btc_event_cohorts.csv",
+      "rows": 120,
+      "bytes": 11430,
+      "sha256": "a3500173d1991cba0a781d9d14028ffc11eec16001d6f2cf69ec4c0d745782e0"
+    },
+    {
+      "file": "btc_model_event_profiles.csv.gz",
+      "rows": 292,
+      "bytes": 10190,
+      "sha256": "cfa8249436cb26d6f8b4c0954cf36cc4941d093a947c06467b2163a1d4c1b00c"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "dtype": "float64",
+    "blas_threads_for_reproduction": 1
+  },
+  "limits": "Association only; no point-in-time source vintages. Daily CM PriceUSD closes carry beginning-of-day labels. BTC/GPU weekly means and token Sunday catalogues are not synchronous effective prices. Calendar gaps and source changes are excluded, never filled. Nominal HAC intervals omit measurement/selection uncertainty; Holm applies only to three primary models. Era with <52 observations is withheld. No energy or causal conversion inference."
+}
