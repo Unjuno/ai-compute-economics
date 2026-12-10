@@ -162,3 +162,7 @@ The final publication report records observed checks. A different local environm
 ## 11. CP61–65 supplements
 
 Follow the pinned input and replay instructions in the [supplemental index](../research/README.md). The CI now includes CP62's saved-result verifier (with CP61 arithmetic comparison), complete CP63/64 checked-in-data replay and their independent verifiers, and CP65 saved-result arithmetic plus GPU-level checks. The external raw ZIP replays for CP61/62/65 require the public pinned archive and DuckDB 1.4.4 and remain separate, offline after acquisition. No CI job runs new live market collection or inference hardware benchmarks.
+
+## 12. CP66 benchmark cost bridge
+
+`python -m research.benchmark_cost_bridge_2027.verify --gpu data/collection_30/market_periods.csv.gz` verifies saved scenario arithmetic and GPU input pins in CI. [CP66](../research/benchmark_cost_bridge_2027/README.md) describes full offline replay using six revision-pinned external source files and the CP60 archive with DuckDB 1.4.4. CI does not download external benchmarks, run GPU inference, or verify actual billed costs.

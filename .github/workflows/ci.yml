@@ -136,6 +136,8 @@ jobs:
           python -m research.structural_identification_2027.verify --inputs "$work"
       - name: Verify CP65 task proxy and rental threshold arithmetic
         run: python -m research.inference_cost_bridge_2027.verify --gpu data/collection_30/market_periods.csv.gz
+      - name: Verify CP66 benchmark rental-cost scenarios
+        run: python -m research.benchmark_cost_bridge_2027.verify --gpu data/collection_30/market_periods.csv.gz
       - name: Recompute CP54h historical paired errors and power sensitivities
         run: node research/forecast_power_2027/analyze.mjs --check
       - name: Recompute CP54i conditional calibration and refit simulations

@@ -43,6 +43,10 @@ The token series is a historical catalogue sensitivity measure, not a constant-q
 
 CP65 audits 821 positive task-proxy rows. At assumed input:output 3:1, translating the saved blended-rate times output-count proxy to a no-cache scenario bill introduces a constant factor of four, which does not change fixed-ratio relative indices. For 82 selected July observations, 551/3,321 pairwise tariff/task-cost rankings reverse. The 183 open-weight-flagged July keys have rental-only break-even median 346.73/129.24 output tokens per paid GPU-second at H100/A100 available-offer prices. These are conditional thresholds, not measured speeds, hardware feasibility, actual invoices or profitability. CP55 figures and prospective gates remain unchanged.
 
+### CP66: measured throughput and conditional rental economics (10 December 2026)
+
+[Benchmark cost bridge](research/benchmark_cost_bridge_2027/README.md): 24 matched Lambda H100/A100 configurations, two 15-cell Winder.AI H100 runs, and nine Spheron H100 load measurements. Holding the 2024 Lambda throughput table fixed, H100 is faster in all 24 cells but has lower rental-only output-token cost in 20/24 April and 0/24 July 2026 available-offer scenarios. Winder vLLM at the reported $3.49/h changes from $6.457 to $0.263 per million output tokens between concurrency 1 and 50; the high-load rental-only scenario meets seven of ten July named API tariffs at full paid-time activity, two at 25%. These are source-measured throughputs recombined with historical quotes/tariffs, not our own GPU benchmark, actual invoices, or verified equal-quality service. Six source files are revision/hash pinned.
+
 ## 2. Release-window comparisons depend on the preceding period
 
 ![On the same 20 open-only and 23 closed-only anchors, the mean open-minus-closed total contrast reverses sign after subtracting the preceding window, for both A100 and H100.](docs/figures/release_windows.svg)

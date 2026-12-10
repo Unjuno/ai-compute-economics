@@ -161,3 +161,7 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 - [CP65 — Output-token task proxies and rental-only thresholds](inference_cost_bridge_2027/README.md): タスク費用の単位とレンタル閾値.
 
 CP60–65 are supplemental rather than frozen-registry promotions. CP61/62 use the pinned external archive; CP63/64 use checked-in derived panels; CP65 adds a unit audit and conditional rental-only throughput threshold, not actual inference cost or GPU performance. Preserve CP55 figures and the scheduled observation plan. All results and replays are scoped to the documented fixed inputs.
+
+## CP66 measured-throughput cost bridge
+
+[CP66 — third-party throughput and conditional rental costs](benchmark_cost_bridge_2027/README.md). Fixed public source receipts, 24 paired hardware cells, 15 engine/load cells with first-run comparison, nine additional workload cells, named tariff and duty-cycle sensitivity. No new GPU inference, quality or invoice measurements; no new causal effects or prospective forecasts. CP55 figures remain frozen.
