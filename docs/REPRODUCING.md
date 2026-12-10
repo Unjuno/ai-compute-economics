@@ -174,3 +174,7 @@ Follow the pinned input and replay instructions in the [supplemental index](../r
 ## 14. CP68 stochastic queue model
 
 `python -m research.queue_cost_model_2027.verify` verifies the pinned CP67 input, compressed full-result hash, saved support, every selection, regenerated arrival hashes and 96 explicit queue reference replays. See [CP68](../research/queue_cost_model_2027/README.md) for the complete offline analyzer and byte-identical raw JSON comparison. No external requests, GPU execution or billed service required. Python 3.12 standard library.
+
+## 15. CP69 final fleet-cost sensitivity and supplement closeout
+
+`python -m research.fleet_cost_closeout_2027.verify` checks CP68 pins, compressed full-output hash, trace regeneration, all 2,880 run and 1,440 selection records, 384 single-GPU CP68 links and 32 explicit-work reference replays. See [CP69](../research/fleet_cost_closeout_2027/README.md) for full deterministic offline replay. [Final integrated report](checkpoints/69-final-supplement-closeout.md) defines the scope and stopping point. No new market requests, GPU inference or API requests in CI. CP55 public figures remain unchanged.

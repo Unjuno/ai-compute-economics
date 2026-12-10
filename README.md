@@ -8,6 +8,9 @@ This project asks how LLM API tariff catalogues and GPU rental offers change aro
 
 **Publication closeout: CP59, 10 December 2026.** The scientific results and public figures remain the frozen CP55 edition (9 December 2026); CP56–58 complete the operational preflight. [Release scope and handoff](docs/checkpoints/59-release-closeout.md). The bounded retrospective studies and their public presentation are complete. The package is published on the default [`main` branch](https://github.com/Unjuno/ai-compute-economics), integrated through [PR #1](https://github.com/Unjuno/ai-compute-economics/pull/1). The merge preserves the full historical checkpoint ancestry. See the [completion record](research/forecast_completion_2027.json) and [publication checkpoint](docs/checkpoints/55-publication.md).
 
+
+**Final integrated supplement (CP69, 10 December 2026): [results, evidence boundaries and stop condition](docs/checkpoints/69-final-supplement-closeout.md).** CP55 is the frozen scientific edition; CP60–69 add external measurement, inference-cost and synthetic operating-scenario diagnostics without changing those figures. This is the finished bounded retrospective/exploratory package, not completed prospective validation.
+
 ## What the evidence supports
 
 | Question | Result and boundary |
@@ -54,6 +57,10 @@ CP65 audits 821 positive task-proxy rows. At assumed input:output 3:1, translati
 ### CP68: stochastic arrivals and queue-cost scenarios (10 December 2026)
 
 [Queue-cost model](research/queue_cost_model_2027/README.md): 480 synthetic scenarios and 3,840 replicates, calibrated only to CP67's closed-loop capacity anchors. At mean 10 requests/s, the hypothetical vLLM-anchored fluid cap-50 capacity curve yields held-out joint relaxed-latency compliance 100% under Poisson arrivals versus 44.60% under alternating burst intensity. The synchronous bulk surrogate yields 30.58% versus 15.10%. Among 96 policy-selection cells, 50 select on tuning seeds and 46 pass all separate held-out seeds; strict-SLO cells pass 0/4 selected. These are stylized queue disciplines, not production scheduler, real arrivals, GPU measurements, future SLO guarantees or invoices. The full simulation output is compressed and hash-pinned; readable summary and independent explicit-queue checks are included.
+
+### CP69: final fleet and overflow sensitivity
+
+[Final fleet-cost scenarios](research/fleet_cost_closeout_2027/README.md) compare 15 hypothetical policies across 360 scenarios and 2,880 replicates using CP68's exact arrivals. The 1,440 cost/SLO selections depend strongly on assumed remote compliance (95/99/100%). At mean 10 requests/s with periodic bursts, a one-GPU hybrid routes 16.06% of arrivals remotely; its minimum held-out modeled compliance is 99.13% at an assumed 95% remote compliance. Cold startup 39.6s exceeds the 10s high phase, so reactive scaling cannot serve that initial phase. All are synthetic conditions, not observed API latency, production scaling or invoices. [Final integrated report](docs/checkpoints/69-final-supplement-closeout.md).
 
 ## 2. Release-window comparisons depend on the preceding period
 

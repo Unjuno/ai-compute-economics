@@ -3,7 +3,7 @@
   "updated_jst": "2026-12-10",
   "authorization": "User requested continuing the saved long-term plan until finished.",
   "active_frozen_checkpoint": 54,
-  "current_deliverable": "research/queue_cost_model_2027/README.md",
+  "current_deliverable": "docs/checkpoints/69-final-supplement-closeout.md",
   "baseline_scope": "CP45–50 ad-hoc empirical captures and bounded audits; CP51–54 synthetic/hypothetical/protocol preparation; no scheduled pilot or production forecast results",
   "checkpoints": {
     "45": "COMPLETE_BOUNDED_PROVIDER_CAPABILITY_AUDIT",
@@ -29,7 +29,8 @@
     "65": "TASK_PROXY_AND_RENTAL_THRESHOLD_CI_PASS",
     "66": "THIRD_PARTY_BENCHMARK_COST_SCENARIOS_CI_PASS",
     "67": "JOINT_SLO_BOUNDS_AND_COST_FRONTIER_CI_PASS",
-    "68": "SYNTHETIC_QUEUE_COST_MODEL_3840_REPLICATES_TWO_IDENTICAL_REPLAYS_3936_CHECKS_96_REFERENCE_REPLAYS_PASS_NEW_CI_REQUIRED"
+    "68": "SYNTHETIC_QUEUE_COST_MODEL_CI_PASS",
+    "69": "FINAL_SUPPLEMENT_FLEET_SENSITIVITY_TWO_REPLAYS_4320_CHECKS_32_REFERENCE_REPLAYS_PASS_FINAL_CI_REQUIRED"
   },
   "scheduled_observation": {
     "state": "CONFIGURED_NOT_YET_RUN",
@@ -142,28 +143,38 @@
     }
   },
   "latest_supplement": {
-    "checkpoint": 68,
-    "report": "research/queue_cost_model_2027/README.md",
-    "prior_verified_commit": "c3f0164bcc90079fb743310d49062bdf66af051a",
-    "prior_ci_run": 48479911648,
+    "checkpoint": 69,
+    "report": "research/fleet_cost_closeout_2027/README.md",
+    "prior_verified_commit": "f8057b8da2bef573a003f86a72a95fb69f3db77d",
+    "prior_ci_run": 48481699383,
     "prior_ci_all_jobs": "success",
-    "synthetic_scenarios": 480,
-    "synthetic_replicates": 3840,
-    "arrival_trace_hashes": 96,
-    "optimization_cells": 96,
-    "tuning_selected": 50,
-    "held_out_all_seed_pass": 46,
-    "strict_tuning_selected": 4,
-    "strict_held_out_pass": 0,
+    "synthetic_scenarios": 360,
+    "synthetic_replicates": 2880,
+    "optimization_cells": 1440,
+    "trace_hashes": 96,
+    "cp68_exact_baseline_links": 384,
     "full_deterministic_replays": 2,
-    "saved_run_selection_checks": 3936,
-    "independent_reference_replays": 96,
+    "saved_run_selection_checks": 4320,
+    "independent_hybrid_reference_replays": 32,
     "actual_new_gpu_runs": 0,
     "actual_new_task_measurements": 0,
     "actual_new_invoice_measurements": 0,
+    "actual_new_api_requests": 0,
     "causal_effects_added": 0,
     "scheduled_observations_added": 0,
     "production_forecasts_added": 0,
-    "limits": "Synthetic arrivals and two hypothetical service disciplines, capacity/timing curves anchored to closed-loop CP67 measurements. No validated production queue, real demand, matched API quality/SLO, bills, or prospective forecasts. CI verifies saved results and selected independent reference replays."
+    "limits": "Synthetic fleet, startup, queue and same-model API overflow sensitivity; remote compliance is assumed, not measured. No production autoscaling, quality equivalence, actual billed cost or prospective validation."
+  },
+  "final_supplement_closeout": {
+    "version": "CP69-supplemental-closeout",
+    "date_jst": "2026-12-10",
+    "report": "docs/checkpoints/69-final-supplement-closeout.md",
+    "frozen_scientific_edition": "CP55 unchanged",
+    "supplements": "CP60–69",
+    "scope_status": "ANALYSIS_COMPLETE_FINAL_COMMIT_CI_REQUIRED",
+    "stop_rule": "No further historical model/specification or synthetic scenario expansion is required for this bounded release; new empirical claims need new evidence.",
+    "prospective_plan": "Unchanged; scheduled pilot and production forecast gates remain separate.",
+    "final_ci_requirement": "All jobs on the exact CP69 commit; verify from GitHub Actions separately.",
+    "rights": "Source-specific licenses; no blanket redistribution or comprehensive legal audit, DOI deposit or formal peer review asserted."
   }
 }

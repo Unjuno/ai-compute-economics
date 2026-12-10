@@ -9,7 +9,7 @@ authors:
   - name: "Unjuno"
 repository-code: "https://github.com/Unjuno/ai-compute-economics"
 url: "https://github.com/Unjuno/ai-compute-economics"
-version: "CP59-publication-closeout"
+version: "CP69-supplemental-closeout"
 date-released: 2026-12-10
 license: MIT
 abstract: >-
@@ -17,6 +17,9 @@ abstract: >-
   catalogues, model release/access events, and Bitcoin hashrate context.
   This version presents bounded retrospective research with frozen inputs,
   source-specific provenance, independent verification, and reproducible figures.
+  The supplemental analyses connect external price and benchmark measurements to
+  conditional cost and synthetic queue/fleet scenarios; actual billed costs,
+  production service levels, and fixed-quality task costs remain unverified.
   It does not establish causal model-release effects, market-wide paid-price
   indices, or validated prospective forecasting performance. Coin Metrics
   Community data and adaptations retain CC BY-NC 4.0 terms; other inputs retain

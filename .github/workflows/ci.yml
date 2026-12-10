@@ -142,6 +142,8 @@ jobs:
         run: python -m research.slo_cost_frontier_2027.verify
       - name: Verify CP68 queue scenario replay and selection
         run: python -m research.queue_cost_model_2027.verify
+      - name: Verify CP69 final fleet scenario accounting and reference replays
+        run: python -m research.fleet_cost_closeout_2027.verify
       - name: Recompute CP54h historical paired errors and power sensitivities
         run: node research/forecast_power_2027/analyze.mjs --check
       - name: Recompute CP54i conditional calibration and refit simulations
