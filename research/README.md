@@ -165,3 +165,7 @@ CP60–65 are supplemental rather than frozen-registry promotions. CP61/62 use t
 ## CP66 measured-throughput cost bridge
 
 [CP66 — third-party throughput and conditional rental costs](benchmark_cost_bridge_2027/README.md). Fixed public source receipts, 24 paired hardware cells, 15 engine/load cells with first-run comparison, nine additional workload cells, named tariff and duty-cycle sensitivity. No new GPU inference, quality or invoice measurements; no new causal effects or prospective forecasts. CP55 figures remain frozen.
+
+## CP67 joint latency bounds and conditional costs
+
+[CP67 — finite-sample joint compliance and SLO-constrained cost optimization](slo_cost_frontier_2027/README.md). Two comparable source runs across 14 configurations, 1,488 cost scenarios, 384 group optimization cells, finite startup-amortization thresholds. Separate precision groups; no queueing assumptions, new GPU inference, actual bills or future SLO guarantees. CP55 figures remain frozen.

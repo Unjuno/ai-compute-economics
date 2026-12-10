@@ -166,3 +166,7 @@ Follow the pinned input and replay instructions in the [supplemental index](../r
 ## 12. CP66 benchmark cost bridge
 
 `python -m research.benchmark_cost_bridge_2027.verify --gpu data/collection_30/market_periods.csv.gz` verifies saved scenario arithmetic and GPU input pins in CI. [CP66](../research/benchmark_cost_bridge_2027/README.md) describes full offline replay using six revision-pinned external source files and the CP60 archive with DuckDB 1.4.4. CI does not download external benchmarks, run GPU inference, or verify actual billed costs.
+
+## 13. CP67 joint latency and cost frontier
+
+`python -m research.slo_cost_frontier_2027.verify` verifies all saved arithmetic, the CP66 result pin, count bounds, optimization and startup thresholds. [CP67](../research/slo_cost_frontier_2027/README.md) documents full offline replay from six pinned Winder files. No new network or GPU activity in CI.
