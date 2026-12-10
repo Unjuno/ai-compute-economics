@@ -170,3 +170,7 @@ Follow the pinned input and replay instructions in the [supplemental index](../r
 ## 13. CP67 joint latency and cost frontier
 
 `python -m research.slo_cost_frontier_2027.verify` verifies all saved arithmetic, the CP66 result pin, count bounds, optimization and startup thresholds. [CP67](../research/slo_cost_frontier_2027/README.md) documents full offline replay from six pinned Winder files. No new network or GPU activity in CI.
+
+## 14. CP68 stochastic queue model
+
+`python -m research.queue_cost_model_2027.verify` verifies the pinned CP67 input, compressed full-result hash, saved support, every selection, regenerated arrival hashes and 96 explicit queue reference replays. See [CP68](../research/queue_cost_model_2027/README.md) for the complete offline analyzer and byte-identical raw JSON comparison. No external requests, GPU execution or billed service required. Python 3.12 standard library.

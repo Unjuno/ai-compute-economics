@@ -140,6 +140,8 @@ jobs:
         run: python -m research.benchmark_cost_bridge_2027.verify --gpu data/collection_30/market_periods.csv.gz
       - name: Verify CP67 empirical joint-SLO bounds and conditional cost optimization
         run: python -m research.slo_cost_frontier_2027.verify
+      - name: Verify CP68 queue scenario replay and selection
+        run: python -m research.queue_cost_model_2027.verify
       - name: Recompute CP54h historical paired errors and power sensitivities
         run: node research/forecast_power_2027/analyze.mjs --check
       - name: Recompute CP54i conditional calibration and refit simulations

@@ -169,3 +169,7 @@ CP60–65 are supplemental rather than frozen-registry promotions. CP61/62 use t
 ## CP67 joint latency bounds and conditional costs
 
 [CP67 — finite-sample joint compliance and SLO-constrained cost optimization](slo_cost_frontier_2027/README.md). Two comparable source runs across 14 configurations, 1,488 cost scenarios, 384 group optimization cells, finite startup-amortization thresholds. Separate precision groups; no queueing assumptions, new GPU inference, actual bills or future SLO guarantees. CP55 figures remain frozen.
+
+## CP68 stochastic queue-cost sensitivity
+
+[CP68 — two synthetic service disciplines and stochastic arrival patterns](queue_cost_model_2027/README.md). CP67 capacity anchors; 480 scenarios, 3,840 replicates, 96 hashed arrival traces, disjoint tuning and held-out seeds; 50 selections and 46 held-out passes in 96 cells. Closed-loop anchors do not validate the hypothetical open-loop models. No real demand, GPU inference, actual billed cost, or future SLO guarantee. Frozen CP55 and prospective gates unchanged.
