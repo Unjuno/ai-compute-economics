@@ -116,6 +116,26 @@ jobs:
         run: python -m research.weekly_operations_2027.selftest
       - name: Verify CP60 external measurement bridge saved arithmetic and pins
         run: python -m research.measurement_bridge_2027.verify
+      - name: Verify CP62 release observation saved arithmetic and CP61 consistency
+        run: python -m research.release_observation_2027.verify
+      - name: Replay and verify CP63 and CP64 pinned market-panel analyses
+        run: |
+          work=$(mktemp -d)
+          cp data/collection_30/market_periods.csv.gz "$work/"
+          cp data/collection_36/btc_daily.csv "$work/"
+          cp data/collection_36/aligned_weekly_levels.csv "$work/"
+          cp data/collection_33/final_event_register.csv.gz "$work/"
+          cp research/release_observation_2027/result.json "$work/cp62_published.json"
+          cp research/gpu_mix_2027/weekly_links.csv "$work/"
+          cp research/joint_market_2027/weekly_joint_panel.csv "$work/"
+          python -m research.market_transmission_2027.analyze --inputs "$work" --output "$work/cp63.json"
+          cmp "$work/cp63.json" research/market_transmission_2027/result.json
+          python -m research.market_transmission_2027.verify
+          python -m research.structural_identification_2027.analyze --inputs "$work" --output "$work/cp64.json"
+          cmp "$work/cp64.json" research/structural_identification_2027/result.json
+          python -m research.structural_identification_2027.verify --inputs "$work"
+      - name: Verify CP65 task proxy and rental threshold arithmetic
+        run: python -m research.inference_cost_bridge_2027.verify --gpu data/collection_30/market_periods.csv.gz
       - name: Recompute CP54h historical paired errors and power sensitivities
         run: node research/forecast_power_2027/analyze.mjs --check
       - name: Recompute CP54i conditional calibration and refit simulations

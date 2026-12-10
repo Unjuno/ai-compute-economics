@@ -33,6 +33,16 @@ The token series is a historical catalogue sensitivity measure, not a constant-q
 
 [CP60 external-data measurement bridge](research/measurement_bridge_2027/README.md) uses a hash-verified public Zhu dataset (21,791 price rows). Over the aligned 2025-01–2026-07 month labels, our fixed catalogue sensitivity changes −3.22%, the upstream matched-chain series −10.30%, and the upstream rolling quality-adjusted series −52.80%. Our separate raw-data matched chain and nine quality-fit sensitivities are reproducible. Quality overlap restriction reverses the fitted quality coefficient: do not treat the full-range estimate as a fixed-quality market truth. Paid-gateway summaries and task-cost proxies are separate measurements. The frozen CP55 figures remain unchanged.
 
+### Supplemental analyses CP61–65 (10 December 2026)
+
+- [CP61: Catalogue turnover, matched price changes and quality support](research/measurement_decomposition_2027/README.md)
+- [CP62: Release observation coverage and initial versus subsequent tariffs](research/release_observation_2027/README.md)
+- [CP63: Monthly GPU state and timing/coverage sensitivity](research/market_transmission_2027/README.md)
+- [CP64: Conditional demand/supply identification](research/structural_identification_2027/README.md)
+- [CP65: Output-token task proxies and rental-only thresholds](research/inference_cost_bridge_2027/README.md)
+
+CP65 audits 821 positive task-proxy rows. At assumed input:output 3:1, translating the saved blended-rate times output-count proxy to a no-cache scenario bill introduces a constant factor of four, which does not change fixed-ratio relative indices. For 82 selected July observations, 551/3,321 pairwise tariff/task-cost rankings reverse. The 183 open-weight-flagged July keys have rental-only break-even median 346.73/129.24 output tokens per paid GPU-second at H100/A100 available-offer prices. These are conditional thresholds, not measured speeds, hardware feasibility, actual invoices or profitability. CP55 figures and prospective gates remain unchanged.
+
 ## 2. Release-window comparisons depend on the preceding period
 
 ![On the same 20 open-only and 23 closed-only anchors, the mean open-minus-closed total contrast reverses sign after subtracting the preceding window, for both A100 and H100.](docs/figures/release_windows.svg)

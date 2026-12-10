@@ -158,3 +158,7 @@ The final publication report records observed checks. A different local environm
 ## 10. CP60 external measurement audit
 
 `python -m research.measurement_bridge_2027.verify` checks the saved aggregate and project pins offline. Optional raw replay uses the exact public external ZIP and DuckDB 1.4.4; see [CP60](../research/measurement_bridge_2027/README.md). It is a separate supplemental study, not a new CP55 figure input.
+
+## 11. CP61–65 supplements
+
+Follow the pinned input and replay instructions in the [supplemental index](../research/README.md). The CI now includes CP62's saved-result verifier (with CP61 arithmetic comparison), complete CP63/64 checked-in-data replay and their independent verifiers, and CP65 saved-result arithmetic plus GPU-level checks. The external raw ZIP replays for CP61/62/65 require the public pinned archive and DuckDB 1.4.4 and remain separate, offline after acquisition. No CI job runs new live market collection or inference hardware benchmarks.

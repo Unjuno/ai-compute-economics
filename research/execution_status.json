@@ -3,7 +3,7 @@
   "updated_jst": "2026-12-10",
   "authorization": "User requested continuing the saved long-term plan until finished.",
   "active_frozen_checkpoint": 54,
-  "current_deliverable": "research/measurement_bridge_2027/README.md",
+  "current_deliverable": "research/inference_cost_bridge_2027/README.md",
   "baseline_scope": "CP45–50 ad-hoc empirical captures and bounded audits; CP51–54 synthetic/hypothetical/protocol preparation; no scheduled pilot or production forecast results",
   "checkpoints": {
     "45": "COMPLETE_BOUNDED_PROVIDER_CAPABILITY_AUDIT",
@@ -21,7 +21,12 @@
     "57": "ACTUAL_AD_HOC_ARCHIVE_RESTORED_AND_CI_PASS",
     "58": "CURRENT_VERIFIER_REAL_AD_HOC_REPLAY_RECORDED_AND_WEEKLY_RUNNER_CI_PASS",
     "59": "PUBLICATION_CLOSEOUT_CI_PASS",
-    "60": "EXTERNAL_MEASUREMENT_BRIDGE_RAW_REPLAY_AND_OFFLINE_ARITHMETIC_PASS_FINAL_COMMIT_CI_REQUIRED"
+    "60": "EXTERNAL_MEASUREMENT_BRIDGE_CI_PASS",
+    "61": "EXTERNAL_COMPOSITION_TWO_RAW_REPLAYS_MATCH",
+    "62": "RELEASE_OBSERVATION_RAW_REPLAY_AND_153_CHECK_GROUPS_PASS",
+    "63": "MONTHLY_MARKET_TRANSMISSION_REPLAY_AND_338_CHECK_GROUPS_PASS",
+    "64": "CONDITIONAL_STRUCTURAL_IDENTIFICATION_REPLAY_AND_314_CHECK_GROUPS_PASS",
+    "65": "TASK_PROXY_UNIT_AUDIT_AND_RENTAL_THRESHOLD_REPLAY_1669_CHECK_GROUPS_PASS_NEW_CI_REQUIRED"
   },
   "scheduled_observation": {
     "state": "CONFIGURED_NOT_YET_RUN",
@@ -134,17 +139,23 @@
     }
   },
   "latest_supplement": {
-    "checkpoint": 60,
-    "archive": "Zhu v1.0.1 public dataset",
-    "manifest_payloads_verified": 85,
-    "price_rows": 21791,
-    "independent_quality_specifications": 9,
+    "checkpoint": 65,
+    "report": "research/inference_cost_bridge_2027/README.md",
+    "prior_verified_commit": "6d393a2fc1411b41a4989d9d9987e118e551cb50",
+    "prior_ci_run": 48456105568,
+    "prior_ci_all_jobs": "success",
+    "external_positive_task_proxy_rows": 821,
+    "july_measured_flag_rows": 82,
+    "actual_new_task_measurements": 0,
+    "actual_gpu_benchmarks": 0,
+    "balanced_tariff_keys": 138,
+    "threshold_july_keys": 183,
     "full_raw_replays": 2,
-    "offline_arithmetic_support_checks": 199,
+    "offline_check_groups": 1669,
     "causal_effects_added": 0,
-    "actual_paid_task_measurements_added": 0,
     "scheduled_observations_added": 0,
     "production_forecasts_added": 0,
-    "limitations": "External fixed-version published aggregates and exploratory microdata diagnostics; not a validation of same-quality paid prices or event causal effects."
+    "limits": "Fixed-ratio scenario bills, source task output proxies, and conditional throughput thresholds. No actual billed fixed-quality task, hardware feasibility, margin or causal estimate.",
+    "new_ci_scope": "CP62 saved arithmetic and CP61 agreement, CP63/64 full replay and independent verification, CP65 saved arithmetic and GPU pins; external archive replay separate."
   }
 }

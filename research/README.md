@@ -151,3 +151,13 @@ The user-requested BTC hashrate extension adds a separately documented design, s
 ## CP60 external measurement bridge
 
 [External dataset and quality-support diagnostic](measurement_bridge_2027/README.md): actual pinned external archive replay, same-calendar comparisons, independent matched-endpoint chains and nine quality-fit sensitivities. No new causal effect or prospective forecast. CP55 numerical artifacts remain frozen.
+
+## CP61–65 supplementary measurement and identification
+
+- [CP61 — Catalogue turnover, matched price changes and quality support](measurement_decomposition_2027/README.md): 価格構成・品質支持の分解.
+- [CP62 — Release observation coverage and initial versus subsequent tariffs](release_observation_2027/README.md): 公開付近の料金と観測開始の分離.
+- [CP63 — Monthly GPU state and timing/coverage sensitivity](market_transmission_2027/README.md): GPU市場への伝播・時間差.
+- [CP64 — Conditional demand/supply identification](structural_identification_2027/README.md): 需給構造の条件付き識別.
+- [CP65 — Output-token task proxies and rental-only thresholds](inference_cost_bridge_2027/README.md): タスク費用の単位とレンタル閾値.
+
+CP60–65 are supplemental rather than frozen-registry promotions. CP61/62 use the pinned external archive; CP63/64 use checked-in derived panels; CP65 adds a unit audit and conditional rental-only throughput threshold, not actual inference cost or GPU performance. Preserve CP55 figures and the scheduled observation plan. All results and replays are scoped to the documented fixed inputs.
