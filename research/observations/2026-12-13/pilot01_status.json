@@ -1,0 +1,297 @@
+{
+  "week_label_utc": "2026-12-13",
+  "base_commit": "619402488fbc5b12e370b9befc22db9afde83b76",
+  "pilot_week": 1,
+  "capture_result": "PASS_4_OF_4_ON_TIME",
+  "delivery_status": "INCOMPLETE_LIBRARY_SAVE_NOT_VERIFIED",
+  "capture_started_utc": "2026-12-14T23:20:27.743361Z",
+  "capture_finished_utc": "2026-12-14T23:20:36.363973Z",
+  "source_receipts": {
+    "coinmetrics_btc": {
+      "sha256": "10d9d6b18aaa6e5ec6c516855dc0f5cc53112fd5d2d2ba049789e9ec96b3eaad",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-14T23:20:28.181152Z",
+      "get_count": 1
+    },
+    "aws_bedrock_us_east_1": {
+      "sha256": "5912004ddf09c14cdb7dd4e301c7dcb0d433a8de965f7c367fd92ff0cdf3ac6d",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-14T23:20:28.052047Z",
+      "get_count": 2
+    },
+    "litellm_catalog": {
+      "sha256": "5c43f2ed3322ec972b49cc0d24ec0a6f569a60b0565ac37d8a7f9c904a07591e",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-14T23:20:28.714544Z",
+      "get_count": 2
+    },
+    "gpu_market_h100_a100": {
+      "sha256": "5893e55647d88f7c1fade43ca858971f9e723c9edd7b861695e6ee7feeec7081",
+      "status": "captured",
+      "coverage": "complete_for_reported_strata",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-14T23:20:36.363973Z",
+      "get_count": 2
+    }
+  },
+  "request_limits": {
+    "core_gets": 5,
+    "gpu_gets": 2,
+    "gpu_spacing_after_finish_seconds": 1.506637,
+    "automatic_retries": 0,
+    "missing_closure_required": false
+  },
+  "core_verify": "PASS 3 receipts / 5 responses",
+  "gpu_verify": "PASS 1 receipt / 2 responses",
+  "independent_checks": [
+    "AWS version, publication, product count, OnDemand dimensions, unit set",
+    "LiteLLM pinned commit, timestamp, catalog and token-key counts",
+    "BTC seven distinct consecutive daily labels; both positive metrics",
+    "GPU Fraction replay of 154 count and 152 p50 points, 28 daily and four weekly count/price aggregates; 14 unreported stratum-days not zero"
+  ],
+  "btc": {
+    "attribution": "Coin Metrics Community API, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); https://community-api.coinmetrics.io/v4/timeseries/asset-metrics; arithmetic means derived from seven captured UTC daily values; no commercial rights granted.",
+    "days": 7,
+    "mean_hashrate_EH_per_s": "979.31583581799638346267957981650627912762976617143",
+    "mean_price_USD_per_BTC": "47803.373053534285714285714285714285714285714285714",
+    "observation_begin_utc": "2026-12-07T00:00:00Z",
+    "observation_end_utc_exclusive": "2026-12-14T00:00:00Z",
+    "source_publication_utc": null,
+    "available_to_analysis_utc": "2026-12-14T23:20:28.181152Z"
+  },
+  "gpu": {
+    "attribution": "500.farm Vast.ai public aggregate dashboard https://500.farm/vastai/charts.v2/",
+    "definition": "Daily reported-strata count-gauge sum and positive-count-weighted stratum p50 offer proxy; weekly equal-weight arithmetic mean of seven daily values, USD/GPU-hour, not paid price; absent strata unknown.",
+    "periods": [
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "A100 SXM4",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "0.959007517592003242527938016485816160500",
+        "mean_observed_count": "335.3915945769705464142857142857142857143",
+        "missing_possible_stratum_day_count": 0,
+        "observed_count_days": 7,
+        "rented": "yes",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      },
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "A100 SXM4",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "1.020661471499245315037085309058528187284",
+        "mean_observed_count": "95.77990298312579768357142857142857142857",
+        "missing_possible_stratum_day_count": 0,
+        "observed_count_days": 7,
+        "rented": "no",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      },
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "H100 SXM",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "2.877240101641925461456530627789611768924",
+        "mean_observed_count": "117.0475261423030122857142857142857142857",
+        "missing_possible_stratum_day_count": 7,
+        "observed_count_days": 7,
+        "rented": "yes",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      },
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "H100 SXM",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "2.860639720311836652096048280424336461526",
+        "mean_observed_count": "14.32789879506932790714285714285714285714",
+        "missing_possible_stratum_day_count": 7,
+        "observed_count_days": 7,
+        "rented": "no",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      }
+    ]
+  },
+  "source_time_caveat": "LiteLLM file-change committer time 2026-12-14T15:53:12Z follows week end 2026-12-14T00:00:00Z; no Sunday as-of claim. AWS effective labels are not independently verified dates. Actual availability is receipt finish. BTC/GPU publication unknown.",
+  "private_archive": {
+    "name": "ai_compute_sources_20261213_pilot01.zip",
+    "sha256": "3a29f59bb2dc4e28c666094d9a6f324f786beae51cf60cf5ce75db8651d7b48b",
+    "bytes": 451041,
+    "payload_files": 16,
+    "payload_bytes": 7304951,
+    "pack_verify_restore": "PASS, both collectors verified restored local copy",
+    "library_upload": "FAILED container_file_not_found: remote execution cache not visible to Library upload runtime; browser not authenticated; no credentials sought",
+    "library_retrieval": "NOT_RUN",
+    "prior_legacy_archive": "Library retrieval and outer hash matched in separate runtime; not transferred to collector runtime; this ZIP is first scheduled week only, not cumulative legacy plus scheduled archive",
+    "preserve_existing": "Do not reacquire or overwrite this week; recover and verify private ZIP from execution workspace, merge immutable legacy archive only after verification."
+  },
+  "support_diagnostic": {
+    "as_of_utc": "2026-12-14T23:20:36.996068Z",
+    "source_counts": {
+      "aws_bedrock_us_east_1": {
+        "complete": 1,
+        "open": 0,
+        "missed": 0,
+        "planned": 51
+      },
+      "coinmetrics_btc": {
+        "complete": 1,
+        "open": 0,
+        "missed": 0,
+        "planned": 51
+      },
+      "litellm_catalog": {
+        "complete": 1,
+        "open": 0,
+        "missed": 0,
+        "planned": 51
+      },
+      "gpu_market_h100_a100": {
+        "complete": 1,
+        "open": 0,
+        "missed": 0,
+        "planned": 51
+      }
+    },
+    "operational_pilot_complete": false,
+    "operational_pilot_slots_complete": 4,
+    "links": [
+      {
+        "series": "token",
+        "candidate": 0,
+        "pending": 51,
+        "withheld": 0
+      },
+      {
+        "series": "h100",
+        "candidate": 0,
+        "pending": 51,
+        "withheld": 0
+      },
+      {
+        "series": "a100",
+        "candidate": 0,
+        "pending": 51,
+        "withheld": 0
+      },
+      {
+        "series": "btc",
+        "candidate": 0,
+        "pending": 51,
+        "withheld": 0
+      }
+    ],
+    "calendar_support": [
+      {
+        "calendar": "manual_candidate",
+        "targets": 47,
+        "counts": {
+          "token": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "h100": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "a100": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          },
+          "common": {
+            "supported": 0,
+            "pending": 47,
+            "withheld": 0,
+            "maximum_possible": 47,
+            "forty_impossible": false
+          }
+        }
+      },
+      {
+        "calendar": "routine_candidate",
+        "targets": 46,
+        "counts": {
+          "token": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "h100": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "a100": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          },
+          "common": {
+            "supported": 0,
+            "pending": 46,
+            "withheld": 0,
+            "maximum_possible": 46,
+            "forty_impossible": false
+          }
+        }
+      }
+    ],
+    "production_enabled": false,
+    "production_predictions": 0,
+    "actual_paired_forecasts": 0
+  },
+  "forecast": "WITHHELD: four-week pilot incomplete, no production prediction or paired evaluation",
+  "causal": "UNCERTAIN; no new identifying evidence",
+  "next_falsifiable_question": "After the second scheduled capture, do fixed source/price definitions yield one supported adjacent link per token/H100/A100/BTC series without post-origin inputs?",
+  "additional_task": "Bounded CP70 first-week source-time and independent arithmetic audit; no historical specification expansion or new paid requests."
+}

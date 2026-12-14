@@ -1,0 +1,1262 @@
+{
+  "attempt_id": "b8a3808284524a528ea3bcee999233d6",
+  "available_to_analysis_utc": "2026-12-14T23:20:36.363973Z",
+  "collector_sha256": "ecb7117a7696a3148ededb1b6ddc557c451ebf79c2e30c121998fc8cc11d878d",
+  "error_code": null,
+  "finished_utc": "2026-12-14T23:20:36.363973Z",
+  "kind": "weekly",
+  "license": "500.farm public aggregate dashboard fair-use access; no explicit raw redistribution license established; source attribution required for derived facts",
+  "metadata": {
+    "all_possible_count_strata_present": false,
+    "coverage": "complete_for_reported_strata",
+    "daily": [
+      {
+        "day_utc": "2026-12-07",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "303.338020833333325",
+        "offer_proxy_usd_per_gpu_hour": "0.9327955754725399753139357777357687621980",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-07",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "107.4874999999999950",
+        "offer_proxy_usd_per_gpu_hour": "0.9739773515771506149362062552366427229309",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-08",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "346.6621527777777764",
+        "offer_proxy_usd_per_gpu_hour": "0.9387172275690570349093654321030129031331",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-08",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "78.400347222222221778",
+        "offer_proxy_usd_per_gpu_hour": "1.052894525331925333293637641105633536569",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-09",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "371.490533263852704",
+        "offer_proxy_usd_per_gpu_hour": "0.9513658472074951191698378888988071138071",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-09",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "54.0380406461698816",
+        "offer_proxy_usd_per_gpu_hour": "0.9613784817710337567770207599055231827636",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 1
+      },
+      {
+        "day_utc": "2026-12-10",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "363.157465277777777",
+        "offer_proxy_usd_per_gpu_hour": "1.001231635927453539151182142380709033662",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-10",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "72.1810763888888860",
+        "offer_proxy_usd_per_gpu_hour": "0.9112980490983502390824128255219870107041",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 1
+      },
+      {
+        "day_utc": "2026-12-11",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "342.4105902777777727",
+        "offer_proxy_usd_per_gpu_hour": "0.9846232324761981826845406177874553484701",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-11",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "100.280381944444444222",
+        "offer_proxy_usd_per_gpu_hour": "1.050987251769442270067662098748247771544",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-12",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "315.8715277777777798",
+        "offer_proxy_usd_per_gpu_hour": "0.9539270344033214301975685248555302592358",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-12",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "125.2848958333333412",
+        "offer_proxy_usd_per_gpu_hour": "1.071571163689234780686482117045048469161",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-13",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "304.810871830496690",
+        "offer_proxy_usd_per_gpu_hour": "0.9503920700879574162691357316394297029935",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-13",
+        "gpu_name": "A100 SXM4",
+        "invalid_count_strata": [],
+        "missing_count_strata": [],
+        "observed_count_strata": 6,
+        "observed_count_sum": "132.787078846821813985",
+        "offer_proxy_usd_per_gpu_hour": "1.122523477257580210416175465846614617318",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-07",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "106.844965277777779",
+        "offer_proxy_usd_per_gpu_hour": "2.942188561300026701107539563051230537826",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-07",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "11.7199652777777775",
+        "offer_proxy_usd_per_gpu_hour": "2.661128976439920319818114713174739918956",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-08",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "110.250694444444445",
+        "offer_proxy_usd_per_gpu_hour": "2.873588184744075305383885959846625479135",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-08",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "10.96875000000000045",
+        "offer_proxy_usd_per_gpu_hour": "3.185899687739433364528985536081309261489",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-09",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "110.954663887441377",
+        "offer_proxy_usd_per_gpu_hour": "2.783180290594018361345961091596650746306",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-09",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "16.5614035087719302",
+        "offer_proxy_usd_per_gpu_hour": "2.930279358971836425662816056268207511457",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-10",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "113.635590277777778",
+        "offer_proxy_usd_per_gpu_hour": "2.957180532523211318757691821925926070315",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-10",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "15.27795138888888914",
+        "offer_proxy_usd_per_gpu_hour": "2.798310347764922628198933228133344450325",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-11",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "122.030208333333331",
+        "offer_proxy_usd_per_gpu_hour": "2.798071216023830166185505810465773231146",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-11",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "14.33784722222222184",
+        "offer_proxy_usd_per_gpu_hour": "2.786959972855276127767345848526863129496",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-12",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "131.921527777777775",
+        "offer_proxy_usd_per_gpu_hour": "2.959922872749453441611075677465039077547",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-12",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "13.33177083333333315",
+        "offer_proxy_usd_per_gpu_hour": "2.795336313236286172044613829865154188370",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-13",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "123.695032997568601",
+        "offer_proxy_usd_per_gpu_hour": "2.826549053558862935804054470176037240192",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "yes",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      },
+      {
+        "day_utc": "2026-12-13",
+        "gpu_name": "H100 SXM",
+        "invalid_count_strata": [],
+        "missing_count_strata": [
+          [
+            "yes",
+            "1-3"
+          ]
+        ],
+        "observed_count_strata": 5,
+        "observed_count_sum": "18.09760333449114307",
+        "offer_proxy_usd_per_gpu_hour": "2.866563385175181526651528750920736770585",
+        "orphan_price_strata": [],
+        "positive_count_strata_without_valid_price": [],
+        "rented": "no",
+        "scope": "observed strata only; absent stratum count unknown, not zero; offer proxy not paid price",
+        "source_identity_complete": true,
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "zero_count_strata": 0
+      }
+    ],
+    "limits": "Two public metric queries; no independent aggregate-count reconciliation in this capture. Absent strata are unknown, not zeros. No pooled transaction median, usage, capacity census, or causality.",
+    "metrics": {
+      "count": {
+        "invalid_points": [],
+        "points": 154,
+        "series": 22,
+        "source_series_labels": [
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_gpu_count",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          }
+        ]
+      },
+      "p50": {
+        "invalid_points": [],
+        "points": 152,
+        "series": 22,
+        "source_series_labels": [
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "1-3",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "no",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "1-3",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "4-7",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "A100 SXM4",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "no",
+            "verified": "yes"
+          },
+          {
+            "__name__": "vastai_v2_ondemand_price_median_dollars",
+            "datacenter": "yes",
+            "gpu_count_range": "8+",
+            "gpu_name": "H100 SXM",
+            "instance": "vastai-exporter:8622",
+            "job": "vastai",
+            "rented": "yes",
+            "verified": "yes"
+          }
+        ]
+      }
+    },
+    "observation_begin_utc": "2026-12-07T00:00:00Z",
+    "observation_end_utc_exclusive": "2026-12-14T00:00:00Z",
+    "periods": [
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "A100 SXM4",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "0.959007517592003242527938016485816160500",
+        "mean_observed_count": "335.3915945769705464142857142857142857143",
+        "missing_possible_stratum_day_count": 0,
+        "observed_count_days": 7,
+        "rented": "yes",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      },
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "A100 SXM4",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "1.020661471499245315037085309058528187284",
+        "mean_observed_count": "95.77990298312579768357142857142857142857",
+        "missing_possible_stratum_day_count": 0,
+        "observed_count_days": 7,
+        "rented": "no",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      },
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "H100 SXM",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "2.877240101641925461456530627789611768924",
+        "mean_observed_count": "117.0475261423030122857142857142857142857",
+        "missing_possible_stratum_day_count": 7,
+        "observed_count_days": 7,
+        "rented": "yes",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      },
+      {
+        "complete_observed_support": true,
+        "first_day_utc": "2026-12-07",
+        "gpu_name": "H100 SXM",
+        "last_day_utc": "2026-12-13",
+        "mean_daily_offer_proxy_usd_per_gpu_hour": "2.860639720311836652096048280424336461526",
+        "mean_observed_count": "14.32789879506932790714285714285714285714",
+        "missing_possible_stratum_day_count": 7,
+        "observed_count_days": 7,
+        "rented": "no",
+        "source_instance_jobs": [
+          [
+            "vastai-exporter:8622",
+            "vastai"
+          ]
+        ],
+        "stable_source_identity": true,
+        "valid_price_days": 7
+      }
+    ],
+    "source_effective_utc": null,
+    "source_publication_utc": null
+  },
+  "raw_redistribution": "not_enabled",
+  "requests": [
+    {
+      "body_sha256": "1d90b8853dd6e699240e58261c0e7c4151dada6d546043b5a7f8814537582f0e",
+      "bytes": 9590,
+      "content_type": "application/json",
+      "etag": null,
+      "finished_utc": "2026-12-14T23:20:34.283712Z",
+      "http_date": "Mon, 14 Dec 2026 23:20:34 GMT",
+      "http_status": 200,
+      "last_modified": null,
+      "metric_kind": "count",
+      "query": "avg_over_time(vastai_v2_gpu_count{gpu_name=~\"H100 SXM|A100 SXM4\",verified=\"yes\",rented=~\"yes|no\",datacenter=~\"yes|no\",gpu_count_range=~\"1-3|4-7|8[+]\"}[1d])",
+      "response_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_gpu_count%7Bgpu_name%3D~%22H100+SXM%7CA100+SXM4%22%2Cverified%3D%22yes%22%2Crented%3D~%22yes%7Cno%22%2Cdatacenter%3D~%22yes%7Cno%22%2Cgpu_count_range%3D~%221-3%7C4-7%7C8%5B%2B%5D%22%7D%5B1d%5D%29&start=1796688000&end=1797206400&step=86400",
+      "started_utc": "2026-12-14T23:20:33.735277Z",
+      "status": "captured",
+      "url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_gpu_count%7Bgpu_name%3D~%22H100+SXM%7CA100+SXM4%22%2Cverified%3D%22yes%22%2Crented%3D~%22yes%7Cno%22%2Cdatacenter%3D~%22yes%7Cno%22%2Cgpu_count_range%3D~%221-3%7C4-7%7C8%5B%2B%5D%22%7D%5B1d%5D%29&start=1796688000&end=1797206400&step=86400"
+    },
+    {
+      "body_sha256": "f70f0df05781407d0a16d6fd9a58c84060a3391cdc02560315c8935993e75469",
+      "bytes": 10126,
+      "content_type": "application/json",
+      "etag": null,
+      "finished_utc": "2026-12-14T23:20:36.354203Z",
+      "http_date": "Mon, 14 Dec 2026 23:20:36 GMT",
+      "http_status": 200,
+      "last_modified": null,
+      "metric_kind": "p50",
+      "query": "avg_over_time(vastai_v2_ondemand_price_median_dollars{gpu_name=~\"H100 SXM|A100 SXM4\",verified=\"yes\",rented=~\"yes|no\",datacenter=~\"yes|no\",gpu_count_range=~\"1-3|4-7|8[+]\"}[1d])",
+      "response_url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_ondemand_price_median_dollars%7Bgpu_name%3D~%22H100+SXM%7CA100+SXM4%22%2Cverified%3D%22yes%22%2Crented%3D~%22yes%7Cno%22%2Cdatacenter%3D~%22yes%7Cno%22%2Cgpu_count_range%3D~%221-3%7C4-7%7C8%5B%2B%5D%22%7D%5B1d%5D%29&start=1796688000&end=1797206400&step=86400",
+      "started_utc": "2026-12-14T23:20:35.790349Z",
+      "status": "captured",
+      "url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_ondemand_price_median_dollars%7Bgpu_name%3D~%22H100+SXM%7CA100+SXM4%22%2Cverified%3D%22yes%22%2Crented%3D~%22yes%7Cno%22%2Cdatacenter%3D~%22yes%7Cno%22%2Cgpu_count_range%3D~%221-3%7C4-7%7C8%5B%2B%5D%22%7D%5B1d%5D%29&start=1796688000&end=1797206400&step=86400"
+    }
+  ],
+  "runtime": {
+    "clock_timezone": "UTC",
+    "decimal_precision": 40,
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "schema_version": 1,
+  "shared_collector_sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c",
+  "source": "gpu_market_h100_a100",
+  "source_config_sha256": "2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147",
+  "started_utc": "2026-12-14T23:20:33.730478Z",
+  "status": "captured",
+  "timeliness": "on_time",
+  "week_label_utc": "2026-12-13"
+}
