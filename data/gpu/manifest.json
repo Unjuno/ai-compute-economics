@@ -1,7 +1,7 @@
 [
   {
     "archive": "data/gpu/archive/observed_index/18e81d00c1b63e8819df9d0ad013e4abe31046c7f804d0259682dc8bb17e8182.csv.gz",
-    "collected_at_utc": "2026-12-14T17:44:23+00:00",
+    "collected_at_utc": "2026-12-15T21:54:32+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/observed_index.csv",
     "file_sha256": "18e81d00c1b63e8819df9d0ad013e4abe31046c7f804d0259682dc8bb17e8182",
@@ -14,7 +14,7 @@
   },
   {
     "archive": "data/gpu/archive/reconstructed_index/2135f359a6a3a02f4552b6899463d99ad9682d6a9cfdbaadff95b52c8aaf7494.csv.gz",
-    "collected_at_utc": "2026-12-14T17:44:23+00:00",
+    "collected_at_utc": "2026-12-15T21:54:32+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/reconstructed_index.csv",
     "file_sha256": "2135f359a6a3a02f4552b6899463d99ad9682d6a9cfdbaadff95b52c8aaf7494",
@@ -27,7 +27,7 @@
   },
   {
     "archive": "data/gpu/archive/model_history/3a39daa410af0e7f2e32cd0479c97d6e272d2019c9504a813d11e9b69d5d4193.csv.gz",
-    "collected_at_utc": "2026-12-14T17:44:23+00:00",
+    "collected_at_utc": "2026-12-15T21:54:32+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/model_history.csv",
     "file_sha256": "d708cabccaa16bc3b97bffca01b854ebc5e46634bd5f5e77e02541774294c4fc",
@@ -40,7 +40,7 @@
   },
   {
     "archive": "data/gpu/archive/latest_quotes/cd57cb151fc8e5f475472f067e473caf074c865c3efcaad085bfded23ac47336.csv.gz",
-    "collected_at_utc": "2026-12-14T17:44:23+00:00",
+    "collected_at_utc": "2026-12-15T21:54:32+00:00",
     "collection_kind": "http_download",
     "file": "data/gpu/latest_quotes.csv",
     "file_sha256": "cd57cb151fc8e5f475472f067e473caf074c865c3efcaad085bfded23ac47336",
