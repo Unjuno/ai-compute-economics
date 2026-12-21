@@ -1,0 +1,62 @@
+{
+  "attempt_id": "30a647982a5f46788ad7052b3a4f3ab3",
+  "available_to_analysis_utc": "2026-12-21T23:25:32.646720Z",
+  "collector_sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c",
+  "error_code": null,
+  "finished_utc": "2026-12-21T23:25:32.646720Z",
+  "kind": "weekly",
+  "license": "Coin Metrics Community CC BY-NC 4.0; attribution and source NOTICE required; commercial rights not granted",
+  "limits": "Capture finish is earliest validated local availability; source effective/publication/observation labels are not interchangeable. SHA-256 is integrity checking, not trusted timestamp attestation.",
+  "metadata": {
+    "coverage": "complete",
+    "coverage_scope": "seven closed UTC days of two community metrics; revised estimates, no difficulty or electricity inference",
+    "daily_rows": 7,
+    "missing_dates": [],
+    "missing_metrics": [],
+    "observation_begin_utc": "2026-12-14T00:00:00Z",
+    "observation_end_utc_exclusive": "2026-12-21T00:00:00Z",
+    "source_effective_labels": [],
+    "source_observation_labels": [
+      "2026-12-14T00:00:00.000000000Z",
+      "2026-12-15T00:00:00.000000000Z",
+      "2026-12-16T00:00:00.000000000Z",
+      "2026-12-17T00:00:00.000000000Z",
+      "2026-12-18T00:00:00.000000000Z",
+      "2026-12-19T00:00:00.000000000Z",
+      "2026-12-20T00:00:00.000000000Z"
+    ],
+    "source_publication_utc": null,
+    "source_version": null
+  },
+  "raw_redistribution": "only_with_CC_BY_NC_4_0_notice",
+  "requests": [
+    {
+      "body_sha256": "9f1b67188b00cf07f8345c821e2c9b65a935e6ae276b40cb73ddf2ea49a432d3",
+      "bytes": 990,
+      "content_type": "application/json",
+      "etag": null,
+      "finished_utc": "2026-12-21T23:25:32.645227Z",
+      "http_date": "Mon, 21 Dec 2026 23:25:32 GMT",
+      "http_status": 200,
+      "last_modified": null,
+      "response_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD&frequency=1d&start_time=2026-12-14&end_time=2026-12-20&page_size=100",
+      "started_utc": "2026-12-21T23:25:32.562228Z",
+      "status": "captured",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=HashRate%2CPriceUSD&frequency=1d&start_time=2026-12-14&end_time=2026-12-20&page_size=100"
+    }
+  ],
+  "runtime": {
+    "clock_timezone": "UTC",
+    "dependencies": "Python standard library only",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "schema_version": 1,
+  "source": "coinmetrics_btc",
+  "source_config_sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377",
+  "started_utc": "2026-12-21T23:25:32.561977Z",
+  "status": "captured",
+  "timeliness": "on_time",
+  "week_label_utc": "2026-12-20"
+}

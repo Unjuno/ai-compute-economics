@@ -1,0 +1,146 @@
+{
+  "week_label_utc": "2026-12-20",
+  "base_commit": "5f7b2381b4298c2aa0c36fd32cf19dc9f022ebc0",
+  "pilot_week": 2,
+  "capture_result": "PARTIAL_3_OF_4_ON_TIME_GPU_HTTP_403",
+  "delivery_status": "INCOMPLETE_LIBRARY_SAVE_NOT_VERIFIED",
+  "capture_started_utc": "2026-12-21T23:25:32.289702Z",
+  "capture_finished_utc": "2026-12-21T23:25:33.885041Z",
+  "source_receipts": {
+    "litellm_catalog": {
+      "sha256": "0317961ba6801e98d42dabef7adf3073e169929c1c716448bf57cee037467bb2",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-21T23:25:33.206294Z",
+      "get_count": 2,
+      "error_code": null
+    },
+    "coinmetrics_btc": {
+      "sha256": "89d9795f2d27df354cf19acf39a89860e50442d8657576e4583ee00f640bfa53",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-21T23:25:32.646720Z",
+      "get_count": 1,
+      "error_code": null
+    },
+    "aws_bedrock_us_east_1": {
+      "sha256": "4cf0dad7a2f828c767ad61276eba675ae87c3b8d5120bdff2659797d15a0cdd0",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-21T23:25:32.553918Z",
+      "get_count": 2,
+      "error_code": null
+    },
+    "gpu_market_h100_a100": {
+      "sha256": "c3f3b070aad730b9ecdb4df08dd1e002f1cabdbc7e4762f51dfcbc1229fb3322",
+      "status": "failed",
+      "coverage": null,
+      "timeliness": "on_time",
+      "available_to_analysis_utc": null,
+      "get_count": 1,
+      "error_code": "HTTPError"
+    }
+  },
+  "request_limits": {
+    "core_gets": 5,
+    "gpu_gets": 1,
+    "gpu_spacing": "not applicable; first request failed, second not sent",
+    "automatic_retries": 0,
+    "missing_closure_required_now": false,
+    "gpu_missing_closure_after_utc": "2026-12-22T23:59:59Z; do not retry; close using original failure cache after deadline"
+  },
+  "core_verify": "PASS 3 receipts / 5 responses",
+  "gpu_verify": "PASS 1 failure receipt / 0 response blobs; acquisition FAIL",
+  "frozen_inventory": "PASS 588/588 SHA256",
+  "independent_checks": {
+    "aws_bedrock_us_east_1": {
+      "version": "20261211204013",
+      "products": 1106,
+      "rate_rows": 1106,
+      "both_response_hashes_identical_to_week1": true
+    },
+    "litellm_catalog": {
+      "version": "014bb3255559ab986112c11ebf70c966d9510613",
+      "committer_utc": "2026-12-21T22:06:58Z",
+      "catalog_keys": 7660,
+      "token_price_key_rows": 5319,
+      "key_count_change_not_price_change": 158
+    },
+    "btc": {
+      "attribution": "Coin Metrics Community API, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); https://community-api.coinmetrics.io/v4/timeseries/asset-metrics; arithmetic means derived from seven captured UTC daily values; no commercial rights granted.",
+      "days": 7,
+      "mean_hashrate_EH_per_s": "897.10179672872885764720915194040433787685714285714",
+      "mean_price_USD_per_BTC": "45416.497112011357142857142857142857142857142857143",
+      "observation_begin_utc": "2026-12-14T00:00:00Z",
+      "observation_end_utc_exclusive": "2026-12-21T00:00:00Z",
+      "source_publication_utc": null,
+      "available_to_analysis_utc": "2026-12-21T23:25:32.646720Z",
+      "prior_week_mean_source": "CP70 pilot01_status.json (published derived values; prior raw bytes unavailable in current runtime)",
+      "hashrate_week_over_week_percent": "-8.3950484697918044940664565582953241929701607571880",
+      "price_week_over_week_percent": "-4.9931119690024838705598966067770523986616335454146",
+      "comparison_status": "DESCRIPTIVE_RECEIPT_LEVEL_ONLY; full CP54g raw-pair verification withheld"
+    },
+    "gpu": {
+      "status": "failed",
+      "http_status": 403,
+      "count_request_attempted": true,
+      "p50_request_attempted": false,
+      "weekly_values": null,
+      "missing_is_not_zero": true
+    }
+  },
+  "private_archive": {
+    "name": "ai_compute_sources_20261220_pilot02.zip",
+    "sha256": "6de79c55a60ab2cd93c9e4b9aabd2f7039d0eb541aea8f5566596cc16f416413",
+    "bytes": 476360,
+    "payload_files": 14,
+    "zip_entries": 16,
+    "payload_bytes": 7856094,
+    "pack_verify_restore": "PASS; 14 payload hashes verified; all 16 ZIP entry hashes computed; restored core and GPU verify PASS",
+    "library_upload": "FAILED container_session_unavailable; remote box files not visible to direct Library upload",
+    "library_retrieval": "NOT_RUN",
+    "prior_week_archive": "Not present in current box; attempted restore of prior path from available snapshot rejected; prior private bytes not re-acquired or replaced. This ZIP is week 2 only, not cumulative.",
+    "box_snapshot": "save requested but operation not yet confirmed at checkpoint construction"
+  },
+  "pilot_progress": {
+    "attempted_slots": 8,
+    "successful_on_time_slots": 7,
+    "total_pilot_slots": 16,
+    "weekly_labels_attempted": 2,
+    "source_successes": {
+      "aws_bedrock_us_east_1": 2,
+      "coinmetrics_btc": 2,
+      "litellm_catalog": 2,
+      "gpu_market_h100_a100": 1
+    },
+    "gpu_week2_state": "open, failed attempt, no automatic retry"
+  },
+  "source_time_caveat": "LiteLLM committer time follows week closure; not Sunday as-of. AWS same captured bytes as week 1, not proof of stable effective transaction rates. Coin Metrics publication unknown.",
+  "support_diagnostic": {
+    "as_of_utc": "2026-12-21T23:28:02.713297+00:00",
+    "scope": "CP54g ran against week2-only store; its apparent week1 missing slots are isolation artifacts, not actual historical missingness. Cumulative raw pair audit withheld.",
+    "adjacent_links": {
+      "token": "WITHHELD: week1 raw catalog unavailable",
+      "h100": "WITHHELD: week2 GPU 403",
+      "a100": "WITHHELD: week2 GPU 403",
+      "btc": "DESCRIPTIVE_ONLY: matching collector/config and adjacent dates; prior published mean, not independently replayed raw pair"
+    },
+    "strict_adjacent_links_certified": 0,
+    "production_enabled": false,
+    "production_predictions": 0,
+    "actual_paired_forecasts": 0
+  },
+  "forecast": "WITHHELD: pilot incomplete; no production prediction",
+  "causal": "UNCERTAIN",
+  "local_full_numerical": "INCOMPLETE: verify --numerical exited at CP24 verification; check CI on exact new commit",
+  "previous_ci": {
+    "head": "5f7b2381b4298c2aa0c36fd32cf19dc9f022ebc0",
+    "run_id": 49418744389,
+    "conclusion": "success"
+  },
+  "additional_task": "CP71 bounded two-week receipt-level comparability audit: AWS exact byte stability, BTC same definition and descriptive weekly changes, token catalog composition and timestamp caveat, GPU missing; no historical search or new data requests.",
+  "next_falsifiable_question": "Can the next scheduled capture restore complete GPU support and both prior immutable archives, enabling at least one raw-verified token/BTC adjacent link without changing definitions or re-acquiring old weeks?"
+}

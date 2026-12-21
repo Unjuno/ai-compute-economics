@@ -1,0 +1,39 @@
+{
+  "attempt_id": "d7c598528e3a4046be601b5ec35ade8b",
+  "available_to_analysis_utc": null,
+  "collector_sha256": "ecb7117a7696a3148ededb1b6ddc557c451ebf79c2e30c121998fc8cc11d878d",
+  "error_code": "HTTPError",
+  "finished_utc": "2026-12-21T23:25:33.885041Z",
+  "kind": "weekly",
+  "license": "500.farm public aggregate dashboard fair-use access; no explicit raw redistribution license established; source attribution required for derived facts",
+  "metadata": null,
+  "raw_redistribution": "not_enabled",
+  "requests": [
+    {
+      "body_sha256": null,
+      "bytes": null,
+      "finished_utc": "2026-12-21T23:25:33.884890Z",
+      "http_status": 403,
+      "metric_kind": "count",
+      "query": "avg_over_time(vastai_v2_gpu_count{gpu_name=~\"H100 SXM|A100 SXM4\",verified=\"yes\",rented=~\"yes|no\",datacenter=~\"yes|no\",gpu_count_range=~\"1-3|4-7|8[+]\"}[1d])",
+      "started_utc": "2026-12-21T23:25:33.361664Z",
+      "status": "failed",
+      "url": "https://500.farm/vastai/grafana.v2/api/datasources/proxy/uid/EdgV2xcnz/api/v1/query_range?query=avg_over_time%28vastai_v2_gpu_count%7Bgpu_name%3D~%22H100+SXM%7CA100+SXM4%22%2Cverified%3D%22yes%22%2Crented%3D~%22yes%7Cno%22%2Cdatacenter%3D~%22yes%7Cno%22%2Cgpu_count_range%3D~%221-3%7C4-7%7C8%5B%2B%5D%22%7D%5B1d%5D%29&start=1797292800&end=1797811200&step=86400"
+    }
+  ],
+  "runtime": {
+    "clock_timezone": "UTC",
+    "decimal_precision": 40,
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "schema_version": 1,
+  "shared_collector_sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c",
+  "source": "gpu_market_h100_a100",
+  "source_config_sha256": "2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147",
+  "started_utc": "2026-12-21T23:25:33.359066Z",
+  "status": "failed",
+  "timeliness": "on_time",
+  "week_label_utc": "2026-12-20"
+}
