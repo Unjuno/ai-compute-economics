@@ -1,0 +1,214 @@
+{
+  "checkpoint": 72,
+  "week_label_utc": "2026-12-27",
+  "base_commit": "ebef00ddd1befda47eec2488d1922c056fc370ff",
+  "pilot_week": 3,
+  "capture_result": "PARTIAL_3_OF_4_ON_TIME_GPU_HTTP_403",
+  "delivery_status": "INCOMPLETE_LIBRARY_SAVE_NOT_VERIFIED",
+  "capture_started_utc": "2026-12-28T23:50:42.096824Z",
+  "capture_finished_utc": "2026-12-28T23:50:44.122940Z",
+  "source_receipts": {
+    "litellm_catalog": {
+      "sha256": "08e4a0c6b077b52c612121f4ca7bd5cf6f55b921365c17d216b2cf97a07d9b5b",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-28T23:50:43.334792Z",
+      "get_count": 2,
+      "error_code": null
+    },
+    "aws_bedrock_us_east_1": {
+      "sha256": "d427b6ef3d98c7e49294bafe9bba94edbcd9345cc517ca74e09c09a771e3ca30",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-28T23:50:42.433982Z",
+      "get_count": 2,
+      "error_code": null
+    },
+    "coinmetrics_btc": {
+      "sha256": "a7f7777709f62e981ec731fe1a8934d911fa067a9fcc4200e9c355c2c0f43700",
+      "status": "captured",
+      "coverage": "complete",
+      "timeliness": "on_time",
+      "available_to_analysis_utc": "2026-12-28T23:50:42.616261Z",
+      "get_count": 1,
+      "error_code": null
+    },
+    "gpu_market_h100_a100": {
+      "sha256": "30dc1a69dc1f71825539eeaaaa232e7ae92436660366de22ea90627c63bdcd21",
+      "status": "failed",
+      "coverage": null,
+      "timeliness": "on_time",
+      "available_to_analysis_utc": null,
+      "get_count": 1,
+      "error_code": "HTTPError"
+    }
+  },
+  "request_limits": {
+    "core_gets": 5,
+    "gpu_gets": 1,
+    "automatic_retries": 0,
+    "gpu_spacing": "not applicable: count request failed HTTP 403; p50 not requested"
+  },
+  "prior_gpu_missing_closure": {
+    "week": "2026-12-20",
+    "receipt_sha256": "556b36b9403c2c184e69363db97de28598f8145d8fa263fc3ee2006e675a3995",
+    "recorded_utc": "2026-12-28T23:50:41.951461Z",
+    "status": "missing",
+    "network_gets": 0
+  },
+  "cache_verify": "PASS: core 6 receipts/10 blobs; GPU 3 receipts/0 blobs; week1 raw unavailable, not reclassified as actual missed",
+  "independent_checks": {
+    "frozen_inventory": "PASS 588 SHA256 and byte sizes",
+    "aws": {
+      "version": "20261228203359",
+      "publication_utc": "2026-12-28T20:33:59Z",
+      "effective_labels": [
+        "2026-12-01T00:00:00Z"
+      ],
+      "products": 1106,
+      "rate_rows": 1106
+    },
+    "litellm": {
+      "version": "89f48ab85eac4e01422c19e04150072dd72a8681",
+      "committer_utc": "2026-12-28T23:10:46Z",
+      "catalog_keys": 7933,
+      "token_price_key_rows": 5557
+    },
+    "btc": {
+      "attribution": "Coin Metrics Community API, CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+      "definition": "arithmetic mean of 7 daily UTC values, HashRate TH/s divided by 1e6 to EH/s; PriceUSD USD/BTC; exact rational arithmetic then decimal display; publication unknown",
+      "week2": {
+        "hashrate_EH_per_s": "897.101796728728857647209151940404337876857143",
+        "price_USD_per_BTC": "45416.4971120113571428571428571428571428571429"
+      },
+      "week3": {
+        "hashrate_EH_per_s": "866.312402212944589912488127727810426993770025",
+        "price_USD_per_BTC": "48226.5389494318285714285714285714285714285714"
+      },
+      "week_over_week_percent": [
+        "-3.43209595923867641633893156427357444172844017",
+        "6.18727118141679885209460676952155189479442223"
+      ],
+      "log_pp_crosscheck": "PASS tolerance 1e-8 against CP54g"
+    }
+  },
+  "private_archive": {
+    "name": "ai_compute_sources_20261227_pilot03.zip",
+    "sha256": "0d06a00dfe33619d2954688d9f299fc6b2d7902ee7e26b6d4d63d212dcd95e68",
+    "bytes": 959209,
+    "payload_files": 24,
+    "zip_entries": 26,
+    "all_entry_sha256_computed": true,
+    "pack_restore_verify": "PASS",
+    "scope": "weeks 2 and 3 and week2 missing closure; week1 raw absent; not full cumulative",
+    "library_upload": "FAILED container_session_unavailable",
+    "library_retrieval": "NOT_RUN"
+  },
+  "pilot_progress": {
+    "attempted_slots": 12,
+    "successful_on_time_slots": 10,
+    "total_pilot_slots": 16,
+    "source_successes": {
+      "aws": 3,
+      "coinmetrics": 3,
+      "litellm": 3,
+      "gpu": 1
+    },
+    "week3_gpu": "open until 2026-12-29T23:59:59Z; failed attempt, do not retry"
+  },
+  "additional_task": "CP72 P0: CP54g actual raw-verified week2-to-week3 comparison; previous week2 receipts match public exact bytes; week1 unavailable, isolated diagnostic must not be read as actual missed week1",
+  "support_diagnostic": {
+    "as_of_utc": "2026-12-28T23:50:52.727886Z",
+    "adjacent_links": [
+      {
+        "series": "token",
+        "from_week": "2026-12-20",
+        "to_week": "2026-12-27",
+        "status": "CANDIDATE",
+        "receipt_sha256": [
+          "0317961ba6801e98d42dabef7adf3073e169929c1c716448bf57cee037467bb2",
+          "08e4a0c6b077b52c612121f4ca7bd5cf6f55b921365c17d216b2cf97a07d9b5b"
+        ],
+        "available_utc": "2026-12-28T23:50:43.334792Z",
+        "signature": "e20d684b4b2012cb2f7b56ecabc38ba2f522c4c636e7857d840a00c7062e20b5",
+        "reasons": [],
+        "values": {
+          "basic": {
+            "n": 4489,
+            "providers": 108,
+            "log_pp": -0.0520192686,
+            "change_percent": -0.052005741
+          },
+          "screened": {
+            "n": 4404,
+            "providers": 108,
+            "log_pp": -0.0520192686,
+            "change_percent": -0.052005741
+          },
+          "strict": {
+            "n": 268,
+            "providers": 14,
+            "log_pp": 0,
+            "change_percent": 0
+          }
+        }
+      },
+      {
+        "series": "h100",
+        "from_week": "2026-12-20",
+        "to_week": "2026-12-27",
+        "status": "WITHHELD",
+        "receipt_sha256": null,
+        "available_utc": null,
+        "signature": null,
+        "reasons": [
+          "SELECTED_SOURCE_SLOT_MISSED"
+        ]
+      },
+      {
+        "series": "a100",
+        "from_week": "2026-12-20",
+        "to_week": "2026-12-27",
+        "status": "WITHHELD",
+        "receipt_sha256": null,
+        "available_utc": null,
+        "signature": null,
+        "reasons": [
+          "SELECTED_SOURCE_SLOT_MISSED"
+        ]
+      },
+      {
+        "series": "btc",
+        "from_week": "2026-12-20",
+        "to_week": "2026-12-27",
+        "status": "CANDIDATE",
+        "receipt_sha256": [
+          "89d9795f2d27df354cf19acf39a89860e50442d8657576e4583ee00f640bfa53",
+          "a7f7777709f62e981ec731fe1a8934d911fa067a9fcc4200e9c355c2c0f43700"
+        ],
+        "available_utc": "2026-12-28T23:50:42.616261Z",
+        "signature": "09e159f283987ccded003612a05a94bc09df866fd649695336ac0366bd3aa8df",
+        "reasons": [],
+        "values": {
+          "hashrate_log_pp": -3.4923756286,
+          "btc_usd_log_pp": 6.0034058588
+        }
+      }
+    ],
+    "token_definition": "CP54d equal provider weighting, within-provider arithmetic mean log changes of 75% input / 25% output token price; strict set excludes ambiguous scope/aliases and requires stable metadata; not constant quality or actual billed cost",
+    "scope": "candidate comparison links only; not forecasts",
+    "production_enabled": false
+  },
+  "source_time_caveat": "AWS publication and LiteLLM commit after week closure; neither is Sunday as-of; committer time not deployment or effective time",
+  "forecast": "WITHHELD: pilot incomplete; no production prediction",
+  "causal": "UNCERTAIN",
+  "previous_ci": {
+    "head": "ebef00ddd1befda47eec2488d1922c056fc370ff",
+    "run_id": 50925299266,
+    "conclusion": "success"
+  },
+  "local_historical": "INCOMPLETE: shallow checkout lacks CP1 historical pin; full CI required",
+  "next_falsifiable_question": "Can the final pilot week yield a second raw-verified strict token/BTC link and recover complete GPU support without any old-week reacquisition or changes to definitions?"
+}

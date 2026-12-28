@@ -1,0 +1,27 @@
+{
+  "attempt_id": "cc7f82e030a944d3824d9776a9bec351",
+  "available_to_analysis_utc": null,
+  "collector_sha256": "ecb7117a7696a3148ededb1b6ddc557c451ebf79c2e30c121998fc8cc11d878d",
+  "error_code": "window_closed_without_complete_reported_support",
+  "finished_utc": "2026-12-28T23:50:41.951461Z",
+  "kind": "weekly",
+  "license": "500.farm public aggregate dashboard fair-use access; no explicit raw redistribution license established; source attribution required for derived facts",
+  "metadata": null,
+  "raw_redistribution": "not_enabled",
+  "requests": [],
+  "runtime": {
+    "clock_timezone": "UTC",
+    "decimal_precision": 40,
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "schema_version": 1,
+  "shared_collector_sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c",
+  "source": "gpu_market_h100_a100",
+  "source_config_sha256": "2c2959673581cd92df7c14390bf31428840c4c5cfdebbcdcd4fec2466f22d147",
+  "started_utc": "2026-12-28T23:50:41.951461Z",
+  "status": "missing",
+  "timeliness": "late",
+  "week_label_utc": "2026-12-20"
+}

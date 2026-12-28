@@ -1,0 +1,65 @@
+{
+  "attempt_id": "d715bff83e1245f8913979c6956ef39e",
+  "available_to_analysis_utc": "2026-12-28T23:50:43.334792Z",
+  "collector_sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c",
+  "error_code": null,
+  "finished_utc": "2026-12-28T23:50:43.334792Z",
+  "kind": "weekly",
+  "license": "LiteLLM MIT source license, retain upstream attribution; provider names and underlying tariffs retain their own terms",
+  "limits": "Capture finish is earliest validated local availability; source effective/publication/observation labels are not interchangeable. SHA-256 is integrity checking, not trusted timestamp attestation.",
+  "metadata": {
+    "catalog_keys": 7933,
+    "coverage": "complete",
+    "coverage_scope": "whole captured JSON file; economic comparability and validity require separate normalization/audit",
+    "source_committer_utc": "2026-12-28T23:10:46Z",
+    "source_effective_labels": [],
+    "source_publication_utc": null,
+    "source_version": "89f48ab85eac4e01422c19e04150072dd72a8681",
+    "token_price_key_rows": 5557
+  },
+  "raw_redistribution": "only_with_upstream_license_notice",
+  "requests": [
+    {
+      "body_sha256": "ce334dfda96b6fe6b0104696e785aefd2e9eb5ace07deacc2708b4e5ff4d6d65",
+      "bytes": 5345,
+      "content_type": "application/json; charset=utf-8",
+      "etag": "W/\"72291e4b52d53ebd30808d798f3b62ed1dba19d8c1e917a2e9a994a78f4d1936\"",
+      "finished_utc": "2026-12-28T23:50:42.877410Z",
+      "http_date": "Mon, 28 Dec 2026 23:50:42 GMT",
+      "http_status": 200,
+      "last_modified": "Mon, 28 Dec 2026 23:10:46 GMT",
+      "response_url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&per_page=1",
+      "started_utc": "2026-12-28T23:50:42.618539Z",
+      "status": "captured",
+      "url": "https://api.github.com/repos/BerriAI/litellm/commits?path=model_prices_and_context_window.json&per_page=1"
+    },
+    {
+      "body_sha256": "62704bb6a1456bd1c64761fea18fbf8cada8f222e0ec00a7ca77faf35d42796e",
+      "bytes": 6800732,
+      "content_type": "text/plain; charset=utf-8",
+      "etag": "\"6411833eb4f386bf6e2d723df6d835242aca31419295651ea4a804ce5bd5051b\"",
+      "finished_utc": "2026-12-28T23:50:43.278349Z",
+      "http_date": "Mon, 28 Dec 2026 23:50:43 GMT",
+      "http_status": 200,
+      "last_modified": null,
+      "response_url": "https://raw.githubusercontent.com/BerriAI/litellm/89f48ab85eac4e01422c19e04150072dd72a8681/model_prices_and_context_window.json",
+      "started_utc": "2026-12-28T23:50:42.880887Z",
+      "status": "captured",
+      "url": "https://raw.githubusercontent.com/BerriAI/litellm/89f48ab85eac4e01422c19e04150072dd72a8681/model_prices_and_context_window.json"
+    }
+  ],
+  "runtime": {
+    "clock_timezone": "UTC",
+    "dependencies": "Python standard library only",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "schema_version": 1,
+  "source": "litellm_catalog",
+  "source_config_sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377",
+  "started_utc": "2026-12-28T23:50:42.618304Z",
+  "status": "captured",
+  "timeliness": "on_time",
+  "week_label_utc": "2026-12-27"
+}

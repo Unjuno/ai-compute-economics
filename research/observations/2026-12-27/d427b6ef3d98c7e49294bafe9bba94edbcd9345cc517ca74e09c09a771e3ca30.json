@@ -1,0 +1,96 @@
+{
+  "attempt_id": "f08ada778cd940309469cefeef41eb93",
+  "available_to_analysis_utc": "2026-12-28T23:50:42.433982Z",
+  "collector_sha256": "ed108013d120135949c2503df16a3ae7326897431a8fd5830f63ea1c3bd7af3c",
+  "error_code": null,
+  "finished_utc": "2026-12-28T23:50:42.433982Z",
+  "kind": "weekly",
+  "license": "AWS pricing and website terms; full original bytes remain in private acquisition cache",
+  "limits": "Capture finish is earliest validated local availability; source effective/publication/observation labels are not interchangeable. SHA-256 is integrity checking, not trusted timestamp attestation.",
+  "metadata": {
+    "coverage": "complete",
+    "coverage_scope": "published single-region version only; not whole market or fixed-model revisions",
+    "product_rows": 1106,
+    "rate_rows": 1106,
+    "region": "us-east-1",
+    "source_effective_labels": [
+      "2026-12-01T00:00:00Z"
+    ],
+    "source_publication_utc": "2026-12-28T20:33:59Z",
+    "source_version": "20261228203359",
+    "source_version_window": {
+      "begin": "2026-12-01T00:00:00Z",
+      "end_exclusive": ""
+    },
+    "units": [
+      "1K tokens",
+      "1M tokens",
+      "1k tokens",
+      "API Calls",
+      "Custom Model Unit per Min",
+      "Fields per Image Processed",
+      "Fields per Minute Processed",
+      "Fields per Page Processed",
+      "Images Processed",
+      "Images processed",
+      "Minutes Processed",
+      "Model/month",
+      "Node transition",
+      "Pages Processed",
+      "Per 1000 requests",
+      "Requests",
+      "TextUnit",
+      "Tool Calls",
+      "hour",
+      "hours",
+      "image",
+      "seconds",
+      "video"
+    ]
+  },
+  "raw_redistribution": "not_enabled",
+  "requests": [
+    {
+      "body_sha256": "bebe6ec4206946b5a60ddac62518a22e0f8a27b4b508271e1346ef0cddebb01d",
+      "bytes": 9583,
+      "content_type": "application/octet-stream",
+      "etag": "\"561617fc29d70e8fd6add0b558a01be6\"",
+      "finished_utc": "2026-12-28T23:50:42.194394Z",
+      "http_date": "Mon, 28 Dec 2026 23:50:43 GMT",
+      "http_status": 200,
+      "last_modified": "Mon, 28 Dec 2026 20:34:19 GMT",
+      "response_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json",
+      "started_utc": "2026-12-28T23:50:42.100016Z",
+      "status": "captured",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/index.json"
+    },
+    {
+      "body_sha256": "3283838c68aa9cc121a16ca187694845797fb060ecfb63a156927aa0438272f3",
+      "bytes": 1524240,
+      "content_type": "application/octet-stream",
+      "etag": "\"d65c6bf9d33bafbd5db382db24a6b676\"",
+      "finished_utc": "2026-12-28T23:50:42.401903Z",
+      "http_date": "Mon, 28 Dec 2026 23:50:43 GMT",
+      "http_status": 200,
+      "last_modified": "Mon, 28 Dec 2026 20:34:12 GMT",
+      "response_url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261228203359/us-east-1/index.json",
+      "started_utc": "2026-12-28T23:50:42.198024Z",
+      "status": "captured",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261228203359/us-east-1/index.json"
+    }
+  ],
+  "runtime": {
+    "clock_timezone": "UTC",
+    "dependencies": "Python standard library only",
+    "implementation": "CPython",
+    "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+  },
+  "schema_version": 1,
+  "source": "aws_bedrock_us_east_1",
+  "source_config_sha256": "e9725dfea2ce54182f34940e2c783294e79d9aa2e06b054c537e6c6cafbbc377",
+  "started_utc": "2026-12-28T23:50:42.096824Z",
+  "status": "captured",
+  "timeliness": "on_time",
+  "week_label_utc": "2026-12-27"
+}
