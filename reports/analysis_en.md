@@ -13,7 +13,7 @@ These are descriptive comparisons of listed prices, not transaction prices, real
 - 400/500 repeatedly observed provider/API-name series showed identical input/output prices in all archived observations.
 - DeepInfra accounts for 121/161 changes (75.2%).
 - H100 reconstruction: matched index -17.90% versus panel median -36.60% over 100 final weeks.
-- Direct H100 observations: matched index +9.50% versus panel median -10.97% over 13 final weeks.
+- Direct H100 observations: matched index +11.40% versus panel median -10.97% over 14 final weeks.
 - Prototype same-API-name provider-balanced index: 2024-03=100 to 2026-10=61.4.
   This does not hold model quality or usage fixed. New names are not linked on entry.
 

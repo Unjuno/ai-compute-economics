@@ -1,5 +1,5 @@
 {
-  "collected_at_utc": "2026-12-30T09:38:05+00:00",
+  "collected_at_utc": "2027-01-01T09:57:15+00:00",
   "collection_kind": "http_download",
   "file": "data/broadrouter/observations.csv",
   "file_sha256": "9efeeac4b268b900c5798d1fe7cc3df5329dc5d721a46d2079050fcc0eb88bc7",
@@ -27,9 +27,9 @@
     "upstream_version": "2026-11-15",
     "zero_listed_rows": 3
   },
-  "raw_file": "data/broadrouter/raw/857ad4e251bccc3d731bc1a5327f9a8fb1fc693ea3b3ab918acee07610938481.json.gz",
+  "raw_file": "data/broadrouter/raw/1151a0394d256249cfab98dd4f09afbab3e778cefe2216e8879a79eda3ff11ab.json.gz",
   "rows": 3337,
   "source": "BroadRouter",
-  "source_sha256": "857ad4e251bccc3d731bc1a5327f9a8fb1fc693ea3b3ab918acee07610938481",
+  "source_sha256": "1151a0394d256249cfab98dd4f09afbab3e778cefe2216e8879a79eda3ff11ab",
   "source_url": "https://broadrouter.com/data/llm-api-price-history.json"
 }
